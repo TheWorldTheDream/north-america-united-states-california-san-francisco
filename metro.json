@@ -3,7 +3,7 @@
   "id": "north-america/united-states/california/san-francisco",
   "name": "旧金山 · 金门湾与市中心",
   "nameEn": "San Francisco Bay and Urban Core",
-  "buildId": "metro-a981658edb73",
+  "buildId": "metro-faaa9fe0c8c0",
   "description": "连接金门大桥、渔人码头、九曲花街、渡轮大厦和真实金融区百米塔楼群，保留旧金山山地、海湾及市政广场。",
   "origin": {
     "lon": -122.435,
@@ -957,7 +957,7 @@
         "triangles": {
           "low": 11828,
           "mid": 9338,
-          "roads": 8728,
+          "roads": 8460,
           "water": 710
         },
         "contextStyleStats": {
@@ -1012,7 +1012,7 @@
         "triangles": {
           "low": 12046,
           "mid": 11768,
-          "roads": 8824,
+          "roads": 8654,
           "water": 137
         },
         "contextStyleStats": {
@@ -1067,7 +1067,7 @@
         "triangles": {
           "low": 173056,
           "mid": 173056,
-          "roads": 11142,
+          "roads": 10956,
           "water": 401
         },
         "contextStyleStats": {
@@ -1123,7 +1123,7 @@
         "triangles": {
           "low": 175448,
           "mid": 173464,
-          "roads": 13846,
+          "roads": 13654,
           "water": 495
         },
         "contextStyleStats": {
@@ -1177,7 +1177,7 @@
         "triangles": {
           "low": 162202,
           "mid": 151378,
-          "roads": 14670,
+          "roads": 14462,
           "water": 595
         },
         "contextStyleStats": {
@@ -1232,7 +1232,7 @@
         "triangles": {
           "low": 5479,
           "mid": 744,
-          "roads": 2652,
+          "roads": 2618,
           "water": 534
         },
         "contextStyleStats": {
@@ -1288,7 +1288,7 @@
         "triangles": {
           "low": 141254,
           "mid": 141254,
-          "roads": 6462,
+          "roads": 6374,
           "water": 32
         },
         "contextStyleStats": {
@@ -1340,7 +1340,7 @@
         "triangles": {
           "low": 144288,
           "mid": 144288,
-          "roads": 6186,
+          "roads": 6132,
           "water": 62
         },
         "contextStyleStats": {
@@ -1394,7 +1394,7 @@
         "triangles": {
           "low": 127776,
           "mid": 127776,
-          "roads": 8782,
+          "roads": 8652,
           "water": 0
         },
         "contextStyleStats": {
@@ -1446,7 +1446,7 @@
         "triangles": {
           "low": 71648,
           "mid": 70178,
-          "roads": 9360,
+          "roads": 9226,
           "water": 64
         },
         "contextStyleStats": {
@@ -1501,7 +1501,7 @@
         "triangles": {
           "low": 40336,
           "mid": 25489,
-          "roads": 8116,
+          "roads": 8052,
           "water": 55
         },
         "contextStyleStats": {
@@ -1556,7 +1556,7 @@
         "triangles": {
           "low": 14584,
           "mid": 9451,
-          "roads": 6428,
+          "roads": 6364,
           "water": 119
         },
         "contextStyleStats": {
@@ -1613,7 +1613,7 @@
         "triangles": {
           "low": 120213,
           "mid": 120213,
-          "roads": 4898,
+          "roads": 4876,
           "water": 494
         },
         "contextStyleStats": {
@@ -1666,7 +1666,7 @@
         "triangles": {
           "low": 81939,
           "mid": 81939,
-          "roads": 4670,
+          "roads": 4616,
           "water": 477
         },
         "contextStyleStats": {
@@ -1722,7 +1722,7 @@
         "triangles": {
           "low": 135517,
           "mid": 135517,
-          "roads": 6970,
+          "roads": 6882,
           "water": 4
         },
         "contextStyleStats": {
@@ -1777,7 +1777,7 @@
         "triangles": {
           "low": 97544,
           "mid": 95555,
-          "roads": 10164,
+          "roads": 10050,
           "water": 2
         },
         "contextStyleStats": {
@@ -1833,7 +1833,7 @@
         "triangles": {
           "low": 33085,
           "mid": 32802,
-          "roads": 11464,
+          "roads": 11354,
           "water": 11
         },
         "contextStyleStats": {
@@ -1888,7 +1888,7 @@
         "triangles": {
           "low": 7892,
           "mid": 7892,
-          "roads": 6328,
+          "roads": 6254,
           "water": 280
         },
         "contextStyleStats": {
@@ -1942,7 +1942,7 @@
         "triangles": {
           "low": 124426,
           "mid": 124426,
-          "roads": 5980,
+          "roads": 5934,
           "water": 386
         },
         "contextStyleStats": {
@@ -1998,7 +1998,7 @@
         "triangles": {
           "low": 102107,
           "mid": 102107,
-          "roads": 6706,
+          "roads": 6588,
           "water": 170
         },
         "contextStyleStats": {
@@ -2052,7 +2052,7 @@
         "triangles": {
           "low": 157017,
           "mid": 157017,
-          "roads": 7606,
+          "roads": 7480,
           "water": 0
         },
         "contextStyleStats": {
@@ -2104,7 +2104,7 @@
         "triangles": {
           "low": 120384,
           "mid": 120384,
-          "roads": 7474,
+          "roads": 7418,
           "water": 0
         },
         "contextStyleStats": {
@@ -2156,7 +2156,7 @@
         "triangles": {
           "low": 63251,
           "mid": 63251,
-          "roads": 8628,
+          "roads": 8562,
           "water": 0
         },
         "contextStyleStats": {
@@ -2208,7 +2208,7 @@
         "triangles": {
           "low": 37391,
           "mid": 37391,
-          "roads": 6372,
+          "roads": 6290,
           "water": 153
         },
         "contextStyleStats": {
@@ -2259,7 +2259,7 @@
         "triangles": {
           "low": 117450,
           "mid": 117450,
-          "roads": 5608,
+          "roads": 5576,
           "water": 0
         },
         "contextStyleStats": {
@@ -2312,7 +2312,7 @@
         "triangles": {
           "low": 78162,
           "mid": 78162,
-          "roads": 8072,
+          "roads": 7852,
           "water": 128
         },
         "contextStyleStats": {
@@ -2367,7 +2367,7 @@
         "triangles": {
           "low": 100871,
           "mid": 100871,
-          "roads": 8060,
+          "roads": 7886,
           "water": 114
         },
         "contextStyleStats": {
@@ -2418,7 +2418,7 @@
         "triangles": {
           "low": 158615,
           "mid": 158615,
-          "roads": 7318,
+          "roads": 7212,
           "water": 0
         },
         "contextStyleStats": {
@@ -2471,7 +2471,7 @@
         "triangles": {
           "low": 126823,
           "mid": 126823,
-          "roads": 9458,
+          "roads": 9352,
           "water": 0
         },
         "contextStyleStats": {
@@ -2525,7 +2525,7 @@
         "triangles": {
           "low": 9684,
           "mid": 9684,
-          "roads": 8510,
+          "roads": 8418,
           "water": 216
         },
         "contextStyleStats": {
@@ -2577,7 +2577,7 @@
         "triangles": {
           "low": 137680,
           "mid": 137680,
-          "roads": 5964,
+          "roads": 5866,
           "water": 70
         },
         "contextStyleStats": {
@@ -2632,7 +2632,7 @@
         "triangles": {
           "low": 91205,
           "mid": 91205,
-          "roads": 8030,
+          "roads": 7924,
           "water": 0
         },
         "contextStyleStats": {
@@ -2684,7 +2684,7 @@
         "triangles": {
           "low": 78273,
           "mid": 78273,
-          "roads": 7736,
+          "roads": 7502,
           "water": 0
         },
         "contextStyleStats": {
@@ -2735,7 +2735,7 @@
         "triangles": {
           "low": 152013,
           "mid": 152013,
-          "roads": 7268,
+          "roads": 7190,
           "water": 0
         },
         "contextStyleStats": {
@@ -2786,7 +2786,7 @@
         "triangles": {
           "low": 78835,
           "mid": 78835,
-          "roads": 10220,
+          "roads": 10150,
           "water": 0
         },
         "contextStyleStats": {
@@ -2838,7 +2838,7 @@
         "triangles": {
           "low": 46832,
           "mid": 46832,
-          "roads": 9132,
+          "roads": 9044,
           "water": 272
         },
         "contextStyleStats": {
@@ -3317,10 +3317,10 @@
     "detailedBuildingLandmarkRatio": 0.0859375,
     "maxBuildingHeightM": 326.0,
     "elevationRangeM": [
-      -6.008,
-      284.138
+      -6.0076,
+      284.1382
     ],
-    "contextBytes": 441030172,
+    "contextBytes": 374483208,
     "contextStyleStats": {
       "residentialPalette": 92027,
       "commercialStonePalette": 5587,

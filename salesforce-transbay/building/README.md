@@ -9,13 +9,13 @@
 - [`181-fremont.json`](./181-fremont.json) — **弗里蒙特街181号**（246.9m · 26,144 tris · `CC-BY-4.0`）
 - [`salesforce-transit-center.json`](./salesforce-transit-center.json) — **Salesforce交通中心与空中公园**（30.0m · 115,321 tris · `CC-BY-4.0`）
 - [`millennium-tower.json`](./millennium-tower.json) — **千禧大厦**（196.6m · 28,340 tris · `CC-BY-4.0`）
-- [`park-tower-transbay.json`](./park-tower-transbay.json) — **Transbay公园塔楼**（184.5m · 11,906 tris · `CC-BY-4.0`）
-- [`jpmorgan-chase-building.json`](./jpmorgan-chase-building.json) — **摩根大通大楼**（128.0m · 11,874 tris · `CC-BY-4.0`）
-- [`535-mission-street.json`](./535-mission-street.json) — **Mission街535号**（115.4m · 6,124 tris · `CC-BY-4.0`）
-- [`222-second-street.json`](./222-second-street.json) — **Second街222号**（112.8m · 10,626 tris · `CC-BY-4.0`）
-- [`199-fremont-street.json`](./199-fremont-street.json) — **Fremont街199号**（111.3m · 23,004 tris · `CC-BY-4.0`）
+- [`park-tower-transbay.json`](./park-tower-transbay.json) — **Transbay公园塔楼**（184.5m · 73,830 tris · `CC-BY-4.0`）
+- [`jpmorgan-chase-building.json`](./jpmorgan-chase-building.json) — **摩根大通大楼**（128.0m · 83,062 tris · `CC-BY-4.0`）
+- [`535-mission-street.json`](./535-mission-street.json) — **Mission街535号**（115.4m · 45,558 tris · `CC-BY-4.0`）
+- [`222-second-street.json`](./222-second-street.json) — **Second街222号**（112.8m · 50,328 tris · `CC-BY-4.0`）
+- [`199-fremont-street.json`](./199-fremont-street.json) — **Fremont街199号**（111.3m · 48,284 tris · `CC-BY-4.0`）
 - [`101-second-street.json`](./101-second-street.json) — **Second街101号**（108.0m · 35,192 tris · `CC-BY-4.0`）
-- [`50-beale-street.json`](./50-beale-street.json) — **Beale街50号**（100.0m · 8,214 tris · `CC-BY-4.0`）
+- [`50-beale-street.json`](./50-beale-street.json) — **Beale街50号**（100.0m · 60,402 tris · `CC-BY-4.0`）
 - [`salesforce-west.json`](./salesforce-west.json) — **Salesforce 西楼**（183.0m · 43,186 tris · `CC-BY-4.0`）
 - [`one-front-street.json`](./one-front-street.json) — **前街 1 号**（164.0m · 27,062 tris · `CC-BY-4.0`）
 - [`first-market-tower.json`](./first-market-tower.json) — **市场街 525 号**（161.2m · 36,580 tris · `CC-BY-4.0`）

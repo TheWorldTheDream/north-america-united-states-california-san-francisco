@@ -8,8 +8,27 @@
     "heroLandmarks": 135,
     "buildingLandmarks": 132,
     "registeredModelsWithPhotoReferences": 135,
-    "photoReferenceRecords": 356,
-    "distinctPhotoReferenceUrls": 270
+    "photoReferenceRecords": 362,
+    "distinctPhotoReferenceUrls": 271
+  },
+  "cameraAltitudeEvidence": {
+    "method": "Unique source photographs with an explicitly recorded numeric above-ground height at or below 100m. Includes approximate or bounded observations where the source dossier says so; these are not necessarily drone photographs or calibrated measurements.",
+    "atOrBelow100m": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Asian_Art_Museum%2C%2C_Memorial_Day_2020_(cropped).jpg",
+        "statedAGLM": 87.52,
+        "sourceField": "estimatedAGLM",
+        "viewpoint": null,
+        "heightEvidence": "2020-05-25 EXIF GPS altitude 103 m above MSL; USGS 1m ground at camera 16.448 m NAVD88, nominal 86.55 m AGL, or 87.52 m after local MSL→NAVD88 offset +0.969 m. EXIF datum/calibration uncertain; approximate below 100 m, not an exact measured flight height."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+        "statedAGLM": 59.2,
+        "sourceField": "heightAboveGroundM",
+        "viewpoint": "lowAltitudeDrone",
+        "heightEvidence": "DJI FC350 EXIF海拔131.635m；USGS 1m DTM摄影点73.409m NAVD88；NOAA当地MSL到NAVD88换算+0.969m，名义AGL约59.2m。非直接测量，EXIF及垂直基准未校准。"
+      }
+    ]
   },
   "metropolitanContext": {
     "candidateFootprints": 98557,
@@ -2320,7 +2339,8 @@
               "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/78617_500x650.jpg",
               "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
               "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-              "cameraHeightAGLM": null
+              "cameraHeightAGLM": null,
+              "imageSha256": "28c290cc439c02ecde45549fb51b5aa3b0b07fb303f828e30184fa7db7442a77"
             },
             {
               "author": "Nathaniel Lindsey / CVU",
@@ -2329,7 +2349,18 @@
               "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/76823_500x650.jpg",
               "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
               "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-              "cameraHeightAGLM": null
+              "cameraHeightAGLM": null,
+              "imageSha256": "fe297d27320837c0d971d433592b92bf482e75e93e7d18742c82e93729ef6f11"
+            },
+            {
+              "author": "Nathaniel Lindsey / CVU",
+              "license": "Reference-only; photographer rights retained, no image redistribution",
+              "url": "https://www.skyscrapercenter.com/building/park-tower-at-transbay/20058",
+              "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/76824_500x650.jpg",
+              "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
+              "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+              "cameraHeightAGLM": null,
+              "imageSha256": "60fcc5e6f64d90f7b5fd745fa01070f558100759ab5368df73fc7288a6023393"
             },
             {
               "author": "Dead.rabbit",
@@ -2338,6 +2369,26 @@
               "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
               "cameraView": "April 2021 ground perspective 37.790439,-122.395156 heading130.34°; actual AGL unrecorded.",
               "cameraHeightAGLM": null
+            },
+            {
+              "author": "Andrew Campbell Nelson / SF YIMBY",
+              "license": "Reference only. Photographer retains rights. Image not redistributed.",
+              "url": "https://sfyimby.com/2021/10/number-12-park-tower-at-transbay-250-howard-street-soma-san-francisco.html",
+              "imageUrl": "https://sfyimby.com/wp-content/uploads/2021/10/250-Howard-Street-image-by-Andrew-Campbell-Nelson-777x518.jpg",
+              "imageSha256": "ddb41766231509ebab47e337bdb1c69cac300d14cda7b8076bdb69f3675fab55",
+              "observation": "Upper corner terraces form a second stack beyond the shoulder of the main tower.",
+              "cameraView": "Street view. Height unknown.",
+              "cameraHeightAGLM": null
+            },
+            {
+              "author": "Andrew Campbell Nelson / SF YIMBY",
+              "license": "Reference only. Photographer retains rights. Image not redistributed.",
+              "url": "https://sfyimby.com/2021/10/number-12-park-tower-at-transbay-250-howard-street-soma-san-francisco.html",
+              "imageUrl": "https://sfyimby.com/wp-content/uploads/2021/10/250-Howard-Street-base-view-image-by-Andrew-Campbell-Nelson.jpg",
+              "imageSha256": "f81fa9903ab5189176e28f7e4a7dfd6dcb52c9bbafe6d940e88614143d8d613c",
+              "observation": "The lower stack is carved into the opposite corner above the podium. Exposed slabs and thin glass guardrails project from the glazed returns.",
+              "cameraView": "Street view. Height unknown.",
+              "cameraHeightAGLM": null
             }
           ],
           "referenceSources": [
@@ -2345,15 +2396,20 @@
             "https://www.openstreetmap.org/way/611390934",
             "https://www.tjbc.com/project/park-tower-at-transbay/",
             "https://www.clarkconstruction.com/our-work/projects/park-tower-transbay",
-            "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+            "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+            "https://www.gpchicago.com/architecture/park-tower-transbay/",
+            "https://sfyimby.com/2021/10/number-12-park-tower-at-transbay-250-howard-street-soma-san-francisco.html",
+            "https://www.pmainc.com/project/park-tower-at-transbay/"
           ],
           "keyFeaturesVerified": [
             "CVU architectural height 184.5 m, 43 floors; OSM mapped footprint way/611390934.",
-            "Mapped building parts ways/693630045,693630047,693630048 define 43, 11 and 27 storeys. The developer reports 14 sky decks total. Six prominent double-height exposed terraces seen in the exterior photos are modelled, together with the actual lower setbacks; unobserved smaller terraces and interior layout are simplified. Lidar P99.5 184.1m and 188.3m maximum include roof equipment; published architectural height 184.5m.",
+            "Mapped ways 693630045, 693630047 and 693630048 identify three tiers of 43, 11 and 27 levels. The architectural design uses fins on a three-floor cadence. Photographs from opposite streets show two separate stacks of open terraces, a sharply inclined upper screen and a recessed entrance.",
             "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。"
           ],
           "modelAssumptions": [
-            "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated."
+            "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated.",
+            "Three-metre bins of USGS 3DEP Class 1 high returns extend the upper plate to roughly U −15 to +17 and V −17 to +26 m. This is wider than the 43-storey OSM part. The high side reaches roughly 179–183 m and the lower side around 174–177 m. The model retains 184.5 m overall. Of 14 reported sky decks, five lower and six upper corner recesses are represented, plus two planted tier transitions. Exact deck boundaries and remaining amenities are uncertain.",
+            "Local axes U and V run northeast and southeast from the mapped centroid. Lidar values are indicative heights above the sampled USGS ground at that point. Grilles, fans, portal hardware and lighting were inferred. They are not surveyed mechanical installations."
           ]
         },
         {
@@ -2376,7 +2432,8 @@
               "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/19494_500x650.jpg",
               "observation": "墨灰玻璃幕墙、深色水平框与连续竖向细肋，整齐平顶和沿街基座。",
               "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-              "cameraHeightAGLM": null
+              "cameraHeightAGLM": null,
+              "imageSha256": "07dfa75bccb69ed119a3ddf5231a857b797a4993e6348f737c66700892ccebb7"
             },
             {
               "author": "Terri Meyer Boake / CVU",
@@ -2385,7 +2442,18 @@
               "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/36270_500x650.jpg",
               "observation": "墨灰玻璃幕墙、深色水平框与连续竖向细肋，整齐平顶和沿街基座。",
               "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-              "cameraHeightAGLM": null
+              "cameraHeightAGLM": null,
+              "imageSha256": "713af51b1938be9cafab9dd05904b211e59650c62150b1afc45e3ce2dd23a252"
+            },
+            {
+              "author": "Nathaniel Lindsey / CVU",
+              "license": "Reference-only; photographer rights retained, no image redistribution",
+              "url": "https://www.skyscrapercenter.com/building/jpmorgan-chase-building/12797",
+              "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/4563_500x650.jpg",
+              "observation": "墨灰玻璃幕墙、深色水平框与连续竖向细肋，整齐平顶和沿街基座。",
+              "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+              "cameraHeightAGLM": null,
+              "imageSha256": "360403fcd0a30d8fb8e0302acc9ea5d411dfd9afaa8be41b65d43436b42628b0"
             },
             {
               "author": "Dead.rabbit",
@@ -2399,15 +2467,19 @@
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/jpmorgan-chase-building/12797",
             "https://www.openstreetmap.org/way/79377216",
-            "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+            "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+            "https://www.hines.com/properties/jpmorgan-chase-building-san-francisco"
           ],
           "keyFeaturesVerified": [
             "CVU architectural height 128.0 m, 31 floors; OSM mapped footprint way/79377216.",
             "The 31-storey published count differs from the OSM 30 floor tag. The actual footprint, observed dark steel grid and recessed glazing establish facade articulation; rooftop apparatus is estimated. Lidar P99.5 128.9m and maximum 133.2m support the published 128m architectural roofline.",
-            "墨灰玻璃幕墙、深色水平框与连续竖向细肋，整齐平顶和沿街基座。"
+            "墨灰玻璃幕墙、深色水平框与连续竖向细肋，整齐平顶和沿街基座。",
+            "Nathaniel Lindsey’s close-up shows separate horizontal blades passing in front of the projecting dark uprights. Thin vertical glazing bars subdivide each large bay. The upper grid extends past the flat roof as an open screen."
           ],
           "modelAssumptions": [
-            "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated."
+            "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated.",
+            "The 3DEP outside deck reads near 124 m. Returns around 126–129 m suggest an elongated service block with a higher segment towards Mission Street. Access and grille locations are approximate. The architectural top remains 128 m.",
+            "Local axes U and V run northeast and southeast from the mapped centroid. Lidar values are indicative heights above the sampled USGS ground at that point. Grilles, fans, portal hardware and lighting were inferred. They are not surveyed mechanical installations."
           ]
         },
         {
@@ -2430,7 +2502,8 @@
               "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/49247_500x650.jpg",
               "observation": "通高蓝灰玻璃、细窄金属接缝、折面转角与斜向屋顶收口。",
               "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-              "cameraHeightAGLM": null
+              "cameraHeightAGLM": null,
+              "imageSha256": "74b559ff612c946ccf167e45876c5272e6b99d325e620df43508b26a8174e786"
             },
             {
               "author": "Tim Griffith / CVU",
@@ -2439,7 +2512,18 @@
               "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/11376_500x650.jpg",
               "observation": "通高蓝灰玻璃、细窄金属接缝、折面转角与斜向屋顶收口。",
               "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-              "cameraHeightAGLM": null
+              "cameraHeightAGLM": null,
+              "imageSha256": "d1ae2c63225d2ca7bdcb643d281a72dde524a4c3891d6b18aaf38e7026ee4999"
+            },
+            {
+              "author": "Tim Griffith / CVU",
+              "license": "Reference-only; photographer rights retained, no image redistribution",
+              "url": "https://www.skyscrapercenter.com/building/535-mission-street/18048",
+              "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/6396_500x650.jpg",
+              "observation": "通高蓝灰玻璃、细窄金属接缝、折面转角与斜向屋顶收口。",
+              "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+              "cameraHeightAGLM": null,
+              "imageSha256": "744fca516e953f08ba2f8e8b68845298b4b88ee018a24c33936b1208e9e81cc9"
             },
             {
               "author": "Dead.rabbit",
@@ -2455,15 +2539,19 @@
             "https://www.openstreetmap.org/way/127460048",
             "https://www.hok.com/projects/view/535-mission-street/",
             "https://commissions.sfplanning.org/cpcpackets/535%20Mission%20-%20Info%20Item%20-%20Public%20Art.pdf",
-            "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+            "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+            "https://architizer.com/projects/535-mission-street/"
           ],
           "keyFeaturesVerified": [
             "CVU architectural height 115.4 m, 26 floors; OSM mapped footprint way/127460048.",
-            "CVU counts 26 floors and 115.4m, while the city project packet says 27 storeys. Lidar P99.5 114.8 and maximum 115.3 supports height. The mapped irregular corners and sloping crown planes are preserved; individual facade modules and roof plant layout estimated.",
-            "通高蓝灰玻璃、细窄金属接缝、折面转角与斜向屋顶收口。"
+            "CVU counts 26 floors and 115.4m, while the city project packet says 27 storeys. Lidar P99.5 114.8 and maximum 115.3 supports height. The mapped ground plan and the tapered corner planes inform the envelope; individual facade modules and roof plant layout estimated.",
+            "通高蓝灰玻璃、细窄金属接缝、折面转角与斜向屋顶收口。",
+            "The HOK design and Tim Griffith photographs show gradually widening corner facets and side wings above the recessed central cornice. The glass units have fine, sloping corner seams."
           ],
           "modelAssumptions": [
-            "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated."
+            "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated.",
+            "A ruled eight-sided upper envelope is fitted to the OSM street footprint, retaining the low service projections. The corner cuts increase from about 1 to 6.4 m. The precise taper and 1.7 m cornice drop are estimates. USGS returns over most of the roof are around 110–112 m, with a narrow service strip at about 114 m.",
+            "Local axes U and V run northeast and southeast from the mapped centroid. Lidar values are indicative heights above the sampled USGS ground at that point. Grilles, fans, portal hardware and lighting were inferred. They are not surveyed mechanical installations."
           ]
         },
         {
@@ -2486,7 +2574,8 @@
               "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79102_500x650.jpg",
               "observation": "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。",
               "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-              "cameraHeightAGLM": null
+              "cameraHeightAGLM": null,
+              "imageSha256": "b43b58eaec2dd6cb6ce43a0f864039bb1ba6774444f15872e1844c8669b10211"
             },
             {
               "author": "Tishman Speyer / CVU",
@@ -2495,7 +2584,8 @@
               "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/39502_500x650.jpg",
               "observation": "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。",
               "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-              "cameraHeightAGLM": null
+              "cameraHeightAGLM": null,
+              "imageSha256": "fe37aeadbfb9c15e667ba012bb0df9f713fa0533817dfbbd038b62bd1d9ec06f"
             },
             {
               "author": "Mx. Granger",
@@ -2511,15 +2601,19 @@
             "https://www.openstreetmap.org/way/80296717",
             "https://www.heintges.com/featured-projects/222-second-street",
             "https://commissions.sfplanning.org/cpcpackets/222%202nd%20Street.pdf",
-            "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+            "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+            "https://www.turnerconstruction.com/projects/222-2nd-street"
           ],
           "keyFeaturesVerified": [
             "CVU architectural height 112.8 m, 26 floors; OSM mapped footprint way/80296717.",
             "The aerial photograph confirms the broad intermediate terrace. Lidar section measurements in the street grid show upper mass U approx −18 to +17m, V approx −23 to +12m, relative to centroid; this informs the actual outline clipping above 69m. P99.5 114.1m, max 116.9m relative to grade include plant. Published height 112.8 and 26 floors.",
-            "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。"
+            "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。",
+            "Heintges describes overlapping floor-height glass panels that reverse direction at each change in volume. The model uses individual canted units with tapered metal edge caps, shadow boxes and partial horizontal transoms. The Salesforce Tower photo shows the broad intermediate terrace."
           ],
           "modelAssumptions": [
-            "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated."
+            "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated.",
+            "The 3DEP 3 m bins include roof returns around 107–112 m, with higher machinery towards the centre. Condenser and grille positions are estimated. The panel offset of about 15 cm is estimated from visual scale.",
+            "Local axes U and V run northeast and southeast from the mapped centroid. Lidar values are indicative heights above the sampled USGS ground at that point. Grilles, fans, portal hardware and lighting were inferred. They are not surveyed mechanical installations."
           ]
         },
         {
@@ -2542,7 +2636,8 @@
               "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47535_500x650.jpg",
               "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
               "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-              "cameraHeightAGLM": null
+              "cameraHeightAGLM": null,
+              "imageSha256": "f6a25771070e53e80d1b0df50095ec17c8f4c65342ae5323414abbc94d560176"
             },
             {
               "author": "Nathaniel Lindsey / CVU",
@@ -2551,7 +2646,18 @@
               "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47536_500x650.jpg",
               "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
               "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-              "cameraHeightAGLM": null
+              "cameraHeightAGLM": null,
+              "imageSha256": "cda06c3e1fe4c0f5c5dfd4cd3c3da529760ba9192d4c3557e0960e005d86477a"
+            },
+            {
+              "author": "Nathaniel Lindsey / CVU",
+              "license": "Reference-only; photographer rights retained, no image redistribution",
+              "url": "https://www.skyscrapercenter.com/building/199-fremont-street/17633",
+              "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/40316_500x650.jpg",
+              "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
+              "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+              "cameraHeightAGLM": null,
+              "imageSha256": "3a6fd03f68dc9c055f22207904a8cc1c693f64befde898bfbd6afde0de252ef4"
             },
             {
               "author": "Dead.rabbit",
@@ -2570,10 +2676,13 @@
           "keyFeaturesVerified": [
             "CVU architectural height 111.3 m, 27 floors; OSM mapped footprint way/192883913.",
             "CVU 111.3m & 27 storeys. Original irregular footprint, lidar p99.5 110.9m, and sectional contraction along V above 80m verify the stepped upper shape. Exact piers spacing, penthouse internals and individual ornamental details inferred visually.",
-            "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。"
+            "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
+            "The corner photograph shows two-storey stone surrounds, slim internal transoms and dark inset glass. The front has five groups of green-grey louvres between stepped stone uprights."
           ],
           "modelAssumptions": [
-            "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated."
+            "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated.",
+            "The estimated crown sections use the central ridge in 3DEP returns at roughly 107–109 m above the flanking shoulders around 104–106 m. Louver counts and ornamental details are approximate.",
+            "Local axes U and V run northeast and southeast from the mapped centroid. Lidar values are indicative heights above the sampled USGS ground at that point. Grilles, fans, portal hardware and lighting were inferred. They are not surveyed mechanical installations."
           ]
         },
         {
@@ -2657,7 +2766,8 @@
               "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/31639_500x650.jpg",
               "observation": "青铜色真实竖向金属窗框、深灰棕玻璃、连续平顶及规则长方形塔身。",
               "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-              "cameraHeightAGLM": null
+              "cameraHeightAGLM": null,
+              "imageSha256": "3c0697434006f62fd6a624391f7816b2651917bf7fbc74fde89acf80c4f619a7"
             },
             {
               "author": "Tim Kelley, Kelley & VerPlanck / City and County of San Francisco",
@@ -2678,10 +2788,13 @@
           "keyFeaturesVerified": [
             "CVU architectural height 100.0 m, 23 floors; OSM mapped footprint way/256065251.",
             "The 2007 city DPR resource record identifies bronze anodized aluminium curtain wall with solar bronze windows, flat roof and 24 levels. CVU uses 23 above-ground floors, 100m architectural top. Lidar elevated returns P99.5 107.1m and anomalous 141m indicate adjacent/roof technical points; the published height is used. The street-level photograph in the municipal inventory verifies the bronzed exterior.",
-            "青铜色真实竖向金属窗框、深灰棕玻璃、连续平顶及规则长方形塔身。"
+            "青铜色真实竖向金属窗框、深灰棕玻璃、连续平顶及规则长方形塔身。",
+            "The city record and Terri Meyer Boake view show a repeated fine bronze rib in front of dark solar-control glass. Projecting anodized mullions and recessed apron glazing are separate surfaces."
           ],
           "modelAssumptions": [
-            "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated."
+            "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated.",
+            "The 3DEP Class 1 medians in 3 m cells cluster at 90–92 m along the perimeter and 97–100 m in the centre. The central enclosure is estimated at 21.3 by 54.45 m and the main roof is set at 91.12 m. The architectural height of 100 m includes the raised centre.",
+            "Local axes U and V run northeast and southeast from the mapped centroid. Lidar values are indicative heights above the sampled USGS ground at that point. Grilles, fans, portal hardware and lighting were inferred. They are not surveyed mechanical installations."
           ]
         },
         {
@@ -4941,13 +5054,15 @@
           "keyFeaturesVerified": [
             "Light cream repetitive square recessed windows, exceptionally regular broad slab with narrow side, elongated uninterrupted mass and stepped small entrance podium.",
             "Exact independent OSM parent footprint",
-            "Geometric windows, recessed panes and architectural façade articulation"
+            "Geometric windows, recessed panes and architectural façade articulation",
+            "Narrow recessed metal sash, solid rectangular head/sill and upright jambs around the regular punched-window grid; restrained entrance-frame relief and continuous crown coping."
           ],
           "modelAssumptions": [
             "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
             "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
             "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
-            "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting."
+            "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
+            "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates."
           ]
         },
         {
@@ -5267,13 +5382,15 @@
           "keyFeaturesVerified": [
             "Strong white horizontal bands alternating nearly continuous dark ribbon glazing; wide square slab with glass entrance base and horizontal top cap.",
             "Exact independent OSM parent footprint",
-            "Geometric windows, recessed panes and architectural façade articulation"
+            "Geometric windows, recessed panes and architectural façade articulation",
+            "Thin charcoal mullions divide the continuous ribbon glass while separate shallow metallic head/sill tracks follow the pale projecting horizontal bands."
           ],
           "modelAssumptions": [
             "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
             "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
             "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
-            "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting."
+            "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
+            "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates."
           ]
         },
         {
@@ -5313,13 +5430,15 @@
           "keyFeaturesVerified": [
             "Long narrow footplate, lightly sculpted silver-beige masonry grid, dark recessed rectangular bays with deep shadow at head, strongly vertical rows above adjoining older lower part.",
             "Exact independent OSM parent footprint",
-            "Geometric windows, recessed panes and architectural façade articulation"
+            "Geometric windows, recessed panes and architectural façade articulation",
+            "Deep square windows carry recessed metallic jambs and heads, a narrow projecting bowed stone sill and lower facade relief, following the prominent bay-window frames in the close photograph."
           ],
           "modelAssumptions": [
             "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
             "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
             "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
-            "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting."
+            "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
+            "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates."
           ]
         },
         {
@@ -5408,14 +5527,16 @@
             "Contemporary stone grid with tall continuous dark vertical glazed strip, side recessed balconies/vertical panels, pale arched clock-tower cap and finial. Four CTBUH photographer views include roof oblique and named street entry.",
             "Exact independent OSM parent footprint",
             "Geometric windows, recessed panes and architectural façade articulation",
-            "SEC investor release specifies 45ft (13.716m) clock tower atop L-shaped main body. Narrow high roof point returns and actual four photo views locate its distinct arched cap and finial."
+            "SEC investor release specifies 45ft (13.716m) clock tower atop L-shaped main body. Narrow high roof point returns and actual four photo views locate its distinct arched cap and finial.",
+            "Independent vertically continuous dark glazing bays, discreet frame edges and inset joints, plus the arched clock crown with two adjoining photographed clock faces, symmetric opposite faces, slim radial hour marks and external finial."
           ],
           "modelAssumptions": [
             "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
             "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
             "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
             "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
-            "SEC investor release specifies 45ft (13.716m) clock tower atop L-shaped main body. Narrow high roof point returns and actual four photo views locate its distinct arched cap and finial."
+            "SEC investor release specifies 45ft (13.716m) clock tower atop L-shaped main body. Narrow high roof point returns and actual four photo views locate its distinct arched cap and finial.",
+            "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates."
           ]
         },
         {
@@ -5504,14 +5625,17 @@
             "Distinct cream masonry and horizontal dark green-blue ribbons on the rounded multistory street corner; two long gridded flanks, flattened parapet and set-back roof volume.",
             "Exact independent OSM parent footprint",
             "Geometric windows, recessed panes and architectural façade articulation",
-            "Photographed rounded corner and source outline retained; main mass height lower than verified 110.6m cap. Near-return roof percentile suggests approximately 97–101m main roof; upper narrow cap estimated."
+            "Photographed rounded corner and source outline retained; main mass height lower than verified 110.6m cap. Near-return roof percentile suggests approximately 97–101m main roof; upper narrow cap estimated.",
+            "Curved corner ribbon windows retain their continuous horizontal character; the long planar wings have distinct squared punched-window frames. Slender glazing mullions, lobby posts and the rounded street-corner crown follow the photographed facade. Highest interior 3DEP class-1 return is 109.205m at local X -8.39m, Z -12.86m, supporting that crown location; published maximum 110.6m retained."
           ],
           "modelAssumptions": [
             "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
             "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
             "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
             "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
-            "Photographed rounded corner and source outline retained; main mass height lower than verified 110.6m cap. Near-return roof percentile suggests approximately 97–101m main roof; upper narrow cap estimated."
+            "Photographed rounded corner and source outline retained; main mass height lower than verified 110.6m cap. Near-return roof percentile suggests approximately 97–101m main roof; upper narrow cap estimated.",
+            "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates.",
+            "The highest round-corner 3DEP return and visible corner profile inform the position of the projecting upper lobe; its circle radius and parapet details are photographic estimates."
           ]
         },
         {
@@ -5550,13 +5674,15 @@
           "keyFeaturesVerified": [
             "Deep dark horizontal window recesses with broad gray-brown alternating slab bands and intermittent vertical chunky support piers. Rectangular slab, short podium and simple raised cap.",
             "Exact independent OSM parent footprint",
-            "Geometric windows, recessed panes and architectural façade articulation"
+            "Geometric windows, recessed panes and architectural façade articulation",
+            "Deep ribbon windows subdivided by slim charcoal metal mullions and continuous inset rails; projecting wide gray masonry piers break the long horizontal bands at regular structural bay divisions."
           ],
           "modelAssumptions": [
             "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
             "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
             "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
-            "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting."
+            "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
+            "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates."
           ]
         },
         {
@@ -5595,13 +5721,15 @@
           "keyFeaturesVerified": [
             "Slender champagne metal vertical fins alternate with integral stone and reflective pale gold-blue strips; thin roof rim, darker ground-floor recessed glass plate.",
             "Exact independent OSM parent footprint",
-            "Geometric windows, recessed panes and architectural façade articulation"
+            "Geometric windows, recessed panes and architectural façade articulation",
+            "Narrow champagne vertical metal glazing fins, split-pane mullions and slender horizontal intermediate rails, with physically recessed lower glazed entry bays."
           ],
           "modelAssumptions": [
             "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
             "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
             "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
-            "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting."
+            "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
+            "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates."
           ]
         },
         {
@@ -5678,14 +5806,16 @@
             "Postmodern cream masonry high-rise, tall pale vertical piers and dark stacked windows, asymmetric upper setbacks, deep dark shadow slots and central projecting pitched gable roof, confirmed by CTBUH street and elevated photos.",
             "Exact independent OSM parent footprint",
             "Geometric windows, recessed panes and architectural façade articulation",
-            "Published architectural height 103m; elevated CTBUH photograph shows pitched gable over set-back upper tier. LiDAR high returns extend above the listed height and may include structures/neighboring façade returns; source target retained."
+            "Published architectural height 103m; elevated CTBUH photograph shows pitched gable over set-back upper tier. LiDAR high returns extend above the listed height and may include structures/neighboring façade returns; source target retained.",
+            "Pale structural piers frame tall vertical bands of darker inset window and spandrel panels. The photographed central gable includes a recessed dark louvring grille and closely spaced physical roof ribs."
           ],
           "modelAssumptions": [
             "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
             "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
             "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
             "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
-            "Published architectural height 103m; elevated CTBUH photograph shows pitched gable over set-back upper tier. LiDAR high returns extend above the listed height and may include structures/neighboring façade returns; source target retained."
+            "Published architectural height 103m; elevated CTBUH photograph shows pitched gable over set-back upper tier. LiDAR high returns extend above the listed height and may include structures/neighboring façade returns; source target retained.",
+            "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates."
           ]
         },
         {
@@ -5725,13 +5855,15 @@
           "keyFeaturesVerified": [
             "Distinct green-blue rectangular windows in stone grid, broad lower façade and a much narrower taller center wing with repeated vertical fins and asymmetric setbacks; chamfered high crown.",
             "Exact independent OSM parent footprint",
-            "Geometric windows, recessed panes and architectural façade articulation"
+            "Geometric windows, recessed panes and architectural façade articulation",
+            "Thin vertical metal jambs, sash divisions and inset horizontal rails define the green glazing in the independent stone grid. Tall projecting pale ribs and the physical setback coping reinforce the observed upper profile."
           ],
           "modelAssumptions": [
             "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
             "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
             "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
-            "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting."
+            "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
+            "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates."
           ]
         },
         {
@@ -7983,7 +8115,7 @@
     }
   ],
   "localRenderChecks": {
-    "mode": "Headless WebGPU, 1600 × 900, actual continuous metro",
+    "mode": "Local WebGPU continuous city and detailed regional focal checks, 1600 × 900 and 1440 × 900",
     "registeredLandmarks": 135,
     "lods": [
       "low",
@@ -7999,19 +8131,26 @@
       "Salesforce Tower",
       "Transamerica Pyramid",
       "Golden Gate Bridge",
-      "Lombard Street"
-    ],
-    "observedFpsRange": [
-      53,
-      60
+      "Lombard Street",
+      "additional facade refinement of fifteen high-rises"
     ],
     "browserErrors": 0,
-    "note": "Automated screenshot and browser console checks, plus visual inspection of the local final-city views."
+    "observedFpsRange": [
+      31,
+      60
+    ],
+    "publicColdStartupSeconds": 22,
+    "note": "The public test confirmed the first interactive low-detail view and the full landmark index. High-detail completion was checked through a local network-equivalent progressive loader and whole-city local render."
   },
   "tallBuildingCoverage": {
     "inventory": "tall-building-inventory.json",
     "thresholdM": 100,
     "confirmedBuildings": 100,
-    "registeredRanks": 100
+    "registeredRanks": 100,
+    "modelTriangleRange": [
+      25301,
+      104118
+    ],
+    "modelsAtLeast25000Triangles": 100
   }
 }

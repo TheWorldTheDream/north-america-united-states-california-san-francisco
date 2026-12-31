@@ -1,0 +1,60 @@
+{
+  "baselineCommit": "10e551155f3fe228996e6c7575fc71dc5dbf4064",
+  "optimizedArtifactDigest": "de638e053a8021f276352231a7ae88ea9733b839ad441002c748d4a43bf00bf1",
+  "buildingVertexColors": {
+    "files": 46,
+    "vertexColors": 6910829,
+    "bytesBefore": 351149120,
+    "bytesAfter": 295863260,
+    "maxRgbQuantizationError": 0.001953601837158203,
+    "otherAttributeChanges": [],
+    "errors": [],
+    "savingsBytes": 55285860
+  },
+  "roads": {
+    "roadSourceSha256": "d28bd83d996136e8eac8001e87fe49c5314129a6dd27325379355b601bf7bdb2",
+    "roadWays": 16762,
+    "oldRoadBytes": 28922932,
+    "newRoadBytes": 17661828,
+    "bridgeDeckProfilesAndRoadSourceUnchanged": true,
+    "bridge": {
+      "published": {
+        "stationsOnRetainedWay": 49,
+        "maxDeckHeightErrorM": 0.09000729555577891,
+        "meanDeckHeightErrorM": 0.00796408265404995,
+        "stationsOutsideRetainedWayExtent": [
+          37.8325
+        ]
+      },
+      "rebuilt": {
+        "stationsOnRetainedWay": 49,
+        "maxDeckHeightErrorM": 0.09000729555577891,
+        "meanDeckHeightErrorM": 0.007979705779823817,
+        "stationsOutsideRetainedWayExtent": [
+          37.8325
+        ]
+      }
+    },
+    "lombardBrickGeometryExact": true,
+    "lombard": {
+      "low": {
+        "stations": 157,
+        "terrainMinusRoadMinM": -0.15000866121664558,
+        "terrainMinusRoadMaxM": -0.14998689053236092,
+        "maximumSurveyCenterErrorM": 1.0774861692652848e-05,
+        "maximumSubgradeErrorM": 1.3109467639077499e-05,
+        "buriedRoadStations": 0
+      },
+      "mid": {
+        "stations": 157,
+        "terrainMinusRoadMinM": -0.15001448662515315,
+        "terrainMinusRoadMaxM": -0.14998689053236092,
+        "maximumSurveyCenterErrorM": 1.0774861692652848e-05,
+        "maximumSubgradeErrorM": 1.448662515315946e-05,
+        "buriedRoadStations": 0
+      }
+    },
+    "savingsBytes": 11261104,
+    "method": "Continuous shared-vertex up-facing ribbons; minimum point spacing 3.5 m instead of 3.0 m. The source way geometries and 14 m DTM sampling subdivision, bridge profile interpolation and specialized brick road facets are retained."
+  }
+}

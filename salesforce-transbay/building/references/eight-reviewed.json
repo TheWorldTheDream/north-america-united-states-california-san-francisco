@@ -34,7 +34,8 @@
       "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/78617_500x650.jpg",
       "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
       "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-      "cameraHeightAGLM": null
+      "cameraHeightAGLM": null,
+      "imageSha256": "28c290cc439c02ecde45549fb51b5aa3b0b07fb303f828e30184fa7db7442a77"
     },
     {
       "author": "Nathaniel Lindsey / CVU",
@@ -43,7 +44,18 @@
       "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/76823_500x650.jpg",
       "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
       "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-      "cameraHeightAGLM": null
+      "cameraHeightAGLM": null,
+      "imageSha256": "fe297d27320837c0d971d433592b92bf482e75e93e7d18742c82e93729ef6f11"
+    },
+    {
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/park-tower-at-transbay/20058",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/76824_500x650.jpg",
+      "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null,
+      "imageSha256": "60fcc5e6f64d90f7b5fd745fa01070f558100759ab5368df73fc7288a6023393"
     },
     {
       "author": "Dead.rabbit",
@@ -54,13 +66,34 @@
       "cameraHeightAGLM": null
     },
     {
+      "author": "Andrew Campbell Nelson / SF YIMBY",
+      "license": "Reference only. Photographer retains rights. Image not redistributed.",
+      "url": "https://sfyimby.com/2021/10/number-12-park-tower-at-transbay-250-howard-street-soma-san-francisco.html",
+      "imageUrl": "https://sfyimby.com/wp-content/uploads/2021/10/250-Howard-Street-image-by-Andrew-Campbell-Nelson-777x518.jpg",
+      "imageSha256": "ddb41766231509ebab47e337bdb1c69cac300d14cda7b8076bdb69f3675fab55",
+      "observation": "Upper corner terraces form a second stack beyond the shoulder of the main tower.",
+      "cameraView": "Street view. Height unknown.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Andrew Campbell Nelson / SF YIMBY",
+      "license": "Reference only. Photographer retains rights. Image not redistributed.",
+      "url": "https://sfyimby.com/2021/10/number-12-park-tower-at-transbay-250-howard-street-soma-san-francisco.html",
+      "imageUrl": "https://sfyimby.com/wp-content/uploads/2021/10/250-Howard-Street-base-view-image-by-Andrew-Campbell-Nelson.jpg",
+      "imageSha256": "f81fa9903ab5189176e28f7e4a7dfd6dcb52c9bbafe6d940e88614143d8d613c",
+      "observation": "The lower stack is carved into the opposite corner above the podium. Exposed slabs and thin glass guardrails project from the glazed returns.",
+      "cameraView": "Street view. Height unknown.",
+      "cameraHeightAGLM": null
+    },
+    {
       "author": "Nathaniel Lindsey / CVU",
       "license": "Reference-only; photographer rights retained, no image redistribution",
       "url": "https://www.skyscrapercenter.com/building/jpmorgan-chase-building/12797",
       "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/19494_500x650.jpg",
       "observation": "墨灰玻璃幕墙、深色水平框与连续竖向细肋，整齐平顶和沿街基座。",
       "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-      "cameraHeightAGLM": null
+      "cameraHeightAGLM": null,
+      "imageSha256": "07dfa75bccb69ed119a3ddf5231a857b797a4993e6348f737c66700892ccebb7"
     },
     {
       "author": "Terri Meyer Boake / CVU",
@@ -69,7 +102,18 @@
       "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/36270_500x650.jpg",
       "observation": "墨灰玻璃幕墙、深色水平框与连续竖向细肋，整齐平顶和沿街基座。",
       "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-      "cameraHeightAGLM": null
+      "cameraHeightAGLM": null,
+      "imageSha256": "713af51b1938be9cafab9dd05904b211e59650c62150b1afc45e3ce2dd23a252"
+    },
+    {
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/jpmorgan-chase-building/12797",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/4563_500x650.jpg",
+      "observation": "墨灰玻璃幕墙、深色水平框与连续竖向细肋，整齐平顶和沿街基座。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null,
+      "imageSha256": "360403fcd0a30d8fb8e0302acc9ea5d411dfd9afaa8be41b65d43436b42628b0"
     },
     {
       "author": "Dead.rabbit",
@@ -86,7 +130,8 @@
       "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/49247_500x650.jpg",
       "observation": "通高蓝灰玻璃、细窄金属接缝、折面转角与斜向屋顶收口。",
       "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-      "cameraHeightAGLM": null
+      "cameraHeightAGLM": null,
+      "imageSha256": "74b559ff612c946ccf167e45876c5272e6b99d325e620df43508b26a8174e786"
     },
     {
       "author": "Tim Griffith / CVU",
@@ -95,7 +140,18 @@
       "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/11376_500x650.jpg",
       "observation": "通高蓝灰玻璃、细窄金属接缝、折面转角与斜向屋顶收口。",
       "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-      "cameraHeightAGLM": null
+      "cameraHeightAGLM": null,
+      "imageSha256": "d1ae2c63225d2ca7bdcb643d281a72dde524a4c3891d6b18aaf38e7026ee4999"
+    },
+    {
+      "author": "Tim Griffith / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/535-mission-street/18048",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/6396_500x650.jpg",
+      "observation": "通高蓝灰玻璃、细窄金属接缝、折面转角与斜向屋顶收口。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null,
+      "imageSha256": "744fca516e953f08ba2f8e8b68845298b4b88ee018a24c33936b1208e9e81cc9"
     },
     {
       "author": "Dead.rabbit",
@@ -112,7 +168,8 @@
       "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79102_500x650.jpg",
       "observation": "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。",
       "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-      "cameraHeightAGLM": null
+      "cameraHeightAGLM": null,
+      "imageSha256": "b43b58eaec2dd6cb6ce43a0f864039bb1ba6774444f15872e1844c8669b10211"
     },
     {
       "author": "Tishman Speyer / CVU",
@@ -121,7 +178,8 @@
       "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/39502_500x650.jpg",
       "observation": "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。",
       "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-      "cameraHeightAGLM": null
+      "cameraHeightAGLM": null,
+      "imageSha256": "fe37aeadbfb9c15e667ba012bb0df9f713fa0533817dfbbd038b62bd1d9ec06f"
     },
     {
       "author": "Mx. Granger",
@@ -138,7 +196,8 @@
       "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47535_500x650.jpg",
       "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
       "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-      "cameraHeightAGLM": null
+      "cameraHeightAGLM": null,
+      "imageSha256": "f6a25771070e53e80d1b0df50095ec17c8f4c65342ae5323414abbc94d560176"
     },
     {
       "author": "Nathaniel Lindsey / CVU",
@@ -147,7 +206,18 @@
       "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47536_500x650.jpg",
       "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
       "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-      "cameraHeightAGLM": null
+      "cameraHeightAGLM": null,
+      "imageSha256": "cda06c3e1fe4c0f5c5dfd4cd3c3da529760ba9192d4c3557e0960e005d86477a"
+    },
+    {
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/199-fremont-street/17633",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/40316_500x650.jpg",
+      "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null,
+      "imageSha256": "3a6fd03f68dc9c055f22207904a8cc1c693f64befde898bfbd6afde0de252ef4"
     },
     {
       "author": "Dead.rabbit",
@@ -190,7 +260,8 @@
       "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/31639_500x650.jpg",
       "observation": "青铜色真实竖向金属窗框、深灰棕玻璃、连续平顶及规则长方形塔身。",
       "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-      "cameraHeightAGLM": null
+      "cameraHeightAGLM": null,
+      "imageSha256": "3c0697434006f62fd6a624391f7816b2651917bf7fbc74fde89acf80c4f619a7"
     },
     {
       "author": "Tim Kelley, Kelley & VerPlanck / City and County of San Francisco",

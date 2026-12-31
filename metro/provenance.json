@@ -378,6 +378,34 @@
     "datasf": 24
   },
   "groundProcessing": "USGS bare earth. Preserve observed deck elevations. Only unresolved OSM pier cells have estimated deck heights. See pierAdjustments.",
+  "groundExtent": {
+    "method": "Valid pixel centres inside rendered bounds, excluding interpolation halo.",
+    "sampleCount": 4108061,
+    "minimum": {
+      "heightM": -6.0076,
+      "lon": -122.39375,
+      "lat": 37.741898148148145,
+      "rasterRow": 2014,
+      "rasterColumn": 1667
+    },
+    "maximum": {
+      "heightM": 284.1382,
+      "lon": -122.45474537037038,
+      "lat": 37.73833333333334,
+      "rasterRow": 2091,
+      "rasterColumn": 613
+    },
+    "sampleBounds": [
+      -122.49024884259259,
+      37.73483796296296,
+      -122.37977430555556,
+      37.83516203703704
+    ],
+    "fullSourceRangeIncludingHaloM": [
+      -6.0076,
+      284.1382
+    ]
+  },
   "verticalDatum": "NAVD88 orthometric",
   "roadDecks": {
     "537838948": {
@@ -4371,16 +4399,16 @@
   },
   "artifacts": {
     "metro/r0c0/buildings/low.glb": {
-      "bytes": 1066280,
-      "sha256": "18a0db9e7f7768859448745ea937f55bfb7e444813e686d3c4904cb974236783"
+      "bytes": 898488,
+      "sha256": "821dc42251f69e868eeca2fce35820d4298e9d2983dbbd4cb2a19a1ff6ddf6f8"
     },
     "metro/r0c0/buildings/mid.glb": {
-      "bytes": 839456,
-      "sha256": "fc2c00cbb7a90625420bd22482a3de42f03911525157727dd284c139cdfabd88"
+      "bytes": 707472,
+      "sha256": "e2006899a11b97b8e81442647f0e3717c3562252ff2c1c94e8221bc82914f212"
     },
     "metro/r0c0/roads/roads.glb": {
-      "bytes": 876116,
-      "sha256": "889ff9b5c792b50be1c91eba2ebfb809a0a04bd6d0a1f447e8d8fa8b5bcf0c75"
+      "bytes": 513584,
+      "sha256": "bb8ef439d1f7468221acb68840a72eecef539925cece3c3e564347fd549b3559"
     },
     "metro/r0c0/terrain/terrain-low.glb": {
       "bytes": 477120,
@@ -4395,16 +4423,16 @@
       "sha256": "62d97802e7f83051f30c07fc6815b52b64e33a32fb7abfbee761d9788d30a92a"
     },
     "metro/r0c1/buildings/low.glb": {
-      "bytes": 1083240,
-      "sha256": "12365c2c7d9d1d6a5df5a638a0f167406d96c419bd0c418ffdbe96dbebfc7877"
+      "bytes": 912840,
+      "sha256": "29444e1daddc36befe2decedba7ebcb251f02737caf65c393380c48ae1c694fe"
     },
     "metro/r0c1/buildings/mid.glb": {
-      "bytes": 1057464,
-      "sha256": "f040ae019bc90993f0a6a85ebaeb059bbee174c9ca842f5c193dbcfb5d8a72c3"
+      "bytes": 891144,
+      "sha256": "160df7fb6e2e3252f7f819768663fb91795e11ffaf3941e7be3cc789a96bb78e"
     },
     "metro/r0c1/roads/roads.glb": {
-      "bytes": 885716,
-      "sha256": "b3fba2b3792de191467e88dc36ae84c0231c1d4c70aef731464ff69a32f0ee49"
+      "bytes": 530788,
+      "sha256": "c2478b25ec1ca1640c30143d92b033366d418875d1d9e4b5912912ff8b25383f"
     },
     "metro/r0c1/terrain/terrain-low.glb": {
       "bytes": 238048,
@@ -4419,12 +4447,12 @@
       "sha256": "a3972316e4623eed73a1940b50a08244eefccb065afffaba691ec6d46cdadd4a"
     },
     "metro/r0c2/buildings/low.glb": {
-      "bytes": 15356672,
-      "sha256": "3478a8cc8b74623a5973206637587aa55e97f4b6a3f50fe57c6bb0cf536e3083"
+      "bytes": 12942400,
+      "sha256": "56939a927478db3c09f838d2cacd188528ef71d2b9160f11d521220a75733286"
     },
     "metro/r0c2/roads/roads.glb": {
-      "bytes": 1117520,
-      "sha256": "035bf379684e08c2d93cf3c3f95e2d075c6952d143193e720d78fe563b3af3c9"
+      "bytes": 668328,
+      "sha256": "e60831ae58f31988b57b615eef33555735e8c9c50f211ba4effb9a9b5d4ab1ee"
     },
     "metro/r0c2/terrain/terrain-low.glb": {
       "bytes": 347256,
@@ -4439,16 +4467,16 @@
       "sha256": "d56fedf11025e288486402b4f17853dbf2ab1be5d96646bc42f87a60e4441446"
     },
     "metro/r0c3/buildings/low.glb": {
-      "bytes": 15682548,
-      "sha256": "9a5b1b4d1597ce42c046f0495477ec0bc5edca94f3bc472742abcd6e7f6dd74d"
+      "bytes": 13214244,
+      "sha256": "fb51c5ee8e5ef299f6a9cfa0986e7aaedad5080203a3aec6668db6d3c490fd9b"
     },
     "metro/r0c3/buildings/mid.glb": {
-      "bytes": 15503508,
-      "sha256": "5770a35eda32fc57215687f2cdbf84547719778437be977605677fa971e3cca2"
+      "bytes": 13063428,
+      "sha256": "b2d9160151cfc32fb2c1cada73bc7d77defd3d74d7f2cdc2ae9a87f0d03d57ee"
     },
     "metro/r0c3/roads/roads.glb": {
-      "bytes": 1409688,
-      "sha256": "aec7cfd8e64434be735c5fd384f7c1ae1f03738be0170162caf25a21cf1ee90a"
+      "bytes": 933552,
+      "sha256": "1a5454ac7b758ebdb1747393b4ae0500b1841c1a0a6cc101db8677c036f6a163"
     },
     "metro/r0c3/terrain/terrain-low.glb": {
       "bytes": 498900,
@@ -4463,16 +4491,16 @@
       "sha256": "f2ef2bc96a87c5e870c6f4f52e23948cc0b6a2fbfd76e5c7ed004ecdcc43a64f"
     },
     "metro/r0c4/buildings/low.glb": {
-      "bytes": 14521104,
-      "sha256": "a30235c92128147f12cd83c197caec886401ae75545327c5980f7c720d089f79"
+      "bytes": 12235072,
+      "sha256": "1c3c83d4f08817c65b6838b161abb67efa95c25474847abe1cc2acc6c9ce68aa"
     },
     "metro/r0c4/buildings/mid.glb": {
-      "bytes": 13534716,
-      "sha256": "f995ed45636581afcc0cae74841e7b413529ef38287209c95ca3a23e63ac5505"
+      "bytes": 11404412,
+      "sha256": "2f60a9cc19b1b48d6523c25dd8969bc08408fae24af2ddebc80408434d771b7b"
     },
     "metro/r0c4/roads/roads.glb": {
-      "bytes": 1470312,
-      "sha256": "9aa8c0aa53cdbbaed9e396d08c3c18289a5cd239cd66e05ef9127b3f96337e2e"
+      "bytes": 912884,
+      "sha256": "602a0aabea38fdafbe29b8affecdeb607ea6e4362350dd4d6ef1043a5370ff21"
     },
     "metro/r0c4/terrain/terrain-low.glb": {
       "bytes": 396904,
@@ -4487,16 +4515,16 @@
       "sha256": "5ae9381311105603002cd24886a50d1e5df8939f9e2c5fd932c66bf0ff4e95e7"
     },
     "metro/r0c5/buildings/low.glb": {
-      "bytes": 488440,
-      "sha256": "9634b2cc3aa1fb9ea4a4066807e8fc75afd23a39b399b930194b96f2c965bf1c"
+      "bytes": 411856,
+      "sha256": "ec711a1b7aad0ba9eb487af237ac53586abf91ac807b01ec3125bfa5f9c88150"
     },
     "metro/r0c5/buildings/mid.glb": {
-      "bytes": 67068,
-      "sha256": "453d55cfc14bfbdc4e88d177e42f059c210284a5b706432edb66969bd890c3ee"
+      "bytes": 56764,
+      "sha256": "3899c7d1bde27891e686371e795ce7d382151a629ec128120efba079de0edf26"
     },
     "metro/r0c5/roads/roads.glb": {
-      "bytes": 268504,
-      "sha256": "448da961cd02b27d1b1186ac2bb21bae08f6f38254195a7e46a509e3d1d10805"
+      "bytes": 172700,
+      "sha256": "74a3124d1894a203932867fd558a6bcd5fe2e6d90fc3e1efb311937b966e5641"
     },
     "metro/r0c5/terrain/terrain-low.glb": {
       "bytes": 292712,
@@ -4511,12 +4539,12 @@
       "sha256": "c1409113c1b9bab57a475a0e887ac1856c1477ab25427a066258d258734342d4"
     },
     "metro/r1c0/buildings/low.glb": {
-      "bytes": 12548884,
-      "sha256": "3d81cd194263b584de3c3ca4ef1f12217ac0414724e2e52c9dad148ba602c04b"
+      "bytes": 10575732,
+      "sha256": "0d82fc24d25a8b491ffdda1028de9df8b8ce94c02042043c7697b43dd5a9d894"
     },
     "metro/r1c0/roads/roads.glb": {
-      "bytes": 649508,
-      "sha256": "854091033e7ade91224f8a99ec8d47299c112f11d7c5840637b7d4685662d6ca"
+      "bytes": 388316,
+      "sha256": "e468db782a9a1477871e52ac37a5a30b2851c77a45d0035783d6a2c081c86443"
     },
     "metro/r1c0/terrain/terrain-low.glb": {
       "bytes": 435660,
@@ -4531,12 +4559,12 @@
       "sha256": "0e03cd848fa8770fa2bc8162e76ac1b030afb02f99cde1ef3466abbdb0b209dc"
     },
     "metro/r1c1/buildings/low.glb": {
-      "bytes": 12816468,
-      "sha256": "b31d085f80010516dc8184e408df30727795c5ff5deff292f3bfca8326db762b"
+      "bytes": 10801284,
+      "sha256": "c84f0c3bbfac5a33e594264efbb9558509f9ac37474ff9524008eb74bac600ea"
     },
     "metro/r1c1/roads/roads.glb": {
-      "bytes": 621912,
-      "sha256": "290266584a93d3c5cd5a990a32668cbc4df6e0d10896ca8fa81bad054d9f73cd"
+      "bytes": 391040,
+      "sha256": "13dab5dc676cd2d389bf60278e856530259c909b53994c3b3d0a281ad09629f0"
     },
     "metro/r1c1/terrain/terrain-low.glb": {
       "bytes": 454508,
@@ -4551,12 +4579,12 @@
       "sha256": "6484f270a804a5f1599dbd6003f835105fd660f4b749190746118491aa2cd486"
     },
     "metro/r1c2/buildings/low.glb": {
-      "bytes": 11347344,
-      "sha256": "45f9d1772ea26c4d591ddec5e255863c5e6702662194e4f506a0d907fe95bf0c"
+      "bytes": 9563248,
+      "sha256": "3a38c700bb6728312c445be0e5892ff6e120f98dbbffd706ef17949a8d34c089"
     },
     "metro/r1c2/roads/roads.glb": {
-      "bytes": 881504,
-      "sha256": "a904f0759fd6871a0f0db3354100af4dbb99008e3630f13f28e06e8ff0de0af1"
+      "bytes": 541924,
+      "sha256": "788d1c0749b7821cda41251e60908cb701b957acd33e4c5cda9420e3c707608b"
     },
     "metro/r1c2/terrain/terrain-low.glb": {
       "bytes": 431448,
@@ -4567,16 +4595,16 @@
       "sha256": "ab1c84902977b3c1ed771d9a9217cf9ad630a4d3d20653e166bb0c1d711c4932"
     },
     "metro/r1c3/buildings/low.glb": {
-      "bytes": 6357052,
-      "sha256": "b7d895e8c04a7e148bf4d4a797ad3f72e20a5fe02d9a7ea2357bd9f6e326e3ba"
+      "bytes": 5357820,
+      "sha256": "25a0feea4375f93365d742cdca7be620457534362cc24009c0bb7fa026f445e5"
     },
     "metro/r1c3/buildings/mid.glb": {
-      "bytes": 6228004,
-      "sha256": "732e9eeea289ee99b42bb2bcc1332be2f7816cdd6b7a50778fd4fa0d094e573d"
+      "bytes": 5249032,
+      "sha256": "d289d3d1c5abc5fd5a568ecbb221bf02b410b2505cca83ab34199a5b1f823a57"
     },
     "metro/r1c3/roads/roads.glb": {
-      "bytes": 939312,
-      "sha256": "d400f44f2f0990984ec20b4426595631eef1d1323068edf32ac492481c203dec"
+      "bytes": 591328,
+      "sha256": "5a5510ad9fac7b3e26153c762e339f4fee4d65a589decd435ee8227e6a85daee"
     },
     "metro/r1c3/terrain/terrain-low.glb": {
       "bytes": 453176,
@@ -4591,16 +4619,16 @@
       "sha256": "e14de2511057ead1d41d63c02beca054021a7c0efa772545468cc075dcf89be1"
     },
     "metro/r1c4/buildings/low.glb": {
-      "bytes": 3660564,
-      "sha256": "ab86b5730ebc6c9bd1726968a2962e5e629c9261886f332f57ecd1f2c235fba7"
+      "bytes": 3083288,
+      "sha256": "10daf7a5628acacec4002f24546eaac17f6af2dc520f58a4188358bea40e7fc3"
     },
     "metro/r1c4/buildings/mid.glb": {
-      "bytes": 2313804,
-      "sha256": "16db871c1bfd46c9facf656fad068a79323c53430ec6eae6e7ddf042670c2c5a"
+      "bytes": 1948996,
+      "sha256": "0e312ba68466ce5fcd5e153671e49e9f8a7541dd3f4aa5d0fd5f4aaf0c461536"
     },
     "metro/r1c4/roads/roads.glb": {
-      "bytes": 814904,
-      "sha256": "969c4adef05fc29c20c0b1b0e2fabb24c6ef4e2285643b780030eaf4d9862647"
+      "bytes": 519856,
+      "sha256": "eb06104cced3a86ec69d94b2dadfbbfd234e9091ec084123a66448135ae22f66"
     },
     "metro/r1c4/terrain/terrain-low.glb": {
       "bytes": 459648,
@@ -4615,16 +4643,16 @@
       "sha256": "1d7dba4e384f9d9be75c9c12772af2981651547acdbf9f64d636a6c9f40d6b56"
     },
     "metro/r1c5/buildings/low.glb": {
-      "bytes": 1319968,
-      "sha256": "7873784d678455ce689193b842fab2e3cf277bdb17ea2c3fd4c32d994792ede9"
+      "bytes": 1112068,
+      "sha256": "1948e18e72cbb03d58edd35f0994d432b8f8c8c48489874b4ff6475c4458dc72"
     },
     "metro/r1c5/buildings/mid.glb": {
-      "bytes": 860916,
-      "sha256": "48704354b008d2d82b89a7010060c5ef5b3ff180f6c36d3b79a693928554e0ee"
+      "bytes": 725280,
+      "sha256": "82b226f9e52ccebef77b8846379b55472a5c392fc0807d75074fe16c853b3169"
     },
     "metro/r1c5/roads/roads.glb": {
-      "bytes": 646108,
-      "sha256": "7e0aba47844f607b39925d95f8ed65b3fe725af9a2507880248ae5fcb44e8aaa"
+      "bytes": 409140,
+      "sha256": "c9cdd6dc33794d26dc42de53fe7e7c05dbefb4457752cffe00805af424393b21"
     },
     "metro/r1c5/terrain/terrain-low.glb": {
       "bytes": 348740,
@@ -4639,12 +4667,12 @@
       "sha256": "6a91b64faa3485554b172c647838220bfdb3849c326dbdbe6882903e1ba45093"
     },
     "metro/r2c0/buildings/low.glb": {
-      "bytes": 10668612,
-      "sha256": "00248cf95e5d2762d98b05d94392f7a66d1f7f28eda2c622bc396fb5869f6f94"
+      "bytes": 8991420,
+      "sha256": "a5c8f8ae96f680613ed175c192d467863b330feab43f5f7dfca8ec8c24c62ff1"
     },
     "metro/r2c0/roads/roads.glb": {
-      "bytes": 493104,
-      "sha256": "d444aeba8b08b09c003757d8a834aa3baa25988daa325681c648716557c3557d"
+      "bytes": 289548,
+      "sha256": "25cd48fe8c18ebc76ceea9af84ffc472683113632a692d43ab1188410b46627c"
     },
     "metro/r2c0/terrain/terrain-low.glb": {
       "bytes": 614896,
@@ -4659,12 +4687,12 @@
       "sha256": "a7d5bfcc992ce52624cc72d6b6037e40dc95845b95e182796747aba176a3eb56"
     },
     "metro/r2c1/buildings/low.glb": {
-      "bytes": 7324328,
-      "sha256": "183a5815f1af0459a42caf85c462ce451c568210f6e2327fba677fca428c7c95"
+      "bytes": 6171684,
+      "sha256": "74a0a38d2633f63a2913ffc46f466353127e7bb5f8ffe0b8c1634acc18057baa"
     },
     "metro/r2c1/roads/roads.glb": {
-      "bytes": 470296,
-      "sha256": "b863e1545357941bbd4adf8f9741b183c6a9929765ef6c1a4fd94f6535afadca"
+      "bytes": 282644,
+      "sha256": "b6c49da9e294e91d50a0c59a1ad7b8b54e6263983bb77a0aca2d0d9b46449cca"
     },
     "metro/r2c1/terrain/terrain-low.glb": {
       "bytes": 602220,
@@ -4679,12 +4707,12 @@
       "sha256": "ca2bafe14e79de2983cbc14dc67c4905544fe82c3b924db8ecf26cd2327e6500"
     },
     "metro/r2c2/buildings/low.glb": {
-      "bytes": 12043604,
-      "sha256": "4590d7763736976a5cad3bbce2797406c1f76eb51386f1bf71e1968b6a469cd4"
+      "bytes": 10149804,
+      "sha256": "2cc4acbf919568ab88238071d31fa6c8f8e3c1789e5ab9362c745f719219e84d"
     },
     "metro/r2c2/roads/roads.glb": {
-      "bytes": 700312,
-      "sha256": "37e02c239f3dfe4310ede0d67172673799e7ac615509c159f589fd979fe37c0f"
+      "bytes": 432248,
+      "sha256": "d6fd8d07ef0da5bc0e272997905b21ca11eeb2b2784ff12d83a9a41aba100eb2"
     },
     "metro/r2c2/terrain/terrain-low.glb": {
       "bytes": 433320,
@@ -4699,16 +4727,16 @@
       "sha256": "e5161557e62e16f1148293cbc9f7f87f5dc0b21d4f13f7bab4faf0b9ad76d598"
     },
     "metro/r2c3/buildings/low.glb": {
-      "bytes": 8718380,
-      "sha256": "da9f3f1082264d152e99f8738537a9842f98d373448efc5f39c61e2eb8e74f66"
+      "bytes": 7346316,
+      "sha256": "fb79f44ece6707c4166a29f8f9b033de0f2ff0811902c947481ce646a4484bcf"
     },
     "metro/r2c3/buildings/mid.glb": {
-      "bytes": 8538532,
-      "sha256": "e1054f78d0a278e01891d94de67043fc828324704a81547d7487471ee61f1aa4"
+      "bytes": 7194828,
+      "sha256": "ae0beb44fa2ab334d198af053fc9e7247899bdf22bbe16957e5ea5be08ae6e12"
     },
     "metro/r2c3/roads/roads.glb": {
-      "bytes": 1019716,
-      "sha256": "a0816a8d3b564c160552b1fee05f936e428b8ca18467648a64bfc8805b31ab2a"
+      "bytes": 644076,
+      "sha256": "19a0f6c55a66728801c6f88bba015c0c828b14901609f5bf89fe2564200a5531"
     },
     "metro/r2c3/terrain/terrain-low.glb": {
       "bytes": 432696,
@@ -4723,16 +4751,16 @@
       "sha256": "266489581c2c60b639d6e4035747bc1330f2165da78b3f9bb5fd89ca1da8ca02"
     },
     "metro/r2c4/buildings/low.glb": {
-      "bytes": 3038556,
-      "sha256": "d50eff26b89f793d1e8d44d6ae381996161fecdc36558317250419b199987fd1"
+      "bytes": 2558548,
+      "sha256": "efdfe6df9fc3ca9eab8ed2c09dbf412f1e517feca9d7a35d8cc501c8a7749c9b"
     },
     "metro/r2c4/buildings/mid.glb": {
-      "bytes": 3012060,
-      "sha256": "fbf357ea1847a71ffaab9e1689d4f1155a29fc7a268181b4c6724ff6bc5b6435"
+      "bytes": 2536252,
+      "sha256": "0cc55eea9f6976cc40bfc121a19bd84668ffb5da741ad3ccab6e522e929d9338"
     },
     "metro/r2c4/roads/roads.glb": {
-      "bytes": 1149720,
-      "sha256": "9f6aef321fc3b132a0e5289f02784bf7d6796fa33a6c1912922c1c4895288424"
+      "bytes": 725996,
+      "sha256": "5b2d0d8061d66a16a376b31169ff815c913ffb8180ebd4a0221b7d3aae37c261"
     },
     "metro/r2c4/terrain/terrain-low.glb": {
       "bytes": 434900,
@@ -4747,12 +4775,12 @@
       "sha256": "f665716413a1be71646350c93a236744019a420a56625202375057c6ad6a7e6d"
     },
     "metro/r2c5/buildings/low.glb": {
-      "bytes": 714480,
-      "sha256": "4138ca9f60eb0290aa6f271e2d3cdd242a71534511e2776fa5f2e8db8f234e6a"
+      "bytes": 602064,
+      "sha256": "239133273721df86cd9dabca7ef7e1438a78aac3b5008dfa59eb2787ea847b1e"
     },
     "metro/r2c5/roads/roads.glb": {
-      "bytes": 636112,
-      "sha256": "9583eb3f67251c48b6e1afddf7badc55863d8d740c27eded37c6292a98f668b2"
+      "bytes": 395416,
+      "sha256": "141f62e1e04139fb61558c806ff8e9bd36a84d502771c4528f1df9de1b91da0b"
     },
     "metro/r2c5/terrain/terrain-low.glb": {
       "bytes": 458824,
@@ -4767,12 +4795,12 @@
       "sha256": "2c4c9380ef5100951865d7a3071e8c1ad4732d1559dcb547cf577884f2d978dc"
     },
     "metro/r3c0/buildings/low.glb": {
-      "bytes": 11152520,
-      "sha256": "c3b922c2b742e37147c0023754260248074591d5d6ac8256c9732ace22e834dc"
+      "bytes": 9396536,
+      "sha256": "6220268673f2097fad6d72dda5d31f43f06a0668090892c27f9d7f5be8939549"
     },
     "metro/r3c0/roads/roads.glb": {
-      "bytes": 601308,
-      "sha256": "b73e95ecaba4ce8f5a88095dc81e57339bb644bd41585cf34000eae749d6d669"
+      "bytes": 360244,
+      "sha256": "e1ab421e699c4cfafab24e4a69769bfaae449f21786adc958c6dffc0b409938e"
     },
     "metro/r3c0/terrain/terrain-low.glb": {
       "bytes": 577400,
@@ -4787,12 +4815,12 @@
       "sha256": "326e44933ae159aa7f618414199df4a8e306c567fd303c5ca6c85c5c9f15e69f"
     },
     "metro/r3c1/buildings/low.glb": {
-      "bytes": 9109956,
-      "sha256": "1e5c50141f7cc312485febf7523131c6d285260ecac486249b61604b8c7169cf"
+      "bytes": 7676652,
+      "sha256": "b7ca707d65bca6084b82492519eea3e7f8cd60d79b25b014fc8ec4f6a2741c17"
     },
     "metro/r3c1/roads/roads.glb": {
-      "bytes": 673908,
-      "sha256": "a355eb95fff33518381a6af677945f7959539f426f3000bb5e68ad029f52d358"
+      "bytes": 405136,
+      "sha256": "50c73a7018813acc4731d0253490429b0f2a67a40f7ca0c976e44efe19faf267"
     },
     "metro/r3c1/terrain/terrain-low.glb": {
       "bytes": 493128,
@@ -4807,12 +4835,12 @@
       "sha256": "5afd1583ccafe497017303f06065a453d044552d70a0baa04d970c326f04d471"
     },
     "metro/r3c2/buildings/low.glb": {
-      "bytes": 14049464,
-      "sha256": "5cfef3e636a6cac91ca409729e3703d6730bab1c0c98017e0b9fa4b79df9468a"
+      "bytes": 11837872,
+      "sha256": "d290c2800959f2fdc1329e5d36f13176bef9bfdb94eb6f56a4acf91c2268ede7"
     },
     "metro/r3c2/roads/roads.glb": {
-      "bytes": 763904,
-      "sha256": "d14efcb17238f61ddde7f9fbe15d0d5ae2de134e150841f47edcba27dbb1140d"
+      "bytes": 452264,
+      "sha256": "361932304549489d764ee88056a5cc46a26511582fc557d44b0be39d1ebe6280"
     },
     "metro/r3c2/terrain/terrain-low.glb": {
       "bytes": 431448,
@@ -4823,12 +4851,12 @@
       "sha256": "ec0b528094b93d77b9cc3d117cd023981cba6f2c3d45e79d2506eaa1bef021e6"
     },
     "metro/r3c3/buildings/low.glb": {
-      "bytes": 10859296,
-      "sha256": "4bb651d1a6fc8a3c97860d20c77d21bc269f8f70e3cf91ea9b926ad66ad074ee"
+      "bytes": 9147808,
+      "sha256": "c57f6c00eec920218393e63f49b9ee12a8e4ae8528a2950535c980249a105c2f"
     },
     "metro/r3c3/roads/roads.glb": {
-      "bytes": 750700,
-      "sha256": "375b2ba445b9a1c06a814b410c1c3aa4e0891cdf3adebc16a2d74433f1fb65f0"
+      "bytes": 467452,
+      "sha256": "eb79ba3370af10442883e1c56f866f6911abb7d1c353013bb052c60a23b20683"
     },
     "metro/r3c3/terrain/terrain-low.glb": {
       "bytes": 431448,
@@ -4839,12 +4867,12 @@
       "sha256": "d2bfe746ebcac0d1f33457fa49c212aec1e6d65ad9da980b33153fa256671f7a"
     },
     "metro/r3c4/buildings/low.glb": {
-      "bytes": 5703516,
-      "sha256": "8379aa9c95f1cf65a685468d740d0ff9f716d327586ee7a46df921404fb0757e"
+      "bytes": 4804788,
+      "sha256": "7952a7c7ad76ee18a281a7bc6e4da3537403080cebb0f741b2d583991e974b6e"
     },
     "metro/r3c4/roads/roads.glb": {
-      "bytes": 866104,
-      "sha256": "d83d14348984dfb8477f5e5b05ed292e17c948d492f569c646d22e1c4600088c"
+      "bytes": 530984,
+      "sha256": "8988c8327577d1cec40652f1d13cdeccabb5ab71ec93ef958edee6beb209dcb0"
     },
     "metro/r3c4/terrain/terrain-low.glb": {
       "bytes": 431448,
@@ -4855,12 +4883,12 @@
       "sha256": "178101553e2db315618657d67fca71120c2c772e9e4c0d92654385eac66b9d25"
     },
     "metro/r3c5/buildings/low.glb": {
-      "bytes": 3377724,
-      "sha256": "2eb914a003ab064eb25e322c9af936a9a48465590293b29a6c862b74d6f302d1"
+      "bytes": 2845444,
+      "sha256": "966da0dd0a135c0f00363b58fa37aac8e039d96b93c2783a79f05041c3fd6548"
     },
     "metro/r3c5/roads/roads.glb": {
-      "bytes": 640512,
-      "sha256": "30468362acc47b147a77be30d9a0bdaae310df4f5222b92866257852e6936b71"
+      "bytes": 390920,
+      "sha256": "49201933578486b9f46cb92a3e3fa143cbe731359f94096669d6e31fc78337d6"
     },
     "metro/r3c5/terrain/terrain-low.glb": {
       "bytes": 426704,
@@ -4875,12 +4903,12 @@
       "sha256": "77bc3387896bf0f32cd25e9b89948e11cc70994e32590ffd087061c62d17f3be"
     },
     "metro/r4c0/buildings/low.glb": {
-      "bytes": 10669028,
-      "sha256": "f6474b2eedadaf3d4b63cbd492f68d25c3b58482c269d2629b889cceb71d4803"
+      "bytes": 8985732,
+      "sha256": "dfa8f4cb780e4fd9e47b7ffa1a803221bca4a230ecec26d2f3ae88cb1ccba41a"
     },
     "metro/r4c0/roads/roads.glb": {
-      "bytes": 564104,
-      "sha256": "0872b9f6300799bf5d09ca0129c575141632e747a66ae5de0f458128b70de79f"
+      "bytes": 331040,
+      "sha256": "f7bbe648ad4e7b1d508c31cbba4928846fed008b26ba8981db1b63a543f2ea90"
     },
     "metro/r4c0/terrain/terrain-low.glb": {
       "bytes": 431448,
@@ -4891,12 +4919,12 @@
       "sha256": "42088debb2076b09926f28aa251915d92522c4f91a6ea3fdd97aed5435daacea"
     },
     "metro/r4c1/buildings/low.glb": {
-      "bytes": 7092580,
-      "sha256": "95c744be22df5d48abc1e09d8326810ab294aeb17c81569e3d741485d680c292"
+      "bytes": 5973828,
+      "sha256": "c373dab85c2e5735384144759099b69853fabef8d88b2d83775251f80c9d50ac"
     },
     "metro/r4c1/roads/roads.glb": {
-      "bytes": 809316,
-      "sha256": "3b8e911f30ee8369a33779fa899c5833be136a5ea148e03d92eb94a77d6cc56c"
+      "bytes": 473416,
+      "sha256": "d2b3c92c80d0d5379e01739c36ebe72bf9b44cd65cc813c5606ad75e59101649"
     },
     "metro/r4c1/terrain/terrain-low.glb": {
       "bytes": 482192,
@@ -4911,12 +4939,12 @@
       "sha256": "ccaa1de62e639d1c1d15d95534bb7d945647ee944f2049e693265e625c4c6a66"
     },
     "metro/r4c2/buildings/low.glb": {
-      "bytes": 9082452,
-      "sha256": "408ed97a295d386eea37d7f0393159f7fd1873f6fe15cdec50ce1c88d1b502d7"
+      "bytes": 7651456,
+      "sha256": "69b5664201a703b5131a334291ca50d9ebdd264a11f6acfeca16dde794d121a1"
     },
     "metro/r4c2/roads/roads.glb": {
-      "bytes": 809312,
-      "sha256": "0ac639ac13b039b44f8e354c99f12bca69ca39b818b99654ea5a77f16315ae06"
+      "bytes": 472544,
+      "sha256": "42cfebd4df6990602eeaa99f3fe254605bd9de17719e5d86c52520b22d02fef2"
     },
     "metro/r4c2/terrain/terrain-low.glb": {
       "bytes": 471228,
@@ -4931,12 +4959,12 @@
       "sha256": "415dd25a3fc6bc43fb25d995aac2b215b647b76c95d3d0a9a7246eb32aca07fe"
     },
     "metro/r4c3/buildings/low.glb": {
-      "bytes": 14234344,
-      "sha256": "ffabeb6060a28752add7901eeb906caa5c8bdbf68e51a70cec028851e223a60c"
+      "bytes": 11992628,
+      "sha256": "fff0268700621af6eef1cb1356a8d6ff09689cc7c9324e6f63ec747a6fc56819"
     },
     "metro/r4c3/roads/roads.glb": {
-      "bytes": 735100,
-      "sha256": "eb49f809c9a8e4c4ca86b6c9dc2d7edac9a1184c8cbf61e4e6b6970cbebc6f66"
+      "bytes": 438228,
+      "sha256": "f508c559ade6283e0e10005e5fe65aaff3db6029a2c156c119b30c872f2cf169"
     },
     "metro/r4c3/terrain/terrain-low.glb": {
       "bytes": 431448,
@@ -4947,12 +4975,12 @@
       "sha256": "e6ca2e30818c132f4e1416d131146f1d3620030564e972706dbf0f774d4cbc6c"
     },
     "metro/r4c4/buildings/low.glb": {
-      "bytes": 11392008,
-      "sha256": "1dcf4d8cdfb418531d81ed69b46451459624049d18da4b0d11bc0459f352c10f"
+      "bytes": 9597712,
+      "sha256": "6869819a3eaad9fa8cabc406ab45209e211be9c3df0add7ea2277cf40d077623"
     },
     "metro/r4c4/roads/roads.glb": {
-      "bytes": 949120,
-      "sha256": "1553383576392175a725570999d282ce4cecc23079a7bec20c025a8d864f7763"
+      "bytes": 578856,
+      "sha256": "9a7b0904b078cf48ee3aa4008ffd3e6d53b5a73f2375716d3119ecefb7c03250"
     },
     "metro/r4c4/terrain/terrain-low.glb": {
       "bytes": 431448,
@@ -4963,12 +4991,12 @@
       "sha256": "ffeb9de77a10c5f7bc67c66872c4903a80f6ac0043c9652ba06f9b28911f8541"
     },
     "metro/r4c5/buildings/low.glb": {
-      "bytes": 895968,
-      "sha256": "28564ca823fd044f85b4bdf485cf183e0e6ad086fc0677e9fb2c47641f0badf6"
+      "bytes": 754464,
+      "sha256": "25beb19e48cdfd3d307fa9b65bfac940512ebd0cdd2fe9f06af9ec3e5b376f23"
     },
     "metro/r4c5/roads/roads.glb": {
-      "bytes": 854316,
-      "sha256": "6d9a689577cd7ef9cdae0cea5b8019b0f8e72c2bab67ff6be7d4b3072908d403"
+      "bytes": 524788,
+      "sha256": "54bcf03cd9b2d69d83dcff82d813fe664219cbe35a64e53787848456fcda56eb"
     },
     "metro/r4c5/terrain/terrain-low.glb": {
       "bytes": 502844,
@@ -4983,12 +5011,12 @@
       "sha256": "1f5a314cef15e3b7f18dfb12dd5b6ef13ee17536489f37077a7707517f7252bb"
     },
     "metro/r5c0/buildings/low.glb": {
-      "bytes": 12270072,
-      "sha256": "eef0620e8870edfd356f88a56f08d504c6d1991115e6c9b239453d60523fbe96"
+      "bytes": 10339816,
+      "sha256": "52468c1ec714021db3d4dff6cc39639656019fded9f3be5334f02e6ba9b73b22"
     },
     "metro/r5c0/roads/roads.glb": {
-      "bytes": 599708,
-      "sha256": "8a422548e74233df8d6edf142b752c81d23332413b0ed48f0d82563a027595fc"
+      "bytes": 351416,
+      "sha256": "0b9da1bbcbbec4062b63e35070fbabc47373c822d2907662f5dd5078338550a3"
     },
     "metro/r5c0/terrain/terrain-low.glb": {
       "bytes": 459900,
@@ -5003,12 +5031,12 @@
       "sha256": "7eba8110236265648a553ccd8f27f575b4ac713de99f1358e1037ced9180e8f2"
     },
     "metro/r5c1/buildings/low.glb": {
-      "bytes": 8246000,
-      "sha256": "a4315bd03de58ce09fb7831c89e4c0e5c7f87816a38301744a193bf3995b328e"
+      "bytes": 6945996,
+      "sha256": "bb88625e1d6db5ef50722c4a968f82a422fb51df20c7c7c98191989a2cdf5097"
     },
     "metro/r5c1/roads/roads.glb": {
-      "bytes": 806308,
-      "sha256": "9a258ca50b5004b648e8b42ee1f98420369a615e214a02f14b6118834d60be54"
+      "bytes": 477840,
+      "sha256": "8e9b7b84f6a1b02f20bf6dacf5e590f5abb4075562ed231377c2ead4682f6be7"
     },
     "metro/r5c1/terrain/terrain-low.glb": {
       "bytes": 431448,
@@ -5019,12 +5047,12 @@
       "sha256": "bec73a00737cb3edfa5a7e68df70ddc71e5cd3a3d7b731590932a6fc82db74c0"
     },
     "metro/r5c2/buildings/low.glb": {
-      "bytes": 7117716,
-      "sha256": "257cf7c9cd90ba250fff7b7115c10b219e9fd6be6654c215b336b2574f16be3e"
+      "bytes": 5994640,
+      "sha256": "1ecd17e17e15c1e49dfa556580c3a95929a02601926bbdae52a0bd4a14562f93"
     },
     "metro/r5c2/roads/roads.glb": {
-      "bytes": 776904,
-      "sha256": "ec02bb248810644b2fa15684bbabe7bddce583a83700d349b74448afb18a8a11"
+      "bytes": 447608,
+      "sha256": "4cd5a5781e36f9a795a410cf407b3b0ecedadb35163cb11994543b311289d3cc"
     },
     "metro/r5c2/terrain/terrain-low.glb": {
       "bytes": 431448,
@@ -5035,12 +5063,12 @@
       "sha256": "cc7573b777a50b223a2fb2e7b504a4e60f9be605deed5fdec16c1f3f31dac78d"
     },
     "metro/r5c3/buildings/low.glb": {
-      "bytes": 13726472,
-      "sha256": "0a35fa643f74d68b7cc8d0e26cc5fd5e403982b3286aeef108b7dc544185b7f0"
+      "bytes": 11562688,
+      "sha256": "93d1c0a8ac3055d7df3ae057498c5a634ced0afb2c1bc10709c498b8ebc56f32"
     },
     "metro/r5c3/roads/roads.glb": {
-      "bytes": 730112,
-      "sha256": "21b8a5c279e214d472a217f3de28c1c7ed1eb049e4b2c3b5875bf2a8916302fa"
+      "bytes": 432248,
+      "sha256": "7622b0137ac4f7cd32eb15c3c53e5dc292df7fe8dcaddcc378ac6c5fac19c3bd"
     },
     "metro/r5c3/terrain/terrain-low.glb": {
       "bytes": 431448,
@@ -5051,12 +5079,12 @@
       "sha256": "97019ca815ee65fb6cf284d6722823ce7f8b40d3c77c22c7b9b63f9894bef113"
     },
     "metro/r5c4/buildings/low.glb": {
-      "bytes": 7213960,
-      "sha256": "48789e2b227d08f97de57ac4ba4310fef956ba1dc877df10b959ea925a39e8ee"
+      "bytes": 6074608,
+      "sha256": "1841b5fc6e844f101d550926b9297eb561d29029dc25f983c48d81bac2e191ae"
     },
     "metro/r5c4/roads/roads.glb": {
-      "bytes": 1025320,
-      "sha256": "0b3c544d902a45cda94e0af79ad29d00af35a6ee46d6677277058e7bbdd788d1"
+      "bytes": 618528,
+      "sha256": "9d6375bcb6bc9638bce76874b251b4e4d6416b1b49dcc9bbc03ad0a74a6b70f9"
     },
     "metro/r5c4/terrain/terrain-low.glb": {
       "bytes": 431448,
@@ -5067,12 +5095,12 @@
       "sha256": "9964ddda8f872b3a045f61fbdf43d7e54c686a50f4533e2bb2ec6d0671416e3f"
     },
     "metro/r5c5/buildings/low.glb": {
-      "bytes": 4243992,
-      "sha256": "6e8cb3c18c9851ff469b2c8ca22de9a55d352d792ad608a1c5cea258038a740f"
+      "bytes": 3574808,
+      "sha256": "996492dfcf8c0f8b59b0886ffac9f162c2c1df082da720b82d8680e26b8a0b16"
     },
     "metro/r5c5/roads/roads.glb": {
-      "bytes": 916512,
-      "sha256": "49902ae3729129e6fee6ac7164291eb27d39c9fdf0c1261d8be1d0550fc286b2"
+      "bytes": 564948,
+      "sha256": "e33b15c7c1feb2bdd2ad14174b139050013d8925b13ba0817ce5e31e3844bb8b"
     },
     "metro/r5c5/terrain/terrain-low.glb": {
       "bytes": 553208,
@@ -8566,12 +8594,24 @@
     },
     "heightRule": "Only unsupported typology heights of small houses, sheds and workshops are calibrated. Source heights and reference estimates retain their original values.",
     "roofRule": "Explicit OSM gabled, hipped or pyramidal tags generate simple pitched geometry when the footprint is a robust convex quadrilateral and the total height is 4–30m. Roof height is estimated within the recorded total. Untagged and unsupported shapes remain simplified.",
+    "vertexColorStorage": "glTF normalized RGBA8 for city context low/mid building meshes; positions, normals, UVs and topology retain their original precision",
     "colourRule": "Parse exact OSM facade colour when available. Otherwise use stable-ID selections from local light residential pastels, masonry, glass and metal palettes, with material/observed facade type when available. Colours of untagged individual houses are estimates.",
     "architecturalReferences": [
       "https://generalplan.sfplanning.org/I5_Urban_Design.htm",
       "https://archives.sfplanning.org/documents/4976-parkside-statement%20march%202008.pdf",
       "https://sfplanning.s3.amazonaws.com/default/files/Preservation/sunset_survey/PicturesquePeriodRevivalHD.pdf"
-    ]
+    ],
+    "vertexColorEncoding": {
+      "semantic": "COLOR_0",
+      "componentType": 5121,
+      "type": "VEC4",
+      "normalized": true,
+      "alpha": 255,
+      "rgbMaximumLinearQuantizationError": 0.00196078431372549,
+      "source": "pipeline/gltf_util.py",
+      "formatReference": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#meshes-and-materials",
+      "method": "Round original linear vertex RGB to nearest unsigned byte and append opaque alpha. Keep positions, normals, UVs and indices at the original precision."
+    }
   },
   "reviewedHeightOverrides": {
     "260291408": {
@@ -8684,5 +8724,67 @@
     "thresholdM": 100,
     "required": 100,
     "distinctModeled": 100
+  },
+  "contextEncodingAudit": {
+    "file": "metro/encoding-audit.json",
+    "sha256": "08afc28235fd9b0a9dfd8483856535e18affb2d6c6e1fb118bd7f2549283ed2e",
+    "baselineCommit": "10e551155f3fe228996e6c7575fc71dc5dbf4064",
+    "optimizedArtifactDigest": "de638e053a8021f276352231a7ae88ea9733b839ad441002c748d4a43bf00bf1",
+    "buildingVertexColors": {
+      "files": 46,
+      "vertexColors": 6910829,
+      "bytesBefore": 351149120,
+      "bytesAfter": 295863260,
+      "maxRgbQuantizationError": 0.001953601837158203,
+      "otherAttributeChanges": [],
+      "errors": [],
+      "savingsBytes": 55285860
+    },
+    "roads": {
+      "roadSourceSha256": "d28bd83d996136e8eac8001e87fe49c5314129a6dd27325379355b601bf7bdb2",
+      "roadWays": 16762,
+      "oldRoadBytes": 28922932,
+      "newRoadBytes": 17661828,
+      "bridgeDeckProfilesAndRoadSourceUnchanged": true,
+      "bridge": {
+        "published": {
+          "stationsOnRetainedWay": 49,
+          "maxDeckHeightErrorM": 0.09000729555577891,
+          "meanDeckHeightErrorM": 0.00796408265404995,
+          "stationsOutsideRetainedWayExtent": [
+            37.8325
+          ]
+        },
+        "rebuilt": {
+          "stationsOnRetainedWay": 49,
+          "maxDeckHeightErrorM": 0.09000729555577891,
+          "meanDeckHeightErrorM": 0.007979705779823817,
+          "stationsOutsideRetainedWayExtent": [
+            37.8325
+          ]
+        }
+      },
+      "lombardBrickGeometryExact": true,
+      "lombard": {
+        "low": {
+          "stations": 157,
+          "terrainMinusRoadMinM": -0.15000866121664558,
+          "terrainMinusRoadMaxM": -0.14998689053236092,
+          "maximumSurveyCenterErrorM": 1.0774861692652848e-05,
+          "maximumSubgradeErrorM": 1.3109467639077499e-05,
+          "buriedRoadStations": 0
+        },
+        "mid": {
+          "stations": 157,
+          "terrainMinusRoadMinM": -0.15001448662515315,
+          "terrainMinusRoadMaxM": -0.14998689053236092,
+          "maximumSurveyCenterErrorM": 1.0774861692652848e-05,
+          "maximumSubgradeErrorM": 1.448662515315946e-05,
+          "buriedRoadStations": 0
+        }
+      },
+      "savingsBytes": 11261104,
+      "method": "Continuous shared-vertex up-facing ribbons; minimum point spacing 3.5 m instead of 3.0 m. The source way geometries and 14 m DTM sampling subdivision, bridge profile interpolation and specialized brick road facets are retained."
+    }
   }
 }

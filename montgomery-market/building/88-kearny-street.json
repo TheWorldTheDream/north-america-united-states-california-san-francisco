@@ -35,12 +35,14 @@
       "Distinct cream masonry and horizontal dark green-blue ribbons on the rounded multistory street corner; two long gridded flanks, flattened parapet and set-back roof volume.",
       "Exact independent OSM parent footprint",
       "Geometric windows, recessed panes and architectural façade articulation",
-      "Photographed rounded corner and source outline retained; main mass height lower than verified 110.6m cap. Near-return roof percentile suggests approximately 97–101m main roof; upper narrow cap estimated."
+      "Photographed rounded corner and source outline retained; main mass height lower than verified 110.6m cap. Near-return roof percentile suggests approximately 97–101m main roof; upper narrow cap estimated.",
+      "Curved corner ribbon windows retain their continuous horizontal character; the long planar wings have distinct squared punched-window frames. Slender glazing mullions, lobby posts and the rounded street-corner crown follow the photographed facade. Highest interior 3DEP class-1 return is 109.205m at local X -8.39m, Z -12.86m, supporting that crown location; published maximum 110.6m retained."
     ],
     "materialIds": [
       "mat_concrete_architectural",
       "mat_glass_clear_structural",
       "mat_led_accent_secondary",
+      "mat_metal_anodized_silver",
       "mat_stone_travertine_warm"
     ],
     "referenceSources": [
@@ -132,10 +134,10 @@
       }
     },
     "focusCameraAudit": {
-      "yaw": 45,
-      "pitch": 22,
-      "distance": 170,
-      "focusAltM": 77.23,
+      "yaw": 220,
+      "pitch": 26,
+      "distance": 190,
+      "focusAltM": 86.08,
       "blockers": 0
     },
     "modelMassTiers": [
@@ -439,220 +441,288 @@
         "baseM": 100.6,
         "topM": 107.3,
         "floorCount": 1,
-        "areaM2": 403.83,
+        "areaM2": 111.97,
         "outlineLocalXZ": [
           [
             [
-              -9.61,
-              -9.5
+              -16.7,
+              -12.58
             ],
             [
-              -9.48,
-              -7.57
-            ],
-            [
-              -9.48,
-              -7.55
-            ],
-            [
-              -9.48,
-              -7.53
-            ],
-            [
-              -8.98,
-              -6.41
-            ],
-            [
-              -8.98,
-              -6.39
-            ],
-            [
-              -8.97,
-              -6.38
-            ],
-            [
-              -8.79,
-              -6.18
-            ],
-            [
-              -8.26,
-              -5.59
-            ],
-            [
-              -8.11,
-              -5.43
-            ],
-            [
-              -8.11,
-              -5.19
-            ],
-            [
-              -8.12,
-              12.99
-            ],
-            [
-              -8.12,
-              13.01
-            ],
-            [
-              -8.11,
-              13.01
-            ],
-            [
-              -1.15,
-              13.01
-            ],
-            [
-              5.71,
-              13.01
-            ],
-            [
-              5.73,
-              13.01
-            ],
-            [
-              5.73,
-              12.99
-            ],
-            [
-              5.78,
-              10.41
-            ],
-            [
-              5.88,
-              5.07
-            ],
-            [
-              5.89,
-              4.51
-            ],
-            [
-              6.39,
-              4.52
-            ],
-            [
-              9.83,
-              4.63
-            ],
-            [
-              9.84,
-              4.63
-            ],
-            [
-              9.84,
-              4.61
-            ],
-            [
-              10.26,
-              -11.56
-            ],
-            [
-              10.26,
-              -11.57
-            ],
-            [
-              10.24,
-              -11.58
-            ],
-            [
-              -2.34,
-              -12.0
-            ],
-            [
-              -3.45,
-              -12.03
-            ],
-            [
-              -3.65,
-              -12.04
-            ],
-            [
-              -3.78,
-              -12.19
-            ],
-            [
-              -3.9,
-              -12.33
-            ],
-            [
-              -3.92,
-              -12.34
-            ],
-            [
-              -3.93,
-              -12.35
-            ],
-            [
-              -5.27,
-              -12.96
-            ],
-            [
-              -5.29,
-              -12.96
-            ],
-            [
-              -5.31,
-              -12.96
-            ],
-            [
-              -5.55,
-              -12.96
-            ],
-            [
-              -6.84,
-              -12.91
-            ],
-            [
-              -6.85,
-              -12.91
-            ],
-            [
-              -6.87,
-              -12.9
-            ],
-            [
-              -8.08,
-              -12.27
-            ],
-            [
-              -8.09,
+              -16.66,
               -12.26
             ],
             [
-              -8.1,
-              -12.25
+              -16.55,
+              -11.75
             ],
             [
-              -8.52,
-              -11.73
+              -16.39,
+              -11.25
             ],
             [
-              -9.14,
-              -10.98
+              -16.19,
+              -10.76
             ],
             [
-              -9.15,
-              -10.96
+              -15.95,
+              -10.3
             ],
             [
-              -9.15,
-              -10.94
+              -15.66,
+              -9.86
             ],
             [
-              -9.44,
-              -10.04
+              -15.35,
+              -9.44
             ],
             [
-              -9.6,
-              -9.54
+              -14.99,
+              -9.06
             ],
             [
-              -9.61,
-              -9.52
+              -14.61,
+              -8.7
             ],
             [
-              -9.61,
-              -9.5
+              -14.19,
+              -8.39
+            ],
+            [
+              -13.75,
+              -8.1
+            ],
+            [
+              -13.29,
+              -7.86
+            ],
+            [
+              -12.8,
+              -7.66
+            ],
+            [
+              -12.3,
+              -7.5
+            ],
+            [
+              -11.79,
+              -7.39
+            ],
+            [
+              -11.27,
+              -7.32
+            ],
+            [
+              -10.75,
+              -7.3
+            ],
+            [
+              -10.23,
+              -7.32
+            ],
+            [
+              -9.71,
+              -7.39
+            ],
+            [
+              -9.2,
+              -7.5
+            ],
+            [
+              -8.7,
+              -7.66
+            ],
+            [
+              -8.21,
+              -7.86
+            ],
+            [
+              -7.75,
+              -8.1
+            ],
+            [
+              -7.31,
+              -8.39
+            ],
+            [
+              -6.89,
+              -8.7
+            ],
+            [
+              -6.51,
+              -9.06
+            ],
+            [
+              -6.15,
+              -9.44
+            ],
+            [
+              -5.84,
+              -9.86
+            ],
+            [
+              -5.55,
+              -10.3
+            ],
+            [
+              -5.31,
+              -10.76
+            ],
+            [
+              -5.11,
+              -11.25
+            ],
+            [
+              -4.95,
+              -11.75
+            ],
+            [
+              -4.84,
+              -12.26
+            ],
+            [
+              -4.77,
+              -12.78
+            ],
+            [
+              -4.75,
+              -13.3
+            ],
+            [
+              -4.77,
+              -13.82
+            ],
+            [
+              -4.84,
+              -14.34
+            ],
+            [
+              -4.95,
+              -14.85
+            ],
+            [
+              -5.11,
+              -15.35
+            ],
+            [
+              -5.31,
+              -15.84
+            ],
+            [
+              -5.55,
+              -16.3
+            ],
+            [
+              -5.84,
+              -16.74
+            ],
+            [
+              -6.15,
+              -17.16
+            ],
+            [
+              -6.51,
+              -17.54
+            ],
+            [
+              -6.89,
+              -17.9
+            ],
+            [
+              -7.31,
+              -18.21
+            ],
+            [
+              -7.75,
+              -18.5
+            ],
+            [
+              -8.21,
+              -18.74
+            ],
+            [
+              -8.7,
+              -18.94
+            ],
+            [
+              -9.2,
+              -19.1
+            ],
+            [
+              -9.66,
+              -19.2
+            ],
+            [
+              -9.81,
+              -19.19
+            ],
+            [
+              -12.02,
+              -19.12
+            ],
+            [
+              -12.05,
+              -19.12
+            ],
+            [
+              -12.08,
+              -19.11
+            ],
+            [
+              -14.16,
+              -18.15
+            ],
+            [
+              -14.18,
+              -18.14
+            ],
+            [
+              -14.2,
+              -18.12
+            ],
+            [
+              -14.92,
+              -17.34
+            ],
+            [
+              -15.99,
+              -16.19
+            ],
+            [
+              -16.01,
+              -16.17
+            ],
+            [
+              -16.02,
+              -16.14
+            ],
+            [
+              -16.52,
+              -14.78
+            ],
+            [
+              -16.63,
+              -14.46
+            ],
+            [
+              -16.66,
+              -14.34
+            ],
+            [
+              -16.73,
+              -13.82
+            ],
+            [
+              -16.75,
+              -13.3
+            ],
+            [
+              -16.74,
+              -13.18
+            ],
+            [
+              -16.7,
+              -12.58
             ]
           ]
         ]
@@ -661,220 +731,288 @@
         "baseM": 107.3,
         "topM": 110.6,
         "floorCount": 0,
-        "areaM2": 188.99,
+        "areaM2": 108.24,
         "outlineLocalXZ": [
           [
             [
-              -6.13,
-              -6.84
+              -16.6,
+              -12.59
             ],
             [
-              -6.05,
-              -5.44
+              -16.56,
+              -12.28
             ],
             [
-              -6.05,
-              -5.43
+              -16.45,
+              -11.77
             ],
             [
-              -6.05,
-              -5.42
+              -16.29,
+              -11.28
             ],
             [
-              -5.72,
-              -4.61
+              -16.1,
+              -10.81
             ],
             [
-              -5.72,
-              -4.6
+              -15.86,
+              -10.35
             ],
             [
-              -5.71,
-              -4.59
+              -15.58,
+              -9.92
             ],
             [
-              -5.6,
-              -4.44
+              -15.27,
+              -9.51
             ],
             [
-              -5.26,
-              -4.02
+              -14.92,
+              -9.13
             ],
             [
-              -5.16,
-              -3.9
+              -14.54,
+              -8.78
             ],
             [
-              -5.16,
-              -3.73
+              -14.13,
+              -8.47
             ],
             [
-              -5.17,
-              9.36
+              -13.7,
+              -8.19
             ],
             [
-              -5.17,
-              9.37
+              -13.24,
+              -7.95
             ],
             [
-              -5.16,
-              9.38
+              -12.77,
+              -7.76
             ],
             [
-              -0.63,
-              9.38
+              -12.28,
+              -7.6
             ],
             [
-              3.83,
-              9.38
+              -11.77,
+              -7.49
             ],
             [
-              3.84,
-              9.37
+              -11.26,
+              -7.42
             ],
             [
-              3.84,
-              9.36
+              -10.75,
+              -7.4
             ],
             [
-              3.87,
-              7.5
+              -10.24,
+              -7.42
             ],
             [
-              3.94,
-              3.66
+              -9.73,
+              -7.49
             ],
             [
-              3.94,
-              3.25
+              -9.22,
+              -7.6
             ],
             [
-              4.27,
-              3.26
+              -8.73,
+              -7.76
             ],
             [
-              6.5,
-              3.34
+              -8.26,
+              -7.95
             ],
             [
-              6.51,
-              3.34
+              -7.8,
+              -8.19
             ],
             [
-              6.51,
-              3.33
+              -7.37,
+              -8.47
             ],
             [
-              6.78,
-              -8.31
+              -6.96,
+              -8.78
             ],
             [
-              6.78,
-              -8.33
+              -6.58,
+              -9.13
             ],
             [
-              6.77,
-              -8.33
+              -6.23,
+              -9.51
             ],
             [
-              -1.41,
-              -8.63
+              -5.92,
+              -9.92
             ],
             [
-              -2.13,
-              -8.66
+              -5.64,
+              -10.35
             ],
             [
-              -2.26,
-              -8.66
+              -5.4,
+              -10.81
             ],
             [
-              -2.35,
-              -8.77
+              -5.21,
+              -11.28
             ],
             [
-              -2.42,
-              -8.87
+              -5.05,
+              -11.77
             ],
             [
-              -2.43,
-              -8.88
+              -4.94,
+              -12.28
             ],
             [
-              -2.44,
-              -8.88
+              -4.87,
+              -12.79
             ],
             [
-              -3.31,
-              -9.32
+              -4.85,
+              -13.3
             ],
             [
-              -3.32,
-              -9.33
+              -4.87,
+              -13.81
             ],
             [
-              -3.33,
-              -9.33
+              -4.94,
+              -14.32
             ],
             [
-              -3.49,
-              -9.32
+              -5.05,
+              -14.83
             ],
             [
-              -4.33,
-              -9.29
+              -5.21,
+              -15.32
             ],
             [
-              -4.34,
-              -9.29
+              -5.4,
+              -15.79
             ],
             [
-              -4.35,
-              -9.28
+              -5.64,
+              -16.25
             ],
             [
-              -5.14,
-              -8.83
+              -5.92,
+              -16.68
             ],
             [
-              -5.14,
-              -8.82
+              -6.23,
+              -17.09
             ],
             [
-              -5.15,
-              -8.81
+              -6.58,
+              -17.47
             ],
             [
-              -5.42,
-              -8.44
+              -6.96,
+              -17.82
             ],
             [
-              -5.83,
-              -7.9
+              -7.37,
+              -18.13
             ],
             [
-              -5.83,
-              -7.89
+              -7.8,
+              -18.41
             ],
             [
-              -5.84,
-              -7.87
+              -8.26,
+              -18.65
             ],
             [
-              -6.02,
-              -7.22
+              -8.73,
+              -18.84
             ],
             [
-              -6.13,
-              -6.86
+              -9.22,
+              -19.0
             ],
             [
-              -6.13,
-              -6.85
+              -9.66,
+              -19.1
             ],
             [
-              -6.13,
-              -6.84
+              -9.8,
+              -19.09
+            ],
+            [
+              -12.02,
+              -19.02
+            ],
+            [
+              -12.03,
+              -19.02
+            ],
+            [
+              -12.04,
+              -19.02
+            ],
+            [
+              -14.12,
+              -18.06
+            ],
+            [
+              -14.13,
+              -18.06
+            ],
+            [
+              -14.13,
+              -18.05
+            ],
+            [
+              -14.85,
+              -17.27
+            ],
+            [
+              -15.91,
+              -16.13
+            ],
+            [
+              -15.92,
+              -16.12
+            ],
+            [
+              -15.92,
+              -16.11
+            ],
+            [
+              -16.42,
+              -14.74
+            ],
+            [
+              -16.54,
+              -14.43
+            ],
+            [
+              -16.56,
+              -14.32
+            ],
+            [
+              -16.63,
+              -13.81
+            ],
+            [
+              -16.65,
+              -13.3
+            ],
+            [
+              -16.64,
+              -13.19
+            ],
+            [
+              -16.6,
+              -12.59
             ]
           ]
         ]
@@ -886,22 +1024,25 @@
       "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
       "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
       "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
-      "Photographed rounded corner and source outline retained; main mass height lower than verified 110.6m cap. Near-return roof percentile suggests approximately 97–101m main roof; upper narrow cap estimated."
+      "Photographed rounded corner and source outline retained; main mass height lower than verified 110.6m cap. Near-return roof percentile suggests approximately 97–101m main roof; upper narrow cap estimated.",
+      "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates.",
+      "The highest round-corner 3DEP return and visible corner profile inform the position of the projecting upper lobe; its circle radius and parapet details are photographic estimates."
     ]
   },
   "modelArtifact": {
     "file": "landmarks/88-kearny-street.glb",
     "regionPath": "north-america/united-states/california/san-francisco/montgomery-market/landmarks/88-kearny-street.glb",
-    "sha256": "1628e9583fbcf7a033d73e669cd8be6946bd18406ee757ceb7db41817b559e19",
-    "bytes": 1448288,
-    "vertices": 37840,
-    "triangles": 19066,
-    "primitives": 6,
+    "sha256": "3f4d66581ab795618aac7c7271e50c02e870ff868ebe8dd6c1642a549a82c9d7",
+    "bytes": 4533980,
+    "vertices": 118995,
+    "triangles": 59661,
+    "primitives": 7,
     "materialSlots": [
       "mat_stone_travertine_warm",
       "mat_stone_travertine_warm",
       "mat_glass_clear_structural",
       "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
       "mat_concrete_architectural",
       "mat_led_accent_secondary"
     ],
@@ -913,6 +1054,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

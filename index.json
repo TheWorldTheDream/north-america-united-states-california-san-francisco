@@ -29,7 +29,7 @@
       "origin": {
         "lon": -122.41815,
         "lat": 37.7799,
-        "altM": 0
+        "altM": 0.0
       },
       "lods": [
         "low",
@@ -54,7 +54,7 @@
           "academic_campus": 3,
           "residential_balcony_tower": 5
         },
-        "maxBuildingHeightM": 73,
+        "maxBuildingHeightM": 73.0,
         "elevationRangeM": [
           12.574,
           28.681
@@ -108,7 +108,7 @@
       "origin": {
         "lon": -122.39375,
         "lat": 37.7953,
-        "altM": 0
+        "altM": 0.0
       },
       "lods": [
         "low",
@@ -137,7 +137,7 @@
           "academic_campus": 9,
           "jiangnan_heritage": 17
         },
-        "maxBuildingHeightM": 183,
+        "maxBuildingHeightM": 183.0,
         "elevationRangeM": [
           -2.4,
           8.208
@@ -191,7 +191,7 @@
       "origin": {
         "lon": -122.47569999999999,
         "lat": 37.808499999999995,
-        "altM": 0
+        "altM": 0.0
       },
       "lods": [
         "low",
@@ -215,7 +215,7 @@
           "residential_balcony_tower": 81,
           "academic_campus": 6
         },
-        "maxBuildingHeightM": 15,
+        "maxBuildingHeightM": 15.0,
         "elevationRangeM": [
           -1.6,
           68.213
@@ -269,7 +269,7 @@
       "origin": {
         "lon": -122.418875,
         "lat": 37.8022,
-        "altM": 0
+        "altM": 0.0
       },
       "lods": [
         "low",
@@ -292,7 +292,7 @@
         "buildingArchetypes": {
           "residential_balcony_tower": 63
         },
-        "maxBuildingHeightM": 55,
+        "maxBuildingHeightM": 55.0,
         "elevationRangeM": [
           43.404,
           99.065
@@ -346,7 +346,7 @@
       "origin": {
         "lon": -122.4183,
         "lat": 37.7755,
-        "altM": 0
+        "altM": 0.0
       },
       "lods": [
         "low",
@@ -427,7 +427,7 @@
       "origin": {
         "lon": -122.4025,
         "lat": 37.78975,
-        "altM": 0
+        "altM": 0.0
       },
       "lods": [
         "low",
@@ -505,7 +505,7 @@
       "origin": {
         "lon": -122.411,
         "lat": 37.8095,
-        "altM": 0
+        "altM": 0.0
       },
       "lods": [
         "low",
@@ -585,7 +585,7 @@
       "origin": {
         "lon": -122.3905,
         "lat": 37.788,
-        "altM": 0
+        "altM": 0.0
       },
       "lods": [
         "low",
@@ -611,7 +611,7 @@
           "industrial_depot": 12,
           "civic_arena_hub": 1
         },
-        "maxBuildingHeightM": 130,
+        "maxBuildingHeightM": 130.0,
         "elevationRangeM": [
           -7.94,
           36.188
@@ -665,7 +665,7 @@
       "origin": {
         "lon": -122.41305,
         "lat": 37.7987,
-        "altM": 0
+        "altM": 0.0
       },
       "lods": [
         "low",
@@ -742,7 +742,7 @@
       "origin": {
         "lon": -122.39575,
         "lat": 37.7885,
-        "altM": 0
+        "altM": 0.0
       },
       "lods": [
         "low",
@@ -768,7 +768,7 @@
           "residential_balcony_tower": 7,
           "industrial_depot": 2
         },
-        "maxBuildingHeightM": 326,
+        "maxBuildingHeightM": 326.0,
         "elevationRangeM": [
           -1.371,
           36.223
@@ -822,7 +822,7 @@
       "origin": {
         "lon": -122.4025,
         "lat": 37.79415,
-        "altM": 0
+        "altM": 0.0
       },
       "lods": [
         "low",
@@ -850,7 +850,7 @@
           "tech_headquarters": 1,
           "jiangnan_heritage": 1
         },
-        "maxBuildingHeightM": 260,
+        "maxBuildingHeightM": 260.0,
         "elevationRangeM": [
           2.999,
           31.229
@@ -904,7 +904,7 @@
       "origin": {
         "lon": -122.4092,
         "lat": 37.7872,
-        "altM": 0
+        "altM": 0.0
       },
       "lods": [
         "low",
@@ -986,7 +986,7 @@
       "origin": {
         "lon": -122.403,
         "lat": 37.7841,
-        "altM": 0
+        "altM": 0.0
       },
       "lods": [
         "low",

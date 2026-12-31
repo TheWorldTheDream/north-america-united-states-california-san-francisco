@@ -21,25 +21,30 @@
   },
   "architecturalAudit": {
     "officialName": "Park Tower at Transbay",
-    "architect": "Goettsch Partners and Stevens + Associates",
+    "architect": "Goettsch Partners / Solomon Cordwell Buenz",
     "architecturalHeightM": 184.5,
     "floors": 43,
     "structuralSystem": "Glass curtain wall on articulated stepped high-rise office mass, sky decks within the upper volume.",
     "tallBuildingRank": 8,
     "keyFeaturesVerified": [
       "CVU architectural height 184.5 m, 43 floors; OSM mapped footprint way/611390934.",
-      "Mapped building parts ways/693630045,693630047,693630048 define 43, 11 and 27 storeys. The developer reports 14 sky decks total. Six prominent double-height exposed terraces seen in the exterior photos are modelled, together with the actual lower setbacks; unobserved smaller terraces and interior layout are simplified. Lidar P99.5 184.1m and 188.3m maximum include roof equipment; published architectural height 184.5m.",
+      "Mapped ways 693630045, 693630047 and 693630048 identify three tiers of 43, 11 and 27 levels. The architectural design uses fins on a three-floor cadence. Photographs from opposite streets show two separate stacks of open terraces, a sharply inclined upper screen and a recessed entrance.",
       "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。"
     ],
     "modelAssumptions": [
-      "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated."
+      "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated.",
+      "Three-metre bins of USGS 3DEP Class 1 high returns extend the upper plate to roughly U −15 to +17 and V −17 to +26 m. This is wider than the 43-storey OSM part. The high side reaches roughly 179–183 m and the lower side around 174–177 m. The model retains 184.5 m overall. Of 14 reported sky decks, five lower and six upper corner recesses are represented, plus two planted tier transitions. Exact deck boundaries and remaining amenities are uncertain.",
+      "Local axes U and V run northeast and southeast from the mapped centroid. Lidar values are indicative heights above the sampled USGS ground at that point. Grilles, fans, portal hardware and lighting were inferred. They are not surveyed mechanical installations."
     ],
     "referenceSources": [
       "https://www.skyscrapercenter.com/building/park-tower-at-transbay/20058",
       "https://www.openstreetmap.org/way/611390934",
       "https://www.tjbc.com/project/park-tower-at-transbay/",
       "https://www.clarkconstruction.com/our-work/projects/park-tower-transbay",
-      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://www.gpchicago.com/architecture/park-tower-transbay/",
+      "https://sfyimby.com/2021/10/number-12-park-tower-at-transbay-250-howard-street-soma-san-francisco.html",
+      "https://www.pmainc.com/project/park-tower-at-transbay/"
     ],
     "photoReferences": [
       {
@@ -49,7 +54,8 @@
         "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/78617_500x650.jpg",
         "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
         "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-        "cameraHeightAGLM": null
+        "cameraHeightAGLM": null,
+        "imageSha256": "28c290cc439c02ecde45549fb51b5aa3b0b07fb303f828e30184fa7db7442a77"
       },
       {
         "author": "Nathaniel Lindsey / CVU",
@@ -58,7 +64,18 @@
         "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/76823_500x650.jpg",
         "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
         "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
-        "cameraHeightAGLM": null
+        "cameraHeightAGLM": null,
+        "imageSha256": "fe297d27320837c0d971d433592b92bf482e75e93e7d18742c82e93729ef6f11"
+      },
+      {
+        "author": "Nathaniel Lindsey / CVU",
+        "license": "Reference-only; photographer rights retained, no image redistribution",
+        "url": "https://www.skyscrapercenter.com/building/park-tower-at-transbay/20058",
+        "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/76824_500x650.jpg",
+        "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
+        "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+        "cameraHeightAGLM": null,
+        "imageSha256": "60fcc5e6f64d90f7b5fd745fa01070f558100759ab5368df73fc7288a6023393"
       },
       {
         "author": "Dead.rabbit",
@@ -66,6 +83,26 @@
         "url": "https://commons.wikimedia.org/wiki/File:Park_Tower_at_Transbay_from_ground.jpg",
         "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
         "cameraView": "April 2021 ground perspective 37.790439,-122.395156 heading130.34°; actual AGL unrecorded.",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Andrew Campbell Nelson / SF YIMBY",
+        "license": "Reference only. Photographer retains rights. Image not redistributed.",
+        "url": "https://sfyimby.com/2021/10/number-12-park-tower-at-transbay-250-howard-street-soma-san-francisco.html",
+        "imageUrl": "https://sfyimby.com/wp-content/uploads/2021/10/250-Howard-Street-image-by-Andrew-Campbell-Nelson-777x518.jpg",
+        "imageSha256": "ddb41766231509ebab47e337bdb1c69cac300d14cda7b8076bdb69f3675fab55",
+        "observation": "Upper corner terraces form a second stack beyond the shoulder of the main tower.",
+        "cameraView": "Street view. Height unknown.",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Andrew Campbell Nelson / SF YIMBY",
+        "license": "Reference only. Photographer retains rights. Image not redistributed.",
+        "url": "https://sfyimby.com/2021/10/number-12-park-tower-at-transbay-250-howard-street-soma-san-francisco.html",
+        "imageUrl": "https://sfyimby.com/wp-content/uploads/2021/10/250-Howard-Street-base-view-image-by-Andrew-Campbell-Nelson.jpg",
+        "imageSha256": "f81fa9903ab5189176e28f7e4a7dfd6dcb52c9bbafe6d940e88614143d8d613c",
+        "observation": "The lower stack is carved into the opposite corner above the podium. Exposed slabs and thin glass guardrails project from the glazed returns.",
+        "cameraView": "Street view. Height unknown.",
         "cameraHeightAGLM": null
       }
     ],
@@ -86,18 +123,21 @@
   "modelArtifact": {
     "file": "landmarks/park-tower-transbay.glb",
     "regionPath": "north-america/united-states/california/san-francisco/salesforce-transbay/landmarks/park-tower-transbay.glb",
-    "sha256": "0f604cd13d0af8f3b2e5b4b58a1278f4ada27af9ed09373ee3561532c710107d",
-    "bytes": 915852,
-    "vertices": 23864,
-    "triangles": 11906,
-    "primitives": 7,
+    "sha256": "d786a2f149fa033320e86abf5fa0cf8d03afdffe5708f0dc72f225f183063bb7",
+    "bytes": 5625028,
+    "vertices": 147694,
+    "triangles": 73830,
+    "primitives": 10,
     "materialSlots": [
       "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
       "mat_metal_anodized_silver",
       "mat_concrete_architectural",
       "mat_concrete_architectural",
       "mat_led_accent_secondary",
       "roof_terrace_planting",
+      "mat_glass_clear_structural",
       "mat_glass_clear_structural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
@@ -108,6 +148,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }
