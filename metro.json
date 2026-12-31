@@ -1,0 +1,2109 @@
+{
+  "schemaVersion": "theworld.metro/v1",
+  "id": "north-america/united-states/california/san-francisco",
+  "name": "旧金山 · 金门湾与市中心",
+  "nameEn": "San Francisco Bay and Urban Core",
+  "buildId": "metro-8d602621e531",
+  "description": "从金门大桥和 Presidio 经渔人码头、滨水轮渡大厦到市政中心，保留旧金山真实山丘和湾岸。",
+  "origin": {
+    "lon": -122.435,
+    "lat": 37.785,
+    "altM": 0
+  },
+  "bounds": [
+    -122.49,
+    37.735,
+    -122.38,
+    37.835
+  ],
+  "tileGrid": {
+    "cols": 6,
+    "rows": 6,
+    "rowEdges": [
+      37.735,
+      37.746,
+      37.757,
+      37.768,
+      37.779,
+      37.79,
+      37.835
+    ]
+  },
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "NAVD88 orthometric"
+  },
+  "waterLevelM": 0.969,
+  "lighting": {
+    "glassGain": 0.14,
+    "facadeGain": 0.66,
+    "roadGain": 0.22
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "San Francisco Bay over the downtown waterfront",
+      "lon": -122.3865,
+      "lat": 37.806,
+      "altM": 550,
+      "headingDeg": 240,
+      "pitchDeg": -19,
+      "distanceM": 1800
+    },
+    "drone": {
+      "name": "湾岸低空穿越 · 港口与钟塔",
+      "lon": -122.3891,
+      "lat": 37.79245,
+      "altM": 84.5,
+      "headingDeg": 349.38,
+      "pitchDeg": -7,
+      "endLon": -122.3905,
+      "endLat": 37.79835,
+      "endAltM": 84.5
+    },
+    "drive": {
+      "name": "The Embarcadero · 面向渡轮大厦",
+      "lon": -122.39253,
+      "lat": 37.79391,
+      "altM": 3.336,
+      "headingDeg": 322.82,
+      "pitchDeg": 2,
+      "endLon": -122.39613,
+      "endLat": 37.79766,
+      "endAltM": 3.415
+    },
+    "walk": {
+      "name": "Market Street · 渡轮大厦入口",
+      "lon": -122.39565,
+      "lat": 37.79384,
+      "altM": 3.612,
+      "headingDeg": 45.84,
+      "pitchDeg": 4,
+      "endLon": -122.39393,
+      "endLat": 37.79516,
+      "endAltM": 3.695
+    },
+    "cruise": {
+      "name": "旧金山湾 · 渡轮码头",
+      "lon": -122.3894,
+      "lat": 37.7924,
+      "altM": 0.969,
+      "headingDeg": 357.66,
+      "pitchDeg": 5,
+      "endLon": -122.3897,
+      "endLat": 37.7982,
+      "endAltM": 0.969
+    },
+    "rafting": {
+      "name": "旧金山湾 · 沿港口巡游",
+      "lon": -122.3894,
+      "lat": 37.7924,
+      "altM": 0.969,
+      "headingDeg": 357.66,
+      "pitchDeg": 3,
+      "endLon": -122.3897,
+      "endLat": 37.7982,
+      "endAltM": 0.969
+    }
+  },
+  "streaming": {
+    "radiusM": 5500,
+    "districtRadiusM": 4500,
+    "maxTiles": 8,
+    "maxDistricts": 3
+  },
+  "districts": [
+    "north-america/united-states/california/san-francisco/civic-plaza",
+    "north-america/united-states/california/san-francisco/pier-39",
+    "north-america/united-states/california/san-francisco/ferry-building",
+    "north-america/united-states/california/san-francisco/golden-gate-south"
+  ],
+  "districtLayers": {},
+  "contextTiles": [
+    {
+      "id": "r0c0",
+      "bounds": [
+        -122.49,
+        37.79,
+        -122.47166666666666,
+        37.835
+      ],
+      "origin": {
+        "lon": -122.48083333333332,
+        "lat": 37.8125,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r0c0/terrain/terrain-low.glb",
+          "mid": "metro/r0c0/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r0c0/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r0c0/buildings/low.glb",
+          "mid": "metro/r0c0/buildings/mid.glb"
+        },
+        "water": "metro/r0c0/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 379,
+        "buildingsCount": 379,
+        "contextBuildingsCount": 281,
+        "roadSegments": 417,
+        "heightSources": {
+          "osm": 251,
+          "dsm": 0,
+          "typology": 56,
+          "reference": 72
+        },
+        "maxBuildingHeightM": 40.1,
+        "triangles": {
+          "low": 11828,
+          "mid": 9338,
+          "roads": 8728,
+          "water": 710
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r0c1",
+      "bounds": [
+        -122.47166666666666,
+        37.79,
+        -122.45333333333333,
+        37.835
+      ],
+      "origin": {
+        "lon": -122.4625,
+        "lat": 37.8125,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r0c1/terrain/terrain-low.glb",
+          "mid": "metro/r0c1/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r0c1/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r0c1/buildings/low.glb",
+          "mid": "metro/r0c1/buildings/mid.glb"
+        },
+        "water": "metro/r0c1/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 366,
+        "buildingsCount": 366,
+        "contextBuildingsCount": 352,
+        "roadSegments": 490,
+        "heightSources": {
+          "osm": 278,
+          "dsm": 0,
+          "typology": 29,
+          "reference": 59
+        },
+        "maxBuildingHeightM": 30.2,
+        "triangles": {
+          "low": 12036,
+          "mid": 11758,
+          "roads": 8824,
+          "water": 137
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r0c2",
+      "bounds": [
+        -122.45333333333333,
+        37.79,
+        -122.435,
+        37.835
+      ],
+      "origin": {
+        "lon": -122.44416666666666,
+        "lat": 37.8125,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r0c2/terrain/terrain-low.glb",
+          "mid": "metro/r0c2/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r0c2/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r0c2/buildings/low.glb",
+          "mid": "metro/r0c2/buildings/low.glb"
+        },
+        "water": "metro/r0c2/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 4010,
+        "buildingsCount": 4010,
+        "contextBuildingsCount": 4010,
+        "roadSegments": 587,
+        "heightSources": {
+          "osm": 3165,
+          "dsm": 0,
+          "typology": 100,
+          "reference": 745
+        },
+        "maxBuildingHeightM": 50.0,
+        "triangles": {
+          "low": 172948,
+          "mid": 172948,
+          "roads": 11142,
+          "water": 401
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r0c3",
+      "bounds": [
+        -122.435,
+        37.79,
+        -122.41666666666666,
+        37.835
+      ],
+      "origin": {
+        "lon": -122.42583333333333,
+        "lat": 37.8125,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r0c3/terrain/terrain-low.glb",
+          "mid": "metro/r0c3/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r0c3/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r0c3/buildings/low.glb",
+          "mid": "metro/r0c3/buildings/low.glb"
+        },
+        "water": "metro/r0c3/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 4892,
+        "buildingsCount": 4892,
+        "contextBuildingsCount": 4892,
+        "roadSegments": 832,
+        "heightSources": {
+          "osm": 4019,
+          "dsm": 0,
+          "typology": 239,
+          "reference": 634
+        },
+        "maxBuildingHeightM": 72.0,
+        "triangles": {
+          "low": 175448,
+          "mid": 175448,
+          "roads": 12328,
+          "water": 495
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r0c4",
+      "bounds": [
+        -122.41666666666666,
+        37.79,
+        -122.39833333333333,
+        37.835
+      ],
+      "origin": {
+        "lon": -122.4075,
+        "lat": 37.8125,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r0c4/terrain/terrain-low.glb",
+          "mid": "metro/r0c4/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r0c4/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r0c4/buildings/low.glb",
+          "mid": "metro/r0c4/buildings/mid.glb"
+        },
+        "water": "metro/r0c4/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 4684,
+        "buildingsCount": 4683,
+        "contextBuildingsCount": 4597,
+        "roadSegments": 1140,
+        "heightSources": {
+          "osm": 3116,
+          "dsm": 0,
+          "typology": 294,
+          "reference": 1273
+        },
+        "maxBuildingHeightM": 260.0,
+        "triangles": {
+          "low": 162202,
+          "mid": 159273,
+          "roads": 14670,
+          "water": 595
+        },
+        "excludedFootprints": 1
+      }
+    },
+    {
+      "id": "r0c5",
+      "bounds": [
+        -122.39833333333333,
+        37.79,
+        -122.38,
+        37.835
+      ],
+      "origin": {
+        "lon": -122.38916666666665,
+        "lat": 37.8125,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r0c5/terrain/terrain-low.glb",
+          "mid": "metro/r0c5/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r0c5/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r0c5/buildings/low.glb",
+          "mid": "metro/r0c5/buildings/mid.glb"
+        },
+        "water": "metro/r0c5/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 134,
+        "buildingsCount": 134,
+        "contextBuildingsCount": 48,
+        "roadSegments": 261,
+        "heightSources": {
+          "osm": 99,
+          "dsm": 0,
+          "typology": 8,
+          "reference": 27
+        },
+        "maxBuildingHeightM": 197.0,
+        "triangles": {
+          "low": 5473,
+          "mid": 2251,
+          "roads": 2652,
+          "water": 534
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r1c0",
+      "bounds": [
+        -122.49,
+        37.779,
+        -122.47166666666666,
+        37.79
+      ],
+      "origin": {
+        "lon": -122.48083333333332,
+        "lat": 37.7845,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r1c0/terrain/terrain-low.glb",
+          "mid": "metro/r1c0/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r1c0/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r1c0/buildings/low.glb",
+          "mid": "metro/r1c0/buildings/low.glb"
+        },
+        "water": "metro/r1c0/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 3393,
+        "buildingsCount": 3393,
+        "contextBuildingsCount": 3393,
+        "roadSegments": 322,
+        "heightSources": {
+          "osm": 3222,
+          "dsm": 0,
+          "typology": 35,
+          "reference": 136
+        },
+        "maxBuildingHeightM": 26.8,
+        "triangles": {
+          "low": 141254,
+          "mid": 141254,
+          "roads": 6462,
+          "water": 32
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r1c1",
+      "bounds": [
+        -122.47166666666666,
+        37.779,
+        -122.45333333333333,
+        37.79
+      ],
+      "origin": {
+        "lon": -122.4625,
+        "lat": 37.7845,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r1c1/terrain/terrain-low.glb",
+          "mid": "metro/r1c1/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r1c1/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r1c1/buildings/low.glb",
+          "mid": "metro/r1c1/buildings/low.glb"
+        },
+        "water": "metro/r1c1/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 3442,
+        "buildingsCount": 3442,
+        "contextBuildingsCount": 3442,
+        "roadSegments": 509,
+        "heightSources": {
+          "osm": 3194,
+          "dsm": 0,
+          "typology": 44,
+          "reference": 204
+        },
+        "maxBuildingHeightM": 39.9,
+        "triangles": {
+          "low": 144288,
+          "mid": 144288,
+          "roads": 6186,
+          "water": 62
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r1c2",
+      "bounds": [
+        -122.45333333333333,
+        37.779,
+        -122.435,
+        37.79
+      ],
+      "origin": {
+        "lon": -122.44416666666666,
+        "lat": 37.7845,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r1c2/terrain/terrain-low.glb",
+          "mid": "metro/r1c2/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r1c2/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r1c2/buildings/low.glb",
+          "mid": "metro/r1c2/buildings/low.glb"
+        }
+      },
+      "stats": {
+        "inputFootprints": 3032,
+        "buildingsCount": 3031,
+        "contextBuildingsCount": 3031,
+        "roadSegments": 619,
+        "heightSources": {
+          "osm": 2578,
+          "dsm": 0,
+          "typology": 94,
+          "reference": 359
+        },
+        "maxBuildingHeightM": 40.7,
+        "triangles": {
+          "low": 127776,
+          "mid": 127776,
+          "roads": 8782,
+          "water": 0
+        },
+        "excludedFootprints": 1
+      }
+    },
+    {
+      "id": "r1c3",
+      "bounds": [
+        -122.435,
+        37.779,
+        -122.41666666666666,
+        37.79
+      ],
+      "origin": {
+        "lon": -122.42583333333333,
+        "lat": 37.7845,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r1c3/terrain/terrain-low.glb",
+          "mid": "metro/r1c3/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r1c3/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r1c3/buildings/low.glb",
+          "mid": "metro/r1c3/buildings/mid.glb"
+        },
+        "water": "metro/r1c3/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 1674,
+        "buildingsCount": 1674,
+        "contextBuildingsCount": 1649,
+        "roadSegments": 819,
+        "heightSources": {
+          "osm": 1185,
+          "dsm": 0,
+          "typology": 91,
+          "reference": 398
+        },
+        "maxBuildingHeightM": 105.0,
+        "triangles": {
+          "low": 71642,
+          "mid": 70172,
+          "roads": 9360,
+          "water": 64
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r1c4",
+      "bounds": [
+        -122.41666666666666,
+        37.779,
+        -122.39833333333333,
+        37.79
+      ],
+      "origin": {
+        "lon": -122.4075,
+        "lat": 37.7845,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r1c4/terrain/terrain-low.glb",
+          "mid": "metro/r1c4/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r1c4/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r1c4/buildings/low.glb",
+          "mid": "metro/r1c4/buildings/mid.glb"
+        },
+        "water": "metro/r1c4/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 1497,
+        "buildingsCount": 1495,
+        "contextBuildingsCount": 1481,
+        "roadSegments": 753,
+        "heightSources": {
+          "osm": 1257,
+          "dsm": 0,
+          "typology": 51,
+          "reference": 187
+        },
+        "maxBuildingHeightM": 175.0,
+        "triangles": {
+          "low": 40287,
+          "mid": 39761,
+          "roads": 8116,
+          "water": 55
+        },
+        "excludedFootprints": 2
+      }
+    },
+    {
+      "id": "r1c5",
+      "bounds": [
+        -122.39833333333333,
+        37.779,
+        -122.38,
+        37.79
+      ],
+      "origin": {
+        "lon": -122.38916666666665,
+        "lat": 37.7845,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r1c5/terrain/terrain-low.glb",
+          "mid": "metro/r1c5/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r1c5/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r1c5/buildings/low.glb",
+          "mid": "metro/r1c5/buildings/low.glb"
+        },
+        "water": "metro/r1c5/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 511,
+        "buildingsCount": 510,
+        "contextBuildingsCount": 510,
+        "roadSegments": 572,
+        "heightSources": {
+          "osm": 391,
+          "dsm": 0,
+          "typology": 29,
+          "reference": 90
+        },
+        "maxBuildingHeightM": 326.0,
+        "triangles": {
+          "low": 13904,
+          "mid": 13904,
+          "roads": 6428,
+          "water": 119
+        },
+        "excludedFootprints": 1
+      }
+    },
+    {
+      "id": "r2c0",
+      "bounds": [
+        -122.49,
+        37.768,
+        -122.47166666666666,
+        37.779
+      ],
+      "origin": {
+        "lon": -122.48083333333332,
+        "lat": 37.7735,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r2c0/terrain/terrain-low.glb",
+          "mid": "metro/r2c0/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r2c0/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r2c0/buildings/low.glb",
+          "mid": "metro/r2c0/buildings/low.glb"
+        },
+        "water": "metro/r2c0/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 2825,
+        "buildingsCount": 2825,
+        "contextBuildingsCount": 2825,
+        "roadSegments": 150,
+        "heightSources": {
+          "osm": 2711,
+          "dsm": 0,
+          "typology": 31,
+          "reference": 83
+        },
+        "maxBuildingHeightM": 39.7,
+        "triangles": {
+          "low": 120213,
+          "mid": 120213,
+          "roads": 4898,
+          "water": 494
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r2c1",
+      "bounds": [
+        -122.47166666666666,
+        37.768,
+        -122.45333333333333,
+        37.779
+      ],
+      "origin": {
+        "lon": -122.4625,
+        "lat": 37.7735,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r2c1/terrain/terrain-low.glb",
+          "mid": "metro/r2c1/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r2c1/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r2c1/buildings/low.glb",
+          "mid": "metro/r2c1/buildings/low.glb"
+        },
+        "water": "metro/r2c1/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 2261,
+        "buildingsCount": 2261,
+        "contextBuildingsCount": 2261,
+        "roadSegments": 240,
+        "heightSources": {
+          "osm": 2079,
+          "dsm": 0,
+          "typology": 41,
+          "reference": 141
+        },
+        "maxBuildingHeightM": 32.3,
+        "triangles": {
+          "low": 81927,
+          "mid": 81927,
+          "roads": 4670,
+          "water": 477
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r2c2",
+      "bounds": [
+        -122.45333333333333,
+        37.768,
+        -122.435,
+        37.779
+      ],
+      "origin": {
+        "lon": -122.44416666666666,
+        "lat": 37.7735,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r2c2/terrain/terrain-low.glb",
+          "mid": "metro/r2c2/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r2c2/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r2c2/buildings/low.glb",
+          "mid": "metro/r2c2/buildings/low.glb"
+        },
+        "water": "metro/r2c2/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 3273,
+        "buildingsCount": 3272,
+        "contextBuildingsCount": 3272,
+        "roadSegments": 498,
+        "heightSources": {
+          "osm": 2965,
+          "dsm": 0,
+          "typology": 47,
+          "reference": 260
+        },
+        "maxBuildingHeightM": 40.8,
+        "triangles": {
+          "low": 135517,
+          "mid": 135517,
+          "roads": 6970,
+          "water": 4
+        },
+        "excludedFootprints": 1
+      }
+    },
+    {
+      "id": "r2c3",
+      "bounds": [
+        -122.435,
+        37.768,
+        -122.41666666666666,
+        37.779
+      ],
+      "origin": {
+        "lon": -122.42583333333333,
+        "lat": 37.7735,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r2c3/terrain/terrain-low.glb",
+          "mid": "metro/r2c3/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r2c3/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r2c3/buildings/low.glb",
+          "mid": "metro/r2c3/buildings/mid.glb"
+        },
+        "water": "metro/r2c3/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 2700,
+        "buildingsCount": 2698,
+        "contextBuildingsCount": 2690,
+        "roadSegments": 891,
+        "heightSources": {
+          "osm": 2047,
+          "dsm": 0,
+          "typology": 99,
+          "reference": 552
+        },
+        "maxBuildingHeightM": 126.0,
+        "triangles": {
+          "low": 97532,
+          "mid": 97002,
+          "roads": 10164,
+          "water": 2
+        },
+        "excludedFootprints": 2
+      }
+    },
+    {
+      "id": "r2c4",
+      "bounds": [
+        -122.41666666666666,
+        37.768,
+        -122.39833333333333,
+        37.779
+      ],
+      "origin": {
+        "lon": -122.4075,
+        "lat": 37.7735,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r2c4/terrain/terrain-low.glb",
+          "mid": "metro/r2c4/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r2c4/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r2c4/buildings/low.glb",
+          "mid": "metro/r2c4/buildings/mid.glb"
+        },
+        "water": "metro/r2c4/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 1462,
+        "buildingsCount": 1462,
+        "contextBuildingsCount": 1455,
+        "roadSegments": 997,
+        "heightSources": {
+          "osm": 905,
+          "dsm": 0,
+          "typology": 73,
+          "reference": 484
+        },
+        "maxBuildingHeightM": 95.0,
+        "triangles": {
+          "low": 33085,
+          "mid": 33006,
+          "roads": 11464,
+          "water": 11
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r2c5",
+      "bounds": [
+        -122.39833333333333,
+        37.768,
+        -122.38,
+        37.779
+      ],
+      "origin": {
+        "lon": -122.38916666666665,
+        "lat": 37.7735,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r2c5/terrain/terrain-low.glb",
+          "mid": "metro/r2c5/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r2c5/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r2c5/buildings/low.glb",
+          "mid": "metro/r2c5/buildings/low.glb"
+        },
+        "water": "metro/r2c5/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 272,
+        "buildingsCount": 272,
+        "contextBuildingsCount": 272,
+        "roadSegments": 479,
+        "heightSources": {
+          "osm": 161,
+          "dsm": 0,
+          "typology": 52,
+          "reference": 59
+        },
+        "maxBuildingHeightM": 73.2,
+        "triangles": {
+          "low": 7892,
+          "mid": 7892,
+          "roads": 6328,
+          "water": 280
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r3c0",
+      "bounds": [
+        -122.49,
+        37.757,
+        -122.47166666666666,
+        37.768
+      ],
+      "origin": {
+        "lon": -122.48083333333332,
+        "lat": 37.7625,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r3c0/terrain/terrain-low.glb",
+          "mid": "metro/r3c0/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r3c0/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r3c0/buildings/low.glb",
+          "mid": "metro/r3c0/buildings/low.glb"
+        },
+        "water": "metro/r3c0/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 3647,
+        "buildingsCount": 3646,
+        "contextBuildingsCount": 3646,
+        "roadSegments": 282,
+        "heightSources": {
+          "osm": 3398,
+          "dsm": 0,
+          "typology": 36,
+          "reference": 212
+        },
+        "maxBuildingHeightM": 36.3,
+        "triangles": {
+          "low": 124420,
+          "mid": 124420,
+          "roads": 5980,
+          "water": 386
+        },
+        "excludedFootprints": 1
+      }
+    },
+    {
+      "id": "r3c1",
+      "bounds": [
+        -122.47166666666666,
+        37.757,
+        -122.45333333333333,
+        37.768
+      ],
+      "origin": {
+        "lon": -122.4625,
+        "lat": 37.7625,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r3c1/terrain/terrain-low.glb",
+          "mid": "metro/r3c1/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r3c1/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r3c1/buildings/low.glb",
+          "mid": "metro/r3c1/buildings/low.glb"
+        },
+        "water": "metro/r3c1/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 2718,
+        "buildingsCount": 2718,
+        "contextBuildingsCount": 2718,
+        "roadSegments": 378,
+        "heightSources": {
+          "osm": 2431,
+          "dsm": 0,
+          "typology": 41,
+          "reference": 246
+        },
+        "maxBuildingHeightM": 45.0,
+        "triangles": {
+          "low": 102107,
+          "mid": 102107,
+          "roads": 6706,
+          "water": 170
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r3c2",
+      "bounds": [
+        -122.45333333333333,
+        37.757,
+        -122.435,
+        37.768
+      ],
+      "origin": {
+        "lon": -122.44416666666666,
+        "lat": 37.7625,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r3c2/terrain/terrain-low.glb",
+          "mid": "metro/r3c2/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r3c2/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r3c2/buildings/low.glb",
+          "mid": "metro/r3c2/buildings/low.glb"
+        }
+      },
+      "stats": {
+        "inputFootprints": 4445,
+        "buildingsCount": 4445,
+        "contextBuildingsCount": 4445,
+        "roadSegments": 343,
+        "heightSources": {
+          "osm": 3974,
+          "dsm": 0,
+          "typology": 70,
+          "reference": 401
+        },
+        "maxBuildingHeightM": 38.6,
+        "triangles": {
+          "low": 157017,
+          "mid": 157017,
+          "roads": 7606,
+          "water": 0
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r3c3",
+      "bounds": [
+        -122.435,
+        37.757,
+        -122.41666666666666,
+        37.768
+      ],
+      "origin": {
+        "lon": -122.42583333333333,
+        "lat": 37.7625,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r3c3/terrain/terrain-low.glb",
+          "mid": "metro/r3c3/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r3c3/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r3c3/buildings/low.glb",
+          "mid": "metro/r3c3/buildings/low.glb"
+        }
+      },
+      "stats": {
+        "inputFootprints": 4003,
+        "buildingsCount": 4003,
+        "contextBuildingsCount": 4003,
+        "roadSegments": 560,
+        "heightSources": {
+          "osm": 3495,
+          "dsm": 0,
+          "typology": 99,
+          "reference": 409
+        },
+        "maxBuildingHeightM": 39.0,
+        "triangles": {
+          "low": 120384,
+          "mid": 120384,
+          "roads": 7474,
+          "water": 0
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r3c4",
+      "bounds": [
+        -122.41666666666666,
+        37.757,
+        -122.39833333333333,
+        37.768
+      ],
+      "origin": {
+        "lon": -122.4075,
+        "lat": 37.7625,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r3c4/terrain/terrain-low.glb",
+          "mid": "metro/r3c4/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r3c4/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r3c4/buildings/low.glb",
+          "mid": "metro/r3c4/buildings/low.glb"
+        }
+      },
+      "stats": {
+        "inputFootprints": 2084,
+        "buildingsCount": 2084,
+        "contextBuildingsCount": 2084,
+        "roadSegments": 550,
+        "heightSources": {
+          "osm": 1612,
+          "dsm": 0,
+          "typology": 55,
+          "reference": 417
+        },
+        "maxBuildingHeightM": 72.0,
+        "triangles": {
+          "low": 63251,
+          "mid": 63251,
+          "roads": 8628,
+          "water": 0
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r3c5",
+      "bounds": [
+        -122.39833333333333,
+        37.757,
+        -122.38,
+        37.768
+      ],
+      "origin": {
+        "lon": -122.38916666666665,
+        "lat": 37.7625,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r3c5/terrain/terrain-low.glb",
+          "mid": "metro/r3c5/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r3c5/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r3c5/buildings/low.glb",
+          "mid": "metro/r3c5/buildings/low.glb"
+        },
+        "water": "metro/r3c5/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 1272,
+        "buildingsCount": 1271,
+        "contextBuildingsCount": 1271,
+        "roadSegments": 405,
+        "heightSources": {
+          "osm": 1103,
+          "dsm": 0,
+          "typology": 39,
+          "reference": 129
+        },
+        "maxBuildingHeightM": 53.2,
+        "triangles": {
+          "low": 37391,
+          "mid": 37391,
+          "roads": 6372,
+          "water": 153
+        },
+        "excludedFootprints": 1
+      }
+    },
+    {
+      "id": "r4c0",
+      "bounds": [
+        -122.49,
+        37.746,
+        -122.47166666666666,
+        37.757
+      ],
+      "origin": {
+        "lon": -122.48083333333332,
+        "lat": 37.7515,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r4c0/terrain/terrain-low.glb",
+          "mid": "metro/r4c0/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r4c0/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r4c0/buildings/low.glb",
+          "mid": "metro/r4c0/buildings/low.glb"
+        }
+      },
+      "stats": {
+        "inputFootprints": 4410,
+        "buildingsCount": 4410,
+        "contextBuildingsCount": 4410,
+        "roadSegments": 176,
+        "heightSources": {
+          "osm": 4029,
+          "dsm": 0,
+          "typology": 88,
+          "reference": 293
+        },
+        "maxBuildingHeightM": 24.0,
+        "triangles": {
+          "low": 117450,
+          "mid": 117450,
+          "roads": 5608,
+          "water": 0
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r4c1",
+      "bounds": [
+        -122.47166666666666,
+        37.746,
+        -122.45333333333333,
+        37.757
+      ],
+      "origin": {
+        "lon": -122.4625,
+        "lat": 37.7515,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r4c1/terrain/terrain-low.glb",
+          "mid": "metro/r4c1/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r4c1/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r4c1/buildings/low.glb",
+          "mid": "metro/r4c1/buildings/low.glb"
+        },
+        "water": "metro/r4c1/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 2881,
+        "buildingsCount": 2881,
+        "contextBuildingsCount": 2881,
+        "roadSegments": 363,
+        "heightSources": {
+          "osm": 2502,
+          "dsm": 0,
+          "typology": 26,
+          "reference": 353
+        },
+        "maxBuildingHeightM": 53.9,
+        "triangles": {
+          "low": 78144,
+          "mid": 78144,
+          "roads": 8072,
+          "water": 128
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r4c2",
+      "bounds": [
+        -122.45333333333333,
+        37.746,
+        -122.435,
+        37.757
+      ],
+      "origin": {
+        "lon": -122.44416666666666,
+        "lat": 37.7515,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r4c2/terrain/terrain-low.glb",
+          "mid": "metro/r4c2/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r4c2/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r4c2/buildings/low.glb",
+          "mid": "metro/r4c2/buildings/low.glb"
+        },
+        "water": "metro/r4c2/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 3236,
+        "buildingsCount": 3236,
+        "contextBuildingsCount": 3236,
+        "roadSegments": 320,
+        "heightSources": {
+          "osm": 2926,
+          "dsm": 0,
+          "typology": 56,
+          "reference": 254
+        },
+        "maxBuildingHeightM": 298.0,
+        "triangles": {
+          "low": 100871,
+          "mid": 100871,
+          "roads": 8060,
+          "water": 114
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r4c3",
+      "bounds": [
+        -122.435,
+        37.746,
+        -122.41666666666666,
+        37.757
+      ],
+      "origin": {
+        "lon": -122.42583333333333,
+        "lat": 37.7515,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r4c3/terrain/terrain-low.glb",
+          "mid": "metro/r4c3/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r4c3/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r4c3/buildings/low.glb",
+          "mid": "metro/r4c3/buildings/low.glb"
+        }
+      },
+      "stats": {
+        "inputFootprints": 4770,
+        "buildingsCount": 4769,
+        "contextBuildingsCount": 4769,
+        "roadSegments": 360,
+        "heightSources": {
+          "osm": 4088,
+          "dsm": 0,
+          "typology": 185,
+          "reference": 496
+        },
+        "maxBuildingHeightM": 65.0,
+        "triangles": {
+          "low": 158615,
+          "mid": 158615,
+          "roads": 7318,
+          "water": 0
+        },
+        "excludedFootprints": 1
+      }
+    },
+    {
+      "id": "r4c4",
+      "bounds": [
+        -122.41666666666666,
+        37.746,
+        -122.39833333333333,
+        37.757
+      ],
+      "origin": {
+        "lon": -122.4075,
+        "lat": 37.7515,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r4c4/terrain/terrain-low.glb",
+          "mid": "metro/r4c4/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r4c4/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r4c4/buildings/low.glb",
+          "mid": "metro/r4c4/buildings/low.glb"
+        }
+      },
+      "stats": {
+        "inputFootprints": 3885,
+        "buildingsCount": 3885,
+        "contextBuildingsCount": 3885,
+        "roadSegments": 595,
+        "heightSources": {
+          "osm": 3126,
+          "dsm": 0,
+          "typology": 110,
+          "reference": 649
+        },
+        "maxBuildingHeightM": 28.6,
+        "triangles": {
+          "low": 126823,
+          "mid": 126823,
+          "roads": 9458,
+          "water": 0
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r4c5",
+      "bounds": [
+        -122.39833333333333,
+        37.746,
+        -122.38,
+        37.757
+      ],
+      "origin": {
+        "lon": -122.38916666666665,
+        "lat": 37.7515,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r4c5/terrain/terrain-low.glb",
+          "mid": "metro/r4c5/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r4c5/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r4c5/buildings/low.glb",
+          "mid": "metro/r4c5/buildings/low.glb"
+        },
+        "water": "metro/r4c5/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 465,
+        "buildingsCount": 465,
+        "contextBuildingsCount": 465,
+        "roadSegments": 570,
+        "heightSources": {
+          "osm": 281,
+          "dsm": 0,
+          "typology": 38,
+          "reference": 146
+        },
+        "maxBuildingHeightM": 91.4,
+        "triangles": {
+          "low": 9684,
+          "mid": 9684,
+          "roads": 8510,
+          "water": 216
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r5c0",
+      "bounds": [
+        -122.49,
+        37.735,
+        -122.47166666666666,
+        37.746
+      ],
+      "origin": {
+        "lon": -122.48083333333332,
+        "lat": 37.7405,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r5c0/terrain/terrain-low.glb",
+          "mid": "metro/r5c0/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r5c0/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r5c0/buildings/low.glb",
+          "mid": "metro/r5c0/buildings/low.glb"
+        },
+        "water": "metro/r5c0/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 3645,
+        "buildingsCount": 3645,
+        "contextBuildingsCount": 3645,
+        "roadSegments": 226,
+        "heightSources": {
+          "osm": 3495,
+          "dsm": 0,
+          "typology": 35,
+          "reference": 115
+        },
+        "maxBuildingHeightM": 37.0,
+        "triangles": {
+          "low": 137668,
+          "mid": 137668,
+          "roads": 5964,
+          "water": 70
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r5c1",
+      "bounds": [
+        -122.47166666666666,
+        37.735,
+        -122.45333333333333,
+        37.746
+      ],
+      "origin": {
+        "lon": -122.4625,
+        "lat": 37.7405,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r5c1/terrain/terrain-low.glb",
+          "mid": "metro/r5c1/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r5c1/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r5c1/buildings/low.glb",
+          "mid": "metro/r5c1/buildings/low.glb"
+        }
+      },
+      "stats": {
+        "inputFootprints": 3154,
+        "buildingsCount": 3154,
+        "contextBuildingsCount": 3154,
+        "roadSegments": 355,
+        "heightSources": {
+          "osm": 2773,
+          "dsm": 0,
+          "typology": 43,
+          "reference": 338
+        },
+        "maxBuildingHeightM": 31.8,
+        "triangles": {
+          "low": 91205,
+          "mid": 91205,
+          "roads": 8030,
+          "water": 0
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r5c2",
+      "bounds": [
+        -122.45333333333333,
+        37.735,
+        -122.435,
+        37.746
+      ],
+      "origin": {
+        "lon": -122.44416666666666,
+        "lat": 37.7405,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r5c2/terrain/terrain-low.glb",
+          "mid": "metro/r5c2/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r5c2/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r5c2/buildings/low.glb",
+          "mid": "metro/r5c2/buildings/low.glb"
+        }
+      },
+      "stats": {
+        "inputFootprints": 2984,
+        "buildingsCount": 2984,
+        "contextBuildingsCount": 2984,
+        "roadSegments": 277,
+        "heightSources": {
+          "osm": 2413,
+          "dsm": 0,
+          "typology": 57,
+          "reference": 514
+        },
+        "maxBuildingHeightM": 37.7,
+        "triangles": {
+          "low": 78273,
+          "mid": 78273,
+          "roads": 7736,
+          "water": 0
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r5c3",
+      "bounds": [
+        -122.435,
+        37.735,
+        -122.41666666666666,
+        37.746
+      ],
+      "origin": {
+        "lon": -122.42583333333333,
+        "lat": 37.7405,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r5c3/terrain/terrain-low.glb",
+          "mid": "metro/r5c3/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r5c3/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r5c3/buildings/low.glb",
+          "mid": "metro/r5c3/buildings/low.glb"
+        }
+      },
+      "stats": {
+        "inputFootprints": 5147,
+        "buildingsCount": 5147,
+        "contextBuildingsCount": 5147,
+        "roadSegments": 299,
+        "heightSources": {
+          "osm": 3775,
+          "dsm": 0,
+          "typology": 478,
+          "reference": 894
+        },
+        "maxBuildingHeightM": 41.8,
+        "triangles": {
+          "low": 152013,
+          "mid": 152013,
+          "roads": 7268,
+          "water": 0
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r5c4",
+      "bounds": [
+        -122.41666666666666,
+        37.735,
+        -122.39833333333333,
+        37.746
+      ],
+      "origin": {
+        "lon": -122.4075,
+        "lat": 37.7405,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r5c4/terrain/terrain-low.glb",
+          "mid": "metro/r5c4/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r5c4/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r5c4/buildings/low.glb",
+          "mid": "metro/r5c4/buildings/low.glb"
+        }
+      },
+      "stats": {
+        "inputFootprints": 3314,
+        "buildingsCount": 3314,
+        "contextBuildingsCount": 3314,
+        "roadSegments": 538,
+        "heightSources": {
+          "osm": 2999,
+          "dsm": 0,
+          "typology": 23,
+          "reference": 292
+        },
+        "maxBuildingHeightM": 33.4,
+        "triangles": {
+          "low": 78835,
+          "mid": 78835,
+          "roads": 10220,
+          "water": 0
+        },
+        "excludedFootprints": 0
+      }
+    },
+    {
+      "id": "r5c5",
+      "bounds": [
+        -122.39833333333333,
+        37.735,
+        -122.38,
+        37.746
+      ],
+      "origin": {
+        "lon": -122.38916666666665,
+        "lat": 37.7405,
+        "altM": 0
+      },
+      "layers": {
+        "terrain": {
+          "low": "metro/r5c5/terrain/terrain-low.glb",
+          "mid": "metro/r5c5/terrain/terrain-mid.glb"
+        },
+        "roads": "metro/r5c5/roads/roads.glb",
+        "buildings": {
+          "low": "metro/r5c5/buildings/low.glb",
+          "mid": "metro/r5c5/buildings/low.glb"
+        },
+        "water": "metro/r5c5/water/water.glb"
+      },
+      "stats": {
+        "inputFootprints": 1690,
+        "buildingsCount": 1690,
+        "contextBuildingsCount": 1690,
+        "roadSegments": 634,
+        "heightSources": {
+          "osm": 1197,
+          "dsm": 0,
+          "typology": 65,
+          "reference": 428
+        },
+        "maxBuildingHeightM": 40.7,
+        "triangles": {
+          "low": 46832,
+          "mid": 46832,
+          "roads": 9132,
+          "water": 272
+        },
+        "excludedFootprints": 0
+      }
+    }
+  ],
+  "provenance": "metro/provenance.json",
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e",
+      "notes": "OSM 2026-12-26T00:00:00Z, BBBike extract. ODbL database lineage and produced geometrical work. Original archive and complete source inventory hashes in building/references/footprint-inventory.json."
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ],
+      "notes": "2026-12-16.0"
+    },
+    {
+      "name": "City and County of San Francisco Building Footprints",
+      "license": "PDDL-1.0",
+      "url": "https://data.sfgov.org/api/views/ynuv-fyni.json",
+      "dataAsOf": "2023-09-11",
+      "note": "Historic 2010 model. Supplements only within the four detailed blocks.",
+      "queries": [
+        {
+          "name": "civic-center",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.423+37.776%2C+-122.414+37.776%2C+-122.414+37.783%2C+-122.423+37.783%2C+-122.423+37.776%29%29%27%29&%24limit=30000",
+          "sha256": "71aec434c0ae6935a038ced2b5028082c43f5f755a0b6f57dd4881787df71220",
+          "rows": 282
+        },
+        {
+          "name": "fishermans-wharf",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.423+37.805%2C+-122.407+37.805%2C+-122.407+37.813%2C+-122.423+37.813%2C+-122.423+37.805%29%29%27%29&%24limit=30000",
+          "sha256": "1163fcc2e4b647f72495ffc5c92068948e21cea1f8a1b3bfcc1dd1dc6a08e79e",
+          "rows": 426
+        },
+        {
+          "name": "ferry-building-embarcadero",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.403+37.789%2C+-122.387+37.789%2C+-122.387+37.8%2C+-122.403+37.8%2C+-122.403+37.789%29%29%27%29&%24limit=30000",
+          "sha256": "2aa18da0836e3a255f310b98723a4b7e78f1b7bc445b7aaca633e04afa9c91d0",
+          "rows": 531
+        },
+        {
+          "name": "golden-gate-presidio",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.486+37.804%2C+-122.466+37.804%2C+-122.466+37.835%2C+-122.486+37.835%2C+-122.486+37.804%29%29%27%29&%24limit=30000",
+          "sha256": "b1dffd9dbac634af74a9cf215fa95c0e4462590a0ab7d71b409ca87e5a25e7d0",
+          "rows": 110
+        }
+      ],
+      "notes": "Historic 2010 model. Supplements only within the four detailed blocks."
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x54y418_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x54y418_CA_SanFrancisco_B23.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x54y419_CA_SanFrancisco_B23.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y418_CA_SanFrancisco_B23.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_NoCal_Wildfires_B5b_QL1_2018/TIFF/USGS_1m_x54y419_CA_NoCal_Wildfires_B5b_QL1_2018.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_NoCAL_Wildfires_B5b_2018/TIFF/USGS_1m_x54y419_CA_NoCAL_Wildfires_B5b_2018.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_NoCAL_Wildfires_B5b_2018/TIFF/USGS_1m_x55y419_CA_NoCAL_Wildfires_B5b_2018.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n38w123/USGS_13_n38w123.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Original 3D masonry relief based on public photographic observation and architectural data."
+    },
+    {
+      "name": "USGS 3DEP CA_SanFrancisco_1_B23 airborne LiDAR",
+      "license": "Public Domain (USGS)",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "source": "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
+      "notes": "Sampled public point-cloud class 1 roof returns, roof P95 estimations and ground DTM NAVD88. Roof estimates are representative architectural dimensions, not engineering survey."
+    },
+    {
+      "name": "NOAA tide station 9414290 San Francisco",
+      "license": "Public Domain (US Government)",
+      "url": "https://tidesandcurrents.noaa.gov/datums.html?id=9414290",
+      "notes": "Mean sea level 0.969 m NAVD88; one constant simulation sea level, not a measured real-time tide."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original parametric 3D geometry. External reference photos were viewed for building shape, roof and facade parameters only."
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x54y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x54y419_CA_SanFrancisco_B23.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_NoCAL_Wildfires_B5b_2018/TIFF/USGS_1m_x54y419_CA_NoCAL_Wildfires_B5b_2018.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n38w123/USGS_13_n38w123.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "NOAA Center for Operational Oceanographic Products and Services, Station 9414290",
+      "license": "Public Domain (US Government)",
+      "url": "https://tidesandcurrents.noaa.gov/datums.html?id=9414290",
+      "notes": "MSL 0.969 m NAVD88; MLLW 0.018 m, MHHW 1.798 m. Static average surface; not current tide."
+    },
+    {
+      "name": "USGS Class 17 bridge deck elevations",
+      "license": "Public Domain (USGS)",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "sha256": "6928d22aabb3be00944f09b90b5452ac72520d39fa08fa24ebdd35caab5719db",
+      "sourceChunkSha256": {
+        "3-1-6-3.laz": "25a1998729a6d47e96d7fda9651e7c3da5eba9dd3401d9c87458bf3636d91d46",
+        "3-1-7-3.laz": "e0f6a789472e6d30f61d35623b6b2ec7f7993e5fdbef6f266053eeb0e47d7e30",
+        "4-2-14-7.laz": "fbf7c327678a6479eefba9bd3882031025981c73278a90a372c51d459ed6c273",
+        "4-2-15-7.laz": "1f03b236ffbdf900669b012a7ed57f5e92548f8922f51e682d7717f804487bb6",
+        "4-3-12-7.laz": "77eb4fcf4fb4a202f56141d7e28e937201cad19dbba88882a7ca429e2487cf3c",
+        "4-3-13-7.laz": "1f643262d8d2539fdc910e8f87852d812e39f5fb1b1fafb872f0a4c4bd29bddc",
+        "4-3-14-7.laz": "6e119e10350f5eca5751e2996643123f942b11699669b461143371bb52f04fdb",
+        "4-3-15-7.laz": "36be3ce7a0eef5e4da692abf28e69311ae8c34a7b4e7c15884a25b47b3de3545",
+        "5-5-29-15.laz": "21e7798fbf973d1bfa50eba8aa2eedfd4db50941e8aa022d4055fe0fab03084e",
+        "5-5-30-15.laz": "3399908e7ba00cbf5f3dab376403c0c19b580c3ed941672a453a7f724616f390",
+        "5-6-24-15.laz": "bb367cf16ba6c0de6e51a770ec3a0f100ab8c3f64d5243fa7afed81338aee61a",
+        "5-6-25-15.laz": "0df9f963237e10890ec589ea2e38164b25a5f7d21a4aaa8cc7479e10d11591a2",
+        "5-6-26-15.laz": "835de0c131bb9c0e6eee3cea677ae71954dc9a96d52f116ae2225e0ddf50dc85",
+        "5-6-27-15.laz": "c6e40f7b29dd6c16c3f3eb51be99a05491ffcb5993f03c453083aa8b4b6cfdea",
+        "5-6-28-15.laz": "f536fda0ba467f9b77d647f401095c51fb7bd121c264469e10bab077f0212188",
+        "5-6-29-15.laz": "33b6e9451c88cefef1f5e1cff2ef27fef4238427708eb910d2beec4024d9814c",
+        "5-6-30-15.laz": "ad67ac7c9ab337b323a38e527d1543bf892afbba3edeaf41eeb691b2ce2a7ce6",
+        "5-7-24-15.laz": "d1cbc913f04a3cba641cef929eaf040c699e10952685af21310f507b793c18ce"
+      },
+      "notes": "Median class 17 returns within each latitude bin (+/-0.00025 deg) near Golden Gate Bridge, subset of EPT levels 3-5. Use linear interpolation by latitude. Longitude is sample median, not lane centerline. No extrapolation past endpoints. The south transition preceding the measured span is a short linear approximation."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "notes": "Original procedural architectural geometry; photographs inspected as visual sources and not distributed."
+    }
+  ],
+  "stats": {
+    "inputFootprints": 98557,
+    "buildingsCount": 98546,
+    "contextBuildingsCount": 98208,
+    "excludedFootprints": 11,
+    "districtFootprints": 338,
+    "districtDuplicatesRemoved": 0,
+    "districtBuildingsMidCount": 300,
+    "landmarksCount": 25,
+    "landmarkBuildingsCount": 24,
+    "landmarkCutouts": 38,
+    "roadWaysClipped": 16762,
+    "waterPolygons": 73,
+    "heightSources": {
+      "osm": 83240,
+      "dsm": 0,
+      "typology": 2957,
+      "reference": 12349
+    },
+    "districtCoverage": {
+      "civic-plaza": {
+        "buildingsCount": 54,
+        "distinctOwnedFootprints": 54,
+        "landmarksCount": 7,
+        "landmarkBuildingsCount": 7,
+        "buildingLandmarkRatio": 0.12962962962962962
+      },
+      "pier-39": {
+        "buildingsCount": 42,
+        "distinctOwnedFootprints": 42,
+        "landmarksCount": 3,
+        "landmarkBuildingsCount": 3,
+        "buildingLandmarkRatio": 0.07142857142857142
+      },
+      "ferry-building": {
+        "buildingsCount": 130,
+        "distinctOwnedFootprints": 130,
+        "landmarksCount": 8,
+        "landmarkBuildingsCount": 8,
+        "buildingLandmarkRatio": 0.06153846153846154
+      },
+      "golden-gate-south": {
+        "buildingsCount": 112,
+        "distinctOwnedFootprints": 112,
+        "landmarksCount": 7,
+        "landmarkBuildingsCount": 6,
+        "buildingLandmarkRatio": 0.05357142857142857
+      }
+    },
+    "cityBuildingLandmarkRatio": 0.0002435410874109553,
+    "detailedBuildingLandmarkRatio": 0.07100591715976332,
+    "maxBuildingHeightM": 326.0,
+    "elevationRangeM": [
+      -6.008,
+      284.138
+    ],
+    "contextBytes": 426540468
+  }
+}

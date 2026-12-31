@@ -1,0 +1,199 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-fog-harbor-fish-house",
+  "slug": "fog-harbor-fish-house",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/pier-39",
+  "adcode": "06075",
+  "name": "雾港海鲜餐厅所在建筑",
+  "nameEn": "Fog Harbor Fish House Building",
+  "category": "commercial",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.41029900724,
+    "lat": 37.8089958782384,
+    "baseAltM": 3.745,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      128240149
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "雾港海鲜餐厅所在建筑",
+    "officialNameEn": "Fog Harbor Fish House Building",
+    "architecturalHeightM": 11.84,
+    "floors": 2,
+    "structuralHeightM": null,
+    "structuralSystem": "两层码头木构风格围护与窗框，钢木支撑外廊、坡屋顶和中央机械设备区。",
+    "keyFeaturesVerified": [
+      "实际 OSM 128240149 footprint 693平方米，官方2026平面图A-202位置，独立餐厅所在建筑。",
+      "2010照片确认蓝色木板、三连山墙、白色檐口和方柱、红色窗框、弧形招牌板；2026步行桥照片确认该组二层码头建筑和灰屋顶。",
+      "开放 NAIP 航片及 2023 3DEP 点云，屋面P95 15.58m NAVD88，基底3.745m，屋面高约11.84m。"
+    ],
+    "materialIds": [
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver"
+    ],
+    "nightLighting": {
+      "signature": "2010 实拍红色海鲜招牌霓虹与白色罩灯；2023 码头黄昏照片显示暖色檐下灯和内透玻璃。模型据此采用红色灯字和暖色廊灯，具体灯具更新后状态未知。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/128240149",
+      "https://fogharbor.com/",
+      "https://www.pier39.com/wp-content/uploads/2026/04/2026-PIER-Map-for-Website.pdf",
+      "https://www.sf.gov/sites/default/files/2024-11/item_3e._lbr-2017-18-041_pier_39.pdf",
+      "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
+      "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.414,37.807,-122.408,37.812&bboxSR=4326&imageSR=4326&size=1320,1390&format=jpg&adjustAspectRatio=false&f=image",
+      "https://www.flickr.com/photos/prayitnophotography/4708588190/",
+      "https://www.flickr.com/photos/prayitnophotography/4708589580/",
+      "https://commons.wikimedia.org/wiki/File:Pier_39_(San_Francisco)_2026-03-15_2.jpg",
+      "https://commons.wikimedia.org/wiki/File:Cloudy_Pier_39.jpg",
+      "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.414,37.807,-122.408,37.812&bboxSR=4326&imageSR=4326&size=1320,1390&format=jpg&adjustAspectRatio=false&f=image"
+    ],
+    "photoReferences": [
+      {
+        "source": "https://www.flickr.com/photos/prayitnophotography/4708588190/",
+        "author": "Thank You (25 Millions) views / prayitnophotography",
+        "license": "CC BY 2.0",
+        "date": "2010-05-15",
+        "viewpoint": "upperDeckEntrance",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "摄影点离地高度无测量值。",
+        "observation": "蓝色木板墙面、白色双坡门头与方柱、红色窗框、入口门廊和实拍外部灯具。"
+      },
+      {
+        "source": "https://www.flickr.com/photos/prayitnophotography/4708589580/",
+        "author": "Thank You (25 Millions) views / prayitnophotography",
+        "license": "CC BY 2.0",
+        "date": "2010-05-15",
+        "viewpoint": "upperDeckEntrance",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "摄影点离地高度无测量值。",
+        "observation": "三连山墙和白色檐口，蓝木板弧顶招牌、红色窗框、红色 LIVE LOBSTER & CRAB 灯字、深灰坡屋面与排气筒。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Pier_39_(San_Francisco)_2026-03-15_2.jpg",
+        "author": "Yelderberry",
+        "license": "CC BY-SA 4.0",
+        "date": "2026-03-15",
+        "viewpoint": "elevatedPedestrianBridge",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "有实际高架步行桥视角，拍摄离地高度未公开。",
+        "observation": "从跨 Embarcadero 步行桥观察39号码头西侧，二层餐厅连窗、灰色坡屋面、木码头护栏。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Cloudy_Pier_39.jpg",
+        "author": "Busition",
+        "license": "CC BY 4.0",
+        "date": "2023-05-28",
+        "viewpoint": "elevatedDeckWalk",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "位于码头二层步行空间，测量高度未知。",
+        "observation": "二层行人通廊、木栏杆、暖光窗与店面、码头灯具，作为街区环境模拟照明依据。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.414,37.807,-122.408,37.812&bboxSR=4326&imageSR=4326&size=1320,1390&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2026-12-31",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射摄影数据集未提供本次瓦片飞行离地高度，未作低空无人机高度认定。",
+        "observation": "实际航空正射图像，观察屋面分段、颜色、机械设备、码头边界及建筑邻接。"
+      }
+    ],
+    "visualReferences": [
+      {
+        "source": "https://www.flickr.com/photos/prayitnophotography/4708588190/",
+        "author": "Thank You (25 Millions) views / prayitnophotography",
+        "license": "CC BY 2.0",
+        "date": "2010-05-15",
+        "viewpoint": "upperDeckEntrance",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "摄影点离地高度无测量值。",
+        "observation": "蓝色木板墙面、白色双坡门头与方柱、红色窗框、入口门廊和实拍外部灯具。"
+      },
+      {
+        "source": "https://www.flickr.com/photos/prayitnophotography/4708589580/",
+        "author": "Thank You (25 Millions) views / prayitnophotography",
+        "license": "CC BY 2.0",
+        "date": "2010-05-15",
+        "viewpoint": "upperDeckEntrance",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "摄影点离地高度无测量值。",
+        "observation": "三连山墙和白色檐口，蓝木板弧顶招牌、红色窗框、红色 LIVE LOBSTER & CRAB 灯字、深灰坡屋面与排气筒。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Pier_39_(San_Francisco)_2026-03-15_2.jpg",
+        "author": "Yelderberry",
+        "license": "CC BY-SA 4.0",
+        "date": "2026-03-15",
+        "viewpoint": "elevatedPedestrianBridge",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "有实际高架步行桥视角，拍摄离地高度未公开。",
+        "observation": "从跨 Embarcadero 步行桥观察39号码头西侧，二层餐厅连窗、灰色坡屋面、木码头护栏。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Cloudy_Pier_39.jpg",
+        "author": "Busition",
+        "license": "CC BY 4.0",
+        "date": "2023-05-28",
+        "viewpoint": "elevatedDeckWalk",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "位于码头二层步行空间，测量高度未知。",
+        "observation": "二层行人通廊、木栏杆、暖光窗与店面、码头灯具，作为街区环境模拟照明依据。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.414,37.807,-122.408,37.812&bboxSR=4326&imageSR=4326&size=1320,1390&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2026-12-31",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射摄影数据集未提供本次瓦片飞行离地高度，未作低空无人机高度认定。",
+        "observation": "实际航空正射图像，观察屋面分段、颜色、机械设备、码头边界及建筑邻接。"
+      }
+    ],
+    "modelingNotes": "一栋独立轮廓，只计一个建筑，邻近历史 Eagle Cafe 与其他商铺不拆分计算。屋面设备数量及局部窗洞尺寸为实拍与点云尺度估算。未复刻鱼图案或原商标。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/fog-harbor-fish-house.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/pier-39/landmarks/fog-harbor-fish-house.glb",
+    "sha256": "c7b61b093b72ba04d85fabc995a28e4818dddd1e09526492267ef1bcf09bbc49",
+    "bytes": 2256224,
+    "vertices": 58938,
+    "triangles": 29720,
+    "primitives": 11,
+    "materialSlots": [
+      "fog_harbor_weathered_siding",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "fog_harbor_deck",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "fog_harbor_grille",
+      "fog_harbor_luminaire",
+      "fog_harbor_red_window_paint",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_pier39.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T15:23:04Z"
+  }
+}

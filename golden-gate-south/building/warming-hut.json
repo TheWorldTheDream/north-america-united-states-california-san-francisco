@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-warming-hut",
+  "slug": "warming-hut",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/golden-gate-south",
+  "adcode": "06075",
+  "name": "暖屋咖啡书屋",
+  "nameEn": "Warming Hut",
+  "category": "commercial",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.47071093215314,
+    "lat": 37.80831729811989,
+    "baseAltM": 3.596,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      32777524
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "暖屋咖啡书屋",
+    "officialNameEn": "Warming Hut",
+    "architect": "1909 U.S. Army storehouse; Tom Bloszies Aguila Architects (adaptive reuse)",
+    "architecturalHeightM": 7.27,
+    "floors": 2,
+    "structuralSystem": "Historic timber-clad engineering storehouse, adaptively reused as visitor kiosk",
+    "keyFeaturesVerified": [
+      "Cream horizontal clapboard siding and red pitched roof",
+      "Vertically proportioned multipane sash windows, original wide double entrance",
+      "Rectangular surveyed footprint with wood trim"
+    ],
+    "nightLighting": {
+      "signature": "Practical warm door and interior lighting, exact installed lights unverified.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.nps.gov/articles/2002-nps-environmental-achievement-awards.htm",
+      "https://www.nps.gov/places/000/17-enjoying-crissy-field.htm",
+      "https://www.nps.gov/places/000/crissy-field-warming-hut.htm",
+      "https://www.openstreetmap.org/way/32777524"
+    ],
+    "photoReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:The_Presidio_-_Warming_Hut_-_March_2018_%280240%29.jpg",
+        "title": "File:The Presidio - Warming Hut - March 2018 (0240).jpg",
+        "author": "Gregory Varnum",
+        "license": "CC BY-SA 4.0",
+        "date": "2018-03-01",
+        "viewpoint": "East-facing gable frontage from near plaza",
+        "altitudeEvidence": "Unknown above-ground camera height",
+        "observation": "Cream horizontal clapboard, centered double timber doors, individual upper sash window and pitched gable."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:The_Presidio_-_Warming_Hut_-_March_2018_%280241%29.jpg",
+        "title": "File:The Presidio - Warming Hut - March 2018 (0241).jpg",
+        "author": "Gregory Varnum",
+        "license": "CC BY-SA 4.0",
+        "date": "2018-03-01",
+        "viewpoint": "Waterfront side of building",
+        "altitudeEvidence": "Unknown above-ground camera height",
+        "observation": "Cream lapped siding, vertically proportioned multi-pane sash, signage and regular horizontal courses."
+      }
+    ],
+    "modelingNotes": "OSM height 7 m anchors roof; facade and eaves from 2018 photos and NPS factual roof description. Original building restored as a bookstore and café in 2001."
+  },
+  "modelArtifact": {
+    "file": "landmarks/warming-hut.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/golden-gate-south/landmarks/warming-hut.glb",
+    "sha256": "63ef3823b5d2025566361e09add3a7331b056b47fda63fcefe8b46dec3cba5f8",
+    "bytes": 718448,
+    "vertices": 18637,
+    "triangles": 9313,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza",
+      "mat_roof_clay_tile_jiangnan",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "warming-hut-trim",
+      "warming-hut-door-lamps"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_sf_golden_gate_south.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T15:26:01Z"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "usage": "Photographs independently inspected visually. Numerical dimensions and façade features extracted; imagery is not embedded. Elevated viewpoints used where available; no verified <=100 m AGL aerial photographic survey.",
+  "photos": {
+    "bridge_aerial": {
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Golden_Gate_Bridge_from_the_south_dllu.jpg",
+      "title": "File:Aerial view of Golden Gate Bridge from the south dllu.jpg",
+      "author": "Daniel L. Lu (Dllu)",
+      "license": "CC BY-SA 4.0",
+      "date": "2018-04-14",
+      "viewpoint": "Elevated aircraft view from the southern approach, north-facing",
+      "altitudeEvidence": "Aircraft Cessna 172M; AGL unverified.",
+      "observation": "Full suspension span, Art Deco towers, two main cables, three-lane carriageways and south pier protective fender."
+    },
+    "bridge_east": {
+      "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge%2C_San_Francisco%2C_California_LCCN2013630254.tif",
+      "title": "File:Golden Gate Bridge, San Francisco, California LCCN2013630254.tif",
+      "author": "Carol M. Highsmith",
+      "license": "Public domain, Library of Congress",
+      "date": "2012-06-05",
+      "viewpoint": "Presidio east overlook toward the south tower",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Two red tower legs, four crossbeams, suspension curves and lower X bracing."
+    },
+    "bridge_night": {
+      "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_by_night.jpg",
+      "title": "File:Golden Gate Bridge by night.jpg",
+      "author": "Daniel Schwen",
+      "license": "CC BY-SA 3.0",
+      "date": "2004-09-12",
+      "viewpoint": "Elevated northern shore looking southwest",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Warm amber deck light line and amber tower floods, red aviation lights; north and south towers visible."
+    },
+    "fort_aerial": {
+      "source": "https://commons.wikimedia.org/wiki/File:Fort_Point_Aerial2.jpg",
+      "title": "File:Fort Point Aerial2.jpg",
+      "author": "U.S. Army",
+      "license": "Public domain",
+      "date": "Unknown; archival photograph",
+      "viewpoint": "High oblique above historic fort, facing west",
+      "altitudeEvidence": "Elevated photograph; AGL unknown.",
+      "observation": "Irregular brick outer walls, open central parade court, wall-top artillery emplacements, bridge arch straddles historic fort."
+    },
+    "fort_inner": {
+      "source": "https://commons.wikimedia.org/wiki/File:The_interior_of_Fort_Point.jpg",
+      "title": "File:The interior of Fort Point.jpg",
+      "author": "Mike Seager Thomas",
+      "license": "CC BY-SA 4.0",
+      "date": "2023-03-10",
+      "viewpoint": "Courtyard, upper tier",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Open internal brick casemate arches, deep reveals, granite piers and parapet; current bridge casts truss shadow."
+    },
+    "fort_inner2": {
+      "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_%28California%2C_USA%29%2C_Fort_Point_--_2012_--_2.jpg",
+      "title": "File:San Francisco (California, USA), Fort Point -- 2012 -- 2.jpg",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "date": "2012-07-12",
+      "viewpoint": "Courtyard facing upper fort and bridge arch",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Three tiers of arched rooms, stone lower piers and upper brick arches, steel Fort Point arch beyond."
+    },
+    "round": {
+      "source": "https://commons.wikimedia.org/wiki/File:Roundhouse_Cafe.jpg",
+      "title": "File:Roundhouse Cafe.jpg",
+      "author": "Cullen328 (Jim Heaphy)",
+      "license": "CC BY-SA 3.0",
+      "date": "2019-04-03",
+      "viewpoint": "Southeast foot of stairs looking northwest",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Curved glass band in red mullions, deep round overhang, cream plinth and exterior terrace with red rail."
+    },
+    "round_side": {
+      "source": "https://commons.wikimedia.org/wiki/File:Garden_near_the_Golden_Gate_Bridge%2C_San_Francisco%2C_California_LCCN2013630255.tif",
+      "title": "File:Garden near the Golden Gate Bridge, San Francisco, California LCCN2013630255.tif",
+      "author": "Carol M. Highsmith",
+      "license": "Public domain, Library of Congress",
+      "date": "2012-06-05",
+      "viewpoint": "From visitor plaza below the round house",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Balcony, red fascia, rounded overhang and continuous panes."
+    },
+    "round_road": {
+      "source": "https://commons.wikimedia.org/wiki/File:Mapillary_%28jkl9dl411fov315x3vzqfq%29_%28lvl5%29_2018-07-15_16H51M30S365.jpg",
+      "title": "File:Mapillary (jkl9dl411fov315x3vzqfq) (lvl5) 2018-07-15 16H51M30S365.jpg",
+      "author": "lvl5 (Mapillary)",
+      "license": "CC BY-SA 4.0",
+      "date": "2018-07-15",
+      "viewpoint": "Northbound road street photograph",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "West side partly solid, upper rear tier with circular vents, projecting roof, entrance glazing."
+    },
+    "cafe": {
+      "source": "https://commons.wikimedia.org/wiki/File:The_Golden_Gate_National_Recreation_Area%2C_San_Francisco%2C_California_LCCN2013630479.tif",
+      "title": "File:The Golden Gate National Recreation Area, San Francisco, California LCCN2013630479.tif",
+      "author": "Carol M. Highsmith",
+      "license": "Public domain, Library of Congress",
+      "date": "2012-06-05",
+      "viewpoint": "Strauss Plaza facing the Bridge Cafe",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Cream and red Art Deco kiosk, long wrap-around glazing with mullions, rounded stepped overhang and two upper circular louvered vents."
+    },
+    "welcome": {
+      "source": "https://commons.wikimedia.org/wiki/File:The_Golden_Gate_National_Recreation_Area%2C_San_Francisco%2C_California_LCCN2013630482.tif",
+      "title": "File:The Golden Gate National Recreation Area, San Francisco, California LCCN2013630482.tif",
+      "author": "Carol M. Highsmith",
+      "license": "Public domain, Library of Congress",
+      "date": "2012-06-05",
+      "viewpoint": "Across street from south entrance plaza",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Orange rectilinear panelled exterior, large glazed openings and raised glass clerestory with broad orange roof."
+    },
+    "welcome_recent": {
+      "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_Welcome_Center_1_2024-06-27.jpg",
+      "title": "File:Golden Gate Bridge Welcome Center 1 2024-06-27.jpg",
+      "author": "Fastily",
+      "license": "CC BY-SA 4.0",
+      "date": "2024-06-01 (metadata)",
+      "viewpoint": "Street-level camera across approach road",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "2024 exterior confirms roof strip, panels, street frontage and silhouette."
+    },
+    "welcome_night": {
+      "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_Welcome_Center_2_2016-11-13.jpg",
+      "title": "File:Golden Gate Bridge Welcome Center 2 2016-11-13.jpg",
+      "author": "Fastily",
+      "license": "CC BY-SA 4.0",
+      "date": "2016-11-10 (metadata)",
+      "viewpoint": "Visitor plaza at night",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Warm area lighting and low interior glow, orange facade and glass entrance remain identifiable."
+    },
+    "administration": {
+      "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_North_Traffic.jpg",
+      "title": "File:Golden Gate Bridge North Traffic.jpg",
+      "author": "ChunChe, Hung",
+      "license": "CC BY-SA 4.0",
+      "date": "2019-05-12",
+      "viewpoint": "Across approach carriageway from east",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Beige two-storey administration structure, deep flat roof overhang, tall dark windows above and attached garage/service wings."
+    },
+    "warming_front": {
+      "source": "https://commons.wikimedia.org/wiki/File:The_Presidio_-_Warming_Hut_-_March_2018_%280240%29.jpg",
+      "title": "File:The Presidio - Warming Hut - March 2018 (0240).jpg",
+      "author": "Gregory Varnum",
+      "license": "CC BY-SA 4.0",
+      "date": "2018-03-01",
+      "viewpoint": "East-facing gable frontage from near plaza",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Cream horizontal clapboard, centered double timber doors, individual upper sash window and pitched gable."
+    },
+    "warming_side": {
+      "source": "https://commons.wikimedia.org/wiki/File:The_Presidio_-_Warming_Hut_-_March_2018_%280241%29.jpg",
+      "title": "File:The Presidio - Warming Hut - March 2018 (0241).jpg",
+      "author": "Gregory Varnum",
+      "license": "CC BY-SA 4.0",
+      "date": "2018-03-01",
+      "viewpoint": "Waterfront side of building",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Cream lapped siding, vertically proportioned multi-pane sash, signage and regular horizontal courses."
+    }
+  },
+  "landmarkViews": {
+    "fort-point": [
+      "fort_aerial",
+      "fort_inner",
+      "fort_inner2"
+    ],
+    "round-house-cafe": [
+      "round",
+      "round_side",
+      "round_road"
+    ],
+    "golden-gate-welcome-center": [
+      "welcome",
+      "welcome_recent",
+      "welcome_night"
+    ],
+    "bridge-cafe": [
+      "cafe"
+    ],
+    "golden-gate-administration": [
+      "administration"
+    ],
+    "warming-hut": [
+      "warming_front",
+      "warming_side"
+    ],
+    "golden-gate-bridge": [
+      "bridge_aerial",
+      "bridge_east",
+      "bridge_night",
+      "fort_aerial"
+    ]
+  },
+  "overrides": {}
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-golden-gate-administration",
+  "slug": "golden-gate-administration",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/golden-gate-south",
+  "adcode": "06075",
+  "name": "金门大桥管理大楼",
+  "nameEn": "Toll Plaza Administration Building",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.47603624724,
+    "lat": 37.80710318948359,
+    "baseAltM": 55.19,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      112072211,
+      25814380,
+      1387335714,
+      1387335715,
+      1387335716,
+      1387335717,
+      1387335718,
+      1387335719,
+      1387335720,
+      1387335721
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "金门大桥管理大楼",
+    "officialNameEn": "Toll Plaza Administration Building",
+    "architect": "Irving F. Morrow; Hertzka & Knowles (1965 remodeling)",
+    "architecturalHeightM": 7.28,
+    "floors": 2,
+    "structuralSystem": "Reinforced-concrete toll plaza administration and maintenance offices",
+    "keyFeaturesVerified": [
+      "Long irregular two-storey footprint immediately west of toll plaza",
+      "Projecting flat roof, cream walls, vertical upper windows and shallow balconies introduced by 1965 addition",
+      "Wider service and garage doors on west wing"
+    ],
+    "nightLighting": {
+      "signature": "Warm entrances and modest office interior glow, unverified operating hours.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.goldengate.org/assets/1/6/suicide-deterrent-historic-resources-evaluation-report.pdf#page=91",
+      "https://www.goldengate.org/assets/1/25/2023-0223-bocomm-no5-admbldgdoorandwindowrehab.pdf",
+      "https://www.openstreetmap.org/way/112072211"
+    ],
+    "photoReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_North_Traffic.jpg",
+        "title": "File:Golden Gate Bridge North Traffic.jpg",
+        "author": "ChunChe, Hung",
+        "license": "CC BY-SA 4.0",
+        "date": "2019-05-12",
+        "viewpoint": "Across approach carriageway from east",
+        "altitudeEvidence": "Unknown above-ground camera height",
+        "observation": "Beige two-storey administration structure, deep flat roof overhang, tall dark windows above and attached garage/service wings."
+      }
+    ],
+    "modelingNotes": "OSM tagged Bridge Patrol, 6 m nominal height. The 1937 reinforced-concrete Administration Building was enlarged in 1965. 2019 photograph confirms the present two-storey beige mass. Roof equipment and window/garage dimensions approximated. Attached toll canopy and eight surveyed small toll/roadside booth footprints are included as integral ancillary components, counted once in this civic complex."
+  },
+  "modelArtifact": {
+    "file": "landmarks/golden-gate-administration.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/golden-gate-south/landmarks/golden-gate-administration.glb",
+    "sha256": "8e7f9824700ab0c6110a022604d7df53aab482a3226261c911900d18cd6ea753",
+    "bytes": 2019924,
+    "vertices": 52989,
+    "triangles": 26197,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "garage-steel",
+      "administration-door-lamps"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_sf_golden_gate_south.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T15:26:01Z"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-san-francisco-city-hall",
+  "slug": "san-francisco-city-hall",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/civic-plaza",
+  "adcode": "06075",
+  "name": "旧金山市政厅",
+  "nameEn": "San Francisco City Hall",
+  "category": "city_hall",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.41923927072455,
+    "lat": 37.779276316428565,
+    "baseAltM": 19.095,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      7261820
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "旧金山市政厅",
+    "officialNameEn": "San Francisco City Hall",
+    "architect": "Arthur Brown Jr. and John Bakewell Jr.",
+    "yearCompleted": 1915,
+    "architecturalHeightM": 93.726,
+    "heightNote": "Official city docent document verifies total 307 ft 6 in = 93.726 m. HABS earlier reports 301 ft 5.5 in from Polk curb; datums differ. 93.726 m selected for model.",
+    "floors": "4 stories in the office wings",
+    "structuralSystem": "Base-isolated historic steel frame with Raymond granite veneer, classical double porticoes, central steel dome and copper lantern.",
+    "realDimensions": "HABS: exterior office wing 390 ft × 273 ft 3 in (118.872 × 83.2866 m); dome springing diameter 86 ft = 26.2128 m at height 191 ft = 58.2168 m. OSM outside projection extent approximately 127.1 × 97.8 m.",
+    "keyFeaturesVerified": [
+      "Four-sided classical recessed facade with giant columns and corner risalits",
+      "Six great columns on both east and west porticoes",
+      "Granite cornice and triangular pediments",
+      "Four light court openings and green-blue metal roof edges",
+      "Drum with paired columns, dark copper dome ribs, golden lantern and spire"
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm"
+    ],
+    "referenceSources": [
+      "https://www.sf.gov/sites/default/files/2021-12/12746-DocentPresentation.pdf",
+      "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca0600/ca0633/data/ca0633data.pdf",
+      "https://www.loc.gov/pictures/item/ca0633/",
+      "https://www.witpress.com/Secure/elibrary/papers/STR97/STR97033FU.pdf",
+      "https://sfciviccenter.org/ufaqs/what-color-is-city-hall-today/",
+      "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+      "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:San Francisco City Hall, aerial shot.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+        "artistHtml": "Kitchen",
+        "license": "CC BY 2.0",
+        "discoveryMode": "visualReview",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/San_Francisco_City_Hall%2C_aerial_shot.jpg/960px-San_Francisco_City_Hall%2C_aerial_shot.jpg",
+        "observation": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible.",
+        "viewHeightEvidence": "Aerial/elevated photograph, 2006-02-05; no camera altitude recorded.",
+        "usage": "Reference-only visual inspection; no images included in GLBs."
+      },
+      {
+        "title": "File:Aerial view of the Beaux Arts Civic Center of SF.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+        "artistHtml": "Dllu",
+        "license": "CC BY-SA 4.0",
+        "discoveryMode": "visualReview",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg/960px-Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+        "observation": "2016 dusk view from 100 Van Ness: warm illuminated City Hall rotunda/dome, horizontal gold lighting at War Memorial arches, dark roof and lantern; Earl Warren light stone facade behind plaza.",
+        "viewHeightEvidence": "High building vantage; camera coordinate published, floor and altitude not documented.",
+        "usage": "Reference-only visual inspection; no images included in GLBs.",
+        "cameraLonLat": [
+          -122.419261,
+          37.77688
+        ],
+        "date": "2016-12-17"
+      }
+    ],
+    "nightLighting": {
+      "signature": "Warm window and drum lighting, dark copper/gold dome, colored facade uplights under the four viewer modes.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "relation/7261820",
+      "pivotWGS84": [
+        -122.41923927072455,
+        37.779276316428565
+      ],
+      "baseAltM": 19.095,
+      "groundDatum": "NAVD88",
+      "centroidGroundM": 18.566,
+      "perimeterGroundM": {
+        "min": 17.507,
+        "max": 20.229
+      },
+      "method": "Median available USGS 1m bare-earth samples at actual mapped footprint perimeter; baked -9° street-grid orientation. Foundation extends 2.8 m below base."
+    },
+    "modelAssumptions": [
+      "Model profile and shaft ornament approximated from surveyed HABS and photographs, no individual historic sculptures copied.",
+      "Facade openings and ornaments are independently modeled; photos are references only.",
+      "Centroid-in-box selection preserves full source outlines at geographical boundary."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/san-francisco-city-hall.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/civic-plaza/landmarks/san-francisco-city-hall.glb",
+    "sha256": "9cc7e60ed1e14e2c80b0bd274ccd02c54873e7d3c9990b107e316d9551d9a0d0",
+    "bytes": 7896032,
+    "vertices": 203050,
+    "triangles": 115346,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_civic_plaza_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T15:25:04Z"
+  }
+}

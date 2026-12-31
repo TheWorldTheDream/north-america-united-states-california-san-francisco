@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "06075-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "north-america/united-states/california/san-francisco/ferry-building",
+  "adcode": "06075",
+  "name": "旧金山市 · 渡轮大厦与内河码头金融区 130 栋开源矢量三维化建筑群",
+  "nameEn": "San Francisco, California — Ferry Building · Embarcadero 130 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    -122.3995,
+    37.792,
+    -122.388,
+    37.7986
+  ],
+  "buildingCounts": {
+    "lod1Total": 130,
+    "lod2WithLandmarkCutouts": 122,
+    "landmarkCutoutsExcluded": 8,
+    "heightInferenceBreakdown": {
+      "osm": 92,
+      "dsm": 0,
+      "typology": 17,
+      "reference": 21
+    },
+    "maxInferredHeightM": 183.0
+  },
+  "sourceLineage": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e",
+      "notes": "OSM 2026-12-26T00:00:00Z, BBBike extract. ODbL database lineage and produced geometrical work. Original archive and complete source inventory hashes in building/references/footprint-inventory.json."
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ],
+      "notes": "2026-12-16.0"
+    },
+    {
+      "name": "City and County of San Francisco Building Footprints",
+      "license": "PDDL-1.0",
+      "url": "https://data.sfgov.org/api/views/ynuv-fyni.json",
+      "dataAsOf": "2023-09-11",
+      "note": "Historic 2010 model. Supplements only within the four detailed blocks.",
+      "notes": "Historic 2010 model. Supplements only within the four detailed blocks."
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_NoCAL_Wildfires_B5b_2018/TIFF/USGS_1m_x55y419_CA_NoCAL_Wildfires_B5b_2018.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Original model geometry and materials. Reference photographs are consulted only for architectural facts; no photograph pixels are distributed."
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "buildings/low.glb",
+      "sha256": "5f6cff179e01fb68b4ca69a056fe67d0dc32a63fbdaedfcd20ad3f79432cfe0d",
+      "bytes": 401008,
+      "vertices": 7865,
+      "triangles": 4463,
+      "primitives": 1,
+      "materialSlots": [
+        "buildings_lod1_massing"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "buildings/mid.glb",
+      "sha256": "3110a19264f0a8aa92cf15d5dc503702529f6b1025b24d14f9043d1cb8a4396c",
+      "bytes": 732420,
+      "vertices": 18367,
+      "triangles": 9749,
+      "primitives": 16,
+      "materialSlots": [
+        "mat_glass_curtain_sky",
+        "mat_glass_curtain_teal",
+        "mat_glass_curtain_gold",
+        "mat_glass_curtain_charcoal",
+        "mat_facade_office_stone",
+        "mat_facade_residential_balcony",
+        "mat_facade_residential_modern",
+        "mat_facade_residential_warm",
+        "mat_facade_brick_academic",
+        "mat_facade_industrial_metal",
+        "mat_facade_jiangnan_whitewall",
+        "mat_facade_retail_podium",
+        "mat_concrete_architectural",
+        "mat_roof_clay_tile_jiangnan",
+        "mat_metal_anodized_silver",
+        "mat_led_accent_secondary"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2026-12-31T15:21:16Z"
+}

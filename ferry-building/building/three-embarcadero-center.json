@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-three-embarcadero-center",
+  "slug": "three-embarcadero-center",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/ferry-building",
+  "adcode": "06075",
+  "name": "内河码头中心三号楼",
+  "nameEn": "Three Embarcadero Center",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39737257751618,
+    "lat": 37.79512462655833,
+    "baseAltM": 3.785,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      32612538
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "Three Embarcadero Center",
+    "architect": "John Portman & Associates",
+    "architecturalHeightM": 126.0,
+    "floors": 31,
+    "structuralSystem": "All-steel office tower with pale vertical and horizontal cladding grid, recessed glazing and articulated stepped crown.",
+    "keyFeaturesVerified": [
+      "CTBUH/CVU documents 126.0m architectural height and 31 floors. Independently identified OSM footprint way/32612538.",
+      "Professional exterior photographs for this specific tower show the real recessed dark windows between pale narrow piers, and different short-end and tall broad-side profiles.",
+      "Open elevated waterfront photo confirms the individual row of high-rise office buildings behind the ferry terminal."
+    ],
+    "modelAssumptions": [
+      "Actual building part outlines [944870403, 944870407, 944870408] (OSM) and each tagged level define the exact tiered massing plan. The published CTBUH height supersedes OSM approximate roof tag, and floor heights are evenly distributed.",
+      "Original deterministic geometry built from exact OSM footprint and actual tagged building parts where available. Each interior layout, window spacing, mechanical detail and local plaza props are exterior visual estimates, not an engineering reconstruction.",
+      "USGS 1m bare-earth NAVD88 samples set the location and local ground. Actual facade materials observed in photographs are represented by shared TheWorld PBR materials, without image projection.",
+      "No photograph AGL independently confirmed. Higher camera sources are identified when available."
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/three-embarcadero-center/12801",
+      "https://www.openstreetmap.org/way/32612538",
+      "https://www.openstreetmap.org/way/944870403",
+      "https://www.openstreetmap.org/way/944870407",
+      "https://www.openstreetmap.org/way/944870408",
+      "https://downtownsf.org/post/capture-the-magic-of-the-season-downtown-san-franciscos-best-holiday-photo-ops"
+    ],
+    "nightLighting": {
+      "signature": "Downtown SF Partnership confirms about 17,000 holiday-season lights trace the four Embarcadero Center towers. Model warm slim LED outlines approximate this seasonal signature; individual lamp density and control program are not measured.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary",
+        "architectural_luminaire"
+      ]
+    },
+    "photoReferences": [
+      {
+        "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+        "observation": "白色矩形窗格跨层排列，宽侧面保持平直，短端立面分为不同深度的竖向立面条，主顶部略高于侧翼。",
+        "cameraView": "地面仰拍的专业建筑实景，拍摄高度与时间未公布。",
+        "cameraHeightAGLM": null,
+        "url": "https://www.skyscrapercenter.com/building/three-embarcadero-center/12801",
+        "author": "Nathaniel Lindsey / Council on Vertical Urbanism",
+        "usage": "Architectural observation only, no original image pixel reused."
+      },
+      {
+        "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+        "observation": "街道外景显示与二号楼不同的平面折角和端面退台轮廓，相邻楼之间留有真空巷道。",
+        "cameraView": "地面仰拍的专业建筑实景，拍摄高度与时间未公布。",
+        "cameraHeightAGLM": null,
+        "url": "https://www.skyscrapercenter.com/building/three-embarcadero-center/12801",
+        "author": "Nathaniel Lindsey / Council on Vertical Urbanism",
+        "usage": "Architectural observation only, no original image pixel reused."
+      },
+      {
+        "license": "CC BY-SA 4.0",
+        "observation": "桥上高位实景显示渡轮大厦钟塔、长翼、码头水面与后方金融塔楼的实际位置和高度关系。近岸较高塔楼为白灰网格外墙、中部逐级顶层退台。",
+        "cameraView": "2021-08-07 Bay Bridge 37.792044,-122.384560，heading292.5°；离地高度未记录。",
+        "cameraHeightAGLM": null,
+        "url": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+        "author": "Pi.1415926535"
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/three-embarcadero-center.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/ferry-building/landmarks/three-embarcadero-center.glb",
+    "sha256": "db9e5958cc5a9bdd7cdad7cf1ad2bd0815e0165921c72899e01a1f47c64706cb",
+    "bytes": 3786408,
+    "vertices": 99410,
+    "triangles": 49692,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_ferry_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T15:21:16Z"
+  }
+}

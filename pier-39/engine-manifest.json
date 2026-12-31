@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "north-america/united-states/california/san-francisco/pier-39",
+  "name": "美国旧金山市（渔人码头 · 39 号码头）",
+  "nameEn": "San Francisco - Pier 39, Fisherman's Wharf",
+  "wgs84Origin": {
+    "lon": -122.411,
+    "lat": 37.8095,
+    "altM": 0.0
+  },
+  "bounds": [
+    -122.414,
+    37.807,
+    -122.408,
+    37.812
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "aquarium-of-the-bay",
+      "name": "旧金山湾水族馆",
+      "nameEn": "Aquarium of the Bay",
+      "file": "landmarks/aquarium-of-the-bay.glb",
+      "wgs84": {
+        "lon": -122.40931930511886,
+        "lat": 37.80878133338692,
+        "baseAltM": 3.497
+      },
+      "threejs": {
+        "positionM": [
+          148.001,
+          3.497,
+          79.767
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -148.001,
+          3.497,
+          79.767
+        ],
+        "worldEnuPositionM": [
+          148.001,
+          3.497,
+          -79.767
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -7976.69,
+          14800.08,
+          349.7
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "fog-harbor-fish-house",
+      "name": "雾港海鲜餐厅所在建筑",
+      "nameEn": "Fog Harbor Fish House Building",
+      "file": "landmarks/fog-harbor-fish-house.glb",
+      "wgs84": {
+        "lon": -122.41029900724,
+        "lat": 37.8089958782384,
+        "baseAltM": 3.745
+      },
+      "threejs": {
+        "positionM": [
+          61.729,
+          3.745,
+          55.954
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -61.729,
+          3.745,
+          55.954
+        ],
+        "worldEnuPositionM": [
+          61.729,
+          3.745,
+          -55.954
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -5595.39,
+          6172.89,
+          374.5
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "pier39-building-m",
+      "name": "39号码头 M 栋",
+      "nameEn": "Pier 39 Building M (Bubba Gump / 7D)",
+      "file": "landmarks/pier39-building-m.glb",
+      "wgs84": {
+        "lon": -122.41037807856063,
+        "lat": 37.81104186563193,
+        "baseAltM": 3.842
+      },
+      "threejs": {
+        "positionM": [
+          54.766,
+          3.842,
+          -171.136
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -54.766,
+          3.842,
+          -171.136
+        ],
+        "worldEnuPositionM": [
+          54.766,
+          3.842,
+          171.136
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          17113.61,
+          5476.59,
+          384.2
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1009 @@
+{
+  "slug": "pier-39",
+  "bounds": [
+    -122.414,
+    37.807,
+    -122.408,
+    37.812
+  ],
+  "sourceArchive": "raw-sources/san-francisco/pier-39/osm/pier-39.zip",
+  "sha256": "0698910c1c0740557ff738a60f8716ebdd8642c107918177e524c69275d4d0b9",
+  "counts": {
+    "building": 42,
+    "road": 57,
+    "water": 1,
+    "channel": 2
+  },
+  "origins": {
+    "osm": 39,
+    "gers": 1,
+    "datasf": 2
+  },
+  "rawOverture": 40,
+  "supplementaryOverture": {
+    "Microsoft ML Buildings": 1
+  },
+  "osmRejections": {
+    "building:part only": 3
+  },
+  "rawDataSF": 22,
+  "command": "python pipeline/prepare_san_francisco_osm.py --fetch --metro --publish-inventories",
+  "environment": "osmium 4.4.0, pyarrow 27.0.0, shapely 2.2.0, numpy 2.6.0",
+  "retention": "Use cached source bytes in raw-sources/san-francisco/planning. BBBike and DataSF URLs roll. A changed response requires restoring the matching snapshot or a fresh audit.",
+  "selection": [
+    "WGS84 centroid in [west,east) and [south,north). Keep complete polygons, including tiny and ancillary candidates, without truncating the denominator.",
+    "Use current OSM buildings. Keep distinct components, consolidating identical exterior rings. Ignore part-only, roof-only, underground and explicitly negated records.",
+    "Prefer the direct PBF over Overture's older OSM feed. Add other above-ground Overture footprints, then historic municipal polygons in pilot windows, only when overlap stays below 20% of the smaller footprint against every preceding source.",
+    "The candidate denominator includes uncertain historic records, podiums, floating or temporary structures and bridge parts. Only independently identified physical buildings can earn landmark credit.",
+    "Polygonize the right side of directed OSM coastlines. Include inland waters and subtract piers. Clip surface road centerlines to boundaries and ferry lines to water."
+  ],
+  "sources": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "name": "City and County of San Francisco Building Footprints",
+      "license": "PDDL-1.0",
+      "url": "https://data.sfgov.org/api/views/ynuv-fyni.json",
+      "dataAsOf": "2023-09-11",
+      "note": "Historic 2010 model. Supplements only within the four detailed blocks.",
+      "queries": [
+        {
+          "name": "civic-center",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.423+37.776%2C+-122.414+37.776%2C+-122.414+37.783%2C+-122.423+37.783%2C+-122.423+37.776%29%29%27%29&%24limit=30000",
+          "sha256": "71aec434c0ae6935a038ced2b5028082c43f5f755a0b6f57dd4881787df71220",
+          "rows": 282
+        },
+        {
+          "name": "fishermans-wharf",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.423+37.805%2C+-122.407+37.805%2C+-122.407+37.813%2C+-122.423+37.813%2C+-122.423+37.805%29%29%27%29&%24limit=30000",
+          "sha256": "1163fcc2e4b647f72495ffc5c92068948e21cea1f8a1b3bfcc1dd1dc6a08e79e",
+          "rows": 426
+        },
+        {
+          "name": "ferry-building-embarcadero",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.403+37.789%2C+-122.387+37.789%2C+-122.387+37.8%2C+-122.403+37.8%2C+-122.403+37.789%29%29%27%29&%24limit=30000",
+          "sha256": "2aa18da0836e3a255f310b98723a4b7e78f1b7bc445b7aaca633e04afa9c91d0",
+          "rows": 531
+        },
+        {
+          "name": "golden-gate-presidio",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.486+37.804%2C+-122.466+37.804%2C+-122.466+37.835%2C+-122.486+37.835%2C+-122.486+37.804%29%29%27%29&%24limit=30000",
+          "sha256": "b1dffd9dbac634af74a9cf215fa95c0e4462590a0ab7d71b409ca87e5a25e7d0",
+          "rows": 110
+        }
+      ]
+    }
+  ],
+  "minimumDistinctLandmarks": 3,
+  "distinctSourceObjects": 42,
+  "geometryHash": "SHA-256 of WGS84 WKB, little endian, before mesh cleaning",
+  "candidates": [
+    {
+      "uid": "way/27570851",
+      "centroid": [
+        -122.41172152085663,
+        37.80810720184614
+      ],
+      "approximateAreaM2": 5616.27,
+      "geometrySha256": "b391d86b74dd7098727ca859eb0c32e3270e26b7d1ff3f516040953068ff1253",
+      "tags": {
+        "amenity": "parking",
+        "building": "yes",
+        "name": "Pier 39 Garage"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/28319435",
+      "centroid": [
+        -122.40848325712186,
+        37.80752917435792
+      ],
+      "approximateAreaM2": 3603.39,
+      "geometrySha256": "28817690fc9be0636dd5f3ce16240ce12da42a4ad85db92abf4762f8a8d1ccd1",
+      "tags": {
+        "addr:housenumber": "2",
+        "addr:street": "North Point Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/93420019",
+      "centroid": [
+        -122.41093545,
+        37.808734300000005
+      ],
+      "approximateAreaM2": 28.85,
+      "geometrySha256": "73ee50f9ebbc03b5f4dae974fc15b86c0e1680a4417704f579c6ca5c62cd769a",
+      "tags": {
+        "building": "yes",
+        "name": "Bay Cruise Adventure"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/93420048",
+      "centroid": [
+        -122.40960102641193,
+        37.80776656347238
+      ],
+      "approximateAreaM2": 3421.34,
+      "geometrySha256": "592f4f6d9c3cb76310397e3028bc5fdb5725c083aa0f709eb73355185b898a98",
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:street": "Beach Street",
+        "building": "yes",
+        "building:levels": "4",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/93420053",
+      "centroid": [
+        -122.40940404999999,
+        37.807365999999995
+      ],
+      "approximateAreaM2": 2090.85,
+      "geometrySha256": "b6f0601f7655ff343c238a61f96cc2683f946432241ecc0e758c613b5f9e48d6",
+      "tags": {
+        "addr:housenumber": "100",
+        "addr:street": "North Point Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/93420060",
+      "centroid": [
+        -122.4103298573882,
+        37.80747509916638
+      ],
+      "approximateAreaM2": 1928.2,
+      "geometrySha256": "0b4bd0e6d2a8a4b6ac26f039ffe7b1c1fa1af40705db891f556143f8c99e7dbc",
+      "tags": {
+        "addr:housenumber": "2300",
+        "addr:street": "Stockton Street",
+        "amenity": "university",
+        "building": "yes",
+        "building:levels": "3",
+        "height": "12",
+        "name": "Academy of Art University"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/93422615",
+      "centroid": [
+        -122.41303448727321,
+        37.80716659334502
+      ],
+      "approximateAreaM2": 8015.94,
+      "geometrySha256": "3c6900025a9942dc3c1df622359b99a8d293fcf35ab17a89a4c20d96f3501a98",
+      "tags": {
+        "addr:housenumber": "2500",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "name": "Hotel Riu Plaza Fisherman´s Wharf",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/1358120",
+      "centroid": [
+        -122.41324228433768,
+        37.80806213912644
+      ],
+      "approximateAreaM2": 9264.61,
+      "geometrySha256": "023b63b8e4f112863cc15a796284aa7d5d33b7f465e339f7311c314d53c40543",
+      "tags": {
+        "addr:housenumber": "250",
+        "addr:street": "Beach Street",
+        "building": "yes",
+        "name": "Hotel Zephyr San Francisco",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240107",
+      "centroid": [
+        -122.41056628859424,
+        37.809911918772016
+      ],
+      "approximateAreaM2": 361.53,
+      "geometrySha256": "bf3045236d40501dac29f2c090b31bac590640d6c11d34f31543e0fb1c4b5f53",
+      "tags": {
+        "building": "yes",
+        "building:levels": "2",
+        "height": "13",
+        "name": "Building F"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240115",
+      "centroid": [
+        -122.4101730251763,
+        37.80926972125257
+      ],
+      "approximateAreaM2": 377.01,
+      "geometrySha256": "8ec906d9546d8c5bb150824c83b85741e53588d97c5f3f7c5285a73d4fffc556",
+      "tags": {
+        "building": "yes",
+        "name": "Building B"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240116",
+      "centroid": [
+        -122.41075077839143,
+        37.810162951314
+      ],
+      "approximateAreaM2": 852.97,
+      "geometrySha256": "e11581c969e6f8f31a43274c7c0059ba440f603da03863d76f79586db4d61a0d",
+      "tags": {
+        "building": "yes",
+        "building:levels": "2",
+        "height": "12",
+        "name": "Building G"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240118",
+      "centroid": [
+        -122.4106603259176,
+        37.81070440030922
+      ],
+      "approximateAreaM2": 87.92,
+      "geometrySha256": "793fb099a7ed7a9b82a85651a144e136a9383b605a49f53530de2e1053671594",
+      "tags": {
+        "building": "yes",
+        "height": "10",
+        "name": "San Francisco Carousel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240119",
+      "centroid": [
+        -122.41037807856063,
+        37.81104186563193
+      ],
+      "approximateAreaM2": 1945.97,
+      "geometrySha256": "aaf27a35a3c84a9d6fbe0fa38c0069e6ac70ce4a6031bb378d1954c33b2decbf",
+      "tags": {
+        "building": "retail",
+        "building:levels": "3",
+        "name": "Building M"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240125",
+      "centroid": [
+        -122.41099942185076,
+        37.808247637145186
+      ],
+      "approximateAreaM2": 47.22,
+      "geometrySha256": "042d56cc2375c6f16f91446443f71d36f62195e71f0b87bf4eaf14a4a108e698",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240126",
+      "centroid": [
+        -122.41091507300753,
+        37.81046621688436
+      ],
+      "approximateAreaM2": 177.17,
+      "geometrySha256": "65bbc62a0b5be7970d4d9d87bcdbe7bb2fee90c8d99c5138375886552ef2509a",
+      "tags": {
+        "building": "retail",
+        "building:levels": "2",
+        "name": "Building I"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240130",
+      "centroid": [
+        -122.41040032031856,
+        37.80942603898188
+      ],
+      "approximateAreaM2": 302.82,
+      "geometrySha256": "2f9f2945d0e25e76da0c6a8b6bee137a70fc89b4837218b6e90397c30b37b16c",
+      "tags": {
+        "building": "yes",
+        "building:levels": "2",
+        "layer": "1",
+        "name": "Building C"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240131",
+      "centroid": [
+        -122.41057302805976,
+        37.81094323358573
+      ],
+      "approximateAreaM2": 286.12,
+      "geometrySha256": "22d68c7ab8deeb72026a5c09bf9b62449328430ea8764443a71afc26e608cd42",
+      "tags": {
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Building L"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240133",
+      "centroid": [
+        -122.41028548636254,
+        37.80952114779019
+      ],
+      "approximateAreaM2": 263.64,
+      "geometrySha256": "d0d1b33a141d741f39e5a7facb6575bdcaac88d6010d54a04a97e34d1fa88c73",
+      "tags": {
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Building D"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240134",
+      "centroid": [
+        -122.41106499282348,
+        37.81090871329937
+      ],
+      "approximateAreaM2": 1280.08,
+      "geometrySha256": "4319519acb7a019c150e4f3480179d84426b24aebfd025184c893eca256b5474",
+      "tags": {
+        "building": "retail",
+        "building:levels": "2",
+        "name": "Building K"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240135",
+      "centroid": [
+        -122.41035289094465,
+        37.810469887349576
+      ],
+      "approximateAreaM2": 941.34,
+      "geometrySha256": "748f0d06079830e173cc41dcf9b6c36dbfb5842487696b425ead3917cb53e3fd",
+      "tags": {
+        "building": "retail",
+        "name": "Building N"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240136",
+      "centroid": [
+        -122.41031651394579,
+        37.8101003766719
+      ],
+      "approximateAreaM2": 296.33,
+      "geometrySha256": "3f746124a93ee0ede7d55761173285edc11984f9c722926e02fe3696343cffae",
+      "tags": {
+        "building": "yes",
+        "name": "Building O"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240139",
+      "centroid": [
+        -122.41053222635804,
+        37.80969672400936
+      ],
+      "approximateAreaM2": 327.5,
+      "geometrySha256": "8ac87edc54b7568fc445e948fbe0b3a6e485a59c0d5984bd26e65bdd03ec6f58",
+      "tags": {
+        "building": "retail",
+        "building:levels": "2",
+        "layer": "1",
+        "name": "Building E"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240142",
+      "centroid": [
+        -122.41068353217419,
+        37.81039845717832
+      ],
+      "approximateAreaM2": 203.63,
+      "geometrySha256": "0724bf942d105e920a2732b6eb7e8175475423daa24b3698e4c1c7104c9ff6ec",
+      "tags": {
+        "building": "yes",
+        "name": "Building H"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240146",
+      "centroid": [
+        -122.41012526969733,
+        37.80971447158446
+      ],
+      "approximateAreaM2": 805.46,
+      "geometrySha256": "3c1a8e492ad1201bcf435900e82ee66cb83f861108df7f29bcd646538affac33",
+      "tags": {
+        "addr:housenumber": "P",
+        "addr:street": "Pier 39",
+        "building": "retail",
+        "name": "Building P"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240148",
+      "centroid": [
+        -122.41091662812129,
+        37.810632745198866
+      ],
+      "approximateAreaM2": 387.85,
+      "geometrySha256": "963c20bf3b5f878c5e3c57dae66f9aec9e11926ab99079d4f31a60f157057045",
+      "tags": {
+        "building": "retail",
+        "building:levels": "2",
+        "name": "Building J"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128240149",
+      "centroid": [
+        -122.41029900724,
+        37.8089958782384
+      ],
+      "approximateAreaM2": 693.21,
+      "geometrySha256": "b15b6016280fc3cc564ac0f19d3d7238794e9d9ae9bc13fe46e3011b8bf26d38",
+      "tags": {
+        "building": "yes",
+        "name": "Fog Harbor Fish House"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288396169",
+      "centroid": [
+        -122.40931930511886,
+        37.80878133338692
+      ],
+      "approximateAreaM2": 2131.86,
+      "geometrySha256": "a34e128e3d15b8586a5ece418a1131b9a1e5f1446454238b65c30afc2435958f",
+      "tags": {
+        "building": "yes",
+        "height": "15",
+        "name": "Aquarium of the Bay",
+        "tourism": "aquarium"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288396171",
+      "centroid": [
+        -122.40980207026392,
+        37.80886396133117
+      ],
+      "approximateAreaM2": 2011.78,
+      "geometrySha256": "1365c84cd54943a926d6110c70d1b16043cd3184bce3f5bfdcd3ab20f314db81",
+      "tags": {
+        "building": "retail",
+        "building:levels": "3",
+        "layer": "1",
+        "name": "Building Q"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288472568",
+      "centroid": [
+        -122.41210362927559,
+        37.809067137887475
+      ],
+      "approximateAreaM2": 1098.94,
+      "geometrySha256": "1be50594514d5f7cbc448a147ae7ea153bf7ad6f9497222ccde6a6936f137f3f",
+      "tags": {
+        "building": "yes",
+        "height": "9",
+        "name": "San Francisco Pier 41"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288472569",
+      "centroid": [
+        -122.41186496560074,
+        37.80897629230683
+      ],
+      "approximateAreaM2": 50.8,
+      "geometrySha256": "0218c0c5dca26c0b5610d0adbecb6982e0eae997e1fa0fa8f9558f4aabad16bd",
+      "tags": {
+        "building": "yes",
+        "height": "3"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288472570",
+      "centroid": [
+        -122.41334605781536,
+        37.809249806261796
+      ],
+      "approximateAreaM2": 181.93,
+      "geometrySha256": "98c9fa6f82206d293bf44c124d8807bdeaa217ae58d62c939b71e6b1c7bd2424",
+      "tags": {
+        "building": "yes",
+        "height": "15"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288480336",
+      "centroid": [
+        -122.41160235461483,
+        37.807620871729156
+      ],
+      "approximateAreaM2": 948.56,
+      "geometrySha256": "aa3d2f8b69d5065bc1b5e9fcdd8a25ce7c4238c49fee96b3a512d37f4daaf639",
+      "tags": {
+        "building": "industrial",
+        "height": "4"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288480337",
+      "centroid": [
+        -122.41213533470308,
+        37.80760591359277
+      ],
+      "approximateAreaM2": 18.66,
+      "geometrySha256": "731ff28f157b4b27d69af59e0ed371b940dd18ab9a676b00b213e6e384a8cf0a",
+      "tags": {
+        "building": "yes",
+        "height": "3"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288480342",
+      "centroid": [
+        -122.41084075463435,
+        37.807087488111016
+      ],
+      "approximateAreaM2": 347.09,
+      "geometrySha256": "e6b51801fd00e77f306d9dfc0ceb8b0cee8f322ed4049825eecd956b55a11379",
+      "tags": {
+        "building": "industrial",
+        "building:levels": "1",
+        "height": "4"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/466623895",
+      "centroid": [
+        -122.41038186030367,
+        37.80873278018413
+      ],
+      "approximateAreaM2": 206.48,
+      "geometrySha256": "23e1958864e01e850c27c9379caf3fb2b17c1212bad2e2836d6908ce1727d190",
+      "tags": {
+        "building": "yes",
+        "name": "Building A"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/466623896",
+      "centroid": [
+        -122.41036398491566,
+        37.808825026950856
+      ],
+      "approximateAreaM2": 74.36,
+      "geometrySha256": "7bfbe13b549e436e28e7ab8ee045fc04f3f02b8b4ad1895878246820d4bedc5d",
+      "tags": {
+        "building": "retail"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/555946340",
+      "centroid": [
+        -122.41170178167454,
+        37.80894602145462
+      ],
+      "approximateAreaM2": 20.56,
+      "geometrySha256": "976ca52755b3450aac6961aed0f052fea70f2a04d9769fe28a27e9bc1bc8bae1",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/556413444",
+      "centroid": [
+        -122.41302719588691,
+        37.8087772768173
+      ],
+      "approximateAreaM2": 9.5,
+      "geometrySha256": "ca12408f713412a8cc9372fe6a9ffb93e3bd21f55474a3dc08e0c186706b8808",
+      "tags": {
+        "amenity": "toilets",
+        "building": "toilets"
+      },
+      "review": [
+        "Small footprint retained"
+      ]
+    },
+    {
+      "uid": "way/556413445",
+      "centroid": [
+        -122.41302953593762,
+        37.808718980395824
+      ],
+      "approximateAreaM2": 9.52,
+      "geometrySha256": "4e2736331ffab08c23d63dafa003a9ea2fa80e3926cf500ad0e04abedb57fa1a",
+      "tags": {
+        "amenity": "toilets",
+        "building": "toilets"
+      },
+      "review": [
+        "Small footprint retained"
+      ]
+    },
+    {
+      "uid": "gers/11d99374-f9e5-45a5-b455-753c50643f62",
+      "centroid": [
+        -122.40889705000002,
+        37.807749599999994
+      ],
+      "approximateAreaM2": 36.05,
+      "geometrySha256": "b4b6e990cc402ceb613f25107fc7849e58e85d508102187b16deb3f2b81a9ecc",
+      "tags": {
+        "names": null,
+        "height": 5.192012310028076,
+        "sources": [
+          {
+            "property": "",
+            "dataset": "Microsoft ML Buildings",
+            "license": "ODbL-1.0",
+            "record_id": null,
+            "update_time": null,
+            "confidence": 0.9291999936103821,
+            "between": null,
+            "provider": "microsoft",
+            "resource": "ml_buildings",
+            "version": "2026-12-04"
+          }
+        ],
+        "class": null,
+        "subtype": null,
+        "num_floors": null,
+        "is_underground": false
+      },
+      "review": []
+    },
+    {
+      "uid": "datasf/201006.0016004",
+      "centroid": [
+        -122.41340183438999,
+        37.807911188416526
+      ],
+      "approximateAreaM2": 256.06,
+      "geometrySha256": "8a2ed74cbbb2a180e3ebbc51ae7be024d1084e88090c4c2f799f1647928e969c",
+      "tags": {
+        "sf16_bldgid": "201006.0016004",
+        "hgt_median_m": "3.6200000000000001",
+        "p2010_name": "Sanfran_Orig_0040.flt"
+      },
+      "review": []
+    },
+    {
+      "uid": "datasf/201006.0169001",
+      "centroid": [
+        -122.40964486124723,
+        37.80851646853366
+      ],
+      "approximateAreaM2": 14.35,
+      "geometrySha256": "a36d66e499ade3d033889df54ad745a1fed4fbbd877737c5340eec7882acdf96",
+      "tags": {
+        "sf16_bldgid": "201006.0169001",
+        "hgt_median_m": "2.5",
+        "p2010_name": "Sanfran_Orig_0116.flt"
+      },
+      "review": [
+        "Small footprint retained"
+      ]
+    }
+  ],
+  "omittedOsm": [
+    {
+      "uid": "way/1410885945",
+      "centroid": [
+        -122.41311768539879,
+        37.80797498787633
+      ],
+      "reason": "building:part only"
+    },
+    {
+      "uid": "way/1517445264",
+      "centroid": [
+        -122.4134876312189,
+        37.80704098953314
+      ],
+      "reason": "building:part only"
+    },
+    {
+      "uid": "way/1517445265",
+      "centroid": [
+        -122.4129127087451,
+        37.80719991213814
+      ],
+      "reason": "building:part only"
+    }
+  ],
+  "supersededOvertureImports": {
+    "gers/1b30a1b9-5e4c-4483-967f-067ee50a7cee": "w288472568@6",
+    "gers/347b01a1-0d61-444f-a805-31fb972893c1": "w288480337@3",
+    "gers/915c7f80-d4f0-432d-b558-5d748c5132ab": "r1358120@14",
+    "gers/f5bb9ef1-97ac-403c-834c-9906f624d332": "w556413445@3",
+    "gers/0a06dd13-2494-4b66-8346-d43b5315f841": "w556413444@3",
+    "gers/fb87d224-0c4d-404f-9280-10d37d1bb955": "w93422615@14",
+    "gers/1f6d87bb-7961-4977-a6ad-3bdd77fb0b94": "w288472570@4",
+    "gers/0ae9827f-460d-4c6a-8ed8-1987bfb77c47": "w288472569@3",
+    "gers/f4e95c7d-6735-4a2b-875d-0d5bfdb6e4f0": "w288480336@4",
+    "gers/f9a3771d-784c-4ec5-8ed0-024f282c51a1": "w27570851@9",
+    "gers/ac9e1f02-53a0-4087-a429-4b3c7e1c1c3f": "w555946340@1",
+    "gers/01ee1edd-0e6a-4917-9a1f-4345e8b0a1f7": "w128240134@5",
+    "gers/a26d9a3a-e23b-4c49-818a-6d652069bf17": "w128240148@3",
+    "gers/f0ef808f-c82d-4382-87f2-4da41df9073c": "w128240126@3",
+    "gers/bea6d9f1-1bd3-43b0-b275-4bc903f0c0ae": "w128240116@11",
+    "gers/25f94bde-5f82-4c0c-b7ce-622e09d43689": "w288480342@6",
+    "gers/d228239c-ec42-4459-a9de-224d700be669": "w93420019@2",
+    "gers/a116b106-330a-4446-8a01-333fffb0cf43": "w128240125@1",
+    "gers/621ddbab-ad08-4d57-a810-d809d23ea0ad": "w466623895@2",
+    "gers/3911fa26-5c5e-4fab-a502-fddb6f5ca206": "w466623896@3",
+    "gers/9442095f-5ab7-4623-8d89-223b242c2213": "w128240142@3",
+    "gers/a725a3e9-4bbe-487c-9392-d66884279205": "w128240118@6",
+    "gers/1fd3e26d-d761-45f6-ad7a-e6e5be69e963": "w128240107@5",
+    "gers/b0ba0e1e-c479-429d-a1fa-e5509d1ac4b4": "w128240139@10",
+    "gers/6569b46a-c249-4c2e-8cc7-fd132d6492f8": "w128240131@4",
+    "gers/31a6561e-f2bb-4e6b-a899-3121cc2869dc": "w128240119@5",
+    "gers/06f7bb6c-408b-490a-94b4-2406e95d7db3": "w128240130@9",
+    "gers/ed591337-10f4-463c-891b-5e86d0c20224": "w128240135@4",
+    "gers/68198bd7-4adf-4dba-b61b-d2beba22bb1e": "w128240136@3",
+    "gers/40c4d807-5273-4f92-8732-e5c6c626e15f": "w128240133@3",
+    "gers/9c34d3a5-43ce-482e-802c-00b16e0158ef": "w128240115@3",
+    "gers/ea4329c7-dc74-4f59-91b8-5235a840f843": "w128240146@6",
+    "gers/aab47204-75bb-4249-a8cf-89e73881dfaf": "w128240149@5",
+    "gers/3238a92b-9737-4f51-affe-1b1f34fd75fe": "w93420060@8",
+    "gers/13e9a351-489a-4964-aa5e-dab6fb4615f9": "w288396171@10",
+    "gers/e2e704b3-1e89-4212-a3c9-1afc51aebbe7": "w288396169@13",
+    "gers/bb45d9e3-0ef9-4315-879c-e27c6696b37e": "w93420053@4",
+    "gers/a38ec569-c56c-4afd-a012-da81c4381edf": "w93420048@5",
+    "gers/5f91caa1-a3b1-4c24-bd30-12b1f7883941": "w28319435@4"
+  },
+  "mergedSourceIds": {
+    "datasf/201006.0000442": [
+      "gers/11d99374-f9e5-45a5-b455-753c50643f62",
+      "way/28319435"
+    ],
+    "datasf/201006.0162005": [
+      "way/288472569"
+    ],
+    "datasf/201006.0000037": [
+      "way/128240115",
+      "way/128240125",
+      "way/128240130",
+      "way/128240133",
+      "way/128240139",
+      "way/128240149",
+      "way/27570851",
+      "way/288396171",
+      "way/466623895",
+      "way/466623896"
+    ],
+    "datasf/201006.0000090": [
+      "relation/1358120"
+    ],
+    "datasf/201006.0000107": [
+      "way/93422615"
+    ],
+    "datasf/201006.0000299": [
+      "way/128240119",
+      "way/128240131",
+      "way/128240134",
+      "way/128240148"
+    ],
+    "datasf/201006.0000536": [
+      "way/93420048"
+    ],
+    "datasf/201006.0001074": [
+      "way/128240126",
+      "way/128240135",
+      "way/128240142"
+    ],
+    "datasf/201006.0001090": [
+      "way/93420053"
+    ],
+    "datasf/201006.0001095": [
+      "way/288396169"
+    ],
+    "datasf/201006.0001272": [
+      "way/93420060"
+    ],
+    "datasf/201006.0002082": [
+      "way/128240136",
+      "way/128240146"
+    ],
+    "datasf/201006.0002603": [
+      "way/288472568"
+    ],
+    "datasf/201006.0003085": [
+      "way/288480336"
+    ],
+    "datasf/201006.0004125": [
+      "way/128240116"
+    ],
+    "datasf/201006.0009880": [
+      "way/128240107"
+    ],
+    "datasf/201006.0011087": [
+      "way/288480342"
+    ],
+    "datasf/201006.0167415": [
+      "way/288480337"
+    ],
+    "datasf/201006.0030019": [
+      "way/288472570"
+    ],
+    "datasf/201006.0144001": [
+      "way/128240118"
+    ]
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "usage": "开放照片与独立专业摄影均亲自目视。专业摄影仅核对建筑事实、保留出处，不分发或贴图。无法验证真实低空飞行高度的照片明确标注未知，不计为已证100m AGL航拍。",
+  "photos": {
+    "ferry-baybridge": {
+      "title": "Ferry Building and The Embarcadero from the Bay Bridge, August 2021",
+      "artistHtml": "Pi.1415926535",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+      "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+      "discoveryMode": "visualReview",
+      "observation": "桥上高位实景显示渡轮大厦钟塔、长翼、码头水面与后方金融塔楼的实际位置和高度关系。近岸较高塔楼为白灰网格外墙、中部逐级顶层退台。",
+      "cameraView": "2021-08-07 Bay Bridge 37.792044,-122.384560，heading292.5°；离地高度未记录。",
+      "cameraHeightAGLM": null
+    },
+    "embarcadero-high": {
+      "title": "The Embarcadero, San Francisco",
+      "artistHtml": "Bob Collowan",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:The_Embarcadero,_San_Francisco.jpg",
+      "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Embarcadero,_San_Francisco.jpg",
+      "discoveryMode": "visualReview",
+      "observation": "2017年高位海岸实景显示钟塔四方立面、三座山墙端面及低矮长翼，码头平台、停车道路和海岸连续。",
+      "cameraView": "楼上或高位固定相机，AGL未公布。",
+      "cameraHeightAGLM": null
+    },
+    "ferry-loc": {
+      "title": "The San Francisco Ferry Building, San Francisco, California",
+      "artistHtml": "Carol M. Highsmith / Library of Congress",
+      "license": "No known restrictions on publication",
+      "descriptionUrl": "https://www.loc.gov/resource/highsm.20934/",
+      "thumbUrl": "https://tile.loc.gov/storage-services/service/pnp/highsm/20900/20934v.jpg",
+      "discoveryMode": "visualReview",
+      "observation": "钟塔主段为几乎实墙的浅暖灰石材方塔，细窄竖向窗，四方钟盘上端柱式开放钟廊、逐级收分灯亭和小圆顶。长立面上下两列细高圆拱。",
+      "cameraView": "2012年左右地面视角（见馆藏），相机高度未知。",
+      "cameraHeightAGLM": null
+    },
+    "sp": {
+      "title": "Southern Pacific Building, One Market Plaza, San Francisco, California",
+      "artistHtml": "Ken Lund",
+      "license": "CC BY-SA 2.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Southern_Pacific_Building,_One_Market_Plaza,_San_Francisco,_California_(10753998384).jpg",
+      "thumbUrl": "https://live.staticflickr.com/3802/10753998384_4a6ff0ceef_o.jpg",
+      "discoveryMode": "visualReview",
+      "observation": "2013年地面照片清晰显示红褐砖方形体量、浅灰石材双层基座及大拱券、中部小开孔窗、顶层通高的古典浅色柱式和厚重水平檐口。",
+      "cameraView": "2013-11-07 从交通广场街面向楼角仰拍；高度未知。",
+      "cameraHeightAGLM": null
+    },
+    "ec2": {
+      "title": "Two Embarcadero Center / CTBUH engineering photo",
+      "artistHtml": "Terri Meyer Boake / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/two-embarcadero-center/12800",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/58022_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "外部白灰色竖向细柱和深色窗槽，31层中段连续方格，端部台阶形退台。",
+      "cameraView": "地面仰拍的专业建筑实景，拍摄高度与时间未公布。",
+      "cameraHeightAGLM": null
+    },
+    "ec2b": {
+      "title": "Two Embarcadero Center / CTBUH engineering photo",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/two-embarcadero-center/12800",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47415_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "沿街地面斜视验证塔楼与相邻塔的相对高差、窄窗格和中心较高、两侧双层退台。",
+      "cameraView": "地面仰拍的专业建筑实景，拍摄高度与时间未公布。",
+      "cameraHeightAGLM": null
+    },
+    "ec3": {
+      "title": "Three Embarcadero Center / CTBUH engineering photo",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/three-embarcadero-center/12801",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/13315_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "白色矩形窗格跨层排列，宽侧面保持平直，短端立面分为不同深度的竖向立面条，主顶部略高于侧翼。",
+      "cameraView": "地面仰拍的专业建筑实景，拍摄高度与时间未公布。",
+      "cameraHeightAGLM": null
+    },
+    "ec3b": {
+      "title": "Three Embarcadero Center / CTBUH engineering photo",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/three-embarcadero-center/12801",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47416_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "街道外景显示与二号楼不同的平面折角和端面退台轮廓，相邻楼之间留有真空巷道。",
+      "cameraView": "地面仰拍的专业建筑实景，拍摄高度与时间未公布。",
+      "cameraHeightAGLM": null
+    },
+    "ec4": {
+      "title": "Four Embarcadero Center / CTBUH engineering photo",
+      "artistHtml": "Terri Meyer Boake / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/four-embarcadero-center/2589",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/10522_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "宽侧立面多列细高窗，窄端明显多级退台，屋顶不同高度的竖条由45/42/40层构成。",
+      "cameraView": "地面仰拍的专业建筑实景，拍摄高度与时间未公布。",
+      "cameraHeightAGLM": null
+    },
+    "ec4b": {
+      "title": "Four Embarcadero Center / CTBUH engineering photo",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/four-embarcadero-center/2589",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/3636_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "从广场侧仰拍四号楼，浅混凝土格构与深色窗口，阶梯顶冠延伸至中心最高层。",
+      "cameraView": "地面仰拍的专业建筑实景，拍摄高度与时间未公布。",
+      "cameraHeightAGLM": null
+    },
+    "california": {
+      "title": "101 California Street / CTBUH engineering photo",
+      "artistHtml": "Terri Meyer Boake / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/101-california-street/2208",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/57997_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "圆弧蓝灰玻璃墙面，外嵌窄花岗岩竖条和银灰水平边框；楼体屋顶轮廓圆整。",
+      "cameraView": "地面仰拍的专业建筑实景，拍摄高度与时间未公布。",
+      "cameraHeightAGLM": null
+    },
+    "california2": {
+      "title": "101 California Street / CTBUH engineering photo",
+      "artistHtml": "Philip Oldfield / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/101-california-street/2208",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/43464_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "相对侧面视角显露圆柱体较直的切割边、成对竖条及贯通的窄凹槽。",
+      "cameraView": "地面仰拍的专业建筑实景，拍摄高度与时间未公布。",
+      "cameraHeightAGLM": null
+    },
+    "californiaplaza": {
+      "title": "101 California Street / CTBUH engineering photo",
+      "artistHtml": "Terri Meyer Boake / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/101-california-street/2208",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/57996_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "街面可辨四层低裙房，玻璃墙及粉灰石材窗框，圆塔与底部平台相接。",
+      "cameraView": "地面仰拍的专业建筑实景，拍摄高度与时间未公布。",
+      "cameraHeightAGLM": null
+    },
+    "hyatt": {
+      "title": "Hyatt Regency San Francisco exterior",
+      "artistHtml": "Portman Architects / project photographer",
+      "license": "Reference-only; rights retained",
+      "descriptionUrl": "https://portmanarchitects.com/project/hyatt-regency-san-francisco/",
+      "thumbUrl": "https://portmanarchitects.com/wp-content/uploads/2019/03/New_Slider01-1.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "外部斜切的阶梯层房间，直立的大量灰色混凝土柱和内凹深窗，从低端通向较高端的明显楔形。首层是临湾广场及绿植平台。",
+      "cameraView": "地面广场视角，实际相机高度未公布。",
+      "cameraHeightAGLM": null
+    },
+    "hyatt2": {
+      "title": "Hyatt Regency San Francisco atrium",
+      "artistHtml": "Portman Architects / project photographer",
+      "license": "Reference-only; rights retained",
+      "descriptionUrl": "https://portmanarchitects.com/project/hyatt-regency-san-francisco/",
+      "thumbUrl": "https://portmanarchitects.com/wp-content/uploads/2019/03/New_Slider01.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "室内大型中庭相对两侧逐层台阶和连续水平廊台，建筑体量在楔形坡度上变化。",
+      "cameraView": "室内相机，AGL未知；仅用于了解斜切结构，未重建内部。",
+      "cameraHeightAGLM": null
+    },
+    "audiffred": {
+      "title": "San Francisco Landmark No. 7: Audiffred Building exterior",
+      "artistHtml": "NoeHill in San Francisco / site photographer",
+      "license": "Reference-only; rights retained",
+      "descriptionUrl": "https://noehill.com/sf/landmarks/sf007.asp",
+      "thumbUrl": "https://noehill.com/sf/landmarks/embarcadero/audiffred_marker_situ_thumb.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "街角红砖外墙、浅色角隅及双联圆头窗，灰色孟莎顶带白边老虎窗，首层深色木框玻璃餐厅。",
+      "cameraView": "地面街景，拍摄高度未知。",
+      "cameraHeightAGLM": null
+    },
+    "audiffred-entry": {
+      "title": "100 The Embarcadero entry facade",
+      "artistHtml": "NoeHill in San Francisco / site photographer",
+      "license": "Reference-only; rights retained",
+      "descriptionUrl": "https://noehill.com/sf/landmarks/sf007.asp",
+      "thumbUrl": "https://noehill.com/sf/landmarks/embarcadero/100_the_embarcadero_thumb.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "店面细高深色柱、白色分格及装饰石材带，入口凹进街边橱窗框。",
+      "cameraView": "近地门厅视角，AGL未知。",
+      "cameraHeightAGLM": null
+    }
+  },
+  "landmarkViews": {
+    "ferry-building": [
+      "ferry-baybridge",
+      "embarcadero-high",
+      "ferry-loc"
+    ],
+    "hyatt-regency": [
+      "hyatt",
+      "hyatt2",
+      "ferry-baybridge"
+    ],
+    "two-embarcadero-center": [
+      "ec2",
+      "ec2b",
+      "ferry-baybridge"
+    ],
+    "three-embarcadero-center": [
+      "ec3",
+      "ec3b",
+      "ferry-baybridge"
+    ],
+    "four-embarcadero-center": [
+      "ec4",
+      "ec4b",
+      "ferry-baybridge"
+    ],
+    "101-california": [
+      "california",
+      "california2",
+      "californiaplaza"
+    ],
+    "southern-pacific-building": [
+      "sp"
+    ],
+    "audiffred-building": [
+      "audiffred",
+      "audiffred-entry"
+    ]
+  },
+  "overrides": {
+    "558731934": {
+      "reference": "embarcadero-high",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "gable",
+      "heightM": 16.1,
+      "heightSource": "OSM main terminal building part way/24460886, excludes clock tower in generic LoD1"
+    },
+    "28319370": {
+      "reference": "hyatt",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 83,
+      "heightSource": "OpenStreetMap way/28319370; Portman Architects"
+    },
+    "32612520": {
+      "reference": "ec2",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "heightM": 126,
+      "heightSource": "CTBUH/CVU https://www.skyscrapercenter.com/building/two-embarcadero-center/12800"
+    },
+    "32612538": {
+      "reference": "ec3",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "heightM": 126,
+      "heightSource": "CTBUH/CVU https://www.skyscrapercenter.com/building/three-embarcadero-center/12801"
+    },
+    "616812910": {
+      "reference": "ec4",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "heightM": 173.7,
+      "heightSource": "CTBUH/CVU https://www.skyscrapercenter.com/building/four-embarcadero-center/2589"
+    },
+    "1279505488": {
+      "reference": "california",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 183,
+      "heightSource": "CTBUH/CVU https://www.skyscrapercenter.com/building/101-california-street/2208"
+    },
+    "132238425": {
+      "reference": "sp",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "heightM": 60.05,
+      "heightSource": "OpenStreetMap way/132238425"
+    },
+    "193054136": {
+      "reference": "audiffred",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "gable",
+      "heightM": 13.5,
+      "heightSource": "OSM three-storey tag + visual estimate from NoeHill landmark 7"
+    },
+    "588363943": {
+      "reference": "ferry-baybridge",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 12.93,
+      "heightSource": "DataSF matched podium sf16_bldgid 201006.0011626"
+    },
+    "588365127": {
+      "reference": "ferry-baybridge",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 13.09,
+      "heightSource": "DataSF matched podium sf16_bldgid 201006.0011570"
+    }
+  },
+  "financialGlass": "mat_glass_curtain_sky"
+}

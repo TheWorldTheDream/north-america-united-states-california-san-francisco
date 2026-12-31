@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "north-america/united-states/california/san-francisco/pier-39",
+  "scoutedAt": "2026-12-31T15:19:34Z",
+  "landmarks": [
+    {
+      "id": "aquarium-of-the-bay",
+      "name": "旧金山湾水族馆",
+      "nameEn": "Aquarium of the Bay",
+      "lon": -122.40931930511886,
+      "lat": 37.80878133338692,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.808781&lng=-122.409319&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.808781&mlon=-122.409319#map=18/37.808781/-122.409319",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.409319,
+            "camLat": 37.808012,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.410286,
+            "camLat": 37.808781,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.409319,
+            "camLat": 37.80955,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.408353,
+            "camLat": 37.808781,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "fog-harbor-fish-house",
+      "name": "雾港海鲜餐厅所在建筑",
+      "nameEn": "Fog Harbor Fish House Building",
+      "lon": -122.41029900724,
+      "lat": 37.8089958782384,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.808996&lng=-122.410299&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.808996&mlon=-122.410299#map=18/37.808996/-122.410299",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.410299,
+            "camLat": 37.808227,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.411265,
+            "camLat": 37.808996,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.410299,
+            "camLat": 37.809765,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.409333,
+            "camLat": 37.808996,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "pier39-building-m",
+      "name": "39号码头 M 栋",
+      "nameEn": "Pier 39 Building M (Bubba Gump / 7D)",
+      "lon": -122.41037807856063,
+      "lat": 37.81104186563193,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.811042&lng=-122.410378&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.811042&mlon=-122.410378#map=18/37.811042/-122.410378",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.410378,
+            "camLat": 37.810273,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.411345,
+            "camLat": 37.811042,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.410378,
+            "camLat": 37.811811,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.409412,
+            "camLat": 37.811042,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "north-america/united-states/california/san-francisco/golden-gate-south",
+  "adcode": "06075",
+  "name": "旧金山 · 金门大桥南岸与普雷西迪奥",
+  "nameEn": "San Francisco · Golden Gate South and Presidio",
+  "updatedAt": "2026-12-31T15:26:01Z",
+  "summary": {
+    "heroLandmarksCount": 7,
+    "batchBuildingsCount": 112
+  },
+  "landmarks": [
+    {
+      "buildingId": "06075-fort-point",
+      "slug": "fort-point",
+      "tier": "LoD3-Hero",
+      "name": "波因特堡",
+      "nameEn": "Fort Point National Historic Site",
+      "lon": -122.47711171210187,
+      "lat": 37.81055341170117,
+      "heightM": 15.0,
+      "triangles": 48643,
+      "bytes": 3691288,
+      "sha256": "ac06a9fbe47d5dd109e1fb7d86a8deeb3e3f0923de25711f17849e2a9192e3a8",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/fort-point.json",
+      "glbFile": "landmarks/fort-point.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-round-house-cafe",
+      "slug": "round-house-cafe",
+      "tier": "LoD3-Hero",
+      "name": "圆屋咖啡馆",
+      "nameEn": "Round House Cafe",
+      "lon": -122.47567573760155,
+      "lat": 37.80778455489735,
+      "heightM": 6.82,
+      "triangles": 6850,
+      "bytes": 491592,
+      "sha256": "ede30eba0017878e03c184088d6ccb4a106bdc3868aa14ab113c5cedf4a854de",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/round-house-cafe.json",
+      "glbFile": "landmarks/round-house-cafe.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-golden-gate-welcome-center",
+      "slug": "golden-gate-welcome-center",
+      "tier": "LoD3-Hero",
+      "name": "金门大桥游客中心",
+      "nameEn": "Golden Gate Bridge Welcome Center",
+      "lon": -122.47486449726092,
+      "lat": 37.80777691006302,
+      "heightM": 5.27,
+      "triangles": 6178,
+      "bytes": 478188,
+      "sha256": "8f68eeb41de31c061eb9a129d9d66af9ec356ea15eb1b197560ad288469e72d1",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/golden-gate-welcome-center.json",
+      "glbFile": "landmarks/golden-gate-welcome-center.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-bridge-cafe",
+      "slug": "bridge-cafe",
+      "tier": "LoD3-Hero",
+      "name": "桥边咖啡馆",
+      "nameEn": "Bridge Cafe",
+      "lon": -122.47520934882665,
+      "lat": 37.807533801683626,
+      "heightM": 4.37,
+      "triangles": 7432,
+      "bytes": 577640,
+      "sha256": "d9b6a35f72c898198ad4bb786a47a216483573b0d00ef1e4fc53020b7c585656",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/bridge-cafe.json",
+      "glbFile": "landmarks/bridge-cafe.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-golden-gate-administration",
+      "slug": "golden-gate-administration",
+      "tier": "LoD3-Hero",
+      "name": "金门大桥管理大楼",
+      "nameEn": "Toll Plaza Administration Building",
+      "lon": -122.47603624724,
+      "lat": 37.80710318948359,
+      "heightM": 7.28,
+      "triangles": 26197,
+      "bytes": 2019924,
+      "sha256": "8e7f9824700ab0c6110a022604d7df53aab482a3226261c911900d18cd6ea753",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/golden-gate-administration.json",
+      "glbFile": "landmarks/golden-gate-administration.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-warming-hut",
+      "slug": "warming-hut",
+      "tier": "LoD3-Hero",
+      "name": "暖屋咖啡书屋",
+      "nameEn": "Warming Hut",
+      "lon": -122.47071093215314,
+      "lat": 37.80831729811989,
+      "heightM": 7.27,
+      "triangles": 9313,
+      "bytes": 718448,
+      "sha256": "63ef3823b5d2025566361e09add3a7331b056b47fda63fcefe8b46dec3cba5f8",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/warming-hut.json",
+      "glbFile": "landmarks/warming-hut.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-golden-gate-bridge",
+      "slug": "golden-gate-bridge",
+      "tier": "LoD3-Hero",
+      "name": "金门大桥",
+      "nameEn": "Golden Gate Bridge",
+      "lon": -122.47735822221554,
+      "lat": 37.80941467963322,
+      "heightM": 227.8,
+      "triangles": 83822,
+      "bytes": 6386212,
+      "sha256": "4a63e762779032aa7eeb8834e91f44811eb9745f920ca7f261dbab3cda11e1df",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/golden-gate-bridge.json",
+      "glbFile": "landmarks/golden-gate-bridge.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "06075-osm-dsm-urban-buildings",
+      "buildingsCount": 112,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

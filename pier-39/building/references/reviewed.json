@@ -1,0 +1,104 @@
+{
+  "usage": "Public visual references observed as architectural evidence only; no external photo pixels distributed. All height estimates use the geographic sources and report unknown camera AGL explicitly.",
+  "photos": {
+    "aquarium-day": {
+      "source": "https://commons.wikimedia.org/wiki/File:Aquarium_of_the_Bay_building_San_Francisco_2019.jpg",
+      "author": "Steven Lek",
+      "license": "CC BY-SA 4.0",
+      "date": "2019-06-24",
+      "viewpoint": "plazaStreet",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "摄影点离地高度无测量值。",
+      "observation": "蓝色外墙、三个大型圆形舷窗、上部两组多格窗与白色设备层、蓝边挑檐、外侧阶梯和栏杆。"
+    },
+    "aquarium-2012": {
+      "source": "https://commons.wikimedia.org/wiki/File:Pier_39_(7185895162)_(2).jpg",
+      "author": "Cliff from Arlington",
+      "license": "CC BY 2.0",
+      "date": "2012-05-02",
+      "viewpoint": "plazaStreet",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "摄影点离地高度无测量值。",
+      "observation": "白色抬高技术层、蓝色屋面檐口、分段上部体量及入口阶梯。"
+    },
+    "western-elevated": {
+      "source": "https://commons.wikimedia.org/wiki/File:Pier_39_(San_Francisco)_2026-03-15_2.jpg",
+      "author": "Yelderberry",
+      "license": "CC BY-SA 4.0",
+      "date": "2026-03-15",
+      "viewpoint": "elevatedPedestrianBridge",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "有实际高架步行桥视角，拍摄离地高度未公开。",
+      "observation": "从跨 Embarcadero 步行桥观察39号码头西侧，二层餐厅连窗、灰色坡屋面、木码头护栏。"
+    },
+    "fog-front": {
+      "source": "https://www.flickr.com/photos/prayitnophotography/4708588190/",
+      "author": "Thank You (25 Millions) views / prayitnophotography",
+      "license": "CC BY 2.0",
+      "date": "2010-05-15",
+      "viewpoint": "upperDeckEntrance",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "摄影点离地高度无测量值。",
+      "observation": "蓝色木板墙面、白色双坡门头与方柱、红色窗框、入口门廊和实拍外部灯具。"
+    },
+    "fog-gables": {
+      "source": "https://www.flickr.com/photos/prayitnophotography/4708589580/",
+      "author": "Thank You (25 Millions) views / prayitnophotography",
+      "license": "CC BY 2.0",
+      "date": "2010-05-15",
+      "viewpoint": "upperDeckEntrance",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "摄影点离地高度无测量值。",
+      "observation": "三连山墙和白色檐口，蓝木板弧顶招牌、红色窗框、红色 LIVE LOBSTER & CRAB 灯字、深灰坡屋面与排气筒。"
+    },
+    "m-entrance": {
+      "source": "https://www.flickr.com/photos/prayitnophotography/4705621712/",
+      "author": "Thank You (25 Millions) views / prayitnophotography",
+      "license": "CC BY 2.0",
+      "date": "2010-05-15",
+      "viewpoint": "pierPromenade",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "摄影点离地高度无测量值。",
+      "observation": "Building M 以前的 Players 与 Bubba Gump 外立面，灰色竖向压型金属、弧顶阶梯式女儿墙、蓝遮檐、红色下层挑檐及招牌光源。"
+    },
+    "pier-twilight": {
+      "source": "https://commons.wikimedia.org/wiki/File:Cloudy_Pier_39.jpg",
+      "author": "Busition",
+      "license": "CC BY 4.0",
+      "date": "2023-05-28",
+      "viewpoint": "elevatedDeckWalk",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "位于码头二层步行空间，测量高度未知。",
+      "observation": "二层行人通廊、木栏杆、暖光窗与店面、码头灯具，作为街区环境模拟照明依据。"
+    },
+    "naip-ortho": {
+      "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.414,37.807,-122.408,37.812&bboxSR=4326&imageSR=4326&size=1320,1390&format=jpg&adjustAspectRatio=false&f=image",
+      "author": "USDA Farm Service Agency / USGS The National Map",
+      "license": "Public Domain (US Government)",
+      "date": "accessed 2026-12-31",
+      "viewpoint": "orthorectifiedAerial",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "正射摄影数据集未提供本次瓦片飞行离地高度，未作低空无人机高度认定。",
+      "observation": "实际航空正射图像，观察屋面分段、颜色、机械设备、码头边界及建筑邻接。"
+    }
+  },
+  "landmarks": {
+    "aquarium-of-the-bay": [
+      "aquarium-day",
+      "aquarium-2012",
+      "naip-ortho"
+    ],
+    "fog-harbor-fish-house": [
+      "fog-front",
+      "fog-gables",
+      "western-elevated",
+      "pier-twilight",
+      "naip-ortho"
+    ],
+    "pier39-building-m": [
+      "m-entrance",
+      "pier-twilight",
+      "naip-ortho"
+    ]
+  }
+}

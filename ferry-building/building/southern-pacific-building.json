@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-southern-pacific-building",
+  "slug": "southern-pacific-building",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/ferry-building",
+  "adcode": "06075",
+  "name": "南太平洋铁路大楼",
+  "nameEn": "Southern Pacific Building",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.3948144019691,
+    "lat": 37.793819867696804,
+    "baseAltM": 3.374,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      132238425
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "Southern Pacific Building (The Landmark at One Market)",
+    "architect": "Bliss & Faville",
+    "architecturalHeightM": 60.05,
+    "floors": 12,
+    "structuralSystem": "Early twentieth-century masonry-clad steel-frame office headquarters, Beaux-Arts composition.",
+    "keyFeaturesVerified": [
+      "1916 historic railway headquarters, architect Bliss & Faville. OSM 60.05m/12 levels; published property references describe 11 floors, illustrating count discrepancy.",
+      "Ken Lund 2013 photograph shows stone arched podium, red-brown brick main shaft, narrow punched windows, pale upper-order piers and deep heavy cornice."
+    ],
+    "modelAssumptions": [
+      "OSM height 60.05m used, floor heights estimated from photograph and differing floor-count conventions; no official surveyed architectural height identified. Actual stone ornaments and entrance lettering reduced to original geometric trim.",
+      "Original deterministic geometry built from exact OSM footprint and actual tagged building parts where available. Each interior layout, window spacing, mechanical detail and local plaza props are exterior visual estimates, not an engineering reconstruction.",
+      "USGS 1m bare-earth NAVD88 samples set the location and local ground. Actual facade materials observed in photographs are represented by shared TheWorld PBR materials, without image projection.",
+      "No photograph AGL independently confirmed. Higher camera sources are identified when available."
+    ],
+    "referenceSources": [
+      "https://en.wikipedia.org/wiki/Southern_Pacific_Building",
+      "https://www.openstreetmap.org/way/132238425",
+      "https://www.sfmemory.org/Display/sfm002-00256"
+    ],
+    "nightLighting": {
+      "signature": "Original controllable warm window, entrance and architectural edge illumination; specific individual luminaire positions are exterior visual estimates.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary",
+        "architectural_luminaire"
+      ]
+    },
+    "photoReferences": [
+      {
+        "license": "CC BY-SA 2.0",
+        "observation": "2013年地面照片清晰显示红褐砖方形体量、浅灰石材双层基座及大拱券、中部小开孔窗、顶层通高的古典浅色柱式和厚重水平檐口。",
+        "cameraView": "2013-11-07 从交通广场街面向楼角仰拍；高度未知。",
+        "cameraHeightAGLM": null,
+        "url": "https://commons.wikimedia.org/wiki/File:Southern_Pacific_Building,_One_Market_Plaza,_San_Francisco,_California_(10753998384).jpg",
+        "author": "Ken Lund"
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/southern-pacific-building.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/ferry-building/landmarks/southern-pacific-building.glb",
+    "sha256": "099be25310c9a55c9fc10c548a80d2bf493a29493f6b85afdbd4f7492939850c",
+    "bytes": 1298012,
+    "vertices": 33832,
+    "triangles": 17114,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary",
+      "mat_concrete_architectural"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_ferry_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T15:21:16Z"
+  }
+}

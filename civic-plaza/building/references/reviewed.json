@@ -1,0 +1,284 @@
+{
+  "usage": "Independent observation of architectural forms from public source documents and viewed photographs; no photos in GLBs. Elevated views documented with height evidence.",
+  "photos": {
+    "city-aerial": {
+      "title": "File:San Francisco City Hall, aerial shot.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+      "artistHtml": "Kitchen",
+      "license": "CC BY 2.0",
+      "discoveryMode": "visualReview",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/San_Francisco_City_Hall%2C_aerial_shot.jpg/960px-San_Francisco_City_Hall%2C_aerial_shot.jpg",
+      "observation": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible.",
+      "viewHeightEvidence": "Aerial/elevated photograph, 2006-02-05; no camera altitude recorded.",
+      "usage": "Reference-only visual inspection; no images included in GLBs."
+    },
+    "civic-dusk": {
+      "title": "File:Aerial view of the Beaux Arts Civic Center of SF.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+      "artistHtml": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "discoveryMode": "visualReview",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg/960px-Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+      "observation": "2016 dusk view from 100 Van Ness: warm illuminated City Hall rotunda/dome, horizontal gold lighting at War Memorial arches, dark roof and lantern; Earl Warren light stone facade behind plaza.",
+      "viewHeightEvidence": "High building vantage; camera coordinate published, floor and altitude not documented.",
+      "usage": "Reference-only visual inspection; no images included in GLBs.",
+      "cameraLonLat": [
+        -122.419261,
+        37.77688
+      ],
+      "date": "2016-12-17"
+    },
+    "opera": {
+      "title": "File:War Memorial Opera House.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:War_Memorial_Opera_House.jpg",
+      "artistHtml": "Yair-haklai",
+      "license": "CC BY-SA 4.0",
+      "discoveryMode": "visualReview",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/War_Memorial_Opera_House.jpg/960px-War_Memorial_Opera_House.jpg",
+      "observation": "East facade: paired fluted giant columns, deep oversized upper round-arched galleries, rusticated ashlar, lower arched doors, dark ornate wall lanterns, continuous shallow entrance steps.",
+      "viewHeightEvidence": "Street-level view; precise height not documented.",
+      "usage": "Reference-only visual inspection; no images included in GLBs."
+    },
+    "veterans": {
+      "title": "File:War Memorial Veterans Building.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:War_Memorial_Veterans_Building.jpg",
+      "artistHtml": "Yair-haklai",
+      "license": "CC BY-SA 4.0",
+      "discoveryMode": "visualReview",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/War_Memorial_Veterans_Building.jpg/960px-War_Memorial_Veterans_Building.jpg",
+      "observation": "Independent east facade with paired column sets, large round-headed galleries, layered entrance stairs, dark slate-like mansard, no fly tower.",
+      "viewHeightEvidence": "Street-level view; precise height not documented.",
+      "usage": "Reference-only visual inspection; no images included in GLBs."
+    },
+    "asian-aerial": {
+      "title": "File:Aerial view of Asian Art Museum,, Memorial Day 2020 (cropped).jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Asian_Art_Museum%2C%2C_Memorial_Day_2020_(cropped).jpg",
+      "artistHtml": "Christopher Michel",
+      "license": "CC BY 2.0",
+      "discoveryMode": "visualReview",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Aerial_view_of_Asian_Art_Museum%2C%2C_Memorial_Day_2020_(cropped).jpg/960px-Aerial_view_of_Asian_Art_Museum%2C%2C_Memorial_Day_2020_(cropped).jpg",
+      "observation": "Elevated close view confirms pale stone, long series of tall arched window bays with diagonal grille tracing, dark sloped roof perimeter, recessed light courts, glazed roof components and pale roof plant.",
+      "viewHeightEvidence": "2020-05-25 EXIF GPS altitude 103 m above MSL; USGS 1m ground at camera 16.448 m NAVD88, nominal 86.55 m AGL, or 87.52 m after local MSL→NAVD88 offset +0.969 m. EXIF datum/calibration uncertain; approximate below 100 m, not an exact measured flight height.",
+      "usage": "Reference-only visual inspection; no images included in GLBs.",
+      "cameraLonLat": [
+        -122.415837,
+        37.778988
+      ],
+      "gpsAltitudeM": 103,
+      "gpsAltitudeDatum": "MSL (EXIF)",
+      "groundNAVD88M": 16.448,
+      "estimatedAGLM": 87.52,
+      "cameraModel": "Hasselblad L1D-20c / DJI Mavic 2 Pro"
+    },
+    "asian-front": {
+      "title": "File:2017 Asian Art Museum.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2017_Asian_Art_Museum.jpg",
+      "artistHtml": "Beyond My Ken",
+      "license": "CC BY-SA 4.0",
+      "discoveryMode": "visualReview",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/2017_Asian_Art_Museum.jpg/960px-2017_Asian_Art_Museum.jpg",
+      "observation": "Long Beaux-Arts Granada-grey elevation: upper giant arched lattice windows, stone pilasters, square attic vents and carved cornice.",
+      "viewHeightEvidence": "Street-level view; precise height not documented.",
+      "usage": "Reference-only visual inspection; no images included in GLBs."
+    },
+    "library-west": {
+      "title": "File:San Francisco Public Library - Main Branch, exterior, from Larkin Street.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Larkin_Street.jpg",
+      "artistHtml": "SparkFun Electronics",
+      "license": "CC BY 2.0",
+      "discoveryMode": "visualReview",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Larkin_Street.jpg/960px-San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Larkin_Street.jpg",
+      "observation": "Sierra White granite modern civic elevation with four oversized lattice-headed central glazing strips and two side bays; tall projecting columns, triple doors, square parapet and shallow steps.",
+      "viewHeightEvidence": "Street-level view; precise height not documented.",
+      "usage": "Reference-only visual inspection; no images included in GLBs."
+    },
+    "library-east": {
+      "title": "File:San Francisco Public Library - Main Branch, exterior, from Market Street.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Market_Street.jpg",
+      "artistHtml": "SparkFun Electronics",
+      "license": "CC BY 2.0",
+      "discoveryMode": "visualReview",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Market_Street.jpg/960px-San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Market_Street.jpg",
+      "observation": "Market Street corner shows more contemporary rectilinear stone and glass arrangement, off-axis blocks and solid roofline.",
+      "viewHeightEvidence": "Street-level view; precise height not documented.",
+      "usage": "Reference-only visual inspection; no images included in GLBs."
+    },
+    "bga-front": {
+      "title": "File:Bill Graham Civic Auditorium (San Francisco).JPG",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bill_Graham_Civic_Auditorium_(San_Francisco).JPG",
+      "artistHtml": "Mike Hofmann (Sanfranman59)",
+      "license": "CC BY-SA 4.0",
+      "discoveryMode": "visualReview",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Bill_Graham_Civic_Auditorium_(San_Francisco).JPG/960px-Bill_Graham_Civic_Auditorium_(San_Francisco).JPG",
+      "observation": "North Civic Center facade: three huge arched grid-glazed bays, pale rusticated stone, flanking relief piers, ornate parapet and continuous entrance canopy.",
+      "viewHeightEvidence": "Street-level camera location from Commons 37.7788, -122.4181.",
+      "usage": "Reference-only visual inspection; no images included in GLBs."
+    },
+    "warren": {
+      "title": "File:Earl Warren Building (San Francisco).JPG",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Earl_Warren_Building_(San_Francisco).JPG",
+      "artistHtml": "Mike Hofmann (Sanfranman59)",
+      "license": "CC BY-SA 4.0",
+      "discoveryMode": "visualReview",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Earl_Warren_Building_(San_Francisco).JPG/960px-Earl_Warren_Building_(San_Francisco).JPG",
+      "observation": "Low classical south facade facing plaza, long sequence of upper arched windows, rectangular attic row and three central arch doors. Taller modern Hiram Johnson tower is a separate adjacent building.",
+      "viewHeightEvidence": "Street-level view; precise height not documented.",
+      "usage": "Reference-only visual inspection; no images included in GLBs."
+    }
+  },
+  "landmarkViews": {
+    "san-francisco-city-hall": [
+      "city-aerial",
+      "civic-dusk"
+    ],
+    "war-memorial-opera-house": [
+      "opera",
+      "city-aerial",
+      "civic-dusk"
+    ],
+    "war-memorial-veterans-building": [
+      "veterans",
+      "city-aerial",
+      "civic-dusk"
+    ],
+    "asian-art-museum": [
+      "asian-aerial",
+      "asian-front",
+      "city-aerial"
+    ],
+    "san-francisco-main-library": [
+      "library-west",
+      "library-east"
+    ],
+    "bill-graham-civic-auditorium": [
+      "bga-front"
+    ],
+    "earl-warren-building": [
+      "warren",
+      "city-aerial",
+      "civic-dusk"
+    ]
+  },
+  "overrides": {
+    "7261820": {
+      "reference": "city-aerial",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 30.0,
+      "heightSource": "OSM body height / DataSF ynuv-fyni historic median roof heights; heritage audit links recorded in building dossier. Low tier body only."
+    },
+    "32865161": {
+      "reference": "opera",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 29.1,
+      "heightSource": "OSM body height / DataSF ynuv-fyni historic median roof heights; heritage audit links recorded in building dossier. Low tier body only."
+    },
+    "32865757": {
+      "reference": "veterans",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 28.15,
+      "heightSource": "OSM body height / DataSF ynuv-fyni historic median roof heights; heritage audit links recorded in building dossier. Low tier body only."
+    },
+    "24588037": {
+      "reference": "asian-aerial",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 23.22,
+      "heightSource": "OSM body height / DataSF ynuv-fyni historic median roof heights; heritage audit links recorded in building dossier. Low tier body only."
+    },
+    "24446086": {
+      "reference": "library-west",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 24.02,
+      "heightSource": "OSM body height / DataSF ynuv-fyni historic median roof heights; heritage audit links recorded in building dossier. Low tier body only."
+    },
+    "25759141": {
+      "reference": "bga-front",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 22.99,
+      "heightSource": "OSM body height / DataSF ynuv-fyni historic median roof heights; heritage audit links recorded in building dossier. Low tier body only."
+    },
+    "260137839": {
+      "reference": "warren",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 25.11,
+      "heightSource": "OSM body height / DataSF ynuv-fyni historic median roof heights; heritage audit links recorded in building dossier. Low tier body only."
+    },
+    "35176281": {
+      "reference": "city-aerial",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "context": "Actual civic land-use tag and shared neighborhood stone palette, individual facade approximate."
+    },
+    "108389188": {
+      "reference": "city-aerial",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "context": "Actual civic land-use tag and shared neighborhood stone palette, individual facade approximate."
+    },
+    "165846552": {
+      "reference": "city-aerial",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "context": "Actual civic land-use tag and shared neighborhood stone palette, individual facade approximate."
+    },
+    "165846555": {
+      "reference": "city-aerial",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "context": "Actual civic land-use tag and shared neighborhood stone palette, individual facade approximate."
+    },
+    "173725078": {
+      "reference": "city-aerial",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "context": "Actual civic land-use tag and shared neighborhood stone palette, individual facade approximate."
+    },
+    "397007754": {
+      "reference": "city-aerial",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "context": "Actual civic land-use tag and shared neighborhood stone palette, individual facade approximate."
+    },
+    "1735766": {
+      "reference": "city-aerial",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "context": "Actual civic land-use tag and shared neighborhood stone palette, individual facade approximate."
+    }
+  },
+  "context": "Modern glass offices, classical stone buildings and lodging properties mixed. No artificial archetype quota."
+}

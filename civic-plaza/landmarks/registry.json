@@ -1,0 +1,498 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "north-america/united-states/california/san-francisco/civic-plaza",
+  "landmarks": [
+    {
+      "id": "san-francisco-city-hall",
+      "name": "旧金山市政厅",
+      "nameEn": "San Francisco City Hall",
+      "category": "city_hall",
+      "file": "landmarks/san-francisco-city-hall.glb",
+      "lon": -122.41923927072455,
+      "lat": 37.779276316428565,
+      "baseAltM": 19.095,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 93.726,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        7261820
+      ],
+      "focusDistanceM": 275,
+      "focusYawDeg": 83,
+      "focusPitchDeg": 25,
+      "description": "Base-isolated historic steel frame with Raymond granite veneer, classical double porticoes, central steel dome and copper lantern.",
+      "descriptionEn": "Base-isolated historic steel frame with Raymond granite veneer, classical double porticoes, central steel dome and copper lantern.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_civic_plaza_landmarks.py",
+      "stats": {
+        "sha256": "9cc7e60ed1e14e2c80b0bd274ccd02c54873e7d3c9990b107e316d9551d9a0d0",
+        "bytes": 7896032,
+        "vertices": 203050,
+        "triangles": 115346,
+        "primitives": 10,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_granite_plaza",
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "war-memorial-opera-house",
+      "name": "战争纪念歌剧院",
+      "nameEn": "War Memorial Opera House",
+      "category": "opera_house",
+      "file": "landmarks/war-memorial-opera-house.glb",
+      "lon": -122.42090460519178,
+      "lat": 37.778575123926174,
+      "baseAltM": 20.555,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 44.075,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        32865161
+      ],
+      "focusDistanceM": 230,
+      "focusYawDeg": 82,
+      "focusPitchDeg": 29,
+      "description": "Beaux-Arts masonry-clad performance building, paired granite columns, giant arched gallery, rear rectangular high stage equipment block and theatrical loading door.",
+      "descriptionEn": "Beaux-Arts masonry-clad performance building, paired granite columns, giant arched gallery, rear rectangular high stage equipment block and theatrical loading door.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_civic_plaza_landmarks.py",
+      "stats": {
+        "sha256": "5fc4ffe5d8c4a6834234858be2dc037d5da2264c1cdad1543c85ae09d6282004",
+        "bytes": 3039936,
+        "vertices": 79112,
+        "triangles": 41395,
+        "primitives": 8,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_granite_plaza",
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "war-memorial-veterans-building",
+      "name": "战争纪念退伍军人楼（赫布斯特剧院）",
+      "nameEn": "War Memorial Veterans Building / Herbst Theatre",
+      "category": "theatre",
+      "file": "landmarks/war-memorial-veterans-building.glb",
+      "lon": -122.42102073487453,
+      "lat": 37.779545779360554,
+      "baseAltM": 20.707,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 29.37,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        32865757
+      ],
+      "focusDistanceM": 210,
+      "focusYawDeg": 80,
+      "focusPitchDeg": 28,
+      "description": "Beaux-Arts civic performance and office building, shared east-facade articulation with Opera House, metal mansard and rooftop skylights.",
+      "descriptionEn": "Beaux-Arts civic performance and office building, shared east-facade articulation with Opera House, metal mansard and rooftop skylights.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_civic_plaza_landmarks.py",
+      "stats": {
+        "sha256": "5d26c58e2eee45452112de38fe53ee06767a1dc3358a5382645f0fadf22acf57",
+        "bytes": 2466608,
+        "vertices": 64011,
+        "triangles": 33886,
+        "primitives": 8,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_granite_plaza",
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "asian-art-museum",
+      "name": "旧金山亚洲艺术博物馆（旧中央图书馆）",
+      "nameEn": "Asian Art Museum of San Francisco",
+      "category": "museum",
+      "file": "landmarks/asian-art-museum.glb",
+      "lon": -122.41604412408441,
+      "lat": 37.78025326008589,
+      "baseAltM": 17.572,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 25.873,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        24588037
+      ],
+      "focusDistanceM": 205,
+      "focusYawDeg": 265,
+      "focusPitchDeg": 34,
+      "description": "Historic Beaux-Arts stone building converted to museum in 2003. Distinct giant arched grilles, stepped dark metal roof and inner roof plant/courts.",
+      "descriptionEn": "Historic Beaux-Arts stone building converted to museum in 2003. Distinct giant arched grilles, stepped dark metal roof and inner roof plant/courts.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_civic_plaza_landmarks.py",
+      "stats": {
+        "sha256": "d61ae002758bc6f33e019e7fb66984c7ec659a4c7c352469bc9f0886640edfe3",
+        "bytes": 3959192,
+        "vertices": 104017,
+        "triangles": 51581,
+        "primitives": 8,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_granite_plaza",
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "san-francisco-main-library",
+      "name": "旧金山中央图书馆",
+      "nameEn": "San Francisco Public Library — Main Library",
+      "category": "library",
+      "file": "landmarks/san-francisco-main-library.glb",
+      "lon": -122.4157711683656,
+      "lat": 37.77912758235572,
+      "baseAltM": 18.869,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 26.314,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        24446086
+      ],
+      "focusDistanceM": 185,
+      "focusYawDeg": 265,
+      "focusPitchDeg": 25,
+      "description": "Base-isolated steel frame with Sierra White granite facade and sky-lit central atrium, contemporary civic building.",
+      "descriptionEn": "Base-isolated steel frame with Sierra White granite facade and sky-lit central atrium, contemporary civic building.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_civic_plaza_landmarks.py",
+      "stats": {
+        "sha256": "0c652f8afc79e6ecb8de95345ca6c7e5c70d61e78e73b51cb86440c401f2dfad",
+        "bytes": 1771552,
+        "vertices": 46167,
+        "triangles": 23550,
+        "primitives": 8,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_granite_plaza",
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "bill-graham-civic-auditorium",
+      "name": "比尔·格雷厄姆市政礼堂",
+      "nameEn": "Bill Graham Civic Auditorium",
+      "category": "auditorium",
+      "file": "landmarks/bill-graham-civic-auditorium.glb",
+      "lon": -122.4173274548541,
+      "lat": 37.77805263796376,
+      "baseAltM": 18.682,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 37.078,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        25759141
+      ],
+      "focusDistanceM": 230,
+      "focusYawDeg": 176,
+      "focusPitchDeg": 30,
+      "description": "Beaux-Arts civic arena renovated for large events; broad pale facade and octagonal elevated main roof with four mechanical penthouses.",
+      "descriptionEn": "Beaux-Arts civic arena renovated for large events; broad pale facade and octagonal elevated main roof with four mechanical penthouses.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_civic_plaza_landmarks.py",
+      "stats": {
+        "sha256": "d1fca6744270ddda41964df12dffc08e03f8a03103ed02c6db3e9f4d82c5f038",
+        "bytes": 1897896,
+        "vertices": 49537,
+        "triangles": 25091,
+        "primitives": 8,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_granite_plaza",
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "earl-warren-building",
+      "name": "厄尔·沃伦大厦（加州最高法院）",
+      "nameEn": "Earl Warren Building / California Supreme Court",
+      "category": "courthouse",
+      "file": "landmarks/earl-warren-building.glb",
+      "lon": -122.41783733724779,
+      "lat": 37.7806656093044,
+      "baseAltM": 20.655,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 26.66,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        260137839
+      ],
+      "focusDistanceM": 190,
+      "focusYawDeg": 2,
+      "focusPitchDeg": 22,
+      "description": "Classical masonry-clad state courthouse wing on McAllister Street; separate contemporary state-office annex to its north.",
+      "descriptionEn": "Classical masonry-clad state courthouse wing on McAllister Street; separate contemporary state-office annex to its north.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_civic_plaza_landmarks.py",
+      "stats": {
+        "sha256": "c921ba23c8f923f4f7564b0ac9a72f9773492c08e43e9ac8e9a1958712bb6d75",
+        "bytes": 2370192,
+        "vertices": 62201,
+        "triangles": 30673,
+        "primitives": 8,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_granite_plaza",
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "name": "City and County of San Francisco Building Footprints",
+      "license": "PDDL-1.0",
+      "url": "https://data.sfgov.org/api/views/ynuv-fyni.json",
+      "dataAsOf": "2023-09-11",
+      "note": "Historic 2010 model. Supplements only within the four detailed blocks.",
+      "queries": [
+        {
+          "name": "civic-center",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.423+37.776%2C+-122.414+37.776%2C+-122.414+37.783%2C+-122.423+37.783%2C+-122.423+37.776%29%29%27%29&%24limit=30000",
+          "sha256": "71aec434c0ae6935a038ced2b5028082c43f5f755a0b6f57dd4881787df71220",
+          "rows": 282
+        },
+        {
+          "name": "fishermans-wharf",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.423+37.805%2C+-122.407+37.805%2C+-122.407+37.813%2C+-122.423+37.813%2C+-122.423+37.805%29%29%27%29&%24limit=30000",
+          "sha256": "1163fcc2e4b647f72495ffc5c92068948e21cea1f8a1b3bfcc1dd1dc6a08e79e",
+          "rows": 426
+        },
+        {
+          "name": "ferry-building-embarcadero",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.403+37.789%2C+-122.387+37.789%2C+-122.387+37.8%2C+-122.403+37.8%2C+-122.403+37.789%29%29%27%29&%24limit=30000",
+          "sha256": "2aa18da0836e3a255f310b98723a4b7e78f1b7bc445b7aaca633e04afa9c91d0",
+          "rows": 531
+        },
+        {
+          "name": "golden-gate-presidio",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.486+37.804%2C+-122.466+37.804%2C+-122.466+37.835%2C+-122.486+37.835%2C+-122.486+37.804%29%29%27%29&%24limit=30000",
+          "sha256": "b1dffd9dbac634af74a9cf215fa95c0e4462590a0ab7d71b409ca87e5a25e7d0",
+          "rows": 110
+        }
+      ]
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Original 3D masonry relief based on public photographic observation and architectural data."
+    }
+  ]
+}

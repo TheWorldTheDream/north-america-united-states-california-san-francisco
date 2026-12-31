@@ -1,0 +1,679 @@
+{
+  "schemaVersion": "theworld.building-style-overrides/v1",
+  "regionId": "north-america/united-states/california/san-francisco/ferry-building",
+  "generatedAt": "2026-12-31T15:16:04Z",
+  "summary": {
+    "totalOverrides": 76,
+    "byArchetype": {
+      "industrial_depot": 3,
+      "modern_curtain_tower": 55,
+      "residential_balcony_tower": 1,
+      "commercial_mall": 4,
+      "academic_campus": 1,
+      "civic_arena_hub": 1
+    },
+    "heightOnlyOverrides": 11
+  },
+  "overrides": {
+    "25489470": {
+      "osmId": "25489470",
+      "name": "",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "rationale": "Industrial / rail depot -> corrugated silver-blue metal siding + standing-seam metal roof"
+    },
+    "25489482": {
+      "osmId": "25489482",
+      "name": "Pier 1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "28240176": {
+      "osmId": "28240176",
+      "name": "One Maritime Plaza",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "28319370": {
+      "osmId": "28319370",
+      "name": "Hyatt Regency San Francisco",
+      "reference": "hyatt",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 83,
+      "heightSource": "OpenStreetMap way/28319370; Portman Architects",
+      "rationale": "外部斜切的阶梯层房间，直立的大量灰色混凝土柱和内凹深窗，从低端通向较高端的明显楔形。首层是临湾广场及绿植平台。"
+    },
+    "32612362": {
+      "osmId": "32612362",
+      "name": "Federal Reserve Bank of San Francisco",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "32612471": {
+      "osmId": "32612471",
+      "name": "One California Street Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "32612484": {
+      "osmId": "32612484",
+      "name": "50 California Street",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "32612487": {
+      "osmId": "32612487",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "32612520": {
+      "osmId": "32612520",
+      "name": "Embarcadero Center 2",
+      "reference": "ec2",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "heightM": 126,
+      "heightSource": "CTBUH/CVU https://www.skyscrapercenter.com/building/two-embarcadero-center/12800",
+      "rationale": "外部白灰色竖向细柱和深色窗槽，31层中段连续方格，端部台阶形退台。"
+    },
+    "32612538": {
+      "osmId": "32612538",
+      "name": "Embarcadero Center 3",
+      "reference": "ec3",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "heightM": 126,
+      "heightSource": "CTBUH/CVU https://www.skyscrapercenter.com/building/three-embarcadero-center/12801",
+      "rationale": "白色矩形窗格跨层排列，宽侧面保持平直，短端立面分为不同深度的竖向立面条，主顶部略高于侧翼。"
+    },
+    "32862467": {
+      "osmId": "32862467",
+      "name": "Google Community Space",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "32862485": {
+      "osmId": "32862485",
+      "name": "Army and Navy Y.M.C.A. Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "32863010": {
+      "osmId": "32863010",
+      "name": "The Spear",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "32947577": {
+      "osmId": "32947577",
+      "name": "the Gateway East Tower",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "44106213": {
+      "osmId": "44106213",
+      "name": "Rincon Annex",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "91913148": {
+      "osmId": "91913148",
+      "name": "Pier 5",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "rationale": "Industrial / rail depot -> corrugated silver-blue metal siding + standing-seam metal roof"
+    },
+    "104599975": {
+      "osmId": "104599975",
+      "name": "Ferry Station Post Office Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "104682205": {
+      "osmId": "104682205",
+      "name": "Allsteel",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "123559869": {
+      "osmId": "123559869",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "skylight_atrium",
+      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels"
+    },
+    "123559872": {
+      "osmId": "123559872",
+      "name": "San Francisco Transition Structure",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "low_gable_metal",
+      "rationale": "Industrial / rail depot -> corrugated silver-blue metal siding + standing-seam metal roof"
+    },
+    "132238424": {
+      "osmId": "132238424",
+      "name": "One Market Plaza",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "132238425": {
+      "osmId": "132238425",
+      "name": "Southern Pacific Building",
+      "reference": "sp",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "heightM": 60.05,
+      "heightSource": "OpenStreetMap way/132238425",
+      "rationale": "2013年地面照片清晰显示红褐砖方形体量、浅灰石材双层基座及大拱券、中部小开孔窗、顶层通高的古典浅色柱式和厚重水平檐口。"
+    },
+    "148710880": {
+      "osmId": "148710880",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "148710883": {
+      "osmId": "148710883",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "192026938": {
+      "osmId": "192026938",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "193054131": {
+      "osmId": "193054131",
+      "name": "YMCA",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "193054132": {
+      "osmId": "193054132",
+      "name": "Steuart Place",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "193054133": {
+      "osmId": "193054133",
+      "name": "Hotel Griffon",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "193054134": {
+      "osmId": "193054134",
+      "name": "1 Hotel San Francisco",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "193054135": {
+      "osmId": "193054135",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "193054136": {
+      "osmId": "193054136",
+      "name": "The Audiffred Building",
+      "reference": "audiffred",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "gable",
+      "heightM": 13.5,
+      "heightSource": "OSM three-storey tag + visual estimate from NoeHill landmark 7",
+      "rationale": "街角红砖外墙、浅色角隅及双联圆头窗，灰色孟莎顶带白边老虎窗，首层深色木框玻璃餐厅。"
+    },
+    "193054137": {
+      "osmId": "193054137",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "193054138": {
+      "osmId": "193054138",
+      "name": "Harbor Court Hotel",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "256067709": {
+      "osmId": "256067709",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "256969674": {
+      "osmId": "256969674",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "260286438": {
+      "osmId": "260286438",
+      "name": "Hind Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "260291406": {
+      "osmId": "260291406",
+      "name": "Pacific Gas and Electric Company General Office Building Annex",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "260291407": {
+      "osmId": "260291407",
+      "name": "Matson Building Annex",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "260291408": {
+      "osmId": "260291408",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "260930240": {
+      "osmId": "260930240",
+      "name": "the Gateway vistaSouth",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "281243360": {
+      "osmId": "281243360",
+      "name": "Santa Rosa",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "436484074": {
+      "osmId": "436484074",
+      "name": "Citibank",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "558731934": {
+      "osmId": "558731934",
+      "name": "San Francisco Ferry Building",
+      "reference": "embarcadero-high",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_metal_anodized_silver",
+      "roofShape": "gable",
+      "heightM": 16.1,
+      "heightSource": "OSM main terminal building part way/24460886, excludes clock tower in generic LoD1",
+      "rationale": "2017年高位海岸实景显示钟塔四方立面、三座山墙端面及低矮长翼，码头平台、停车道路和海岸连续。"
+    },
+    "588363943": {
+      "osmId": "588363943",
+      "name": "The Gateway Center East",
+      "reference": "ferry-baybridge",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 12.93,
+      "heightSource": "DataSF matched podium sf16_bldgid 201006.0011626",
+      "rationale": "桥上高位实景显示渡轮大厦钟塔、长翼、码头水面与后方金融塔楼的实际位置和高度关系。近岸较高塔楼为白灰网格外墙、中部逐级顶层退台。"
+    },
+    "588365127": {
+      "osmId": "588365127",
+      "name": "The Gateway Center West",
+      "reference": "ferry-baybridge",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 13.09,
+      "heightSource": "DataSF matched podium sf16_bldgid 201006.0011570",
+      "rationale": "桥上高位实景显示渡轮大厦钟塔、长翼、码头水面与后方金融塔楼的实际位置和高度关系。近岸较高塔楼为白灰网格外墙、中部逐级顶层退台。"
+    },
+    "616812910": {
+      "osmId": "616812910",
+      "name": "Embarcadero Center 4",
+      "reference": "ec4",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "heightM": 173.7,
+      "heightSource": "CTBUH/CVU https://www.skyscrapercenter.com/building/four-embarcadero-center/2589",
+      "rationale": "宽侧立面多列细高窗，窄端明显多级退台，屋顶不同高度的竖条由45/42/40层构成。"
+    },
+    "941854099": {
+      "osmId": "941854099",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "941869555": {
+      "osmId": "941869555",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "944025918": {
+      "osmId": "944025918",
+      "name": "100 Pine Center",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1168879939": {
+      "osmId": "1168879939",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1177704958": {
+      "osmId": "1177704958",
+      "name": "Golden Gateway Garage",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1181064591": {
+      "osmId": "1181064591",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1181064592": {
+      "osmId": "1181064592",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1181064593": {
+      "osmId": "1181064593",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1181064594": {
+      "osmId": "1181064594",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1181064595": {
+      "osmId": "1181064595",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1193782921": {
+      "osmId": "1193782921",
+      "name": "Clay/Drumm",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1279447597": {
+      "osmId": "1279447597",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1279504248": {
+      "osmId": "1279504248",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1279504249": {
+      "osmId": "1279504249",
+      "name": "Matson Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1279504251": {
+      "osmId": "1279504251",
+      "name": "Pacific Gas and Electric Company General Office Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1279504526": {
+      "osmId": "1279504526",
+      "name": "388 Market Street",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "illuminated_crown",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1279505488": {
+      "osmId": "1279505488",
+      "name": "101 California",
+      "reference": "california",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 183,
+      "heightSource": "CTBUH/CVU https://www.skyscrapercenter.com/building/101-california-street/2208",
+      "rationale": "圆弧蓝灰玻璃墙面，外嵌窄花岗岩竖条和银灰水平边框；楼体屋顶轮廓圆整。"
+    },
+    "1391009943": {
+      "osmId": "1391009943",
+      "name": "Bar Sprezzatura - San Francisco",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1505475433": {
+      "osmId": "1505475433",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "53514704-18a5-4640-9fad-25d66cc682ef": {
+      "heightM": 1.5971786975860596,
+      "heightSource": "Overture Maps 2026-12-16.0 / Microsoft ML Buildings"
+    },
+    "201006.0001313": {
+      "heightM": 0.05,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0001382": {
+      "heightM": 0.04,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0002116": {
+      "heightM": 5.9,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0002299": {
+      "heightM": 0.05,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0003806": {
+      "heightM": 11.61,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0004564": {
+      "heightM": 0.06,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0005521": {
+      "heightM": 4.5,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0008789": {
+      "heightM": 7.02,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0009288": {
+      "heightM": 6.33,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0175578": {
+      "heightM": 1.72,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    }
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "schemaVersion": "theworld.city-index/v1",
+  "id": "north-america/united-states/california/san-francisco",
+  "name": "旧金山市",
+  "nameEn": "San Francisco, California, USA",
+  "adcode": "06075",
+  "updatedAt": "2026-12-31T15:20:58.686Z",
+  "districts": [
+    {
+      "id": "north-america/united-states/california/san-francisco/civic-plaza",
+      "name": "旧金山市 · 市政广场（Civic Center Plaza）",
+      "nameEn": "San Francisco, California — Civic Center Plaza",
+      "adcode": "06075",
+      "continent": "north-america",
+      "country": "united-states",
+      "province": "california",
+      "city": "san-francisco",
+      "district": "civic-plaza",
+      "status": "ready",
+      "mount": "inline",
+      "path": "north-america/united-states/california/san-francisco/civic-plaza",
+      "manifest": "manifest.json",
+      "bounds": [
+        -122.4214,
+        37.778,
+        -122.4149,
+        37.7818
+      ],
+      "origin": {
+        "lon": -122.41815,
+        "lat": 37.7799,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 54,
+        "buildingsMidCount": 47,
+        "landmarkCutouts": 7,
+        "landmarksCount": 7,
+        "landmarkBuildingsCount": 7,
+        "heightSources": {
+          "osm": 35,
+          "dsm": 0,
+          "typology": 3,
+          "reference": 16
+        },
+        "buildingArchetypes": {
+          "modern_curtain_tower": 26,
+          "civic_arena_hub": 13,
+          "academic_campus": 3,
+          "residential_balcony_tower": 5
+        },
+        "maxBuildingHeightM": 73,
+        "elevationRangeM": [
+          12.574,
+          28.681
+        ],
+        "bytes": {
+          "terrainLow": 279236,
+          "terrainMid": 1328112,
+          "water": 0,
+          "roads": 105888,
+          "buildingsLow": 231484,
+          "buildingsMid": 265168
+        },
+        "triangles": {
+          "terrainLow": 7120,
+          "terrainMid": 36592,
+          "water": 0,
+          "roads": 1026,
+          "buildingsLow": 2605,
+          "buildingsMid": 3469
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "north-america/united-states/california/san-francisco/ferry-building",
+      "name": "旧金山市 · 渡轮大厦与内河码头金融区",
+      "nameEn": "San Francisco, California — Ferry Building · Embarcadero",
+      "adcode": "06075",
+      "continent": "north-america",
+      "country": "united-states",
+      "province": "california",
+      "city": "san-francisco",
+      "district": "ferry-building",
+      "status": "ready",
+      "mount": "inline",
+      "path": "north-america/united-states/california/san-francisco/ferry-building",
+      "manifest": "manifest.json",
+      "bounds": [
+        -122.3995,
+        37.792,
+        -122.388,
+        37.7986
+      ],
+      "origin": {
+        "lon": -122.39375,
+        "lat": 37.7953,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 130,
+        "buildingsMidCount": 122,
+        "landmarkCutouts": 8,
+        "landmarksCount": 8,
+        "landmarkBuildingsCount": 8,
+        "heightSources": {
+          "osm": 92,
+          "dsm": 0,
+          "typology": 17,
+          "reference": 21
+        },
+        "buildingArchetypes": {
+          "industrial_depot": 3,
+          "modern_curtain_tower": 62,
+          "tech_headquarters": 2,
+          "residential_balcony_tower": 26,
+          "commercial_mall": 3,
+          "academic_campus": 9,
+          "jiangnan_heritage": 17
+        },
+        "maxBuildingHeightM": 183,
+        "elevationRangeM": [
+          -2.4,
+          8.208
+        ],
+        "bytes": {
+          "terrainLow": 310096,
+          "terrainMid": 1052184,
+          "water": 9060,
+          "roads": 180688,
+          "buildingsLow": 401008,
+          "buildingsMid": 732420
+        },
+        "triangles": {
+          "terrainLow": 6000,
+          "terrainMid": 25013,
+          "water": 184,
+          "roads": 1774,
+          "buildingsLow": 4463,
+          "buildingsMid": 9749
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "north-america/united-states/california/san-francisco/golden-gate-south",
+      "name": "旧金山 · 金门大桥南岸与普雷西迪奥",
+      "nameEn": "San Francisco · Golden Gate South and Presidio",
+      "adcode": "06075",
+      "continent": "north-america",
+      "country": "united-states",
+      "province": "california",
+      "city": "san-francisco",
+      "district": "golden-gate-south",
+      "status": "ready",
+      "mount": "inline",
+      "path": "north-america/united-states/california/san-francisco/golden-gate-south",
+      "manifest": "manifest.json",
+      "bounds": [
+        -122.481,
+        37.805,
+        -122.4704,
+        37.812
+      ],
+      "origin": {
+        "lon": -122.47569999999999,
+        "lat": 37.808499999999995,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 112,
+        "buildingsMidCount": 101,
+        "landmarkCutouts": 11,
+        "landmarksCount": 7,
+        "landmarkBuildingsCount": 6,
+        "heightSources": {
+          "osm": 64,
+          "dsm": 0,
+          "typology": 42,
+          "reference": 6
+        },
+        "buildingArchetypes": {
+          "residential_balcony_tower": 90,
+          "jiangnan_heritage": 5,
+          "academic_campus": 6
+        },
+        "maxBuildingHeightM": 48.6,
+        "elevationRangeM": [
+          -1.6,
+          68.213
+        ],
+        "bytes": {
+          "terrainLow": 171900,
+          "terrainMid": 702572,
+          "water": 3280,
+          "roads": 191300,
+          "buildingsLow": 253992,
+          "buildingsMid": 386060
+        },
+        "triangles": {
+          "terrainLow": 3866,
+          "terrainMid": 18278,
+          "water": 44,
+          "roads": 1880,
+          "buildingsLow": 2768,
+          "buildingsMid": 5093
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    },
+    {
+      "id": "north-america/united-states/california/san-francisco/pier-39",
+      "name": "美国旧金山市（渔人码头 · 39 号码头）",
+      "nameEn": "San Francisco - Pier 39, Fisherman's Wharf",
+      "adcode": "06075",
+      "continent": "north-america",
+      "country": "united-states",
+      "province": "california",
+      "city": "san-francisco",
+      "district": "pier-39",
+      "status": "ready",
+      "mount": "inline",
+      "path": "north-america/united-states/california/san-francisco/pier-39",
+      "manifest": "manifest.json",
+      "bounds": [
+        -122.414,
+        37.807,
+        -122.408,
+        37.812
+      ],
+      "origin": {
+        "lon": -122.411,
+        "lat": 37.8095,
+        "altM": 0
+      },
+      "lods": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "stats": {
+        "buildingsCount": 42,
+        "buildingsMidCount": 39,
+        "landmarkCutouts": 3,
+        "landmarksCount": 3,
+        "landmarkBuildingsCount": 3,
+        "heightSources": {
+          "osm": 0,
+          "dsm": 0,
+          "typology": 0,
+          "reference": 42
+        },
+        "buildingArchetypes": {
+          "industrial_depot": 5,
+          "commercial_mall": 30,
+          "academic_campus": 1,
+          "residential_balcony_tower": 2,
+          "civic_arena_hub": 1
+        },
+        "maxBuildingHeightM": 15.8,
+        "elevationRangeM": [
+          -1.07,
+          5.848
+        ],
+        "bytes": {
+          "terrainLow": 318944,
+          "terrainMid": 940824,
+          "water": 15048,
+          "roads": 55888,
+          "buildingsLow": 151532,
+          "buildingsMid": 209496
+        },
+        "triangles": {
+          "terrainLow": 5622,
+          "terrainMid": 20932,
+          "water": 381,
+          "roads": 538,
+          "buildingsLow": 1688,
+          "buildingsMid": 2746
+        }
+      },
+      "tags": [
+        "threejs",
+        "glb",
+        "terrain",
+        "lod1",
+        "lod2",
+        "lod3-landmarks"
+      ]
+    }
+  ]
+}

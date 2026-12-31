@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "north-america/united-states/california/san-francisco/pier-39",
+  "adcode": "06075",
+  "name": "美国旧金山市（渔人码头 · 39 号码头）",
+  "nameEn": "San Francisco - Pier 39, Fisherman's Wharf",
+  "updatedAt": "2026-12-31T15:23:04Z",
+  "summary": {
+    "heroLandmarksCount": 3,
+    "batchBuildingsCount": 42
+  },
+  "landmarks": [
+    {
+      "buildingId": "06075-aquarium-of-the-bay",
+      "slug": "aquarium-of-the-bay",
+      "tier": "LoD3-Hero",
+      "name": "旧金山湾水族馆",
+      "nameEn": "Aquarium of the Bay",
+      "lon": -122.40931930511886,
+      "lat": 37.80878133338692,
+      "heightM": 14.21,
+      "triangles": 29062,
+      "bytes": 2202672,
+      "sha256": "ec848fea19b589f0c95ea8cb7e092cd13cb2db8345cb102a7d8ec9971d63c6e3",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/aquarium-of-the-bay.json",
+      "glbFile": "landmarks/aquarium-of-the-bay.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-fog-harbor-fish-house",
+      "slug": "fog-harbor-fish-house",
+      "tier": "LoD3-Hero",
+      "name": "雾港海鲜餐厅所在建筑",
+      "nameEn": "Fog Harbor Fish House Building",
+      "lon": -122.41029900724,
+      "lat": 37.8089958782384,
+      "heightM": 11.84,
+      "triangles": 29720,
+      "bytes": 2256224,
+      "sha256": "c7b61b093b72ba04d85fabc995a28e4818dddd1e09526492267ef1bcf09bbc49",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/fog-harbor-fish-house.json",
+      "glbFile": "landmarks/fog-harbor-fish-house.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-pier39-building-m",
+      "slug": "pier39-building-m",
+      "tier": "LoD3-Hero",
+      "name": "39号码头 M 栋",
+      "nameEn": "Pier 39 Building M (Bubba Gump / 7D)",
+      "lon": -122.41037807856063,
+      "lat": 37.81104186563193,
+      "heightM": 11.89,
+      "triangles": 46223,
+      "bytes": 3489132,
+      "sha256": "e0332da5aae969d3d4df8e9f9fca6e25262348b8225062c92d06f87571ee59fe",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/pier39-building-m.json",
+      "glbFile": "landmarks/pier39-building-m.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "06075-osm-dsm-urban-buildings",
+      "buildingsCount": 42,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

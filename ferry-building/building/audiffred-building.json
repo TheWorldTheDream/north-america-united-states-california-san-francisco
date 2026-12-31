@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-audiffred-building",
+  "slug": "audiffred-building",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/ferry-building",
+  "adcode": "06075",
+  "name": "奥迪弗雷德历史建筑",
+  "nameEn": "Audiffred Building",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39277476148915,
+    "lat": 37.793321548474204,
+    "baseAltM": 3.153,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      193054136
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "Audiffred Building",
+    "architecturalHeightM": 13.5,
+    "floors": 3,
+    "structuralSystem": "Historic three-storey brick commercial corner building with French mansard roof and ornate storefronts.",
+    "keyFeaturesVerified": [
+      "San Francisco Landmark No.7. Local historic photo shows red brick, ivory stone quoins, paired arched second-floor windows, mansard roof dormers, intricate pale cornice and dark street-level storefront structure.",
+      "OSM way/193054136 identifies the exact rectangular footprint with three storeys."
+    ],
+    "modelAssumptions": [
+      "Height 13.5m estimated from three publicly verified storeys and visual proportions, not survey. Roof pitch, ornamental frieze, dormer spacing, street sign placement are approximations; signage omitted.",
+      "Original deterministic geometry built from exact OSM footprint and actual tagged building parts where available. Each interior layout, window spacing, mechanical detail and local plaza props are exterior visual estimates, not an engineering reconstruction.",
+      "USGS 1m bare-earth NAVD88 samples set the location and local ground. Actual facade materials observed in photographs are represented by shared TheWorld PBR materials, without image projection.",
+      "No photograph AGL independently confirmed. Higher camera sources are identified when available."
+    ],
+    "referenceSources": [
+      "https://sfplanninggis.org/docs/landmarks_and_districts/LM7.pdf",
+      "https://noehill.com/sf/landmarks/sf007.asp",
+      "https://www.openstreetmap.org/way/193054136"
+    ],
+    "nightLighting": {
+      "signature": "Original controllable warm window, entrance and architectural edge illumination; specific individual luminaire positions are exterior visual estimates.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary",
+        "architectural_luminaire"
+      ]
+    },
+    "photoReferences": [
+      {
+        "license": "Reference-only; rights retained",
+        "observation": "街角红砖外墙、浅色角隅及双联圆头窗，灰色孟莎顶带白边老虎窗，首层深色木框玻璃餐厅。",
+        "cameraView": "地面街景，拍摄高度未知。",
+        "cameraHeightAGLM": null,
+        "url": "https://noehill.com/sf/landmarks/sf007.asp",
+        "author": "NoeHill in San Francisco / site photographer",
+        "usage": "Architectural observation only, no original image pixel reused."
+      },
+      {
+        "license": "Reference-only; rights retained",
+        "observation": "店面细高深色柱、白色分格及装饰石材带，入口凹进街边橱窗框。",
+        "cameraView": "近地门厅视角，AGL未知。",
+        "cameraHeightAGLM": null,
+        "url": "https://noehill.com/sf/landmarks/sf007.asp",
+        "author": "NoeHill in San Francisco / site photographer",
+        "usage": "Architectural observation only, no original image pixel reused."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/audiffred-building.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/ferry-building/landmarks/audiffred-building.glb",
+    "sha256": "9b573ffa7c405fe870ab416f109898d0df747d964e1aa8e110318b8f947c1616",
+    "bytes": 471252,
+    "vertices": 12086,
+    "triangles": 6210,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary",
+      "mat_concrete_architectural"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_ferry_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T15:21:16Z"
+  }
+}

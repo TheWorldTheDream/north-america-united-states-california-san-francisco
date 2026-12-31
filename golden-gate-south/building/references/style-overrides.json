@@ -1,0 +1,781 @@
+{
+  "schemaVersion": "theworld.building-style-overrides/v1",
+  "regionId": "north-america/united-states/california/san-francisco/golden-gate-south",
+  "generatedAt": "2026-12-31T15:20:21Z",
+  "summary": {
+    "totalOverrides": 19,
+    "byArchetype": {
+      "commercial_mall": 1,
+      "modern_curtain_tower": 18
+    }
+  },
+  "overrides": {
+    "32777524": {
+      "osmId": "32777524",
+      "name": "Warming Hut",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "gabled",
+      "rationale": "Urban shopping mall -> full-perimeter retail storefront arcade + stone/glass upper levels",
+      "reference": "OpenStreetMap gabled roof tag; Warming Hut waterfront photographic evidence (regional low-rise material approximation)"
+    },
+    "112072207": {
+      "osmId": "112072207",
+      "name": "Round House Café",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "Reviewed visitor-plaza building photos",
+      "heightM": 6.82,
+      "heightSource": "Photo-audited mapped landmark height estimate",
+      "heightEvidence": "photo-based approximation"
+    },
+    "112072211": {
+      "osmId": "112072211",
+      "name": "Bridge Patrol",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "Golden Gate Bridge documented concrete infrastructure"
+    },
+    "112072220": {
+      "osmId": "112072220",
+      "name": "Bridge Café",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "Reviewed visitor-plaza building photos"
+    },
+    "164569681": {
+      "osmId": "164569681",
+      "name": "Welcome Center",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "Reviewed visitor-plaza building photos",
+      "heightM": 5.27,
+      "heightSource": "Photo-audited mapped landmark height estimate",
+      "heightEvidence": "photo-based approximation"
+    },
+    "246184925": {
+      "osmId": "246184925",
+      "name": "",
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "gabled",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "OpenStreetMap gabled roof tag; Warming Hut waterfront photographic evidence (regional low-rise material approximation)"
+    },
+    "258562267": {
+      "osmId": "258562267",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288312881": {
+      "osmId": "288312881",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325569": {
+      "osmId": "288325569",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "6247445": {
+      "osmId": "6247445",
+      "name": "Battery Marcus Miller",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "OpenStreetMap historic fort/bunker tags; NPS Presidio history",
+      "heightM": 1.25,
+      "heightSource": "Matched DataSF historic 2010 footprint 201006.0003167 (other same battery components range 0.9–1.96 m)",
+      "heightEvidence": "historic measurement"
+    },
+    "420287682": {
+      "osmId": "420287682",
+      "name": "Battery Cranston",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 3.56,
+      "heightSource": "Matched DataSF historic 2010 height record 201006.0002590",
+      "reference": "OpenStreetMap historic fort/bunker tags; NPS Presidio history"
+    },
+    "1331438173": {
+      "osmId": "1331438173",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "1560010162": {
+      "osmId": "1560010162",
+      "name": "Pylon S1",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "Golden Gate Bridge documented concrete infrastructure",
+      "heightM": 5.0,
+      "heightSource": "Simplified low LoD1 engineering footprint; covered by full bridge LoD3",
+      "heightEvidence": "context approximation"
+    },
+    "1560010163": {
+      "osmId": "1560010163",
+      "name": "Pylon S1",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "Golden Gate Bridge documented concrete infrastructure",
+      "heightM": 5.0,
+      "heightSource": "Simplified low LoD1 engineering footprint; covered by full bridge LoD3",
+      "heightEvidence": "context approximation"
+    },
+    "1560010164": {
+      "osmId": "1560010164",
+      "name": "Pylon S2",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "Golden Gate Bridge documented concrete infrastructure",
+      "heightM": 5.0,
+      "heightSource": "Simplified low LoD1 engineering footprint; covered by full bridge LoD3",
+      "heightEvidence": "context approximation"
+    },
+    "1560010165": {
+      "osmId": "1560010165",
+      "name": "Pylon S2",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "Golden Gate Bridge documented concrete infrastructure",
+      "heightM": 5.0,
+      "heightSource": "Simplified low LoD1 engineering footprint; covered by full bridge LoD3",
+      "heightEvidence": "context approximation"
+    },
+    "1560010167": {
+      "osmId": "1560010167",
+      "name": "South Anchorage",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "Golden Gate Bridge documented concrete infrastructure",
+      "heightM": 5.0,
+      "heightSource": "Simplified low LoD1 engineering footprint; covered by full bridge LoD3",
+      "heightEvidence": "context approximation"
+    },
+    "1563531775": {
+      "osmId": "1563531775",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "5504536": {
+      "osmId": "5504536",
+      "name": "Fort Point",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "reference": "OpenStreetMap historic fort/bunker tags; NPS Presidio history"
+    },
+    "547fd4a8-a618-4dbe-a447-6546cea2f3bf": {
+      "heightM": 2.0,
+      "heightSource": "Overture Maps 2026-12-16.0 / Microsoft ML Buildings",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "201006.0161202": {
+      "heightM": 4.08,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "201006.0162213": {
+      "heightM": 3.54,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "201006.0165506": {
+      "heightM": 2.43,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "25814380": {
+      "heightM": 0.01,
+      "heightSource": "OSM mapped near-zero-height footprint tag",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "32777525": {
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "gabled",
+      "reference": "OpenStreetMap gabled roof tag; Warming Hut waterfront photographic evidence (regional low-rise material approximation)"
+    },
+    "246184924": {
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "gabled",
+      "reference": "OpenStreetMap gabled roof tag; Warming Hut waterfront photographic evidence (regional low-rise material approximation)"
+    },
+    "288311790": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288311791": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 3.1,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "288311799": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 3.1,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "288311800": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288311801": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 3.1,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "288311802": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 4.4,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "288311804": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288311806": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 3.1,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "288311807": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 3.1,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "288312875": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288312877": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288312878": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288312879": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288321287": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321288": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321289": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321291": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321292": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321294": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321295": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321296": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321297": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321298": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321299": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321300": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321301": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321302": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321311": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321312": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321313": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321314": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321315": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321318": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321319": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321320": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288321321": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321322": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288321323": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade"
+    },
+    "288325534": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325547": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 3.1,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "288325550": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325551": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325552": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325554": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 2.5,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "288325555": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325556": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325558": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 4.4,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "288325559": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325560": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325561": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325562": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325563": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 2.5,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "288325564": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325565": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 3.1,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "288325566": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 0.98,
+      "heightSource": "Matched DataSF historic 2010 footprint 201006.0163291",
+      "heightEvidence": "historic measurement"
+    },
+    "288325567": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 1.63,
+      "heightSource": "Matched DataSF historic 2010 footprint 201006.0163292",
+      "heightEvidence": "historic measurement"
+    },
+    "288325568": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325570": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 4.4,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "288325571": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325572": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288325573": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "288378137": {
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "gabled",
+      "reference": "OpenStreetMap gabled roof tag; Warming Hut waterfront photographic evidence (regional low-rise material approximation)"
+    },
+    "288378138": {
+      "archetype": "jiangnan_heritage",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "gabled",
+      "reference": "OpenStreetMap gabled roof tag; Warming Hut waterfront photographic evidence (regional low-rise material approximation)"
+    },
+    "420287703": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 3.1,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "420287705": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 3.56,
+      "heightSource": "Matched DataSF historic 2010 footprint 201006.0002590",
+      "heightEvidence": "historic measurement"
+    },
+    "824720140": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade",
+      "heightM": 9.69,
+      "heightSource": "Matched DataSF historic 2010 footprint 201006.0017836",
+      "heightEvidence": "historic measurement"
+    },
+    "824720141": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade",
+      "heightM": 9.57,
+      "heightSource": "Matched DataSF historic 2010 footprint 201006.0024484",
+      "heightEvidence": "historic measurement"
+    },
+    "824720142": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade",
+      "heightM": 7.5,
+      "heightSource": "Matched DataSF historic 2010 footprint 201006.0009430",
+      "heightEvidence": "historic measurement"
+    },
+    "824720143": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade",
+      "heightM": 6.6,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "824720144": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade",
+      "heightM": 4.4,
+      "heightSource": "Presidio low-rise context estimate from footprint size and local historic architecture; no survey height",
+      "heightEvidence": "typological approximation"
+    },
+    "824720145": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "Presidio military housing blocks and mapped address; generic cream residential facade",
+      "heightM": 6.34,
+      "heightSource": "Matched DataSF historic 2010 footprint 201006.0009168",
+      "heightEvidence": "historic measurement"
+    },
+    "920648688": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "1387335714": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 2.65,
+      "heightSource": "Photographed toll booth size estimate",
+      "heightEvidence": "photo-based approximation"
+    },
+    "1387335715": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 2.65,
+      "heightSource": "Photographed toll booth size estimate",
+      "heightEvidence": "photo-based approximation"
+    },
+    "1387335716": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 2.65,
+      "heightSource": "Photographed toll booth size estimate",
+      "heightEvidence": "photo-based approximation"
+    },
+    "1387335717": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 2.65,
+      "heightSource": "Photographed toll booth size estimate",
+      "heightEvidence": "photo-based approximation"
+    },
+    "1387335718": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 2.65,
+      "heightSource": "Photographed toll booth size estimate",
+      "heightEvidence": "photo-based approximation"
+    },
+    "1387335719": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 2.65,
+      "heightSource": "Photographed toll booth size estimate",
+      "heightEvidence": "photo-based approximation"
+    },
+    "1387335720": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 2.65,
+      "heightSource": "Photographed toll booth size estimate",
+      "heightEvidence": "photo-based approximation"
+    },
+    "1387335721": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate",
+      "heightM": 2.65,
+      "heightSource": "Photographed toll booth size estimate",
+      "heightEvidence": "photo-based approximation"
+    },
+    "1510808976": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    },
+    "1510835476": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "reference": "Low-rise Presidio background typology; neutral material estimate"
+    }
+  },
+  "usage": "OSM roof tags and original height observations supplemented with matched GERS/DataSF heights. Presidio low-rise context; canonical archetype names are generator algorithm labels."
+}

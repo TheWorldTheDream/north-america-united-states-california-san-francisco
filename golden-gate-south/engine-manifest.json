@@ -1,0 +1,495 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "north-america/united-states/california/san-francisco/golden-gate-south",
+  "name": "旧金山 · 金门大桥南岸与普雷西迪奥",
+  "nameEn": "San Francisco · Golden Gate South and Presidio",
+  "wgs84Origin": {
+    "lon": -122.47569999999999,
+    "lat": 37.808499999999995,
+    "altM": 0.0
+  },
+  "bounds": [
+    -122.481,
+    37.805,
+    -122.4704,
+    37.812
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "fort-point",
+      "name": "波因特堡",
+      "nameEn": "Fort Point National Historic Site",
+      "file": "landmarks/fort-point.glb",
+      "wgs84": {
+        "lon": -122.47711171210187,
+        "lat": 37.81055341170117,
+        "baseAltM": 4.643
+      },
+      "threejs": {
+        "positionM": [
+          -124.316,
+          4.643,
+          -227.914
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          124.316,
+          4.643,
+          -227.914
+        ],
+        "worldEnuPositionM": [
+          -124.316,
+          4.643,
+          227.914
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          22791.4,
+          -12431.6,
+          464.3
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "round-house-cafe",
+      "name": "圆屋咖啡馆",
+      "nameEn": "Round House Cafe",
+      "file": "landmarks/round-house-cafe.glb",
+      "wgs84": {
+        "lon": -122.47567573760155,
+        "lat": 37.80778455489735,
+        "baseAltM": 54.79
+      },
+      "threejs": {
+        "positionM": [
+          2.137,
+          54.79,
+          79.409
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2.137,
+          54.79,
+          79.409
+        ],
+        "worldEnuPositionM": [
+          2.137,
+          54.79,
+          -79.409
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -7940.93,
+          213.66,
+          5479.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "golden-gate-welcome-center",
+      "name": "金门大桥游客中心",
+      "nameEn": "Golden Gate Bridge Welcome Center",
+      "file": "landmarks/golden-gate-welcome-center.glb",
+      "wgs84": {
+        "lon": -122.47486449726092,
+        "lat": 37.80777691006302,
+        "baseAltM": 49.46
+      },
+      "threejs": {
+        "positionM": [
+          73.575,
+          49.46,
+          80.258
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -73.575,
+          49.46,
+          80.258
+        ],
+        "worldEnuPositionM": [
+          73.575,
+          49.46,
+          -80.258
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -8025.78,
+          7357.48,
+          4946.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "bridge-cafe",
+      "name": "桥边咖啡馆",
+      "nameEn": "Bridge Cafe",
+      "file": "landmarks/bridge-cafe.glb",
+      "wgs84": {
+        "lon": -122.47520934882665,
+        "lat": 37.807533801683626,
+        "baseAltM": 49.833
+      },
+      "threejs": {
+        "positionM": [
+          43.207,
+          49.833,
+          107.241
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -43.207,
+          49.833,
+          107.241
+        ],
+        "worldEnuPositionM": [
+          43.207,
+          49.833,
+          -107.241
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -10724.11,
+          4320.7,
+          4983.3
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "golden-gate-administration",
+      "name": "金门大桥管理大楼",
+      "nameEn": "Toll Plaza Administration Building",
+      "file": "landmarks/golden-gate-administration.glb",
+      "wgs84": {
+        "lon": -122.47603624724,
+        "lat": 37.80710318948359,
+        "baseAltM": 55.19
+      },
+      "threejs": {
+        "positionM": [
+          -29.61,
+          55.19,
+          155.036
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          29.61,
+          55.19,
+          155.036
+        ],
+        "worldEnuPositionM": [
+          -29.61,
+          55.19,
+          -155.036
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -15503.6,
+          -2961.01,
+          5519.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "warming-hut",
+      "name": "暖屋咖啡书屋",
+      "nameEn": "Warming Hut",
+      "file": "landmarks/warming-hut.glb",
+      "wgs84": {
+        "lon": -122.47071093215314,
+        "lat": 37.80831729811989,
+        "baseAltM": 3.596
+      },
+      "threejs": {
+        "positionM": [
+          439.34,
+          3.596,
+          20.279
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -439.34,
+          3.596,
+          20.279
+        ],
+        "worldEnuPositionM": [
+          439.34,
+          3.596,
+          -20.279
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -2027.86,
+          43933.96,
+          359.6
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "golden-gate-bridge",
+      "name": "金门大桥",
+      "nameEn": "Golden Gate Bridge",
+      "file": "landmarks/golden-gate-bridge.glb",
+      "wgs84": {
+        "lon": -122.47735822221554,
+        "lat": 37.80941467963322,
+        "baseAltM": 0.969
+      },
+      "threejs": {
+        "positionM": [
+          -146.024,
+          0.969,
+          -101.523
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          146.024,
+          0.969,
+          -101.523
+        ],
+        "worldEnuPositionM": [
+          -146.024,
+          0.969,
+          101.523
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          10152.29,
+          -14602.38,
+          96.9
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        -2.136527351,
+        0.65985663,
+        -2.136422631,
+        0.659948118,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      0.8442250386,
+      -0.5359888844,
+      0.0,
+      0.0,
+      0.3285815848,
+      0.5175420781,
+      0.7900533777,
+      0.0,
+      -0.4234598285,
+      -0.6669828433,
+      0.6130380579,
+      0.0,
+      -2704288.739,
+      -4259469.4243,
+      3888760.276,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            -2.136527351,
+            0.65985663,
+            -2.136422631,
+            0.659948118,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            -2.136527351,
+            0.65985663,
+            -2.136422631,
+            0.659948118,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            -2.136527351,
+            0.65985663,
+            -2.136422631,
+            0.659948118,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            -2.136527351,
+            0.65985663,
+            -2.136422631,
+            0.659948118,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136527351,
+                0.65985663,
+                -2.136422631,
+                0.659948118,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136466601,
+                0.659866776,
+                -2.136424713,
+                0.659908664,
+                -20.0,
+                47.707
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              148.001,
+              -79.767,
+              3.497,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/aquarium-of-the-bay.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.1364837,
+                0.659870521,
+                -2.136441812,
+                0.659912409,
+                -20.0,
+                45.585
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              61.729,
+              -55.954,
+              3.745,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/fog-harbor-fish-house.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.13648508,
+                0.65990623,
+                -2.136443192,
+                0.659948118,
+                -20.0,
+                45.732
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              54.766,
+              171.136,
+              3.842,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/pier39-building-m.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

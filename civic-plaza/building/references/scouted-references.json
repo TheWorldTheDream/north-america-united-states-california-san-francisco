@@ -1,0 +1,503 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "north-america/united-states/california/san-francisco/civic-plaza",
+  "scoutedAt": "2026-12-31T15:19:12Z",
+  "landmarks": [
+    {
+      "id": "san-francisco-city-hall",
+      "name": "旧金山市政厅",
+      "nameEn": "San Francisco City Hall",
+      "lon": -122.41923927072455,
+      "lat": 37.779276316428565,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:San Francisco City Hall, aerial shot.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+          "artistHtml": "Kitchen",
+          "license": "CC BY 2.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/San_Francisco_City_Hall%2C_aerial_shot.jpg/960px-San_Francisco_City_Hall%2C_aerial_shot.jpg",
+          "observation": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible.",
+          "viewHeightEvidence": "Aerial/elevated photograph, 2006-02-05; no camera altitude recorded.",
+          "usage": "Reference-only visual inspection; no images included in GLBs."
+        },
+        {
+          "title": "File:Aerial view of the Beaux Arts Civic Center of SF.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+          "artistHtml": "Dllu",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg/960px-Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+          "observation": "2016 dusk view from 100 Van Ness: warm illuminated City Hall rotunda/dome, horizontal gold lighting at War Memorial arches, dark roof and lantern; Earl Warren light stone facade behind plaza.",
+          "viewHeightEvidence": "High building vantage; camera coordinate published, floor and altitude not documented.",
+          "usage": "Reference-only visual inspection; no images included in GLBs.",
+          "cameraLonLat": [
+            -122.419261,
+            37.77688
+          ],
+          "date": "2016-12-17"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.779276&lng=-122.419239&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.779276&mlon=-122.419239#map=18/37.779276/-122.419239",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.419239,
+            "camLat": 37.778507,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.420205,
+            "camLat": 37.779276,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.419239,
+            "camLat": 37.780045,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.418273,
+            "camLat": 37.779276,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "war-memorial-opera-house",
+      "name": "战争纪念歌剧院",
+      "nameEn": "War Memorial Opera House",
+      "lon": -122.42090460519178,
+      "lat": 37.778575123926174,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:War Memorial Opera House.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:War_Memorial_Opera_House.jpg",
+          "artistHtml": "Yair-haklai",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/War_Memorial_Opera_House.jpg/960px-War_Memorial_Opera_House.jpg",
+          "observation": "East facade: paired fluted giant columns, deep oversized upper round-arched galleries, rusticated ashlar, lower arched doors, dark ornate wall lanterns, continuous shallow entrance steps.",
+          "viewHeightEvidence": "Street-level view; precise height not documented.",
+          "usage": "Reference-only visual inspection; no images included in GLBs."
+        },
+        {
+          "title": "File:San Francisco City Hall, aerial shot.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+          "artistHtml": "Kitchen",
+          "license": "CC BY 2.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/San_Francisco_City_Hall%2C_aerial_shot.jpg/960px-San_Francisco_City_Hall%2C_aerial_shot.jpg",
+          "observation": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible.",
+          "viewHeightEvidence": "Aerial/elevated photograph, 2006-02-05; no camera altitude recorded.",
+          "usage": "Reference-only visual inspection; no images included in GLBs."
+        },
+        {
+          "title": "File:Aerial view of the Beaux Arts Civic Center of SF.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+          "artistHtml": "Dllu",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg/960px-Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+          "observation": "2016 dusk view from 100 Van Ness: warm illuminated City Hall rotunda/dome, horizontal gold lighting at War Memorial arches, dark roof and lantern; Earl Warren light stone facade behind plaza.",
+          "viewHeightEvidence": "High building vantage; camera coordinate published, floor and altitude not documented.",
+          "usage": "Reference-only visual inspection; no images included in GLBs.",
+          "cameraLonLat": [
+            -122.419261,
+            37.77688
+          ],
+          "date": "2016-12-17"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.778575&lng=-122.420905&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.778575&mlon=-122.420905#map=18/37.778575/-122.420905",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.420905,
+            "camLat": 37.777806,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.421871,
+            "camLat": 37.778575,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.420905,
+            "camLat": 37.779344,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.419939,
+            "camLat": 37.778575,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "war-memorial-veterans-building",
+      "name": "战争纪念退伍军人楼（赫布斯特剧院）",
+      "nameEn": "War Memorial Veterans Building / Herbst Theatre",
+      "lon": -122.42102073487453,
+      "lat": 37.779545779360554,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:War Memorial Veterans Building.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:War_Memorial_Veterans_Building.jpg",
+          "artistHtml": "Yair-haklai",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/War_Memorial_Veterans_Building.jpg/960px-War_Memorial_Veterans_Building.jpg",
+          "observation": "Independent east facade with paired column sets, large round-headed galleries, layered entrance stairs, dark slate-like mansard, no fly tower.",
+          "viewHeightEvidence": "Street-level view; precise height not documented.",
+          "usage": "Reference-only visual inspection; no images included in GLBs."
+        },
+        {
+          "title": "File:San Francisco City Hall, aerial shot.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+          "artistHtml": "Kitchen",
+          "license": "CC BY 2.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/San_Francisco_City_Hall%2C_aerial_shot.jpg/960px-San_Francisco_City_Hall%2C_aerial_shot.jpg",
+          "observation": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible.",
+          "viewHeightEvidence": "Aerial/elevated photograph, 2006-02-05; no camera altitude recorded.",
+          "usage": "Reference-only visual inspection; no images included in GLBs."
+        },
+        {
+          "title": "File:Aerial view of the Beaux Arts Civic Center of SF.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+          "artistHtml": "Dllu",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg/960px-Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+          "observation": "2016 dusk view from 100 Van Ness: warm illuminated City Hall rotunda/dome, horizontal gold lighting at War Memorial arches, dark roof and lantern; Earl Warren light stone facade behind plaza.",
+          "viewHeightEvidence": "High building vantage; camera coordinate published, floor and altitude not documented.",
+          "usage": "Reference-only visual inspection; no images included in GLBs.",
+          "cameraLonLat": [
+            -122.419261,
+            37.77688
+          ],
+          "date": "2016-12-17"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.779546&lng=-122.421021&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.779546&mlon=-122.421021#map=18/37.779546/-122.421021",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.421021,
+            "camLat": 37.778777,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.421987,
+            "camLat": 37.779546,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.421021,
+            "camLat": 37.780315,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.420055,
+            "camLat": 37.779546,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "asian-art-museum",
+      "name": "旧金山亚洲艺术博物馆（旧中央图书馆）",
+      "nameEn": "Asian Art Museum of San Francisco",
+      "lon": -122.41604412408441,
+      "lat": 37.78025326008589,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Aerial view of Asian Art Museum,, Memorial Day 2020 (cropped).jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Asian_Art_Museum%2C%2C_Memorial_Day_2020_(cropped).jpg",
+          "artistHtml": "Christopher Michel",
+          "license": "CC BY 2.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Aerial_view_of_Asian_Art_Museum%2C%2C_Memorial_Day_2020_(cropped).jpg/960px-Aerial_view_of_Asian_Art_Museum%2C%2C_Memorial_Day_2020_(cropped).jpg",
+          "observation": "Elevated close view confirms pale stone, long series of tall arched window bays with diagonal grille tracing, dark sloped roof perimeter, recessed light courts, glazed roof components and pale roof plant.",
+          "viewHeightEvidence": "2020-05-25 EXIF GPS altitude 103 m above MSL; USGS 1m ground at camera 16.448 m NAVD88, nominal 86.55 m AGL, or 87.52 m after local MSL→NAVD88 offset +0.969 m. EXIF datum/calibration uncertain; approximate below 100 m, not an exact measured flight height.",
+          "usage": "Reference-only visual inspection; no images included in GLBs.",
+          "cameraLonLat": [
+            -122.415837,
+            37.778988
+          ],
+          "gpsAltitudeM": 103,
+          "gpsAltitudeDatum": "MSL (EXIF)",
+          "groundNAVD88M": 16.448,
+          "estimatedAGLM": 87.52,
+          "cameraModel": "Hasselblad L1D-20c / DJI Mavic 2 Pro"
+        },
+        {
+          "title": "File:2017 Asian Art Museum.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2017_Asian_Art_Museum.jpg",
+          "artistHtml": "Beyond My Ken",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/2017_Asian_Art_Museum.jpg/960px-2017_Asian_Art_Museum.jpg",
+          "observation": "Long Beaux-Arts Granada-grey elevation: upper giant arched lattice windows, stone pilasters, square attic vents and carved cornice.",
+          "viewHeightEvidence": "Street-level view; precise height not documented.",
+          "usage": "Reference-only visual inspection; no images included in GLBs."
+        },
+        {
+          "title": "File:San Francisco City Hall, aerial shot.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+          "artistHtml": "Kitchen",
+          "license": "CC BY 2.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/San_Francisco_City_Hall%2C_aerial_shot.jpg/960px-San_Francisco_City_Hall%2C_aerial_shot.jpg",
+          "observation": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible.",
+          "viewHeightEvidence": "Aerial/elevated photograph, 2006-02-05; no camera altitude recorded.",
+          "usage": "Reference-only visual inspection; no images included in GLBs."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.780253&lng=-122.416044&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.780253&mlon=-122.416044#map=18/37.780253/-122.416044",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.416044,
+            "camLat": 37.779484,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.41701,
+            "camLat": 37.780253,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.416044,
+            "camLat": 37.781022,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.415078,
+            "camLat": 37.780253,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "san-francisco-main-library",
+      "name": "旧金山中央图书馆",
+      "nameEn": "San Francisco Public Library — Main Library",
+      "lon": -122.4157711683656,
+      "lat": 37.77912758235572,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:San Francisco Public Library - Main Branch, exterior, from Larkin Street.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Larkin_Street.jpg",
+          "artistHtml": "SparkFun Electronics",
+          "license": "CC BY 2.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Larkin_Street.jpg/960px-San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Larkin_Street.jpg",
+          "observation": "Sierra White granite modern civic elevation with four oversized lattice-headed central glazing strips and two side bays; tall projecting columns, triple doors, square parapet and shallow steps.",
+          "viewHeightEvidence": "Street-level view; precise height not documented.",
+          "usage": "Reference-only visual inspection; no images included in GLBs."
+        },
+        {
+          "title": "File:San Francisco Public Library - Main Branch, exterior, from Market Street.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Market_Street.jpg",
+          "artistHtml": "SparkFun Electronics",
+          "license": "CC BY 2.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Market_Street.jpg/960px-San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Market_Street.jpg",
+          "observation": "Market Street corner shows more contemporary rectilinear stone and glass arrangement, off-axis blocks and solid roofline.",
+          "viewHeightEvidence": "Street-level view; precise height not documented.",
+          "usage": "Reference-only visual inspection; no images included in GLBs."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.779128&lng=-122.415771&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.779128&mlon=-122.415771#map=18/37.779128/-122.415771",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.415771,
+            "camLat": 37.778359,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.416737,
+            "camLat": 37.779128,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.415771,
+            "camLat": 37.779897,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.414805,
+            "camLat": 37.779128,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "bill-graham-civic-auditorium",
+      "name": "比尔·格雷厄姆市政礼堂",
+      "nameEn": "Bill Graham Civic Auditorium",
+      "lon": -122.4173274548541,
+      "lat": 37.77805263796376,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Bill Graham Civic Auditorium (San Francisco).JPG",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bill_Graham_Civic_Auditorium_(San_Francisco).JPG",
+          "artistHtml": "Mike Hofmann (Sanfranman59)",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Bill_Graham_Civic_Auditorium_(San_Francisco).JPG/960px-Bill_Graham_Civic_Auditorium_(San_Francisco).JPG",
+          "observation": "North Civic Center facade: three huge arched grid-glazed bays, pale rusticated stone, flanking relief piers, ornate parapet and continuous entrance canopy.",
+          "viewHeightEvidence": "Street-level camera location from Commons 37.7788, -122.4181.",
+          "usage": "Reference-only visual inspection; no images included in GLBs."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.778053&lng=-122.417327&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.778053&mlon=-122.417327#map=18/37.778053/-122.417327",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.417327,
+            "camLat": 37.777284,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.418294,
+            "camLat": 37.778053,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.417327,
+            "camLat": 37.778822,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.416361,
+            "camLat": 37.778053,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "earl-warren-building",
+      "name": "厄尔·沃伦大厦（加州最高法院）",
+      "nameEn": "Earl Warren Building / California Supreme Court",
+      "lon": -122.41783733724779,
+      "lat": 37.7806656093044,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Earl Warren Building (San Francisco).JPG",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Earl_Warren_Building_(San_Francisco).JPG",
+          "artistHtml": "Mike Hofmann (Sanfranman59)",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Earl_Warren_Building_(San_Francisco).JPG/960px-Earl_Warren_Building_(San_Francisco).JPG",
+          "observation": "Low classical south facade facing plaza, long sequence of upper arched windows, rectangular attic row and three central arch doors. Taller modern Hiram Johnson tower is a separate adjacent building.",
+          "viewHeightEvidence": "Street-level view; precise height not documented.",
+          "usage": "Reference-only visual inspection; no images included in GLBs."
+        },
+        {
+          "title": "File:San Francisco City Hall, aerial shot.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+          "artistHtml": "Kitchen",
+          "license": "CC BY 2.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/San_Francisco_City_Hall%2C_aerial_shot.jpg/960px-San_Francisco_City_Hall%2C_aerial_shot.jpg",
+          "observation": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible.",
+          "viewHeightEvidence": "Aerial/elevated photograph, 2006-02-05; no camera altitude recorded.",
+          "usage": "Reference-only visual inspection; no images included in GLBs."
+        },
+        {
+          "title": "File:Aerial view of the Beaux Arts Civic Center of SF.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+          "artistHtml": "Dllu",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg/960px-Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+          "observation": "2016 dusk view from 100 Van Ness: warm illuminated City Hall rotunda/dome, horizontal gold lighting at War Memorial arches, dark roof and lantern; Earl Warren light stone facade behind plaza.",
+          "viewHeightEvidence": "High building vantage; camera coordinate published, floor and altitude not documented.",
+          "usage": "Reference-only visual inspection; no images included in GLBs.",
+          "cameraLonLat": [
+            -122.419261,
+            37.77688
+          ],
+          "date": "2016-12-17"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.780666&lng=-122.417837&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.780666&mlon=-122.417837#map=18/37.780666/-122.417837",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.417837,
+            "camLat": 37.779897,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.418803,
+            "camLat": 37.780666,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.417837,
+            "camLat": 37.781435,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.416871,
+            "camLat": 37.780666,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

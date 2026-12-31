@@ -1,0 +1,511 @@
+{
+  "schemaVersion": "theworld.building-style-overrides/v1",
+  "regionId": "north-america/united-states/california/san-francisco/civic-plaza",
+  "generatedAt": "2026-12-31T15:19:12Z",
+  "summary": {
+    "totalOverrides": 54,
+    "byArchetype": {
+      "civic_arena_hub": 20,
+      "modern_curtain_tower": 26,
+      "academic_campus": 3,
+      "residential_balcony_tower": 5
+    }
+  },
+  "overrides": {
+    "24446086": {
+      "osmId": "24446086",
+      "name": "San Francisco Public Library - Main Library",
+      "reference": "library-west",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 24.02,
+      "heightSource": "OSM body height / DataSF ynuv-fyni historic median roof heights; heritage audit links recorded in building dossier. Low tier body only.",
+      "rationale": "Sierra White granite modern civic elevation with four oversized lattice-headed central glazing strips and two side bays; tall projecting columns, triple doors, square parapet and shallow steps."
+    },
+    "24588037": {
+      "osmId": "24588037",
+      "name": "Asian Art Museum of San Francisco",
+      "reference": "asian-aerial",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 23.22,
+      "heightSource": "OSM body height / DataSF ynuv-fyni historic median roof heights; heritage audit links recorded in building dossier. Low tier body only.",
+      "rationale": "Elevated close view confirms pale stone, long series of tall arched window bays with diagonal grille tracing, dark sloped roof perimeter, recessed light courts, glazed roof components and pale roof plant."
+    },
+    "25759141": {
+      "osmId": "25759141",
+      "name": "Bill Graham Civic Auditorium",
+      "reference": "bga-front",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 22.99,
+      "heightSource": "OSM body height / DataSF ynuv-fyni historic median roof heights; heritage audit links recorded in building dossier. Low tier body only.",
+      "rationale": "North Civic Center facade: three huge arched grid-glazed bays, pale rusticated stone, flanking relief piers, ornate parapet and continuous entrance canopy."
+    },
+    "32865161": {
+      "osmId": "32865161",
+      "name": "War Memorial Opera House",
+      "reference": "opera",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 29.1,
+      "heightSource": "OSM body height / DataSF ynuv-fyni historic median roof heights; heritage audit links recorded in building dossier. Low tier body only.",
+      "rationale": "East facade: paired fluted giant columns, deep oversized upper round-arched galleries, rusticated ashlar, lower arched doors, dark ornate wall lanterns, continuous shallow entrance steps."
+    },
+    "32865757": {
+      "osmId": "32865757",
+      "name": "War Memorial Veterans Building Herbst Theatre",
+      "reference": "veterans",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 28.15,
+      "heightSource": "OSM body height / DataSF ynuv-fyni historic median roof heights; heritage audit links recorded in building dossier. Low tier body only.",
+      "rationale": "Independent east facade with paired column sets, large round-headed galleries, layered entrance stairs, dark slate-like mansard, no fly tower."
+    },
+    "35112013": {
+      "osmId": "35112013",
+      "name": "Yully Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "35112032": {
+      "osmId": "35112032",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "35176281": {
+      "osmId": "35176281",
+      "name": "",
+      "reference": "city-aerial",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "context": "Actual civic land-use tag and shared neighborhood stone palette, individual facade approximate.",
+      "rationale": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible."
+    },
+    "35176289": {
+      "osmId": "35176289",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "35176304": {
+      "osmId": "35176304",
+      "name": "Hiram W. Johnson State Office Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "35176496": {
+      "osmId": "35176496",
+      "name": "Donnelly Hotel",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "35176497": {
+      "osmId": "35176497",
+      "name": "Wells Fargo",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "108389188": {
+      "osmId": "108389188",
+      "name": "San Francisco Civic Center Courthouse",
+      "reference": "city-aerial",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "context": "Actual civic land-use tag and shared neighborhood stone palette, individual facade approximate.",
+      "rationale": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible."
+    },
+    "165846551": {
+      "osmId": "165846551",
+      "name": "Civic Center Power House",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "165846552": {
+      "osmId": "165846552",
+      "name": "UC Law San Francisco",
+      "reference": "city-aerial",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "context": "Actual civic land-use tag and shared neighborhood stone palette, individual facade approximate.",
+      "rationale": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible."
+    },
+    "165846553": {
+      "osmId": "165846553",
+      "name": "McAllister Hotel",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "165846555": {
+      "osmId": "165846555",
+      "name": "UC Law San Francisco",
+      "reference": "city-aerial",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "context": "Actual civic land-use tag and shared neighborhood stone palette, individual facade approximate.",
+      "rationale": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible."
+    },
+    "165846557": {
+      "osmId": "165846557",
+      "name": "Gilbert Baker Rainbow Flag Apartments",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "165846558": {
+      "osmId": "165846558",
+      "name": "Abigail Hotel",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "173725078": {
+      "osmId": "173725078",
+      "name": "San Francisco Public Utilities Commission Headquarters",
+      "reference": "city-aerial",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "context": "Actual civic land-use tag and shared neighborhood stone palette, individual facade approximate.",
+      "rationale": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible."
+    },
+    "173725084": {
+      "osmId": "173725084",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "173725086": {
+      "osmId": "173725086",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "255493390": {
+      "osmId": "255493390",
+      "name": "The Lofts at Seven",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "260137839": {
+      "osmId": "260137839",
+      "name": "Earl Warren Building",
+      "reference": "warren",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 25.11,
+      "heightSource": "OSM body height / DataSF ynuv-fyni historic median roof heights; heritage audit links recorded in building dossier. Low tier body only.",
+      "rationale": "Low classical south facade facing plaza, long sequence of upper arched windows, rectangular attic row and three central arch doors. Taller modern Hiram Johnson tower is a separate adjacent building."
+    },
+    "260146972": {
+      "osmId": "260146972",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "355209013": {
+      "osmId": "355209013",
+      "name": "The Corinthian",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "387313434": {
+      "osmId": "387313434",
+      "name": "UC Law San Francisco Parking Garage",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "397007754": {
+      "osmId": "397007754",
+      "name": "UC Law San Francisco Cotchett Law Center",
+      "reference": "city-aerial",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "context": "Actual civic land-use tag and shared neighborhood stone palette, individual facade approximate.",
+      "rationale": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible."
+    },
+    "7261820": {
+      "osmId": "7261820",
+      "name": "San Francisco City Hall",
+      "reference": "city-aerial",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 30.0,
+      "heightSource": "OSM body height / DataSF ynuv-fyni historic median roof heights; heritage audit links recorded in building dossier. Low tier body only.",
+      "rationale": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible."
+    },
+    "941705060": {
+      "osmId": "941705060",
+      "name": "Limoncello",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "941716707": {
+      "osmId": "941716707",
+      "name": "Civic Center Plaza Garage Kiosk",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1735766": {
+      "osmId": "1735766",
+      "name": "State of California Building",
+      "reference": "city-aerial",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "context": "Actual civic land-use tag and shared neighborhood stone palette, individual facade approximate.",
+      "rationale": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible."
+    },
+    "35112006": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Untagged building exterior approximated with neutral stone consistent with the local historic civic streetscape."
+    },
+    "35112065": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Untagged building exterior approximated with neutral stone consistent with the local historic civic streetscape."
+    },
+    "35176510": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Untagged building exterior approximated with neutral stone consistent with the local historic civic streetscape."
+    },
+    "165846559": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Untagged building exterior approximated with neutral stone consistent with the local historic civic streetscape."
+    },
+    "173725085": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Untagged building exterior approximated with neutral stone consistent with the local historic civic streetscape."
+    },
+    "173725090": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Untagged building exterior approximated with neutral stone consistent with the local historic civic streetscape."
+    },
+    "256045036": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Untagged building exterior approximated with neutral stone consistent with the local historic civic streetscape."
+    },
+    "256045037": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Untagged building exterior approximated with neutral stone consistent with the local historic civic streetscape."
+    },
+    "256477865": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Untagged building exterior approximated with neutral stone consistent with the local historic civic streetscape."
+    },
+    "256477868": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Untagged building exterior approximated with neutral stone consistent with the local historic civic streetscape."
+    },
+    "260138355": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Untagged building exterior approximated with neutral stone consistent with the local historic civic streetscape."
+    },
+    "260146978": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Untagged building exterior approximated with neutral stone consistent with the local historic civic streetscape."
+    },
+    "1547771522": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Untagged building exterior approximated with neutral stone consistent with the local historic civic streetscape."
+    },
+    "201006.0160392": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Historical municipal footprint/ground structure with source median height; retained as a real low mass.",
+      "heightM": 2.39,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0002499": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Historical municipal footprint/ground structure with source median height; retained as a real low mass.",
+      "heightM": 0.11,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0171692": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Historical municipal footprint/ground structure with source median height; retained as a real low mass.",
+      "heightM": 2.62,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0172027": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Historical municipal footprint/ground structure with source median height; retained as a real low mass.",
+      "heightM": 2.53,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0172091": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Historical municipal footprint/ground structure with source median height; retained as a real low mass.",
+      "heightM": 3.01,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0174007": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Historical municipal footprint/ground structure with source median height; retained as a real low mass.",
+      "heightM": 1.12,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0174594": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Historical municipal footprint/ground structure with source median height; retained as a real low mass.",
+      "heightM": 1.06,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0004483": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Historical municipal footprint/ground structure with source median height; retained as a real low mass.",
+      "heightM": 7.82,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    },
+    "201006.0174302": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Historical municipal footprint/ground structure with source median height; retained as a real low mass.",
+      "heightM": 1.44,
+      "heightSource": "DataSF ynuv-fyni hgt_median_m (historic model)"
+    }
+  }
+}

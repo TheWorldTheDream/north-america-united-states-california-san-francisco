@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-101-california",
+  "slug": "101-california",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/ferry-building",
+  "adcode": "06075",
+  "name": "加利福尼亚街101号",
+  "nameEn": "101 California Street",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39815559497767,
+    "lat": 37.792860471583815,
+    "baseAltM": 3.939,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      1279505488
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "101 California Street",
+    "architect": "Johnson/Burgee Architects",
+    "architecturalHeightM": 183.0,
+    "floors": 48,
+    "structuralSystem": "Steel-frame cylindrical office tower with glass and granite facade, low wing and sloping glazed atrium.",
+    "keyFeaturesVerified": [
+      "CTBUH records 183m and 48 floors. Professional photos show faceted circular glass tower with pale pink-gray granite vertical mullions and a separate lower base.",
+      "OSM parts 436484078 tower, 436484073 and 1279505487 low wings provide real surveyed building shapes, including serrated facade perimeter."
+    ],
+    "modelAssumptions": [
+      "Main tower follows mapped cylindrical plan simplified with a 0.95m tolerance, preserving area and main silhouette. Small attached four-floor wings and sloped glazed roof approximate external architectural geometry; exact atrium height, pane spacing and roof mechanical layout are not surveyed.",
+      "Original deterministic geometry built from exact OSM footprint and actual tagged building parts where available. Each interior layout, window spacing, mechanical detail and local plaza props are exterior visual estimates, not an engineering reconstruction.",
+      "USGS 1m bare-earth NAVD88 samples set the location and local ground. Actual facade materials observed in photographs are represented by shared TheWorld PBR materials, without image projection.",
+      "No photograph AGL independently confirmed. Higher camera sources are identified when available."
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/101-california-street/2208",
+      "https://www.openstreetmap.org/way/1279505488"
+    ],
+    "nightLighting": {
+      "signature": "Original controllable warm window, entrance and architectural edge illumination; specific individual luminaire positions are exterior visual estimates.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary",
+        "architectural_luminaire"
+      ]
+    },
+    "photoReferences": [
+      {
+        "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+        "observation": "圆弧蓝灰玻璃墙面，外嵌窄花岗岩竖条和银灰水平边框；楼体屋顶轮廓圆整。",
+        "cameraView": "地面仰拍的专业建筑实景，拍摄高度与时间未公布。",
+        "cameraHeightAGLM": null,
+        "url": "https://www.skyscrapercenter.com/building/101-california-street/2208",
+        "author": "Terri Meyer Boake / Council on Vertical Urbanism",
+        "usage": "Architectural observation only, no original image pixel reused."
+      },
+      {
+        "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+        "observation": "相对侧面视角显露圆柱体较直的切割边、成对竖条及贯通的窄凹槽。",
+        "cameraView": "地面仰拍的专业建筑实景，拍摄高度与时间未公布。",
+        "cameraHeightAGLM": null,
+        "url": "https://www.skyscrapercenter.com/building/101-california-street/2208",
+        "author": "Philip Oldfield / Council on Vertical Urbanism",
+        "usage": "Architectural observation only, no original image pixel reused."
+      },
+      {
+        "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+        "observation": "街面可辨四层低裙房，玻璃墙及粉灰石材窗框，圆塔与底部平台相接。",
+        "cameraView": "地面仰拍的专业建筑实景，拍摄高度与时间未公布。",
+        "cameraHeightAGLM": null,
+        "url": "https://www.skyscrapercenter.com/building/101-california-street/2208",
+        "author": "Terri Meyer Boake / Council on Vertical Urbanism",
+        "usage": "Architectural observation only, no original image pixel reused."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/101-california.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/ferry-building/landmarks/101-california.glb",
+    "sha256": "05ffe45b812917080974480269d236e58e2000e18b0bd194a2613841ed7ad6e8",
+    "bytes": 3867428,
+    "vertices": 101566,
+    "triangles": 50694,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_ferry_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T15:21:16Z"
+  }
+}

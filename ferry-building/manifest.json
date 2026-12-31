@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-973056a764cf",
+  "id": "north-america/united-states/california/san-francisco/ferry-building",
+  "adcode": "06075",
+  "name": "旧金山市 · 渡轮大厦与内河码头金融区",
+  "nameEn": "San Francisco, California — Ferry Building · Embarcadero",
+  "description": "旧金山渡轮大厦历史码头与内河码头金融区的连续实景区块，包含沿岸城市广场、阶梯冠办公楼、斜切旅馆及历史街角建筑。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "NAVD88 orthometric"
+  },
+  "origin": {
+    "lon": -122.39375,
+    "lat": 37.7953,
+    "altM": 0.0
+  },
+  "bounds": [
+    -122.3995,
+    37.792,
+    -122.388,
+    37.7986
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "旧金山湾 · 渡轮大厦与Embarcadero金融楼群",
+      "lon": -122.3866,
+      "lat": 37.7934,
+      "altM": 253,
+      "headingDeg": 286,
+      "pitchDeg": -15,
+      "distanceM": 756
+    },
+    "drone": {
+      "name": "湾岸低空穿越 · 港口与钟塔",
+      "lon": -122.3891,
+      "lat": 37.79245,
+      "altM": 84.5,
+      "headingDeg": 349.38,
+      "pitchDeg": -7,
+      "endLon": -122.3905,
+      "endLat": 37.79835,
+      "endAltM": 84.5
+    },
+    "drive": {
+      "name": "The Embarcadero · 面向渡轮大厦",
+      "lon": -122.39253,
+      "lat": 37.79391,
+      "altM": 3.336,
+      "headingDeg": 322.82,
+      "pitchDeg": 2,
+      "endLon": -122.39613,
+      "endLat": 37.79766,
+      "endAltM": 3.415
+    },
+    "walk": {
+      "name": "Market Street · 渡轮大厦入口",
+      "lon": -122.39565,
+      "lat": 37.79384,
+      "altM": 3.612,
+      "headingDeg": 45.84,
+      "pitchDeg": 4,
+      "endLon": -122.39393,
+      "endLat": 37.79516,
+      "endAltM": 3.695
+    },
+    "cruise": {
+      "name": "旧金山湾 · 渡轮码头",
+      "lon": -122.3894,
+      "lat": 37.7924,
+      "altM": 0.969,
+      "headingDeg": 357.66,
+      "pitchDeg": 5,
+      "endLon": -122.3897,
+      "endLat": 37.7982,
+      "endAltM": 0.969
+    },
+    "rafting": {
+      "name": "旧金山湾 · 沿港口巡游",
+      "lon": -122.3894,
+      "lat": 37.7924,
+      "altM": 0.969,
+      "headingDeg": 357.66,
+      "pitchDeg": 3,
+      "endLon": -122.3897,
+      "endLat": 37.7982,
+      "endAltM": 0.969
+    }
+  },
+  "stats": {
+    "buildingsCount": 130,
+    "buildingsMidCount": 122,
+    "landmarkCutouts": 8,
+    "landmarksCount": 8,
+    "landmarkBuildingsCount": 8,
+    "heightSources": {
+      "osm": 92,
+      "dsm": 0,
+      "typology": 17,
+      "reference": 21
+    },
+    "buildingArchetypes": {
+      "industrial_depot": 3,
+      "modern_curtain_tower": 62,
+      "tech_headquarters": 2,
+      "residential_balcony_tower": 26,
+      "commercial_mall": 3,
+      "academic_campus": 9,
+      "jiangnan_heritage": 17
+    },
+    "maxBuildingHeightM": 183.0,
+    "elevationRangeM": [
+      -2.4,
+      8.208
+    ],
+    "bytes": {
+      "terrainLow": 310096,
+      "terrainMid": 1052184,
+      "water": 9060,
+      "roads": 180688,
+      "buildingsLow": 401008,
+      "buildingsMid": 732420
+    },
+    "triangles": {
+      "terrainLow": 6000,
+      "terrainMid": 25013,
+      "water": 184,
+      "roads": 1774,
+      "buildingsLow": 4463,
+      "buildingsMid": 9749
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e",
+      "notes": "OSM 2026-12-26T00:00:00Z, BBBike extract. ODbL database lineage and produced geometrical work. Original archive and complete source inventory hashes in building/references/footprint-inventory.json."
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ],
+      "notes": "2026-12-16.0"
+    },
+    {
+      "name": "City and County of San Francisco Building Footprints",
+      "license": "PDDL-1.0",
+      "url": "https://data.sfgov.org/api/views/ynuv-fyni.json",
+      "dataAsOf": "2023-09-11",
+      "note": "Historic 2010 model. Supplements only within the four detailed blocks.",
+      "notes": "Historic 2010 model. Supplements only within the four detailed blocks."
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_NoCAL_Wildfires_B5b_2018/TIFF/USGS_1m_x55y419_CA_NoCAL_Wildfires_B5b_2018.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Original model geometry and materials. Reference photographs are consulted only for architectural facts; no photograph pixels are distributed."
+    }
+  ],
+  "waterLevelM": 0.969,
+  "minimumBuildingAreaM2": 0.1,
+  "cbdBoxes": [
+    [
+      -122.3995,
+      37.792,
+      -122.3943,
+      37.7965
+    ]
+  ],
+  "scenicBoxes": [],
+  "lighting": {
+    "glassGain": 0.14,
+    "facadeGain": 0.66,
+    "roadGain": 0.22
+  },
+  "maxShipOffsetM": 12
+}

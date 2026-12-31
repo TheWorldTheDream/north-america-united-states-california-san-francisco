@@ -1,0 +1,5114 @@
+{
+  "schemaVersion": "theworld.metro-engine-export/v1",
+  "regionId": "north-america/united-states/california/san-francisco",
+  "buildId": "metro-8d602621e531",
+  "name": "旧金山 · 金门湾与市中心",
+  "nameEn": "San Francisco Bay and Urban Core",
+  "wgs84Origin": {
+    "lon": -122.435,
+    "lat": 37.785,
+    "altM": 0
+  },
+  "bounds": [
+    -122.49,
+    37.735,
+    -122.38,
+    37.835
+  ],
+  "waterLevelM": 0.969,
+  "ogc3DTileset": "tileset.json",
+  "ogc3DTilesetLow": "tileset-low.json",
+  "coordinateConventions": {
+    "sourceGlb": "Right-handed glTF meters (+X East, +Y Up, -Z North).",
+    "unity": "Left-handed glTFast meters (-X East, +Y Up, -Z North).",
+    "unreal": "Left-handed UE5 centimeters (+X North, +Y East, +Z Up).",
+    "placement": "All positions are relative to the city origin. Apply translation and axis scale on the parent, then rotate its child GLB locally (T S R). Landmark positions already include the district offset.",
+    "verticalDatum": "NAVD88 orthometric",
+    "ecef": "One tangent plane at the city origin. Origin altitude used directly, without a geoid correction or Earth curvature within the scene.",
+    "water": "waterLevelM is a reflection reference. Preserve each GLB's river gradient and individual lake elevations. Per-tile waterElevationRangeM is absolute in the vertical datum."
+  },
+  "loadPolicy": {
+    "selection": "Choose one complete tier. All file paths resolve from this directory.",
+    "low": "Context terrain.low, water and buildings.low across the entire city.",
+    "high": "Context terrain.mid, water, roads and buildings.mid outside district cores, plus all districtLayers buildings.mid and all landmarks.",
+    "streaming": "For native high-tier streaming, a district's buildings.low may stand in while its buildings.mid and landmarks load. Swap them together. Both static tilesets contain complete tiers without temporary district meshes."
+  },
+  "contextTiles": [
+    {
+      "id": "r0c0",
+      "bounds": [
+        -122.49,
+        37.79,
+        -122.47166666666666,
+        37.835
+      ],
+      "wgs84Origin": {
+        "lon": -122.48083333333332,
+        "lat": 37.8125,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c0/terrain/terrain-low.glb",
+          "mid": "r0c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c0/buildings/low.glb",
+          "mid": "r0c0/buildings/mid.glb"
+        },
+        "water": "r0c0/water/water.glb",
+        "roads": "r0c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -4037.383,
+          0.0,
+          -3052.291
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00037079151,
+          1,
+          0.999995320306
+        ]
+      },
+      "unity": {
+        "positionM": [
+          4037.383,
+          0.0,
+          -3052.291
+        ],
+        "worldEnuPositionM": [
+          -4037.383,
+          0.0,
+          3052.291
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00037079151,
+          1,
+          0.999995320306
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          305229.06,
+          -403738.29,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995320306,
+          1.00037079151,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        0.969,
+        0.969
+      ]
+    },
+    {
+      "id": "r0c1",
+      "bounds": [
+        -122.47166666666666,
+        37.79,
+        -122.45333333333333,
+        37.835
+      ],
+      "wgs84Origin": {
+        "lon": -122.4625,
+        "lat": 37.8125,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c1/terrain/terrain-low.glb",
+          "mid": "r0c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c1/buildings/low.glb",
+          "mid": "r0c1/buildings/mid.glb"
+        },
+        "water": "r0c1/water/water.glb",
+        "roads": "r0c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2422.43,
+          0.0,
+          -3052.291
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00037079151,
+          1,
+          0.999995320306
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2422.43,
+          0.0,
+          -3052.291
+        ],
+        "worldEnuPositionM": [
+          -2422.43,
+          0.0,
+          3052.291
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00037079151,
+          1,
+          0.999995320306
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          305229.06,
+          -242242.97,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995320306,
+          1.00037079151,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        0.969,
+        22.5
+      ]
+    },
+    {
+      "id": "r0c2",
+      "bounds": [
+        -122.45333333333333,
+        37.79,
+        -122.435,
+        37.835
+      ],
+      "wgs84Origin": {
+        "lon": -122.44416666666666,
+        "lat": 37.8125,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c2/terrain/terrain-low.glb",
+          "mid": "r0c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c2/buildings/low.glb",
+          "mid": "r0c2/buildings/low.glb"
+        },
+        "water": "r0c2/water/water.glb",
+        "roads": "r0c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -807.477,
+          0.0,
+          -3052.291
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00037079151,
+          1,
+          0.999995320306
+        ]
+      },
+      "unity": {
+        "positionM": [
+          807.477,
+          0.0,
+          -3052.291
+        ],
+        "worldEnuPositionM": [
+          -807.477,
+          0.0,
+          3052.291
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00037079151,
+          1,
+          0.999995320306
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          305229.06,
+          -80747.66,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995320306,
+          1.00037079151,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        0.969,
+        6.974
+      ]
+    },
+    {
+      "id": "r0c3",
+      "bounds": [
+        -122.435,
+        37.79,
+        -122.41666666666666,
+        37.835
+      ],
+      "wgs84Origin": {
+        "lon": -122.42583333333333,
+        "lat": 37.8125,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c3/terrain/terrain-low.glb",
+          "mid": "r0c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c3/buildings/low.glb",
+          "mid": "r0c3/buildings/low.glb"
+        },
+        "water": "r0c3/water/water.glb",
+        "roads": "r0c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          807.477,
+          0.0,
+          -3052.291
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00037079151,
+          1,
+          0.999995320306
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -807.477,
+          0.0,
+          -3052.291
+        ],
+        "worldEnuPositionM": [
+          807.477,
+          0.0,
+          3052.291
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00037079151,
+          1,
+          0.999995320306
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          305229.06,
+          80747.66,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995320306,
+          1.00037079151,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        0.969,
+        99.115
+      ]
+    },
+    {
+      "id": "r0c4",
+      "bounds": [
+        -122.41666666666666,
+        37.79,
+        -122.39833333333333,
+        37.835
+      ],
+      "wgs84Origin": {
+        "lon": -122.4075,
+        "lat": 37.8125,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c4/terrain/terrain-low.glb",
+          "mid": "r0c4/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c4/buildings/low.glb",
+          "mid": "r0c4/buildings/mid.glb"
+        },
+        "water": "r0c4/water/water.glb",
+        "roads": "r0c4/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2422.43,
+          0.0,
+          -3052.291
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00037079151,
+          1,
+          0.999995320306
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2422.43,
+          0.0,
+          -3052.291
+        ],
+        "worldEnuPositionM": [
+          2422.43,
+          0.0,
+          3052.291
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00037079151,
+          1,
+          0.999995320306
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          305229.06,
+          242242.97,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995320306,
+          1.00037079151,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        0.969,
+        24.731
+      ]
+    },
+    {
+      "id": "r0c5",
+      "bounds": [
+        -122.39833333333333,
+        37.79,
+        -122.38,
+        37.835
+      ],
+      "wgs84Origin": {
+        "lon": -122.38916666666665,
+        "lat": 37.8125,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r0c5/terrain/terrain-low.glb",
+          "mid": "r0c5/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r0c5/buildings/low.glb",
+          "mid": "r0c5/buildings/mid.glb"
+        },
+        "water": "r0c5/water/water.glb",
+        "roads": "r0c5/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          4037.383,
+          0.0,
+          -3052.291
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00037079151,
+          1,
+          0.999995320306
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -4037.383,
+          0.0,
+          -3052.291
+        ],
+        "worldEnuPositionM": [
+          4037.383,
+          0.0,
+          3052.291
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00037079151,
+          1,
+          0.999995320306
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          305229.06,
+          403738.29,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995320306,
+          1.00037079151,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        0.969,
+        3.434
+      ]
+    },
+    {
+      "id": "r1c0",
+      "bounds": [
+        -122.49,
+        37.779,
+        -122.47166666666666,
+        37.79
+      ],
+      "wgs84Origin": {
+        "lon": -122.48083333333332,
+        "lat": 37.7845,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c0/terrain/terrain-low.glb",
+          "mid": "r1c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c0/buildings/low.glb",
+          "mid": "r1c0/buildings/low.glb"
+        },
+        "water": "r1c0/water/water.glb",
+        "roads": "r1c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -4037.383,
+          0.0,
+          55.496
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.99999326302,
+          1,
+          1.000000085075
+        ]
+      },
+      "unity": {
+        "positionM": [
+          4037.383,
+          0.0,
+          55.496
+        ],
+        "worldEnuPositionM": [
+          -4037.383,
+          0.0,
+          -55.496
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999326302,
+          1,
+          1.000000085075
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -5549.62,
+          -403738.29,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000000085075,
+          0.99999326302,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        0.969,
+        41.37
+      ]
+    },
+    {
+      "id": "r1c1",
+      "bounds": [
+        -122.47166666666666,
+        37.779,
+        -122.45333333333333,
+        37.79
+      ],
+      "wgs84Origin": {
+        "lon": -122.4625,
+        "lat": 37.7845,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c1/terrain/terrain-low.glb",
+          "mid": "r1c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c1/buildings/low.glb",
+          "mid": "r1c1/buildings/low.glb"
+        },
+        "water": "r1c1/water/water.glb",
+        "roads": "r1c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2422.43,
+          0.0,
+          55.496
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.99999326302,
+          1,
+          1.000000085075
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2422.43,
+          0.0,
+          55.496
+        ],
+        "worldEnuPositionM": [
+          -2422.43,
+          0.0,
+          -55.496
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999326302,
+          1,
+          1.000000085075
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -5549.62,
+          -242242.97,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000000085075,
+          0.99999326302,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        41.37,
+        41.37
+      ]
+    },
+    {
+      "id": "r1c2",
+      "bounds": [
+        -122.45333333333333,
+        37.779,
+        -122.435,
+        37.79
+      ],
+      "wgs84Origin": {
+        "lon": -122.44416666666666,
+        "lat": 37.7845,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c2/terrain/terrain-low.glb",
+          "mid": "r1c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c2/buildings/low.glb",
+          "mid": "r1c2/buildings/low.glb"
+        },
+        "roads": "r1c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -807.477,
+          0.0,
+          55.496
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.99999326302,
+          1,
+          1.000000085075
+        ]
+      },
+      "unity": {
+        "positionM": [
+          807.477,
+          0.0,
+          55.496
+        ],
+        "worldEnuPositionM": [
+          -807.477,
+          0.0,
+          -55.496
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999326302,
+          1,
+          1.000000085075
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -5549.62,
+          -80747.66,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000000085075,
+          0.99999326302,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r1c3",
+      "bounds": [
+        -122.435,
+        37.779,
+        -122.41666666666666,
+        37.79
+      ],
+      "wgs84Origin": {
+        "lon": -122.42583333333333,
+        "lat": 37.7845,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c3/terrain/terrain-low.glb",
+          "mid": "r1c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c3/buildings/low.glb",
+          "mid": "r1c3/buildings/mid.glb"
+        },
+        "water": "r1c3/water/water.glb",
+        "roads": "r1c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          807.477,
+          0.0,
+          55.496
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.99999326302,
+          1,
+          1.000000085075
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -807.477,
+          0.0,
+          55.496
+        ],
+        "worldEnuPositionM": [
+          807.477,
+          0.0,
+          -55.496
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999326302,
+          1,
+          1.000000085075
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -5549.62,
+          80747.66,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000000085075,
+          0.99999326302,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        55.303,
+        63.6
+      ]
+    },
+    {
+      "id": "r1c4",
+      "bounds": [
+        -122.41666666666666,
+        37.779,
+        -122.39833333333333,
+        37.79
+      ],
+      "wgs84Origin": {
+        "lon": -122.4075,
+        "lat": 37.7845,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c4/terrain/terrain-low.glb",
+          "mid": "r1c4/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c4/buildings/low.glb",
+          "mid": "r1c4/buildings/mid.glb"
+        },
+        "water": "r1c4/water/water.glb",
+        "roads": "r1c4/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2422.43,
+          0.0,
+          55.496
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.99999326302,
+          1,
+          1.000000085075
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2422.43,
+          0.0,
+          55.496
+        ],
+        "worldEnuPositionM": [
+          2422.43,
+          0.0,
+          -55.496
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999326302,
+          1,
+          1.000000085075
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -5549.62,
+          242242.97,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000000085075,
+          0.99999326302,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        0.969,
+        26.295
+      ]
+    },
+    {
+      "id": "r1c5",
+      "bounds": [
+        -122.39833333333333,
+        37.779,
+        -122.38,
+        37.79
+      ],
+      "wgs84Origin": {
+        "lon": -122.38916666666665,
+        "lat": 37.7845,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r1c5/terrain/terrain-low.glb",
+          "mid": "r1c5/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r1c5/buildings/low.glb",
+          "mid": "r1c5/buildings/low.glb"
+        },
+        "water": "r1c5/water/water.glb",
+        "roads": "r1c5/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          4037.383,
+          0.0,
+          55.496
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.99999326302,
+          1,
+          1.000000085075
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -4037.383,
+          0.0,
+          55.496
+        ],
+        "worldEnuPositionM": [
+          4037.383,
+          0.0,
+          -55.496
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999326302,
+          1,
+          1.000000085075
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -5549.62,
+          403738.29,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000000085075,
+          0.99999326302,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        0.969,
+        18.092
+      ]
+    },
+    {
+      "id": "r2c0",
+      "bounds": [
+        -122.49,
+        37.768,
+        -122.47166666666666,
+        37.779
+      ],
+      "wgs84Origin": {
+        "lon": -122.48083333333332,
+        "lat": 37.7735,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c0/terrain/terrain-low.glb",
+          "mid": "r2c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c0/buildings/low.glb",
+          "mid": "r2c0/buildings/low.glb"
+        },
+        "water": "r2c0/water/water.glb",
+        "roads": "r2c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -4037.383,
+          0.0,
+          1276.412
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999845091741,
+          1,
+          1.000001956622
+        ]
+      },
+      "unity": {
+        "positionM": [
+          4037.383,
+          0.0,
+          1276.412
+        ],
+        "worldEnuPositionM": [
+          -4037.383,
+          0.0,
+          -1276.412
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999845091741,
+          1,
+          1.000001956622
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -127641.24,
+          -403738.29,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000001956622,
+          0.999845091741,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        59.924,
+        113.936
+      ]
+    },
+    {
+      "id": "r2c1",
+      "bounds": [
+        -122.47166666666666,
+        37.768,
+        -122.45333333333333,
+        37.779
+      ],
+      "wgs84Origin": {
+        "lon": -122.4625,
+        "lat": 37.7735,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c1/terrain/terrain-low.glb",
+          "mid": "r2c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c1/buildings/low.glb",
+          "mid": "r2c1/buildings/low.glb"
+        },
+        "water": "r2c1/water/water.glb",
+        "roads": "r2c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2422.43,
+          0.0,
+          1276.412
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999845091741,
+          1,
+          1.000001956622
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2422.43,
+          0.0,
+          1276.412
+        ],
+        "worldEnuPositionM": [
+          -2422.43,
+          0.0,
+          -1276.412
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999845091741,
+          1,
+          1.000001956622
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -127641.24,
+          -242242.97,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000001956622,
+          0.999845091741,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        69.406,
+        87.01
+      ]
+    },
+    {
+      "id": "r2c2",
+      "bounds": [
+        -122.45333333333333,
+        37.768,
+        -122.435,
+        37.779
+      ],
+      "wgs84Origin": {
+        "lon": -122.44416666666666,
+        "lat": 37.7735,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c2/terrain/terrain-low.glb",
+          "mid": "r2c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c2/buildings/low.glb",
+          "mid": "r2c2/buildings/low.glb"
+        },
+        "water": "r2c2/water/water.glb",
+        "roads": "r2c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -807.477,
+          0.0,
+          1276.412
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999845091741,
+          1,
+          1.000001956622
+        ]
+      },
+      "unity": {
+        "positionM": [
+          807.477,
+          0.0,
+          1276.412
+        ],
+        "worldEnuPositionM": [
+          -807.477,
+          0.0,
+          -1276.412
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999845091741,
+          1,
+          1.000001956622
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -127641.24,
+          -80747.66,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000001956622,
+          0.999845091741,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        57.35,
+        57.35
+      ]
+    },
+    {
+      "id": "r2c3",
+      "bounds": [
+        -122.435,
+        37.768,
+        -122.41666666666666,
+        37.779
+      ],
+      "wgs84Origin": {
+        "lon": -122.42583333333333,
+        "lat": 37.7735,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c3/terrain/terrain-low.glb",
+          "mid": "r2c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c3/buildings/low.glb",
+          "mid": "r2c3/buildings/mid.glb"
+        },
+        "water": "r2c3/water/water.glb",
+        "roads": "r2c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          807.477,
+          0.0,
+          1276.412
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999845091741,
+          1,
+          1.000001956622
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -807.477,
+          0.0,
+          1276.412
+        ],
+        "worldEnuPositionM": [
+          807.477,
+          0.0,
+          -1276.412
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999845091741,
+          1,
+          1.000001956622
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -127641.24,
+          80747.66,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000001956622,
+          0.999845091741,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        42.605,
+        42.605
+      ]
+    },
+    {
+      "id": "r2c4",
+      "bounds": [
+        -122.41666666666666,
+        37.768,
+        -122.39833333333333,
+        37.779
+      ],
+      "wgs84Origin": {
+        "lon": -122.4075,
+        "lat": 37.7735,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c4/terrain/terrain-low.glb",
+          "mid": "r2c4/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c4/buildings/low.glb",
+          "mid": "r2c4/buildings/mid.glb"
+        },
+        "water": "r2c4/water/water.glb",
+        "roads": "r2c4/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2422.43,
+          0.0,
+          1276.412
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999845091741,
+          1,
+          1.000001956622
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2422.43,
+          0.0,
+          1276.412
+        ],
+        "worldEnuPositionM": [
+          2422.43,
+          0.0,
+          -1276.412
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999845091741,
+          1,
+          1.000001956622
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -127641.24,
+          242242.97,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000001956622,
+          0.999845091741,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        0.969,
+        0.969
+      ]
+    },
+    {
+      "id": "r2c5",
+      "bounds": [
+        -122.39833333333333,
+        37.768,
+        -122.38,
+        37.779
+      ],
+      "wgs84Origin": {
+        "lon": -122.38916666666665,
+        "lat": 37.7735,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r2c5/terrain/terrain-low.glb",
+          "mid": "r2c5/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r2c5/buildings/low.glb",
+          "mid": "r2c5/buildings/low.glb"
+        },
+        "water": "r2c5/water/water.glb",
+        "roads": "r2c5/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          4037.383,
+          0.0,
+          1276.412
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999845091741,
+          1,
+          1.000001956622
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -4037.383,
+          0.0,
+          1276.412
+        ],
+        "worldEnuPositionM": [
+          4037.383,
+          0.0,
+          -1276.412
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999845091741,
+          1,
+          1.000001956622
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -127641.24,
+          403738.29,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000001956622,
+          0.999845091741,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        0.969,
+        0.969
+      ]
+    },
+    {
+      "id": "r3c0",
+      "bounds": [
+        -122.49,
+        37.757,
+        -122.47166666666666,
+        37.768
+      ],
+      "wgs84Origin": {
+        "lon": -122.48083333333332,
+        "lat": 37.7625,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r3c0/terrain/terrain-low.glb",
+          "mid": "r3c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r3c0/buildings/low.glb",
+          "mid": "r3c0/buildings/low.glb"
+        },
+        "water": "r3c0/water/water.glb",
+        "roads": "r3c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -4037.383,
+          0.0,
+          2497.329
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999697001332,
+          1,
+          1.000003827986
+        ]
+      },
+      "unity": {
+        "positionM": [
+          4037.383,
+          0.0,
+          2497.329
+        ],
+        "worldEnuPositionM": [
+          -4037.383,
+          0.0,
+          -2497.329
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999697001332,
+          1,
+          1.000003827986
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -249732.87,
+          -403738.29,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000003827986,
+          0.999697001332,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        44.71,
+        87.01
+      ]
+    },
+    {
+      "id": "r3c1",
+      "bounds": [
+        -122.47166666666666,
+        37.757,
+        -122.45333333333333,
+        37.768
+      ],
+      "wgs84Origin": {
+        "lon": -122.4625,
+        "lat": 37.7625,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r3c1/terrain/terrain-low.glb",
+          "mid": "r3c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r3c1/buildings/low.glb",
+          "mid": "r3c1/buildings/low.glb"
+        },
+        "water": "r3c1/water/water.glb",
+        "roads": "r3c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2422.43,
+          0.0,
+          2497.329
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999697001332,
+          1,
+          1.000003827986
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2422.43,
+          0.0,
+          2497.329
+        ],
+        "worldEnuPositionM": [
+          -2422.43,
+          0.0,
+          -2497.329
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999697001332,
+          1,
+          1.000003827986
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -249732.87,
+          -242242.97,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000003827986,
+          0.999697001332,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        62.323,
+        72.951
+      ]
+    },
+    {
+      "id": "r3c2",
+      "bounds": [
+        -122.45333333333333,
+        37.757,
+        -122.435,
+        37.768
+      ],
+      "wgs84Origin": {
+        "lon": -122.44416666666666,
+        "lat": 37.7625,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r3c2/terrain/terrain-low.glb",
+          "mid": "r3c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r3c2/buildings/low.glb",
+          "mid": "r3c2/buildings/low.glb"
+        },
+        "roads": "r3c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -807.477,
+          0.0,
+          2497.329
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999697001332,
+          1,
+          1.000003827986
+        ]
+      },
+      "unity": {
+        "positionM": [
+          807.477,
+          0.0,
+          2497.329
+        ],
+        "worldEnuPositionM": [
+          -807.477,
+          0.0,
+          -2497.329
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999697001332,
+          1,
+          1.000003827986
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -249732.87,
+          -80747.66,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000003827986,
+          0.999697001332,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r3c3",
+      "bounds": [
+        -122.435,
+        37.757,
+        -122.41666666666666,
+        37.768
+      ],
+      "wgs84Origin": {
+        "lon": -122.42583333333333,
+        "lat": 37.7625,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r3c3/terrain/terrain-low.glb",
+          "mid": "r3c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r3c3/buildings/low.glb",
+          "mid": "r3c3/buildings/low.glb"
+        },
+        "roads": "r3c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          807.477,
+          0.0,
+          2497.329
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999697001332,
+          1,
+          1.000003827986
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -807.477,
+          0.0,
+          2497.329
+        ],
+        "worldEnuPositionM": [
+          807.477,
+          0.0,
+          -2497.329
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999697001332,
+          1,
+          1.000003827986
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -249732.87,
+          80747.66,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000003827986,
+          0.999697001332,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r3c4",
+      "bounds": [
+        -122.41666666666666,
+        37.757,
+        -122.39833333333333,
+        37.768
+      ],
+      "wgs84Origin": {
+        "lon": -122.4075,
+        "lat": 37.7625,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r3c4/terrain/terrain-low.glb",
+          "mid": "r3c4/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r3c4/buildings/low.glb",
+          "mid": "r3c4/buildings/low.glb"
+        },
+        "roads": "r3c4/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2422.43,
+          0.0,
+          2497.329
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999697001332,
+          1,
+          1.000003827986
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2422.43,
+          0.0,
+          2497.329
+        ],
+        "worldEnuPositionM": [
+          2422.43,
+          0.0,
+          -2497.329
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999697001332,
+          1,
+          1.000003827986
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -249732.87,
+          242242.97,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000003827986,
+          0.999697001332,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r3c5",
+      "bounds": [
+        -122.39833333333333,
+        37.757,
+        -122.38,
+        37.768
+      ],
+      "wgs84Origin": {
+        "lon": -122.38916666666665,
+        "lat": 37.7625,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r3c5/terrain/terrain-low.glb",
+          "mid": "r3c5/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r3c5/buildings/low.glb",
+          "mid": "r3c5/buildings/low.glb"
+        },
+        "water": "r3c5/water/water.glb",
+        "roads": "r3c5/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          4037.383,
+          0.0,
+          2497.329
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999697001332,
+          1,
+          1.000003827986
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -4037.383,
+          0.0,
+          2497.329
+        ],
+        "worldEnuPositionM": [
+          4037.383,
+          0.0,
+          -2497.329
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999697001332,
+          1,
+          1.000003827986
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -249732.87,
+          403738.29,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000003827986,
+          0.999697001332,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        0.969,
+        0.969
+      ]
+    },
+    {
+      "id": "r4c0",
+      "bounds": [
+        -122.49,
+        37.746,
+        -122.47166666666666,
+        37.757
+      ],
+      "wgs84Origin": {
+        "lon": -122.48083333333332,
+        "lat": 37.7515,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r4c0/terrain/terrain-low.glb",
+          "mid": "r4c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r4c0/buildings/low.glb",
+          "mid": "r4c0/buildings/low.glb"
+        },
+        "roads": "r4c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -4037.383,
+          0.0,
+          3718.245
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999548991744,
+          1,
+          1.000005699165
+        ]
+      },
+      "unity": {
+        "positionM": [
+          4037.383,
+          0.0,
+          3718.245
+        ],
+        "worldEnuPositionM": [
+          -4037.383,
+          0.0,
+          -3718.245
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999548991744,
+          1,
+          1.000005699165
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -371824.49,
+          -403738.29,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005699165,
+          0.999548991744,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r4c1",
+      "bounds": [
+        -122.47166666666666,
+        37.746,
+        -122.45333333333333,
+        37.757
+      ],
+      "wgs84Origin": {
+        "lon": -122.4625,
+        "lat": 37.7515,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r4c1/terrain/terrain-low.glb",
+          "mid": "r4c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r4c1/buildings/low.glb",
+          "mid": "r4c1/buildings/low.glb"
+        },
+        "water": "r4c1/water/water.glb",
+        "roads": "r4c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2422.43,
+          0.0,
+          3718.245
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999548991744,
+          1,
+          1.000005699165
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2422.43,
+          0.0,
+          3718.245
+        ],
+        "worldEnuPositionM": [
+          -2422.43,
+          0.0,
+          -3718.245
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999548991744,
+          1,
+          1.000005699165
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -371824.49,
+          -242242.97,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005699165,
+          0.999548991744,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        113.39,
+        113.39
+      ]
+    },
+    {
+      "id": "r4c2",
+      "bounds": [
+        -122.45333333333333,
+        37.746,
+        -122.435,
+        37.757
+      ],
+      "wgs84Origin": {
+        "lon": -122.44416666666666,
+        "lat": 37.7515,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r4c2/terrain/terrain-low.glb",
+          "mid": "r4c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r4c2/buildings/low.glb",
+          "mid": "r4c2/buildings/low.glb"
+        },
+        "water": "r4c2/water/water.glb",
+        "roads": "r4c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -807.477,
+          0.0,
+          3718.245
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999548991744,
+          1,
+          1.000005699165
+        ]
+      },
+      "unity": {
+        "positionM": [
+          807.477,
+          0.0,
+          3718.245
+        ],
+        "worldEnuPositionM": [
+          -807.477,
+          0.0,
+          -3718.245
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999548991744,
+          1,
+          1.000005699165
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -371824.49,
+          -80747.66,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005699165,
+          0.999548991744,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        234.044,
+        234.044
+      ]
+    },
+    {
+      "id": "r4c3",
+      "bounds": [
+        -122.435,
+        37.746,
+        -122.41666666666666,
+        37.757
+      ],
+      "wgs84Origin": {
+        "lon": -122.42583333333333,
+        "lat": 37.7515,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r4c3/terrain/terrain-low.glb",
+          "mid": "r4c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r4c3/buildings/low.glb",
+          "mid": "r4c3/buildings/low.glb"
+        },
+        "roads": "r4c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          807.477,
+          0.0,
+          3718.245
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999548991744,
+          1,
+          1.000005699165
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -807.477,
+          0.0,
+          3718.245
+        ],
+        "worldEnuPositionM": [
+          807.477,
+          0.0,
+          -3718.245
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999548991744,
+          1,
+          1.000005699165
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -371824.49,
+          80747.66,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005699165,
+          0.999548991744,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r4c4",
+      "bounds": [
+        -122.41666666666666,
+        37.746,
+        -122.39833333333333,
+        37.757
+      ],
+      "wgs84Origin": {
+        "lon": -122.4075,
+        "lat": 37.7515,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r4c4/terrain/terrain-low.glb",
+          "mid": "r4c4/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r4c4/buildings/low.glb",
+          "mid": "r4c4/buildings/low.glb"
+        },
+        "roads": "r4c4/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2422.43,
+          0.0,
+          3718.245
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999548991744,
+          1,
+          1.000005699165
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2422.43,
+          0.0,
+          3718.245
+        ],
+        "worldEnuPositionM": [
+          2422.43,
+          0.0,
+          -3718.245
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999548991744,
+          1,
+          1.000005699165
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -371824.49,
+          242242.97,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005699165,
+          0.999548991744,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r4c5",
+      "bounds": [
+        -122.39833333333333,
+        37.746,
+        -122.38,
+        37.757
+      ],
+      "wgs84Origin": {
+        "lon": -122.38916666666665,
+        "lat": 37.7515,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r4c5/terrain/terrain-low.glb",
+          "mid": "r4c5/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r4c5/buildings/low.glb",
+          "mid": "r4c5/buildings/low.glb"
+        },
+        "water": "r4c5/water/water.glb",
+        "roads": "r4c5/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          4037.383,
+          0.0,
+          3718.245
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999548991744,
+          1,
+          1.000005699165
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -4037.383,
+          0.0,
+          3718.245
+        ],
+        "worldEnuPositionM": [
+          4037.383,
+          0.0,
+          -3718.245
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999548991744,
+          1,
+          1.000005699165
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -371824.49,
+          403738.29,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000005699165,
+          0.999548991744,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        0.969,
+        0.969
+      ]
+    },
+    {
+      "id": "r5c0",
+      "bounds": [
+        -122.49,
+        37.735,
+        -122.47166666666666,
+        37.746
+      ],
+      "wgs84Origin": {
+        "lon": -122.48083333333332,
+        "lat": 37.7405,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r5c0/terrain/terrain-low.glb",
+          "mid": "r5c0/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r5c0/buildings/low.glb",
+          "mid": "r5c0/buildings/low.glb"
+        },
+        "water": "r5c0/water/water.glb",
+        "roads": "r5c0/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -4037.383,
+          0.0,
+          4939.161
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999401062932,
+          1,
+          1.00000757016
+        ]
+      },
+      "unity": {
+        "positionM": [
+          4037.383,
+          0.0,
+          4939.161
+        ],
+        "worldEnuPositionM": [
+          -4037.383,
+          0.0,
+          -4939.161
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999401062932,
+          1,
+          1.00000757016
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -493916.12,
+          -403738.29,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00000757016,
+          0.999401062932,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        11.63,
+        37.028
+      ]
+    },
+    {
+      "id": "r5c1",
+      "bounds": [
+        -122.47166666666666,
+        37.735,
+        -122.45333333333333,
+        37.746
+      ],
+      "wgs84Origin": {
+        "lon": -122.4625,
+        "lat": 37.7405,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r5c1/terrain/terrain-low.glb",
+          "mid": "r5c1/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r5c1/buildings/low.glb",
+          "mid": "r5c1/buildings/low.glb"
+        },
+        "roads": "r5c1/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -2422.43,
+          0.0,
+          4939.161
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999401062932,
+          1,
+          1.00000757016
+        ]
+      },
+      "unity": {
+        "positionM": [
+          2422.43,
+          0.0,
+          4939.161
+        ],
+        "worldEnuPositionM": [
+          -2422.43,
+          0.0,
+          -4939.161
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999401062932,
+          1,
+          1.00000757016
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -493916.12,
+          -242242.97,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00000757016,
+          0.999401062932,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r5c2",
+      "bounds": [
+        -122.45333333333333,
+        37.735,
+        -122.435,
+        37.746
+      ],
+      "wgs84Origin": {
+        "lon": -122.44416666666666,
+        "lat": 37.7405,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r5c2/terrain/terrain-low.glb",
+          "mid": "r5c2/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r5c2/buildings/low.glb",
+          "mid": "r5c2/buildings/low.glb"
+        },
+        "roads": "r5c2/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          -807.477,
+          0.0,
+          4939.161
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999401062932,
+          1,
+          1.00000757016
+        ]
+      },
+      "unity": {
+        "positionM": [
+          807.477,
+          0.0,
+          4939.161
+        ],
+        "worldEnuPositionM": [
+          -807.477,
+          0.0,
+          -4939.161
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999401062932,
+          1,
+          1.00000757016
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -493916.12,
+          -80747.66,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00000757016,
+          0.999401062932,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r5c3",
+      "bounds": [
+        -122.435,
+        37.735,
+        -122.41666666666666,
+        37.746
+      ],
+      "wgs84Origin": {
+        "lon": -122.42583333333333,
+        "lat": 37.7405,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r5c3/terrain/terrain-low.glb",
+          "mid": "r5c3/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r5c3/buildings/low.glb",
+          "mid": "r5c3/buildings/low.glb"
+        },
+        "roads": "r5c3/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          807.477,
+          0.0,
+          4939.161
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999401062932,
+          1,
+          1.00000757016
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -807.477,
+          0.0,
+          4939.161
+        ],
+        "worldEnuPositionM": [
+          807.477,
+          0.0,
+          -4939.161
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999401062932,
+          1,
+          1.00000757016
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -493916.12,
+          80747.66,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00000757016,
+          0.999401062932,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r5c4",
+      "bounds": [
+        -122.41666666666666,
+        37.735,
+        -122.39833333333333,
+        37.746
+      ],
+      "wgs84Origin": {
+        "lon": -122.4075,
+        "lat": 37.7405,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r5c4/terrain/terrain-low.glb",
+          "mid": "r5c4/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r5c4/buildings/low.glb",
+          "mid": "r5c4/buildings/low.glb"
+        },
+        "roads": "r5c4/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          2422.43,
+          0.0,
+          4939.161
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999401062932,
+          1,
+          1.00000757016
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2422.43,
+          0.0,
+          4939.161
+        ],
+        "worldEnuPositionM": [
+          2422.43,
+          0.0,
+          -4939.161
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999401062932,
+          1,
+          1.00000757016
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -493916.12,
+          242242.97,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00000757016,
+          0.999401062932,
+          1
+        ]
+      }
+    },
+    {
+      "id": "r5c5",
+      "bounds": [
+        -122.39833333333333,
+        37.735,
+        -122.38,
+        37.746
+      ],
+      "wgs84Origin": {
+        "lon": -122.38916666666665,
+        "lat": 37.7405,
+        "altM": 0
+      },
+      "baseLayers": {
+        "terrain": {
+          "low": "r5c5/terrain/terrain-low.glb",
+          "mid": "r5c5/terrain/terrain-mid.glb"
+        },
+        "buildings": {
+          "low": "r5c5/buildings/low.glb",
+          "mid": "r5c5/buildings/low.glb"
+        },
+        "water": "r5c5/water/water.glb",
+        "roads": "r5c5/roads/roads.glb"
+      },
+      "threejs": {
+        "positionM": [
+          4037.383,
+          0.0,
+          4939.161
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999401062932,
+          1,
+          1.00000757016
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -4037.383,
+          0.0,
+          4939.161
+        ],
+        "worldEnuPositionM": [
+          4037.383,
+          0.0,
+          -4939.161
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999401062932,
+          1,
+          1.00000757016
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -493916.12,
+          403738.29,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00000757016,
+          0.999401062932,
+          1
+        ]
+      },
+      "waterElevationRangeM": [
+        0.969,
+        4.57
+      ]
+    }
+  ],
+  "districtLayers": [
+    {
+      "id": "north-america/united-states/california/san-francisco/civic-plaza",
+      "bounds": [
+        -122.4214,
+        37.778,
+        -122.4149,
+        37.7818
+      ],
+      "wgs84Origin": {
+        "lon": -122.41815,
+        "lat": 37.7799,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../civic-plaza/buildings/mid.glb",
+          "low": "../civic-plaza/buildings/low.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          1484.289,
+          0.0,
+          566.061
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1484.289,
+          0.0,
+          566.061
+        ],
+        "worldEnuPositionM": [
+          1484.289,
+          0.0,
+          -566.061
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -56606.12,
+          148428.88,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000000867744,
+          0.999931290644,
+          1
+        ]
+      }
+    },
+    {
+      "id": "north-america/united-states/california/san-francisco/pier-39",
+      "bounds": [
+        -122.414,
+        37.807,
+        -122.408,
+        37.812
+      ],
+      "wgs84Origin": {
+        "lon": -122.411,
+        "lat": 37.8095,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../pier-39/buildings/mid.glb",
+          "low": "../pier-39/buildings/low.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          2114.12,
+          0.0,
+          -2719.313
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000330316928,
+          1,
+          0.999995830874
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2114.12,
+          0.0,
+          -2719.313
+        ],
+        "worldEnuPositionM": [
+          2114.12,
+          0.0,
+          2719.313
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000330316928,
+          1,
+          0.999995830874
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          271931.34,
+          211412.05,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995830874,
+          1.000330316928,
+          1
+        ]
+      }
+    },
+    {
+      "id": "north-america/united-states/california/san-francisco/ferry-building",
+      "bounds": [
+        -122.3995,
+        37.792,
+        -122.388,
+        37.7986
+      ],
+      "wgs84Origin": {
+        "lon": -122.39375,
+        "lat": 37.7953,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../ferry-building/buildings/mid.glb",
+          "low": "../ferry-building/buildings/low.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          3633.645,
+          0.0,
+          -1143.222
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000138818998,
+          1,
+          0.999998247376
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -3633.645,
+          0.0,
+          -1143.222
+        ],
+        "worldEnuPositionM": [
+          3633.645,
+          0.0,
+          1143.222
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000138818998,
+          1,
+          0.999998247376
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          114322.16,
+          363364.46,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999998247376,
+          1.000138818998,
+          1
+        ]
+      }
+    },
+    {
+      "id": "north-america/united-states/california/san-francisco/golden-gate-south",
+      "bounds": [
+        -122.481,
+        37.805,
+        -122.4704,
+        37.812
+      ],
+      "wgs84Origin": {
+        "lon": -122.47569999999999,
+        "lat": 37.808499999999995,
+        "altM": 0.0
+      },
+      "baseLayers": {
+        "buildings": {
+          "mid": "../golden-gate-south/buildings/mid.glb",
+          "low": "../golden-gate-south/buildings/low.glb"
+        }
+      },
+      "threejs": {
+        "positionM": [
+          -3585.196,
+          0.0,
+          -2608.321
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unity": {
+        "positionM": [
+          3585.196,
+          0.0,
+          -2608.321
+        ],
+        "worldEnuPositionM": [
+          -3585.196,
+          0.0,
+          2608.321
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          260832.11,
+          -358519.6,
+          0.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999600106,
+          1.00031682674,
+          1
+        ]
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "san-francisco-city-hall",
+      "districtId": "north-america/united-states/california/san-francisco/civic-plaza",
+      "file": "../civic-plaza/landmarks/san-francisco-city-hall.glb",
+      "name": "旧金山市政厅",
+      "nameEn": "San Francisco City Hall",
+      "wgs84": {
+        "lon": -122.41923927072455,
+        "lat": 37.779276316428565,
+        "baseAltM": 19.095
+      },
+      "threejs": {
+        "positionM": [
+          1388.337,
+          19.095,
+          635.285
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1388.337,
+          19.095,
+          635.285
+        ],
+        "worldEnuPositionM": [
+          1388.337,
+          19.095,
+          -635.285
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -63528.53,
+          138833.67,
+          1909.5
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000000867744,
+          0.999931290644,
+          1
+        ]
+      }
+    },
+    {
+      "id": "war-memorial-opera-house",
+      "districtId": "north-america/united-states/california/san-francisco/civic-plaza",
+      "file": "../civic-plaza/landmarks/war-memorial-opera-house.glb",
+      "name": "战争纪念歌剧院",
+      "nameEn": "War Memorial Opera House",
+      "wgs84": {
+        "lon": -122.42090460519178,
+        "lat": 37.778575123926174,
+        "baseAltM": 20.555
+      },
+      "threejs": {
+        "positionM": [
+          1241.64,
+          20.555,
+          713.112
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1241.64,
+          20.555,
+          713.112
+        ],
+        "worldEnuPositionM": [
+          1241.64,
+          20.555,
+          -713.112
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -71311.23,
+          124164.01,
+          2055.5
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000000867744,
+          0.999931290644,
+          1
+        ]
+      }
+    },
+    {
+      "id": "war-memorial-veterans-building",
+      "districtId": "north-america/united-states/california/san-francisco/civic-plaza",
+      "file": "../civic-plaza/landmarks/war-memorial-veterans-building.glb",
+      "name": "战争纪念退伍军人楼（赫布斯特剧院）",
+      "nameEn": "War Memorial Veterans Building / Herbst Theatre",
+      "wgs84": {
+        "lon": -122.42102073487453,
+        "lat": 37.779545779360554,
+        "baseAltM": 20.707
+      },
+      "threejs": {
+        "positionM": [
+          1231.41,
+          20.707,
+          605.377
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1231.41,
+          20.707,
+          605.377
+        ],
+        "worldEnuPositionM": [
+          1231.41,
+          20.707,
+          -605.377
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -60537.7,
+          123141.05,
+          2070.7
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000000867744,
+          0.999931290644,
+          1
+        ]
+      }
+    },
+    {
+      "id": "asian-art-museum",
+      "districtId": "north-america/united-states/california/san-francisco/civic-plaza",
+      "file": "../civic-plaza/landmarks/asian-art-museum.glb",
+      "name": "旧金山亚洲艺术博物馆（旧中央图书馆）",
+      "nameEn": "Asian Art Museum of San Francisco",
+      "wgs84": {
+        "lon": -122.41604412408441,
+        "lat": 37.78025326008589,
+        "baseAltM": 17.572
+      },
+      "threejs": {
+        "positionM": [
+          1669.792,
+          17.572,
+          526.852
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1669.792,
+          17.572,
+          526.852
+        ],
+        "worldEnuPositionM": [
+          1669.792,
+          17.572,
+          -526.852
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -52685.2,
+          166979.19,
+          1757.2
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000000867744,
+          0.999931290644,
+          1
+        ]
+      }
+    },
+    {
+      "id": "san-francisco-main-library",
+      "districtId": "north-america/united-states/california/san-francisco/civic-plaza",
+      "file": "../civic-plaza/landmarks/san-francisco-main-library.glb",
+      "name": "旧金山中央图书馆",
+      "nameEn": "San Francisco Public Library — Main Library",
+      "wgs84": {
+        "lon": -122.4157711683656,
+        "lat": 37.77912758235572,
+        "baseAltM": 18.869
+      },
+      "threejs": {
+        "positionM": [
+          1693.836,
+          18.869,
+          651.794
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1693.836,
+          18.869,
+          651.794
+        ],
+        "worldEnuPositionM": [
+          1693.836,
+          18.869,
+          -651.794
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -65179.36,
+          169383.61,
+          1886.9
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000000867744,
+          0.999931290644,
+          1
+        ]
+      }
+    },
+    {
+      "id": "bill-graham-civic-auditorium",
+      "districtId": "north-america/united-states/california/san-francisco/civic-plaza",
+      "file": "../civic-plaza/landmarks/bill-graham-civic-auditorium.glb",
+      "name": "比尔·格雷厄姆市政礼堂",
+      "nameEn": "Bill Graham Civic Auditorium",
+      "wgs84": {
+        "lon": -122.4173274548541,
+        "lat": 37.77805263796376,
+        "baseAltM": 18.682
+      },
+      "threejs": {
+        "positionM": [
+          1556.745,
+          18.682,
+          771.104
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1556.745,
+          18.682,
+          771.104
+        ],
+        "worldEnuPositionM": [
+          1556.745,
+          18.682,
+          -771.104
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -77110.43,
+          155674.54,
+          1868.2
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000000867744,
+          0.999931290644,
+          1
+        ]
+      }
+    },
+    {
+      "id": "earl-warren-building",
+      "districtId": "north-america/united-states/california/san-francisco/civic-plaza",
+      "file": "../civic-plaza/landmarks/earl-warren-building.glb",
+      "name": "厄尔·沃伦大厦（加州最高法院）",
+      "nameEn": "Earl Warren Building / California Supreme Court",
+      "wgs84": {
+        "lon": -122.41783733724779,
+        "lat": 37.7806656093044,
+        "baseAltM": 20.655
+      },
+      "threejs": {
+        "positionM": [
+          1511.831,
+          20.655,
+          481.084
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -1511.831,
+          20.655,
+          481.084
+        ],
+        "worldEnuPositionM": [
+          1511.831,
+          20.655,
+          -481.084
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999931290644,
+          1,
+          1.000000867744
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          -48108.44,
+          151183.07,
+          2065.5
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000000867744,
+          0.999931290644,
+          1
+        ]
+      }
+    },
+    {
+      "id": "aquarium-of-the-bay",
+      "districtId": "north-america/united-states/california/san-francisco/pier-39",
+      "file": "../pier-39/landmarks/aquarium-of-the-bay.glb",
+      "name": "旧金山湾水族馆",
+      "nameEn": "Aquarium of the Bay",
+      "wgs84": {
+        "lon": -122.40931930511886,
+        "lat": 37.80878133338692,
+        "baseAltM": 3.497
+      },
+      "threejs": {
+        "positionM": [
+          2262.17,
+          3.497,
+          -2639.547
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000330316928,
+          1,
+          0.999995830874
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2262.17,
+          3.497,
+          -2639.547
+        ],
+        "worldEnuPositionM": [
+          2262.17,
+          3.497,
+          2639.547
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000330316928,
+          1,
+          0.999995830874
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          263954.69,
+          226217.01,
+          349.7
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995830874,
+          1.000330316928,
+          1
+        ]
+      }
+    },
+    {
+      "id": "fog-harbor-fish-house",
+      "districtId": "north-america/united-states/california/san-francisco/pier-39",
+      "file": "../pier-39/landmarks/fog-harbor-fish-house.glb",
+      "name": "雾港海鲜餐厅所在建筑",
+      "nameEn": "Fog Harbor Fish House Building",
+      "wgs84": {
+        "lon": -122.41029900724,
+        "lat": 37.8089958782384,
+        "baseAltM": 3.745
+      },
+      "threejs": {
+        "positionM": [
+          2175.87,
+          3.745,
+          -2663.36
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000330316928,
+          1,
+          0.999995830874
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2175.87,
+          3.745,
+          -2663.36
+        ],
+        "worldEnuPositionM": [
+          2175.87,
+          3.745,
+          2663.36
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000330316928,
+          1,
+          0.999995830874
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          266335.98,
+          217586.98,
+          374.5
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995830874,
+          1.000330316928,
+          1
+        ]
+      }
+    },
+    {
+      "id": "pier39-building-m",
+      "districtId": "north-america/united-states/california/san-francisco/pier-39",
+      "file": "../pier-39/landmarks/pier39-building-m.glb",
+      "name": "39号码头 M 栋",
+      "nameEn": "Pier 39 Building M (Bubba Gump / 7D)",
+      "wgs84": {
+        "lon": -122.41037807856063,
+        "lat": 37.81104186563193,
+        "baseAltM": 3.842
+      },
+      "threejs": {
+        "positionM": [
+          2168.905,
+          3.842,
+          -2890.449
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000330316928,
+          1,
+          0.999995830874
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -2168.905,
+          3.842,
+          -2890.449
+        ],
+        "worldEnuPositionM": [
+          2168.905,
+          3.842,
+          2890.449
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000330316928,
+          1,
+          0.999995830874
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          289044.88,
+          216890.45,
+          384.2
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999995830874,
+          1.000330316928,
+          1
+        ]
+      }
+    },
+    {
+      "id": "ferry-building",
+      "districtId": "north-america/united-states/california/san-francisco/ferry-building",
+      "file": "../ferry-building/landmarks/ferry-building.glb",
+      "name": "旧金山渡轮大厦",
+      "nameEn": "San Francisco Ferry Building",
+      "wgs84": {
+        "lon": -122.39343978386457,
+        "lat": 37.79553246842596,
+        "baseAltM": 3.467
+      },
+      "threejs": {
+        "positionM": [
+          3660.971,
+          3.467,
+          -1169.024
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -3660.971,
+          3.467,
+          -1169.024
+        ],
+        "worldEnuPositionM": [
+          3660.971,
+          3.467,
+          1169.024
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          116902.38,
+          366097.1,
+          346.7
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999998247376,
+          1.000138818998,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hyatt-regency",
+      "districtId": "north-america/united-states/california/san-francisco/ferry-building",
+      "file": "../ferry-building/landmarks/hyatt-regency.glb",
+      "name": "旧金山凯悦酒店",
+      "nameEn": "Hyatt Regency San Francisco",
+      "wgs84": {
+        "lon": -122.39583079936865,
+        "lat": 37.7943469314644,
+        "baseAltM": 3.707
+      },
+      "threejs": {
+        "positionM": [
+          3450.35,
+          3.707,
+          -1037.438
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -3450.35,
+          3.707,
+          -1037.438
+        ],
+        "worldEnuPositionM": [
+          3450.35,
+          3.707,
+          1037.438
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          103743.82,
+          345035.04,
+          370.7
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999998247376,
+          1.000138818998,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "two-embarcadero-center",
+      "districtId": "north-america/united-states/california/san-francisco/ferry-building",
+      "file": "../ferry-building/landmarks/two-embarcadero-center.glb",
+      "name": "内河码头中心二号楼",
+      "nameEn": "Two Embarcadero Center",
+      "wgs84": {
+        "lon": -122.39849481969189,
+        "lat": 37.79499670054344,
+        "baseAltM": 3.718
+      },
+      "threejs": {
+        "positionM": [
+          3215.681,
+          3.718,
+          -1109.558
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -3215.681,
+          3.718,
+          -1109.558
+        ],
+        "worldEnuPositionM": [
+          3215.681,
+          3.718,
+          1109.558
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          110955.76,
+          321568.12,
+          371.8
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999998247376,
+          1.000138818998,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "three-embarcadero-center",
+      "districtId": "north-america/united-states/california/san-francisco/ferry-building",
+      "file": "../ferry-building/landmarks/three-embarcadero-center.glb",
+      "name": "内河码头中心三号楼",
+      "nameEn": "Three Embarcadero Center",
+      "wgs84": {
+        "lon": -122.39737257751618,
+        "lat": 37.79512462655833,
+        "baseAltM": 3.785
+      },
+      "threejs": {
+        "positionM": [
+          3314.538,
+          3.785,
+          -1123.756
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -3314.538,
+          3.785,
+          -1123.756
+        ],
+        "worldEnuPositionM": [
+          3314.538,
+          3.785,
+          1123.756
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          112375.65,
+          331453.77,
+          378.5
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999998247376,
+          1.000138818998,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "four-embarcadero-center",
+      "districtId": "north-america/united-states/california/san-francisco/ferry-building",
+      "file": "../ferry-building/landmarks/four-embarcadero-center.glb",
+      "name": "内河码头中心四号楼",
+      "nameEn": "Four Embarcadero Center",
+      "wgs84": {
+        "lon": -122.3962051085588,
+        "lat": 37.79529742970248,
+        "baseAltM": 3.734
+      },
+      "threejs": {
+        "positionM": [
+          3417.378,
+          3.734,
+          -1142.936
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -3417.378,
+          3.734,
+          -1142.936
+        ],
+        "worldEnuPositionM": [
+          3417.378,
+          3.734,
+          1142.936
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          114293.63,
+          341737.81,
+          373.4
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999998247376,
+          1.000138818998,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "101-california",
+      "districtId": "north-america/united-states/california/san-francisco/ferry-building",
+      "file": "../ferry-building/landmarks/101-california.glb",
+      "name": "加利福尼亚街101号",
+      "nameEn": "101 California Street",
+      "wgs84": {
+        "lon": -122.39815559497767,
+        "lat": 37.792860471583815,
+        "baseAltM": 3.939
+      },
+      "threejs": {
+        "positionM": [
+          3245.563,
+          3.939,
+          -872.452
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -3245.563,
+          3.939,
+          -872.452
+        ],
+        "worldEnuPositionM": [
+          3245.563,
+          3.939,
+          872.452
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          87245.25,
+          324556.3,
+          393.9
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999998247376,
+          1.000138818998,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "southern-pacific-building",
+      "districtId": "north-america/united-states/california/san-francisco/ferry-building",
+      "file": "../ferry-building/landmarks/southern-pacific-building.glb",
+      "name": "南太平洋铁路大楼",
+      "nameEn": "Southern Pacific Building",
+      "wgs84": {
+        "lon": -122.3948144019691,
+        "lat": 37.793819867696804,
+        "baseAltM": 3.374
+      },
+      "threejs": {
+        "positionM": [
+          3539.883,
+          3.374,
+          -978.938
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -3539.883,
+          3.374,
+          -978.938
+        ],
+        "worldEnuPositionM": [
+          3539.883,
+          3.374,
+          978.938
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          97893.82,
+          353988.32,
+          337.4
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999998247376,
+          1.000138818998,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "audiffred-building",
+      "districtId": "north-america/united-states/california/san-francisco/ferry-building",
+      "file": "../ferry-building/landmarks/audiffred-building.glb",
+      "name": "奥迪弗雷德历史建筑",
+      "nameEn": "Audiffred Building",
+      "wgs84": {
+        "lon": -122.39277476148915,
+        "lat": 37.793321548474204,
+        "baseAltM": 3.153
+      },
+      "threejs": {
+        "positionM": [
+          3719.552,
+          3.153,
+          -923.629
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unity": {
+        "positionM": [
+          -3719.552,
+          3.153,
+          -923.629
+        ],
+        "worldEnuPositionM": [
+          3719.552,
+          3.153,
+          923.629
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.000138818998,
+          1.0,
+          0.999998247376
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          92362.85,
+          371955.18,
+          315.3
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.999998247376,
+          1.000138818998,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "fort-point",
+      "districtId": "north-america/united-states/california/san-francisco/golden-gate-south",
+      "file": "../golden-gate-south/landmarks/fort-point.glb",
+      "name": "波因特堡",
+      "nameEn": "Fort Point National Historic Site",
+      "wgs84": {
+        "lon": -122.47711171210187,
+        "lat": 37.81055341170117,
+        "baseAltM": 4.643
+      },
+      "threejs": {
+        "positionM": [
+          -3709.551,
+          4.643,
+          -2836.234
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unity": {
+        "positionM": [
+          3709.551,
+          4.643,
+          -2836.234
+        ],
+        "worldEnuPositionM": [
+          -3709.551,
+          4.643,
+          2836.234
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          283623.41,
+          -370955.14,
+          464.3
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999600106,
+          1.00031682674,
+          1
+        ]
+      }
+    },
+    {
+      "id": "round-house-cafe",
+      "districtId": "north-america/united-states/california/san-francisco/golden-gate-south",
+      "file": "../golden-gate-south/landmarks/round-house-cafe.glb",
+      "name": "圆屋咖啡馆",
+      "nameEn": "Round House Cafe",
+      "wgs84": {
+        "lon": -122.47567573760155,
+        "lat": 37.80778455489735,
+        "baseAltM": 54.79
+      },
+      "threejs": {
+        "positionM": [
+          -3583.059,
+          54.79,
+          -2528.912
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unity": {
+        "positionM": [
+          3583.059,
+          54.79,
+          -2528.912
+        ],
+        "worldEnuPositionM": [
+          -3583.059,
+          54.79,
+          2528.912
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          252891.21,
+          -358305.88,
+          5479.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999600106,
+          1.00031682674,
+          1
+        ]
+      }
+    },
+    {
+      "id": "golden-gate-welcome-center",
+      "districtId": "north-america/united-states/california/san-francisco/golden-gate-south",
+      "file": "../golden-gate-south/landmarks/golden-gate-welcome-center.glb",
+      "name": "金门大桥游客中心",
+      "nameEn": "Golden Gate Bridge Welcome Center",
+      "wgs84": {
+        "lon": -122.47486449726092,
+        "lat": 37.80777691006302,
+        "baseAltM": 49.46
+      },
+      "threejs": {
+        "positionM": [
+          -3511.598,
+          49.46,
+          -2528.064
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unity": {
+        "positionM": [
+          3511.598,
+          49.46,
+          -2528.064
+        ],
+        "worldEnuPositionM": [
+          -3511.598,
+          49.46,
+          2528.064
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          252806.36,
+          -351159.79,
+          4946.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999600106,
+          1.00031682674,
+          1
+        ]
+      }
+    },
+    {
+      "id": "bridge-cafe",
+      "districtId": "north-america/united-states/california/san-francisco/golden-gate-south",
+      "file": "../golden-gate-south/landmarks/bridge-cafe.glb",
+      "name": "桥边咖啡馆",
+      "nameEn": "Bridge Cafe",
+      "wgs84": {
+        "lon": -122.47520934882665,
+        "lat": 37.807533801683626,
+        "baseAltM": 49.833
+      },
+      "threejs": {
+        "positionM": [
+          -3541.975,
+          49.833,
+          -2501.08
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unity": {
+        "positionM": [
+          3541.975,
+          49.833,
+          -2501.08
+        ],
+        "worldEnuPositionM": [
+          -3541.975,
+          49.833,
+          2501.08
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          250108.04,
+          -354197.54,
+          4983.3
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999600106,
+          1.00031682674,
+          1
+        ]
+      }
+    },
+    {
+      "id": "golden-gate-administration",
+      "districtId": "north-america/united-states/california/san-francisco/golden-gate-south",
+      "file": "../golden-gate-south/landmarks/golden-gate-administration.glb",
+      "name": "金门大桥管理大楼",
+      "nameEn": "Toll Plaza Administration Building",
+      "wgs84": {
+        "lon": -122.47603624724,
+        "lat": 37.80710318948359,
+        "baseAltM": 55.19
+      },
+      "threejs": {
+        "positionM": [
+          -3614.815,
+          55.19,
+          -2453.286
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unity": {
+        "positionM": [
+          3614.815,
+          55.19,
+          -2453.286
+        ],
+        "worldEnuPositionM": [
+          -3614.815,
+          55.19,
+          2453.286
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          245328.57,
+          -361481.55,
+          5519.0
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999600106,
+          1.00031682674,
+          1
+        ]
+      }
+    },
+    {
+      "id": "warming-hut",
+      "districtId": "north-america/united-states/california/san-francisco/golden-gate-south",
+      "file": "../golden-gate-south/landmarks/warming-hut.glb",
+      "name": "暖屋咖啡书屋",
+      "nameEn": "Warming Hut",
+      "wgs84": {
+        "lon": -122.47071093215314,
+        "lat": 37.80831729811989,
+        "baseAltM": 3.596
+      },
+      "threejs": {
+        "positionM": [
+          -3145.717,
+          3.596,
+          -2588.043
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unity": {
+        "positionM": [
+          3145.717,
+          3.596,
+          -2588.043
+        ],
+        "worldEnuPositionM": [
+          -3145.717,
+          3.596,
+          2588.043
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          258804.25,
+          -314571.72,
+          359.6
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999600106,
+          1.00031682674,
+          1
+        ]
+      }
+    },
+    {
+      "id": "golden-gate-bridge",
+      "districtId": "north-america/united-states/california/san-francisco/golden-gate-south",
+      "file": "../golden-gate-south/landmarks/golden-gate-bridge.glb",
+      "name": "金门大桥",
+      "nameEn": "Golden Gate Bridge",
+      "wgs84": {
+        "lon": -122.47735822221554,
+        "lat": 37.80941467963322,
+        "baseAltM": 0.969
+      },
+      "threejs": {
+        "positionM": [
+          -3731.266,
+          0.969,
+          -2709.844
+        ],
+        "rotationYDeg": 0,
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unity": {
+        "positionM": [
+          3731.266,
+          0.969,
+          -2709.844
+        ],
+        "worldEnuPositionM": [
+          -3731.266,
+          0.969,
+          2709.844
+        ],
+        "rotationEulerDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.00031682674,
+          1,
+          0.99999600106
+        ]
+      },
+      "unreal": {
+        "locationCm": [
+          270984.35,
+          -373126.61,
+          96.9
+        ],
+        "rotationPYRDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.99999600106,
+          1.00031682674,
+          1
+        ]
+      }
+    }
+  ],
+  "provenance": "provenance.json",
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e",
+      "notes": "OSM 2026-12-26T00:00:00Z, BBBike extract. ODbL database lineage and produced geometrical work. Original archive and complete source inventory hashes in building/references/footprint-inventory.json."
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ],
+      "notes": "2026-12-16.0"
+    },
+    {
+      "name": "City and County of San Francisco Building Footprints",
+      "license": "PDDL-1.0",
+      "url": "https://data.sfgov.org/api/views/ynuv-fyni.json",
+      "dataAsOf": "2023-09-11",
+      "note": "Historic 2010 model. Supplements only within the four detailed blocks.",
+      "queries": [
+        {
+          "name": "civic-center",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.423+37.776%2C+-122.414+37.776%2C+-122.414+37.783%2C+-122.423+37.783%2C+-122.423+37.776%29%29%27%29&%24limit=30000",
+          "sha256": "71aec434c0ae6935a038ced2b5028082c43f5f755a0b6f57dd4881787df71220",
+          "rows": 282
+        },
+        {
+          "name": "fishermans-wharf",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.423+37.805%2C+-122.407+37.805%2C+-122.407+37.813%2C+-122.423+37.813%2C+-122.423+37.805%29%29%27%29&%24limit=30000",
+          "sha256": "1163fcc2e4b647f72495ffc5c92068948e21cea1f8a1b3bfcc1dd1dc6a08e79e",
+          "rows": 426
+        },
+        {
+          "name": "ferry-building-embarcadero",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.403+37.789%2C+-122.387+37.789%2C+-122.387+37.8%2C+-122.403+37.8%2C+-122.403+37.789%29%29%27%29&%24limit=30000",
+          "sha256": "2aa18da0836e3a255f310b98723a4b7e78f1b7bc445b7aaca633e04afa9c91d0",
+          "rows": 531
+        },
+        {
+          "name": "golden-gate-presidio",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.486+37.804%2C+-122.466+37.804%2C+-122.466+37.835%2C+-122.486+37.835%2C+-122.486+37.804%29%29%27%29&%24limit=30000",
+          "sha256": "b1dffd9dbac634af74a9cf215fa95c0e4462590a0ab7d71b409ca87e5a25e7d0",
+          "rows": 110
+        }
+      ],
+      "notes": "Historic 2010 model. Supplements only within the four detailed blocks."
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x54y418_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x54y418_CA_SanFrancisco_B23.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x54y419_CA_SanFrancisco_B23.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y418_CA_SanFrancisco_B23.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_NoCal_Wildfires_B5b_QL1_2018/TIFF/USGS_1m_x54y419_CA_NoCal_Wildfires_B5b_QL1_2018.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_NoCAL_Wildfires_B5b_2018/TIFF/USGS_1m_x54y419_CA_NoCAL_Wildfires_B5b_2018.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_NoCAL_Wildfires_B5b_2018/TIFF/USGS_1m_x55y419_CA_NoCAL_Wildfires_B5b_2018.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n38w123/USGS_13_n38w123.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Original 3D masonry relief based on public photographic observation and architectural data."
+    },
+    {
+      "name": "USGS 3DEP CA_SanFrancisco_1_B23 airborne LiDAR",
+      "license": "Public Domain (USGS)",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "source": "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
+      "notes": "Sampled public point-cloud class 1 roof returns, roof P95 estimations and ground DTM NAVD88. Roof estimates are representative architectural dimensions, not engineering survey."
+    },
+    {
+      "name": "NOAA tide station 9414290 San Francisco",
+      "license": "Public Domain (US Government)",
+      "url": "https://tidesandcurrents.noaa.gov/datums.html?id=9414290",
+      "notes": "Mean sea level 0.969 m NAVD88; one constant simulation sea level, not a measured real-time tide."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original parametric 3D geometry. External reference photos were viewed for building shape, roof and facade parameters only."
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x54y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x54y419_CA_SanFrancisco_B23.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_NoCAL_Wildfires_B5b_2018/TIFF/USGS_1m_x54y419_CA_NoCAL_Wildfires_B5b_2018.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n38w123/USGS_13_n38w123.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "NOAA Center for Operational Oceanographic Products and Services, Station 9414290",
+      "license": "Public Domain (US Government)",
+      "url": "https://tidesandcurrents.noaa.gov/datums.html?id=9414290",
+      "notes": "MSL 0.969 m NAVD88; MLLW 0.018 m, MHHW 1.798 m. Static average surface; not current tide."
+    },
+    {
+      "name": "USGS Class 17 bridge deck elevations",
+      "license": "Public Domain (USGS)",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "sha256": "6928d22aabb3be00944f09b90b5452ac72520d39fa08fa24ebdd35caab5719db",
+      "sourceChunkSha256": {
+        "3-1-6-3.laz": "25a1998729a6d47e96d7fda9651e7c3da5eba9dd3401d9c87458bf3636d91d46",
+        "3-1-7-3.laz": "e0f6a789472e6d30f61d35623b6b2ec7f7993e5fdbef6f266053eeb0e47d7e30",
+        "4-2-14-7.laz": "fbf7c327678a6479eefba9bd3882031025981c73278a90a372c51d459ed6c273",
+        "4-2-15-7.laz": "1f03b236ffbdf900669b012a7ed57f5e92548f8922f51e682d7717f804487bb6",
+        "4-3-12-7.laz": "77eb4fcf4fb4a202f56141d7e28e937201cad19dbba88882a7ca429e2487cf3c",
+        "4-3-13-7.laz": "1f643262d8d2539fdc910e8f87852d812e39f5fb1b1fafb872f0a4c4bd29bddc",
+        "4-3-14-7.laz": "6e119e10350f5eca5751e2996643123f942b11699669b461143371bb52f04fdb",
+        "4-3-15-7.laz": "36be3ce7a0eef5e4da692abf28e69311ae8c34a7b4e7c15884a25b47b3de3545",
+        "5-5-29-15.laz": "21e7798fbf973d1bfa50eba8aa2eedfd4db50941e8aa022d4055fe0fab03084e",
+        "5-5-30-15.laz": "3399908e7ba00cbf5f3dab376403c0c19b580c3ed941672a453a7f724616f390",
+        "5-6-24-15.laz": "bb367cf16ba6c0de6e51a770ec3a0f100ab8c3f64d5243fa7afed81338aee61a",
+        "5-6-25-15.laz": "0df9f963237e10890ec589ea2e38164b25a5f7d21a4aaa8cc7479e10d11591a2",
+        "5-6-26-15.laz": "835de0c131bb9c0e6eee3cea677ae71954dc9a96d52f116ae2225e0ddf50dc85",
+        "5-6-27-15.laz": "c6e40f7b29dd6c16c3f3eb51be99a05491ffcb5993f03c453083aa8b4b6cfdea",
+        "5-6-28-15.laz": "f536fda0ba467f9b77d647f401095c51fb7bd121c264469e10bab077f0212188",
+        "5-6-29-15.laz": "33b6e9451c88cefef1f5e1cff2ef27fef4238427708eb910d2beec4024d9814c",
+        "5-6-30-15.laz": "ad67ac7c9ab337b323a38e527d1543bf892afbba3edeaf41eeb691b2ce2a7ce6",
+        "5-7-24-15.laz": "d1cbc913f04a3cba641cef929eaf040c699e10952685af21310f507b793c18ce"
+      },
+      "notes": "Median class 17 returns within each latitude bin (+/-0.00025 deg) near Golden Gate Bridge, subset of EPT levels 3-5. Use linear interpolation by latitude. Longitude is sample median, not lane centerline. No extrapolation past endpoints. The south transition preceding the measured span is a short linear approximation."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "notes": "Original procedural architectural geometry; photographs inspected as visual sources and not distributed."
+    }
+  ],
+  "streaming": {
+    "radiusM": 5500,
+    "districtRadiusM": 4500,
+    "maxTiles": 8,
+    "maxDistricts": 3
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        -2.136670829,
+        0.65933046,
+        -2.136537319,
+        0.659417952,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      0.8441581454,
+      -0.536094232,
+      0.0,
+      0.0,
+      0.3284273132,
+      0.5171564533,
+      0.7903699784,
+      0.0,
+      -0.4237127865,
+      -0.6671972551,
+      0.6126298207,
+      0.0,
+      -2705899.6299,
+      -4260831.5422,
+      3886164.1296,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            -2.136670829,
+            0.65933046,
+            -2.136537319,
+            0.659417952,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            -2.136670829,
+            0.65933046,
+            -2.136537319,
+            0.659417952,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            -2.136670829,
+            0.65933046,
+            -2.136537319,
+            0.659417952,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136670829,
+                0.65933046,
+                -2.136537319,
+                0.659417952,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136639737,
+                0.659351817,
+                -2.136597849,
+                0.659393705,
+                -20.0,
+                142.821
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -95.959,
+              -69.224,
+              19.095,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/san-francisco-city-hall.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136668803,
+                0.659339579,
+                -2.136626915,
+                0.659381467,
+                -20.0,
+                94.63
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -242.665,
+              -147.051,
+              20.555,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/war-memorial-opera-house.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136670829,
+                0.65935652,
+                -2.136628942,
+                0.659398408,
+                -20.0,
+                80.077
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -252.896,
+              -39.316,
+              20.707,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/war-memorial-veterans-building.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136583971,
+                0.659368868,
+                -2.136542083,
+                0.659410756,
+                -20.0,
+                73.445
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              185.516,
+              39.209,
+              17.572,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/asian-art-museum.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136579207,
+                0.659349221,
+                -2.136537319,
+                0.659391109,
+                -20.0,
+                75.18299999999999
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              209.562,
+              -85.732,
+              18.869,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/san-francisco-main-library.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.13660637,
+                0.65933046,
+                -2.136564482,
+                0.659372347,
+                -20.0,
+                85.76
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              72.462,
+              -205.043,
+              18.682,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/bill-graham-civic-auditorium.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136615269,
+                0.659376065,
+                -2.136573381,
+                0.659417952,
+                -20.0,
+                77.315
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              27.544,
+              84.977,
+              20.655,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/earl-warren-building.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

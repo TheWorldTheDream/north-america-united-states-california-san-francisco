@@ -1,0 +1,1932 @@
+{
+  "schemaVersion": "theworld.city-photo-audit/v1",
+  "cityId": "north-america/united-states/california/san-francisco",
+  "reviewedAt": "2026-12-31T15:20:45+00:00",
+  "scope": "Four detailed blocks in San Francisco. All paths are relative to this audit. The connecting rectangle includes the same four blocks and part of the Marin approach.",
+  "method": "Compiled from photo observations in the registered building dossiers, checked against the district footprint inventories and the city scout notes. The city reviewer compared two LoD3 renders with the aerial sources. Other views draw on the district reviewers’ inspections. Each physical building earns one credit, including where several viewpoints show it. Bridge structures earn none. The conservative denominator includes all footprint candidates.",
+  "summary": {
+    "districts": 4,
+    "heroLandmarks": 25,
+    "buildingLandmarks": 24,
+    "nonBuildingLandmarks": 1,
+    "landmarksWithOpenVisualPhoto": 23,
+    "landmarksWithHighAngleOpenPhoto": 15,
+    "landmarksWithHighAngleVisualPhoto": 15,
+    "photoReferenceRecords": 66,
+    "distinctPhotoRecords": 51,
+    "openPhotoRecords": 52,
+    "publicReferenceOnlyPhotos": 14,
+    "knownDroneMslHeightPhotos": 1,
+    "estimatedDroneAtMost100mAGL": 1,
+    "confirmedDroneAtMost100mAGL": 0,
+    "notes": "Reference totals count citations across landmarks. Repeated IDs identify shared views. Open status requires an explicit open license or public domain declaration. Source photographs are not distributed."
+  },
+  "detailedBlocks": {
+    "candidateFootprints": 338,
+    "distinctLoD3Buildings": 24,
+    "otherLoD3Structures": 1,
+    "minimumBuildingsAtFivePercent": 17,
+    "buildingCoveragePercent": 7.1006,
+    "meetsFivePercent": true,
+    "minimumAcrossSeparateBlocks": 19
+  },
+  "metropolitanContext": {
+    "candidateFootprints": 98557,
+    "distinctLoD3Buildings": 24,
+    "otherLoD3Structures": 1,
+    "minimumBuildingsAtFivePercent": 4928,
+    "buildingCoveragePercent": 0.0244,
+    "meetsFivePercent": false,
+    "bounds": [
+      -122.49,
+      37.735,
+      -122.38,
+      37.835
+    ],
+    "archiveSha256": "d28bd83d996136e8eac8001e87fe49c5314129a6dd27325379355b601bf7bdb2",
+    "basis": "All candidates in the source rectangle before tiling. This is a separate context ratio.",
+    "validCompiledBuildingFootprints": 98546,
+    "compiledBuildingCoveragePercent": 0.024354,
+    "minimumBuildingsAtFivePercentOfValidCompiledFootprints": 4928
+  },
+  "altitudePolicy": "AGL is height above the terrain at the camera position. Null means unknown. A high angle alone establishes neither drone use nor flight height. No hero view documents a directly measured flight height of 100 m AGL or less.",
+  "terrainEvidence": {
+    "source": "USGS 3DEP CA_SanFrancisco_B23 1 m NAVD88",
+    "dtm": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+    "localMslOffsetM": 0.969,
+    "datumSource": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/9414290/datums.json?units=metric"
+  },
+  "districts": [
+    {
+      "registry": "civic-plaza/landmarks/registry.json",
+      "inventory": "civic-plaza/building/references/footprint-inventory.json",
+      "candidateFootprints": 54,
+      "distinctLoD3Buildings": 7,
+      "otherLoD3Structures": 0,
+      "minimumBuildingsAtFivePercent": 3,
+      "buildingCoveragePercent": 12.963,
+      "meetsFivePercent": true,
+      "district": "civic-plaza",
+      "name": "旧金山市 · 市政广场（Civic Center Plaza）",
+      "adcode": "06075",
+      "landmarks": [
+        {
+          "id": "san-francisco-city-hall",
+          "name": "旧金山市政厅",
+          "kind": "building",
+          "dossier": "civic-plaza/building/san-francisco-city-hall.json",
+          "model": "civic-plaza/landmarks/san-francisco-city-hall.glb",
+          "matchingFootprints": [
+            "relation/7261820"
+          ],
+          "photos": [
+            {
+              "id": "P01",
+              "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+              "author": "Kitchen",
+              "license": "CC BY 2.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "aerial",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "West aerial view dated 2006-02-05. Camera altitude unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2006-02-05"
+            },
+            {
+              "id": "P02",
+              "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+              "author": "Dllu",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "2016 dusk view from 100 Van Ness: warm illuminated City Hall rotunda/dome, horizontal gold lighting at War Memorial arches, dark roof and lantern. Earl Warren light stone facade behind plaza.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Twilight from 100 Van Ness on 2016-12-17. Floor and camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2016-12-17"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "San Francisco City Hall",
+          "geometryObserved": "The columned drum supports a dark dome with a gold lantern. A blue-green roof edge wraps the light courts above the projecting stone porticoes.",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true,
+          "remainingFidelityWork": "The dome reads as broad panels. Gilded ribs, sculptural relief and stone detailing are much less distinct than in the photograph."
+        },
+        {
+          "id": "war-memorial-opera-house",
+          "name": "战争纪念歌剧院",
+          "kind": "building",
+          "dossier": "civic-plaza/building/war-memorial-opera-house.json",
+          "model": "civic-plaza/landmarks/war-memorial-opera-house.glb",
+          "matchingFootprints": [
+            "way/32865161"
+          ],
+          "photos": [
+            {
+              "id": "P03",
+              "source": "https://commons.wikimedia.org/wiki/File:War_Memorial_Opera_House.jpg",
+              "author": "Yair-haklai",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "East facade: paired fluted giant columns, deep oversized upper round-arched galleries, rusticated ashlar, lower arched doors, dark ornate wall lanterns, continuous shallow entrance steps.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              }
+            },
+            {
+              "id": "P01",
+              "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+              "author": "Kitchen",
+              "license": "CC BY 2.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "aerial",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "West aerial view dated 2006-02-05. Camera altitude unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2006-02-05"
+            },
+            {
+              "id": "P02",
+              "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+              "author": "Dllu",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "2016 dusk view from 100 Van Ness: warm illuminated City Hall rotunda/dome, horizontal gold lighting at War Memorial arches, dark roof and lantern. Earl Warren light stone facade behind plaza.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Twilight from 100 Van Ness on 2016-12-17. Floor and camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2016-12-17"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "War Memorial Opera House",
+          "geometryObserved": "Paired columns frame the tall arches. The elevated stage house rises above the rear roof.",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "war-memorial-veterans-building",
+          "name": "战争纪念退伍军人楼（赫布斯特剧院）",
+          "kind": "building",
+          "dossier": "civic-plaza/building/war-memorial-veterans-building.json",
+          "model": "civic-plaza/landmarks/war-memorial-veterans-building.glb",
+          "matchingFootprints": [
+            "way/32865757"
+          ],
+          "photos": [
+            {
+              "id": "P04",
+              "source": "https://commons.wikimedia.org/wiki/File:War_Memorial_Veterans_Building.jpg",
+              "author": "Yair-haklai",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Independent east facade with paired column sets, large round-headed galleries, layered entrance stairs, dark slate-like mansard, no fly tower.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              }
+            },
+            {
+              "id": "P01",
+              "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+              "author": "Kitchen",
+              "license": "CC BY 2.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "aerial",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "West aerial view dated 2006-02-05. Camera altitude unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2006-02-05"
+            },
+            {
+              "id": "P02",
+              "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+              "author": "Dllu",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "2016 dusk view from 100 Van Ness: warm illuminated City Hall rotunda/dome, horizontal gold lighting at War Memorial arches, dark roof and lantern. Earl Warren light stone facade behind plaza.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Twilight from 100 Van Ness on 2016-12-17. Floor and camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2016-12-17"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "War Memorial Veterans Building / Herbst Theatre",
+          "geometryObserved": "A separate building across Memorial Court has a matching arcade and a dark sloping roof. Herbst Theatre occupies part of this building.",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "asian-art-museum",
+          "name": "旧金山亚洲艺术博物馆（旧中央图书馆）",
+          "kind": "building",
+          "dossier": "civic-plaza/building/asian-art-museum.json",
+          "model": "civic-plaza/landmarks/asian-art-museum.glb",
+          "matchingFootprints": [
+            "way/24588037"
+          ],
+          "photos": [
+            {
+              "id": "P05",
+              "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Asian_Art_Museum%2C%2C_Memorial_Day_2020_(cropped).jpg",
+              "author": "Christopher Michel",
+              "license": "CC BY 2.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "drone-camera estimate",
+              "highAngle": true,
+              "droneEvidence": true,
+              "observation": "The oblique view resolves grilles in the arched windows as well as the stepped roof, light courts and plant above the main cornice.",
+              "cameraHeight": {
+                "aboveSeaLevelM": 103,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": 87.521,
+                "evidence": "Camera GPS altitude plus an assumed 0.969 m local MSL offset minus 16.448 m terrain gives an estimate. The GPS datum and calibration are uncertain.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2020-05-25",
+              "terrainComparison": {
+                "camera": "Hasselblad L1D-20c, consistent with DJI Mavic 2 Pro",
+                "cameraLonLat": [
+                  -122.415837,
+                  37.778988
+                ],
+                "gpsAltitudeM": 103,
+                "groundNAVD88M": 16.448,
+                "estimatedAGLM": 87.521,
+                "status": "estimate",
+                "caveat": "Camera altitude datum and calibration remain uncertain. No directly recorded AGL."
+              }
+            },
+            {
+              "id": "P06",
+              "source": "https://commons.wikimedia.org/wiki/File:2017_Asian_Art_Museum.jpg",
+              "author": "Beyond My Ken",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Long Beaux-Arts Granada-grey elevation: upper giant arched lattice windows, stone pilasters, square attic vents and carved cornice.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              }
+            },
+            {
+              "id": "P01",
+              "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+              "author": "Kitchen",
+              "license": "CC BY 2.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "aerial",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "West aerial view dated 2006-02-05. Camera altitude unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2006-02-05"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Asian Art Museum of San Francisco",
+          "geometryObserved": "The long stone wall has recessed round arches and metal grilles. From above, the dark perimeter roof surrounds lighter equipment and glazed sections.",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true,
+          "remainingFidelityWork": "The photograph shows considerably more rooftop equipment and finer grille work. The screenshot faces a short end, so it cannot verify the long elevation bay count."
+        },
+        {
+          "id": "san-francisco-main-library",
+          "name": "旧金山中央图书馆",
+          "kind": "building",
+          "dossier": "civic-plaza/building/san-francisco-main-library.json",
+          "model": "civic-plaza/landmarks/san-francisco-main-library.glb",
+          "matchingFootprints": [
+            "way/24446086"
+          ],
+          "photos": [
+            {
+              "id": "P07",
+              "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Larkin_Street.jpg",
+              "author": "SparkFun Electronics",
+              "license": "CC BY 2.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Sierra White granite modern civic elevation with four oversized lattice-headed central glazing strips and two side bays. tall projecting columns, triple doors, square parapet and shallow steps.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              }
+            },
+            {
+              "id": "P08",
+              "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Market_Street.jpg",
+              "author": "SparkFun Electronics",
+              "license": "CC BY 2.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Market Street corner shows more contemporary rectilinear stone and glass arrangement, off-axis blocks and solid roofline.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              }
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "San Francisco Public Library — Main Library",
+          "geometryObserved": "The Larkin Street frontage combines deep glazed bays, stone piers and diagonal window tracery. The Market Street view shows a different elevation.",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "bill-graham-civic-auditorium",
+          "name": "比尔·格雷厄姆市政礼堂",
+          "kind": "building",
+          "dossier": "civic-plaza/building/bill-graham-civic-auditorium.json",
+          "model": "civic-plaza/landmarks/bill-graham-civic-auditorium.glb",
+          "matchingFootprints": [
+            "way/25759141"
+          ],
+          "photos": [
+            {
+              "id": "P09",
+              "source": "https://commons.wikimedia.org/wiki/File:Bill_Graham_Civic_Auditorium_(San_Francisco).JPG",
+              "author": "Mike Hofmann (Sanfranman59)",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "North Civic Center facade: three huge arched grid-glazed bays, pale rusticated stone, flanking relief piers, ornate parapet and continuous entrance canopy.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              }
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Bill Graham Civic Auditorium",
+          "geometryObserved": "Three broad arched openings dominate the pale plaza elevation above the projecting entrance canopy.",
+          "verifiedOpenPhotos": 1,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "earl-warren-building",
+          "name": "厄尔·沃伦大厦（加州最高法院）",
+          "kind": "building",
+          "dossier": "civic-plaza/building/earl-warren-building.json",
+          "model": "civic-plaza/landmarks/earl-warren-building.glb",
+          "matchingFootprints": [
+            "way/260137839"
+          ],
+          "photos": [
+            {
+              "id": "P10",
+              "source": "https://commons.wikimedia.org/wiki/File:Earl_Warren_Building_(San_Francisco).JPG",
+              "author": "Mike Hofmann (Sanfranman59)",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Low classical south facade facing plaza, long sequence of upper arched windows, rectangular attic row and three central arch doors. Taller modern Hiram Johnson tower is a separate adjacent building.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              }
+            },
+            {
+              "id": "P01",
+              "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+              "author": "Kitchen",
+              "license": "CC BY 2.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "aerial",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "West aerial view dated 2006-02-05. Camera altitude unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2006-02-05"
+            },
+            {
+              "id": "P02",
+              "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+              "author": "Dllu",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "2016 dusk view from 100 Van Ness: warm illuminated City Hall rotunda/dome, horizontal gold lighting at War Memorial arches, dark roof and lantern. Earl Warren light stone facade behind plaza.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Twilight from 100 Van Ness on 2016-12-17. Floor and camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2016-12-17"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Earl Warren Building / California Supreme Court",
+          "geometryObserved": "Arched upper windows and a rectangular attic row distinguish the historic stone frontage along McAllister Street.",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        }
+      ]
+    },
+    {
+      "registry": "pier-39/landmarks/registry.json",
+      "inventory": "pier-39/building/references/footprint-inventory.json",
+      "candidateFootprints": 42,
+      "distinctLoD3Buildings": 3,
+      "otherLoD3Structures": 0,
+      "minimumBuildingsAtFivePercent": 3,
+      "buildingCoveragePercent": 7.1429,
+      "meetsFivePercent": true,
+      "district": "pier-39",
+      "name": "美国旧金山市（渔人码头 · 39 号码头）",
+      "adcode": "06075",
+      "landmarks": [
+        {
+          "id": "aquarium-of-the-bay",
+          "name": "旧金山湾水族馆",
+          "kind": "building",
+          "dossier": "pier-39/building/aquarium-of-the-bay.json",
+          "model": "pier-39/landmarks/aquarium-of-the-bay.glb",
+          "matchingFootprints": [
+            "way/288396169"
+          ],
+          "photos": [
+            {
+              "id": "P11",
+              "source": "https://commons.wikimedia.org/wiki/File:Aquarium_of_the_Bay_building_San_Francisco_2019.jpg",
+              "author": "Steven Lek",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "蓝色外墙、三个大型圆形舷窗、上部两组多格窗与白色设备层、蓝边挑檐、外侧阶梯和栏杆。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2019-06-24"
+            },
+            {
+              "id": "P12",
+              "source": "https://commons.wikimedia.org/wiki/File:Pier_39_(7185895162)_(2).jpg",
+              "author": "Cliff from Arlington",
+              "license": "CC BY 2.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "白色抬高技术层、蓝色屋面檐口、分段上部体量及入口阶梯。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2012-05-02"
+            },
+            {
+              "id": "P13",
+              "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.414,37.807,-122.408,37.812&bboxSR=4326&imageSR=4326&size=1320,1390&format=jpg&adjustAspectRatio=false&f=image",
+              "author": "USDA Farm Service Agency / USGS The National Map",
+              "license": "Public Domain (US Government)",
+              "openLicenseConfirmed": true,
+              "viewpoint": "orthophoto",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "实际航空正射图像，观察屋面分段、颜色、机械设备、码头边界及建筑邻接。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "USDA NAIP aerial imagery. Flight height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "accessed": "2026-12-31"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Aquarium of the Bay",
+          "geometryObserved": "Three round windows and grouped upper glazing break up the blue facade. Steps rise beside the projecting balcony.",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "fog-harbor-fish-house",
+          "name": "雾港海鲜餐厅所在建筑",
+          "kind": "building",
+          "dossier": "pier-39/building/fog-harbor-fish-house.json",
+          "model": "pier-39/landmarks/fog-harbor-fish-house.glb",
+          "matchingFootprints": [
+            "way/128240149"
+          ],
+          "photos": [
+            {
+              "id": "P14",
+              "source": "https://www.flickr.com/photos/prayitnophotography/4708588190/",
+              "author": "Thank You (25 Millions) views / prayitnophotography",
+              "license": "CC BY 2.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "upper-deck entrance",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "蓝色木板墙面、白色双坡门头与方柱、红色窗框、入口门廊和实拍外部灯具。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "On the upper deck facing the doorway. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2010-05-15"
+            },
+            {
+              "id": "P15",
+              "source": "https://www.flickr.com/photos/prayitnophotography/4708589580/",
+              "author": "Thank You (25 Millions) views / prayitnophotography",
+              "license": "CC BY 2.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "upper-deck entrance",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "三连山墙和白色檐口，蓝木板弧顶招牌、红色窗框、红色 LIVE LOBSTER & CRAB 灯字、深灰坡屋面与排气筒。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "On the upper deck facing the doorway. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2010-05-15"
+            },
+            {
+              "id": "P16",
+              "source": "https://commons.wikimedia.org/wiki/File:Pier_39_(San_Francisco)_2026-03-15_2.jpg",
+              "author": "Yelderberry",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "从跨 Embarcadero 步行桥观察39号码头西侧，二层餐厅连窗、灰色坡屋面、木码头护栏。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Pedestrian bridge above the waterfront road. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2026-03-15"
+            },
+            {
+              "id": "P17",
+              "source": "https://commons.wikimedia.org/wiki/File:Cloudy_Pier_39.jpg",
+              "author": "Busition",
+              "license": "CC BY 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "二层行人通廊、木栏杆、暖光窗与店面、码头灯具，作为街区环境模拟照明依据。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Upper pier walkway. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2023-05-28"
+            },
+            {
+              "id": "P13",
+              "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.414,37.807,-122.408,37.812&bboxSR=4326&imageSR=4326&size=1320,1390&format=jpg&adjustAspectRatio=false&f=image",
+              "author": "USDA Farm Service Agency / USGS The National Map",
+              "license": "Public Domain (US Government)",
+              "openLicenseConfirmed": true,
+              "viewpoint": "orthophoto",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "实际航空正射图像，观察屋面分段、颜色、机械设备、码头边界及建筑邻接。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "USDA NAIP aerial imagery. Flight height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "accessed": "2026-12-31"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Fog Harbor Fish House Building",
+          "geometryObserved": "White columns support the gabled entrance. Blue siding and red window frames distinguish the restaurant frontage.",
+          "verifiedOpenPhotos": 5,
+          "highAngleOpenPhotos": 3,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "pier39-building-m",
+          "name": "39号码头 M 栋",
+          "kind": "building",
+          "dossier": "pier-39/building/pier39-building-m.json",
+          "model": "pier-39/landmarks/pier39-building-m.glb",
+          "matchingFootprints": [
+            "way/128240119"
+          ],
+          "photos": [
+            {
+              "id": "P18",
+              "source": "https://www.flickr.com/photos/prayitnophotography/4705621712/",
+              "author": "Thank You (25 Millions) views / prayitnophotography",
+              "license": "CC BY 2.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Building M 以前的 Players 与 Bubba Gump 外立面，灰色竖向压型金属、弧顶阶梯式女儿墙、蓝遮檐、红色下层挑檐及招牌光源。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Pier walkway. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2010-05-15"
+            },
+            {
+              "id": "P17",
+              "source": "https://commons.wikimedia.org/wiki/File:Cloudy_Pier_39.jpg",
+              "author": "Busition",
+              "license": "CC BY 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "二层行人通廊、木栏杆、暖光窗与店面、码头灯具，作为街区环境模拟照明依据。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Upper pier walkway. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2023-05-28"
+            },
+            {
+              "id": "P13",
+              "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.414,37.807,-122.408,37.812&bboxSR=4326&imageSR=4326&size=1320,1390&format=jpg&adjustAspectRatio=false&f=image",
+              "author": "USDA Farm Service Agency / USGS The National Map",
+              "license": "Public Domain (US Government)",
+              "openLicenseConfirmed": true,
+              "viewpoint": "orthophoto",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "实际航空正射图像，观察屋面分段、颜色、机械设备、码头边界及建筑邻接。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "USDA NAIP aerial imagery. Flight height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "accessed": "2026-12-31"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Pier 39 Building M (Bubba Gump / 7D)",
+          "geometryObserved": "The single irregular building has ribbed metal cladding, a curved stepped parapet and contrasting red and blue awnings. The historic storefront photo predates changes in tenants.",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        }
+      ]
+    },
+    {
+      "registry": "ferry-building/landmarks/registry.json",
+      "inventory": "ferry-building/building/references/footprint-inventory.json",
+      "candidateFootprints": 130,
+      "distinctLoD3Buildings": 8,
+      "otherLoD3Structures": 0,
+      "minimumBuildingsAtFivePercent": 7,
+      "buildingCoveragePercent": 6.1538,
+      "meetsFivePercent": true,
+      "district": "ferry-building",
+      "name": "旧金山市 · 渡轮大厦与内河码头金融区",
+      "adcode": "06075",
+      "landmarks": [
+        {
+          "id": "ferry-building",
+          "name": "旧金山渡轮大厦",
+          "kind": "building",
+          "dossier": "ferry-building/building/ferry-building.json",
+          "model": "ferry-building/landmarks/ferry-building.glb",
+          "matchingFootprints": [
+            "way/558731934"
+          ],
+          "photos": [
+            {
+              "id": "P19",
+              "source": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+              "author": "Pi.1415926535",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "桥上高位实景显示渡轮大厦钟塔、长翼、码头水面与后方金融塔楼的实际位置和高度关系。近岸较高塔楼为白灰网格外墙、中部逐级顶层退台。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Bay Bridge viewpoint, 2021-08-07. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2021-08-07"
+            },
+            {
+              "id": "P20",
+              "source": "https://commons.wikimedia.org/wiki/File:The_Embarcadero,_San_Francisco.jpg",
+              "author": "Bob Collowan",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "2017年高位海岸实景显示钟塔四方立面、三座山墙端面及低矮长翼，码头平台、停车道路和海岸连续。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Oblique waterfront view from an elevated position. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2017-07-30"
+            },
+            {
+              "id": "P21",
+              "source": "https://www.loc.gov/resource/highsm.20934/",
+              "author": "Carol M. Highsmith / Library of Congress",
+              "license": "No known restrictions on publication",
+              "openLicenseConfirmed": false,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "钟塔主段为几乎实墙的浅暖灰石材方塔，细窄竖向窗，四方钟盘上端柱式开放钟廊、逐级收分灯亭和小圆顶。长立面上下两列细高圆拱。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              }
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "San Francisco Ferry Building",
+          "geometryObserved": "The long, low arcaded wings frame a square clock tower with an open belfry, a tapering lantern and a small dome.",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "hyatt-regency",
+          "name": "旧金山凯悦酒店",
+          "kind": "building",
+          "dossier": "ferry-building/building/hyatt-regency.json",
+          "model": "ferry-building/landmarks/hyatt-regency.glb",
+          "matchingFootprints": [
+            "way/28319370"
+          ],
+          "photos": [
+            {
+              "id": "P22",
+              "source": "https://portmanarchitects.com/project/hyatt-regency-san-francisco/",
+              "author": "Portman Architects / project photographer",
+              "license": "Rights retained. Visual reference only.",
+              "openLicenseConfirmed": false,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "外部斜切的阶梯层房间，直立的大量灰色混凝土柱和内凹深窗，从低端通向较高端的明显楔形。首层是临湾广场及绿植平台。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "authorNote": "Source organization credited. Individual attribution unconfirmed.",
+              "sourceImage": "https://portmanarchitects.com/wp-content/uploads/2019/03/New_Slider01-1.jpg"
+            },
+            {
+              "id": "P23",
+              "source": "https://portmanarchitects.com/project/hyatt-regency-san-francisco/",
+              "author": "Portman Architects / project photographer",
+              "license": "Rights retained. Visual reference only.",
+              "openLicenseConfirmed": false,
+              "viewpoint": "interior",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "室内大型中庭相对两侧逐层台阶和连续水平廊台，建筑体量在楔形坡度上变化。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Atrium photograph. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "authorNote": "Source organization credited. Individual attribution unconfirmed.",
+              "sourceImage": "https://portmanarchitects.com/wp-content/uploads/2019/03/New_Slider01.jpg"
+            },
+            {
+              "id": "P19",
+              "source": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+              "author": "Pi.1415926535",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "桥上高位实景显示渡轮大厦钟塔、长翼、码头水面与后方金融塔楼的实际位置和高度关系。近岸较高塔楼为白灰网格外墙、中部逐级顶层退台。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Bay Bridge viewpoint, 2021-08-07. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2021-08-07"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Hyatt Regency San Francisco",
+          "geometryObserved": "Recessed bays rise in steps along a sloping wedge above the plaza. The indoor view confirms the stepped atrium.",
+          "verifiedOpenPhotos": 1,
+          "highAngleOpenPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "two-embarcadero-center",
+          "name": "内河码头中心二号楼",
+          "kind": "building",
+          "dossier": "ferry-building/building/two-embarcadero-center.json",
+          "model": "ferry-building/landmarks/two-embarcadero-center.glb",
+          "matchingFootprints": [
+            "way/32612520"
+          ],
+          "photos": [
+            {
+              "id": "P24",
+              "source": "https://www.skyscrapercenter.com/building/two-embarcadero-center/12800",
+              "author": "Terri Meyer Boake / Council on Vertical Urbanism",
+              "license": "Rights retained. Visual reference only.",
+              "openLicenseConfirmed": false,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "外部白灰色竖向细柱和深色窗槽，31层中段连续方格，端部台阶形退台。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "sourceImage": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/58022_500x650.jpg"
+            },
+            {
+              "id": "P25",
+              "source": "https://www.skyscrapercenter.com/building/two-embarcadero-center/12800",
+              "author": "Nathaniel Lindsey / Council on Vertical Urbanism",
+              "license": "Rights retained. Visual reference only.",
+              "openLicenseConfirmed": false,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "沿街地面斜视验证塔楼与相邻塔的相对高差、窄窗格和中心较高、两侧双层退台。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "sourceImage": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47415_500x650.jpg"
+            },
+            {
+              "id": "P19",
+              "source": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+              "author": "Pi.1415926535",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "桥上高位实景显示渡轮大厦钟塔、长翼、码头水面与后方金融塔楼的实际位置和高度关系。近岸较高塔楼为白灰网格外墙、中部逐级顶层退台。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Bay Bridge viewpoint, 2021-08-07. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2021-08-07"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Two Embarcadero Center",
+          "geometryObserved": "Pale vertical ribs enclose narrow dark windows. The ends of this tower step back below the central roofline.",
+          "verifiedOpenPhotos": 1,
+          "highAngleOpenPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "three-embarcadero-center",
+          "name": "内河码头中心三号楼",
+          "kind": "building",
+          "dossier": "ferry-building/building/three-embarcadero-center.json",
+          "model": "ferry-building/landmarks/three-embarcadero-center.glb",
+          "matchingFootprints": [
+            "way/32612538"
+          ],
+          "photos": [
+            {
+              "id": "P26",
+              "source": "https://www.skyscrapercenter.com/building/three-embarcadero-center/12801",
+              "author": "Nathaniel Lindsey / Council on Vertical Urbanism",
+              "license": "Rights retained. Visual reference only.",
+              "openLicenseConfirmed": false,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "白色矩形窗格跨层排列，宽侧面保持平直，短端立面分为不同深度的竖向立面条，主顶部略高于侧翼。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "sourceImage": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/13315_500x650.jpg"
+            },
+            {
+              "id": "P27",
+              "source": "https://www.skyscrapercenter.com/building/three-embarcadero-center/12801",
+              "author": "Nathaniel Lindsey / Council on Vertical Urbanism",
+              "license": "Rights retained. Visual reference only.",
+              "openLicenseConfirmed": false,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "街道外景显示与二号楼不同的平面折角和端面退台轮廓，相邻楼之间留有真空巷道。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "sourceImage": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47416_500x650.jpg"
+            },
+            {
+              "id": "P19",
+              "source": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+              "author": "Pi.1415926535",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "桥上高位实景显示渡轮大厦钟塔、长翼、码头水面与后方金融塔楼的实际位置和高度关系。近岸较高塔楼为白灰网格外墙、中部逐级顶层退台。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Bay Bridge viewpoint, 2021-08-07. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2021-08-07"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Three Embarcadero Center",
+          "geometryObserved": "The long wall forms a regular window grid. Successive offsets divide the narrow end into vertical strips.",
+          "verifiedOpenPhotos": 1,
+          "highAngleOpenPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "four-embarcadero-center",
+          "name": "内河码头中心四号楼",
+          "kind": "building",
+          "dossier": "ferry-building/building/four-embarcadero-center.json",
+          "model": "ferry-building/landmarks/four-embarcadero-center.glb",
+          "matchingFootprints": [
+            "way/616812910"
+          ],
+          "photos": [
+            {
+              "id": "P28",
+              "source": "https://www.skyscrapercenter.com/building/four-embarcadero-center/2589",
+              "author": "Terri Meyer Boake / Council on Vertical Urbanism",
+              "license": "Rights retained. Visual reference only.",
+              "openLicenseConfirmed": false,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "宽侧立面多列细高窗，窄端明显多级退台，屋顶不同高度的竖条由45/42/40层构成。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "sourceImage": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/10522_500x650.jpg"
+            },
+            {
+              "id": "P29",
+              "source": "https://www.skyscrapercenter.com/building/four-embarcadero-center/2589",
+              "author": "Nathaniel Lindsey / Council on Vertical Urbanism",
+              "license": "Rights retained. Visual reference only.",
+              "openLicenseConfirmed": false,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "从广场侧仰拍四号楼，浅混凝土格构与深色窗口，阶梯顶冠延伸至中心最高层。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "sourceImage": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/3636_500x650.jpg"
+            },
+            {
+              "id": "P19",
+              "source": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+              "author": "Pi.1415926535",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "桥上高位实景显示渡轮大厦钟塔、长翼、码头水面与后方金融塔楼的实际位置和高度关系。近岸较高塔楼为白灰网格外墙、中部逐级顶层退台。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Bay Bridge viewpoint, 2021-08-07. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2021-08-07"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Four Embarcadero Center",
+          "geometryObserved": "The waterfront tower rises above its neighbors with a stepped crown and a taller central section.",
+          "verifiedOpenPhotos": 1,
+          "highAngleOpenPhotos": 1,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "101-california",
+          "name": "加利福尼亚街101号",
+          "kind": "building",
+          "dossier": "ferry-building/building/101-california.json",
+          "model": "ferry-building/landmarks/101-california.glb",
+          "matchingFootprints": [
+            "way/1279505488"
+          ],
+          "photos": [
+            {
+              "id": "P30",
+              "source": "https://www.skyscrapercenter.com/building/101-california-street/2208",
+              "author": "Terri Meyer Boake / Council on Vertical Urbanism",
+              "license": "Rights retained. Visual reference only.",
+              "openLicenseConfirmed": false,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "圆弧蓝灰玻璃墙面，外嵌窄花岗岩竖条和银灰水平边框。楼体屋顶轮廓圆整。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "sourceImage": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/57997_500x650.jpg"
+            },
+            {
+              "id": "P31",
+              "source": "https://www.skyscrapercenter.com/building/101-california-street/2208",
+              "author": "Philip Oldfield / Council on Vertical Urbanism",
+              "license": "Rights retained. Visual reference only.",
+              "openLicenseConfirmed": false,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "相对侧面视角显露圆柱体较直的切割边、成对竖条及贯通的窄凹槽。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "sourceImage": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/43464_500x650.jpg"
+            },
+            {
+              "id": "P32",
+              "source": "https://www.skyscrapercenter.com/building/101-california-street/2208",
+              "author": "Terri Meyer Boake / Council on Vertical Urbanism",
+              "license": "Rights retained. Visual reference only.",
+              "openLicenseConfirmed": false,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "街面可辨四层低裙房，玻璃墙及粉灰石材窗框，圆塔与底部平台相接。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "sourceImage": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/57996_500x650.jpg"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "101 California Street",
+          "geometryObserved": "The faceted glass cylinder has pale vertical stone strips, a recessed seam and a low podium at the plaza.",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "southern-pacific-building",
+          "name": "南太平洋铁路大楼",
+          "kind": "building",
+          "dossier": "ferry-building/building/southern-pacific-building.json",
+          "model": "ferry-building/landmarks/southern-pacific-building.glb",
+          "matchingFootprints": [
+            "way/132238425"
+          ],
+          "photos": [
+            {
+              "id": "P33",
+              "source": "https://commons.wikimedia.org/wiki/File:Southern_Pacific_Building,_One_Market_Plaza,_San_Francisco,_California_(10753998384).jpg",
+              "author": "Ken Lund",
+              "license": "CC BY-SA 2.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "2013年地面照片清晰显示红褐砖方形体量、浅灰石材双层基座及大拱券、中部小开孔窗、顶层通高的古典浅色柱式和厚重水平檐口。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street corner view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2013-11-07"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Southern Pacific Building",
+          "geometryObserved": "A rust-colored brick shaft sits above an arched stone base. The upper colonnade and projecting cornice form a distinct cap.",
+          "verifiedOpenPhotos": 1,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "audiffred-building",
+          "name": "奥迪弗雷德历史建筑",
+          "kind": "building",
+          "dossier": "ferry-building/building/audiffred-building.json",
+          "model": "ferry-building/landmarks/audiffred-building.glb",
+          "matchingFootprints": [
+            "way/193054136"
+          ],
+          "photos": [
+            {
+              "id": "P34",
+              "source": "https://noehill.com/sf/landmarks/sf007.asp",
+              "author": "NoeHill in San Francisco / site photographer",
+              "license": "Rights retained. Visual reference only.",
+              "openLicenseConfirmed": false,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "街角红砖外墙、浅色角隅及双联圆头窗，灰色孟莎顶带白边老虎窗，首层深色木框玻璃餐厅。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "authorNote": "Source organization credited. Individual attribution unconfirmed.",
+              "sourceImage": "https://noehill.com/sf/landmarks/embarcadero/audiffred_marker_situ_thumb.jpg"
+            },
+            {
+              "id": "P35",
+              "source": "https://noehill.com/sf/landmarks/sf007.asp",
+              "author": "NoeHill in San Francisco / site photographer",
+              "license": "Rights retained. Visual reference only.",
+              "openLicenseConfirmed": false,
+              "viewpoint": "street",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "店面细高深色柱、白色分格及装饰石材带，入口凹进街边橱窗框。",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street or plaza view. Camera height unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "authorNote": "Source organization credited. Individual attribution unconfirmed.",
+              "sourceImage": "https://noehill.com/sf/landmarks/embarcadero/100_the_embarcadero_thumb.jpg"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Audiffred Building",
+          "geometryObserved": "Red corner brickwork and pale quoins surround paired arches, a dark shopfront and a mansard with dormers.",
+          "verifiedOpenPhotos": 0,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        }
+      ]
+    },
+    {
+      "registry": "golden-gate-south/landmarks/registry.json",
+      "inventory": "golden-gate-south/building/references/footprint-inventory.json",
+      "candidateFootprints": 112,
+      "distinctLoD3Buildings": 6,
+      "otherLoD3Structures": 1,
+      "minimumBuildingsAtFivePercent": 6,
+      "buildingCoveragePercent": 5.3571,
+      "meetsFivePercent": true,
+      "district": "golden-gate-south",
+      "name": "旧金山 · 金门大桥南岸与普雷西迪奥",
+      "adcode": "06075",
+      "landmarks": [
+        {
+          "id": "fort-point",
+          "name": "波因特堡",
+          "kind": "building",
+          "dossier": "golden-gate-south/building/fort-point.json",
+          "model": "golden-gate-south/landmarks/fort-point.glb",
+          "matchingFootprints": [
+            "relation/5504536"
+          ],
+          "photos": [
+            {
+              "id": "P36",
+              "source": "https://commons.wikimedia.org/wiki/File:Fort_Point_Aerial2.jpg",
+              "author": "U.S. Army",
+              "license": "Public domain",
+              "openLicenseConfirmed": true,
+              "viewpoint": "aerial",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "Irregular brick outer walls, open central parade court, wall-top artillery emplacements, bridge arch straddles historic fort.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "High oblique above historic fort, facing west. Elevated photograph. AGL unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "Unknown. archival photograph"
+            },
+            {
+              "id": "P37",
+              "source": "https://commons.wikimedia.org/wiki/File:The_interior_of_Fort_Point.jpg",
+              "author": "Mike Seager Thomas",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "Open internal brick casemate arches, deep reveals, granite piers and parapet. current bridge casts truss shadow.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Courtyard, upper tier. Unknown above-ground camera height",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2023-03-10"
+            },
+            {
+              "id": "P38",
+              "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_%28California%2C_USA%29%2C_Fort_Point_--_2012_--_2.jpg",
+              "author": "Dietmar Rabich",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "ground",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Three tiers of arched rooms, stone lower piers and upper brick arches, steel Fort Point arch beyond.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Courtyard facing upper fort and bridge arch. Unknown above-ground camera height",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2012-07-12"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Fort Point National Historic Site",
+          "geometryObserved": "The masonry walls enclose an open parade ground. Deep arched galleries face the courtyard below the southern bridge arch.",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 2,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "round-house-cafe",
+          "name": "圆屋咖啡馆",
+          "kind": "building",
+          "dossier": "golden-gate-south/building/round-house-cafe.json",
+          "model": "golden-gate-south/landmarks/round-house-cafe.glb",
+          "matchingFootprints": [
+            "way/112072207"
+          ],
+          "photos": [
+            {
+              "id": "P39",
+              "source": "https://commons.wikimedia.org/wiki/File:Roundhouse_Cafe.jpg",
+              "author": "Cullen328 (Jim Heaphy)",
+              "license": "CC BY-SA 3.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "ground",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Curved glass band in red mullions, deep round overhang, cream plinth and exterior terrace with red rail.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Southeast foot of stairs looking northwest. Unknown above-ground camera height",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2019-04-03"
+            },
+            {
+              "id": "P40",
+              "source": "https://commons.wikimedia.org/wiki/File:Garden_near_the_Golden_Gate_Bridge%2C_San_Francisco%2C_California_LCCN2013630255.tif",
+              "author": "Carol M. Highsmith",
+              "license": "Public domain, Library of Congress",
+              "openLicenseConfirmed": true,
+              "viewpoint": "ground",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Balcony, red fascia, rounded overhang and continuous panes.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "From visitor plaza below the round house. Unknown above-ground camera height",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2012-06-05"
+            },
+            {
+              "id": "P41",
+              "source": "https://commons.wikimedia.org/wiki/File:Mapillary_%28jkl9dl411fov315x3vzqfq%29_%28lvl5%29_2018-07-15_16H51M30S365.jpg",
+              "author": "lvl5 (Mapillary)",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "ground",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "West side partly solid, upper rear tier with circular vents, projecting roof, entrance glazing.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Northbound road street photograph. Unknown above-ground camera height",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2018-07-15"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Round House Cafe",
+          "geometryObserved": "The rounded roof projects over a curved window band with red mullions. A balcony follows the glazing along the slope.",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "golden-gate-welcome-center",
+          "name": "金门大桥游客中心",
+          "kind": "building",
+          "dossier": "golden-gate-south/building/golden-gate-welcome-center.json",
+          "model": "golden-gate-south/landmarks/golden-gate-welcome-center.glb",
+          "matchingFootprints": [
+            "way/164569681"
+          ],
+          "photos": [
+            {
+              "id": "P42",
+              "source": "https://commons.wikimedia.org/wiki/File:The_Golden_Gate_National_Recreation_Area%2C_San_Francisco%2C_California_LCCN2013630482.tif",
+              "author": "Carol M. Highsmith",
+              "license": "Public domain, Library of Congress",
+              "openLicenseConfirmed": true,
+              "viewpoint": "ground",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Orange rectilinear panelled exterior, large glazed openings and raised glass clerestory with broad orange roof.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Across street from south entrance plaza. Unknown above-ground camera height",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2012-06-05"
+            },
+            {
+              "id": "P43",
+              "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_Welcome_Center_1_2024-06-27.jpg",
+              "author": "Fastily",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "ground",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "2024 exterior confirms roof strip, panels, street frontage and silhouette.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Street-level camera across approach road. Unknown above-ground camera height",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2024-06-01 (metadata)"
+            },
+            {
+              "id": "P44",
+              "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_Welcome_Center_2_2016-11-13.jpg",
+              "author": "Fastily",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "ground",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Warm area lighting and low interior glow, orange facade and glass entrance remain identifiable.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Visitor plaza at night. Unknown above-ground camera height",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2016-11-10 (metadata)"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Golden Gate Bridge Welcome Center",
+          "geometryObserved": "Thin horizontal canopies and a raised clerestory cap the orange panel walls and glazed entry facing the plaza.",
+          "verifiedOpenPhotos": 3,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "bridge-cafe",
+          "name": "桥边咖啡馆",
+          "kind": "building",
+          "dossier": "golden-gate-south/building/bridge-cafe.json",
+          "model": "golden-gate-south/landmarks/bridge-cafe.glb",
+          "matchingFootprints": [
+            "way/112072220"
+          ],
+          "photos": [
+            {
+              "id": "P45",
+              "source": "https://commons.wikimedia.org/wiki/File:The_Golden_Gate_National_Recreation_Area%2C_San_Francisco%2C_California_LCCN2013630479.tif",
+              "author": "Carol M. Highsmith",
+              "license": "Public domain, Library of Congress",
+              "openLicenseConfirmed": true,
+              "viewpoint": "ground",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Cream and red Art Deco kiosk, long wrap-around glazing with mullions, rounded stepped overhang and two upper circular louvered vents.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Strauss Plaza facing the Bridge Cafe. Unknown above-ground camera height",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2012-06-05"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Bridge Cafe",
+          "geometryObserved": "The cream kiosk has a continuous band of red-framed windows below rounded projecting eaves. Two circular vents punctuate the raised central strip.",
+          "verifiedOpenPhotos": 1,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "golden-gate-administration",
+          "name": "金门大桥管理大楼",
+          "kind": "building",
+          "dossier": "golden-gate-south/building/golden-gate-administration.json",
+          "model": "golden-gate-south/landmarks/golden-gate-administration.glb",
+          "matchingFootprints": [
+            "way/112072211"
+          ],
+          "photos": [
+            {
+              "id": "P46",
+              "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_North_Traffic.jpg",
+              "author": "ChunChe, Hung",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "ground",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Beige two-storey administration structure, deep flat roof overhang, tall dark windows above and attached garage/service wings.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Across approach carriageway from east. Unknown above-ground camera height",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2019-05-12"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Toll Plaza Administration Building",
+          "geometryObserved": "The two-story administration building beside the toll lanes has beige walls, narrow upper-floor windows and a deep roof overhang.",
+          "verifiedOpenPhotos": 1,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true,
+          "ancillaryCutouts": [
+            "way/25814380",
+            "way/1387335714",
+            "way/1387335715",
+            "way/1387335716",
+            "way/1387335717",
+            "way/1387335718",
+            "way/1387335719",
+            "way/1387335720",
+            "way/1387335721"
+          ],
+          "cutoutNote": "The adjacent toll canopy and eight booths are represented with the administration building. Only the administration building earns coverage credit."
+        },
+        {
+          "id": "warming-hut",
+          "name": "暖屋咖啡书屋",
+          "kind": "building",
+          "dossier": "golden-gate-south/building/warming-hut.json",
+          "model": "golden-gate-south/landmarks/warming-hut.glb",
+          "matchingFootprints": [
+            "way/32777524"
+          ],
+          "photos": [
+            {
+              "id": "P47",
+              "source": "https://commons.wikimedia.org/wiki/File:The_Presidio_-_Warming_Hut_-_March_2018_%280240%29.jpg",
+              "author": "Gregory Varnum",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "ground",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Cream horizontal clapboard, centered double timber doors, individual upper sash window and pitched gable.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "East-facing gable frontage from near plaza. Unknown above-ground camera height",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2018-03-01"
+            },
+            {
+              "id": "P48",
+              "source": "https://commons.wikimedia.org/wiki/File:The_Presidio_-_Warming_Hut_-_March_2018_%280241%29.jpg",
+              "author": "Gregory Varnum",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "ground",
+              "highAngle": false,
+              "droneEvidence": false,
+              "observation": "Cream lapped siding, vertically proportioned multi-pane sash, signage and regular horizontal courses.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Waterfront side of building. Unknown above-ground camera height",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2018-03-01"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Warming Hut",
+          "geometryObserved": "Horizontal clapboards, a large double door below a central loft window and a pitched roof define the gable end.",
+          "verifiedOpenPhotos": 2,
+          "highAngleOpenPhotos": 0,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": true
+        },
+        {
+          "id": "golden-gate-bridge",
+          "name": "金门大桥",
+          "kind": "bridge",
+          "dossier": "golden-gate-south/building/golden-gate-bridge.json",
+          "model": "golden-gate-south/landmarks/golden-gate-bridge.glb",
+          "matchingFootprints": [
+            "way/1560010162",
+            "way/1560010163",
+            "way/1560010164",
+            "way/1560010165",
+            "way/1560010167"
+          ],
+          "photos": [
+            {
+              "id": "P49",
+              "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Golden_Gate_Bridge_from_the_south_dllu.jpg",
+              "author": "Daniel L. Lu (Dllu)",
+              "license": "CC BY-SA 4.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "aerial",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "Full suspension span, Art Deco towers, two main cables, three-lane carriageways and south pier protective fender.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Elevated aircraft view from the southern approach, north-facing. Aircraft Cessna 172M. AGL unverified.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2018-04-14"
+            },
+            {
+              "id": "P50",
+              "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge%2C_San_Francisco%2C_California_LCCN2013630254.tif",
+              "author": "Carol M. Highsmith",
+              "license": "Public domain, Library of Congress",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "Two red tower legs, four crossbeams, suspension curves and lower X bracing.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Presidio east overlook toward the south tower. Unknown above-ground camera height",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2012-06-05"
+            },
+            {
+              "id": "P51",
+              "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_by_night.jpg",
+              "author": "Daniel Schwen",
+              "license": "CC BY-SA 3.0",
+              "openLicenseConfirmed": true,
+              "viewpoint": "elevated",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "Warm amber deck light line and amber tower floods, red aviation lights. north and south towers visible.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "Elevated northern shore looking southwest. Unknown above-ground camera height",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "2004-09-12"
+            },
+            {
+              "id": "P36",
+              "source": "https://commons.wikimedia.org/wiki/File:Fort_Point_Aerial2.jpg",
+              "author": "U.S. Army",
+              "license": "Public domain",
+              "openLicenseConfirmed": true,
+              "viewpoint": "aerial",
+              "highAngle": true,
+              "droneEvidence": false,
+              "observation": "Irregular brick outer walls, open central parade court, wall-top artillery emplacements, bridge arch straddles historic fort.",
+              "cameraHeight": {
+                "aboveSeaLevelM": null,
+                "aboveGroundM": null,
+                "estimatedAboveGroundM": null,
+                "evidence": "High oblique above historic fort, facing west. Elevated photograph. AGL unknown.",
+                "verifiedWithin100mAGL": false
+              },
+              "date": "Unknown. archival photograph"
+            }
+          ],
+          "tier": "LoD3-Hero",
+          "nameEn": "Golden Gate Bridge",
+          "geometryObserved": "Two steel towers carry the curved main cables. The southern deck crosses Fort Point on a separate arch. Night views show a line of amber deck lights.",
+          "verifiedOpenPhotos": 4,
+          "highAngleOpenPhotos": 4,
+          "confirmedDroneUnder100mAGL": 0,
+          "countsTowardBuildingCoverage": false
+        }
+      ]
+    }
+  ],
+  "localRenderChecks": [
+    {
+      "entity": "san-francisco-city-hall",
+      "visible": "The high daytime view shows the columned drum, gold lantern, open light courts and blue-green roof rim seen in the west aerial photograph.",
+      "limits": "The dome reads as broad panels. Gilded ribs, sculptural relief and stone detailing are much less distinct than in the photograph.",
+      "screenshotSha256": "ba8b5228705a9a7cbd7f797b0f85f9c54d688995c33f96038e8e6ab0e7147d82",
+      "view": "Local WebGPU daylight LoD3 capture",
+      "comparisonPhoto": "P01"
+    },
+    {
+      "entity": "asian-art-museum",
+      "visible": "The high view shows the long pale envelope, arched openings, dark perimeter roof and two raised roof masses.",
+      "limits": "The photograph shows considerably more rooftop equipment and finer grille work. The screenshot faces a short end, so it cannot verify the long elevation bay count.",
+      "screenshotSha256": "457f4ac409f0eaab76e0173786062ec68008b74fc0b6c7329927babe4e22e3c8",
+      "view": "Local WebGPU daylight LoD3 capture",
+      "comparisonPhoto": "P05"
+    }
+  ],
+  "outsidePilotDroneReferences": [
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Ghirardelli_Square_in_San_Francisco.jpg",
+      "author": "DroneEddie",
+      "license": "CC BY-SA 4.0",
+      "date": "2016-05-26",
+      "camera": "DJI FC350",
+      "cameraLonLat": [
+        -122.423176,
+        37.80694
+      ],
+      "observation": "Warm wall lettering and windows rise above the waterfront slope west of Pier 39.",
+      "gpsAltitudeM": 14.397,
+      "relativeToTakeoffM": 50.6,
+      "groundNAVD88M": 2.478,
+      "nominalAGLM": 12.888,
+      "verifiedWithin100mAGL": false,
+      "caveat": "The XMP altitudes imply a takeoff point below local terrain. The offset calculation is unreliable."
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "author": "DroneEddie",
+      "license": "CC BY-SA 4.0",
+      "date": "2016-05-29",
+      "camera": "DJI FC350",
+      "cameraLonLat": [
+        -122.419005,
+        37.802232
+      ],
+      "observation": "The overhead view shows successive brick hairpins, planted corners and adjoining residential roofs.",
+      "gpsAltitudeM": 131.635,
+      "relativeToTakeoffM": 102,
+      "groundNAVD88M": 73.409,
+      "nominalAGLM": 59.195,
+      "verifiedWithin100mAGL": false,
+      "caveat": "Relative height at takeoff and local terrain elevation differ. The estimate assumes GPS altitude referenced to local MSL."
+    }
+  ]
+}

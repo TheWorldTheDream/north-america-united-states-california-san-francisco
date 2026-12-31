@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "north-america/united-states/california/san-francisco/civic-plaza",
+  "adcode": "06075",
+  "name": "旧金山市 · 市政广场（Civic Center Plaza）",
+  "nameEn": "San Francisco, California — Civic Center Plaza",
+  "updatedAt": "2026-12-31T15:25:04Z",
+  "summary": {
+    "heroLandmarksCount": 7,
+    "batchBuildingsCount": 54
+  },
+  "landmarks": [
+    {
+      "buildingId": "06075-san-francisco-city-hall",
+      "slug": "san-francisco-city-hall",
+      "tier": "LoD3-Hero",
+      "name": "旧金山市政厅",
+      "nameEn": "San Francisco City Hall",
+      "lon": -122.41923927072455,
+      "lat": 37.779276316428565,
+      "heightM": 93.726,
+      "triangles": 115346,
+      "bytes": 7896032,
+      "sha256": "9cc7e60ed1e14e2c80b0bd274ccd02c54873e7d3c9990b107e316d9551d9a0d0",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/san-francisco-city-hall.json",
+      "glbFile": "landmarks/san-francisco-city-hall.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-war-memorial-opera-house",
+      "slug": "war-memorial-opera-house",
+      "tier": "LoD3-Hero",
+      "name": "战争纪念歌剧院",
+      "nameEn": "War Memorial Opera House",
+      "lon": -122.42090460519178,
+      "lat": 37.778575123926174,
+      "heightM": 44.075,
+      "triangles": 41395,
+      "bytes": 3039936,
+      "sha256": "5fc4ffe5d8c4a6834234858be2dc037d5da2264c1cdad1543c85ae09d6282004",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/war-memorial-opera-house.json",
+      "glbFile": "landmarks/war-memorial-opera-house.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-war-memorial-veterans-building",
+      "slug": "war-memorial-veterans-building",
+      "tier": "LoD3-Hero",
+      "name": "战争纪念退伍军人楼（赫布斯特剧院）",
+      "nameEn": "War Memorial Veterans Building / Herbst Theatre",
+      "lon": -122.42102073487453,
+      "lat": 37.779545779360554,
+      "heightM": 29.37,
+      "triangles": 33886,
+      "bytes": 2466608,
+      "sha256": "5d26c58e2eee45452112de38fe53ee06767a1dc3358a5382645f0fadf22acf57",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/war-memorial-veterans-building.json",
+      "glbFile": "landmarks/war-memorial-veterans-building.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-asian-art-museum",
+      "slug": "asian-art-museum",
+      "tier": "LoD3-Hero",
+      "name": "旧金山亚洲艺术博物馆（旧中央图书馆）",
+      "nameEn": "Asian Art Museum of San Francisco",
+      "lon": -122.41604412408441,
+      "lat": 37.78025326008589,
+      "heightM": 25.873,
+      "triangles": 51581,
+      "bytes": 3959192,
+      "sha256": "d61ae002758bc6f33e019e7fb66984c7ec659a4c7c352469bc9f0886640edfe3",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/asian-art-museum.json",
+      "glbFile": "landmarks/asian-art-museum.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-san-francisco-main-library",
+      "slug": "san-francisco-main-library",
+      "tier": "LoD3-Hero",
+      "name": "旧金山中央图书馆",
+      "nameEn": "San Francisco Public Library — Main Library",
+      "lon": -122.4157711683656,
+      "lat": 37.77912758235572,
+      "heightM": 26.314,
+      "triangles": 23550,
+      "bytes": 1771552,
+      "sha256": "0c652f8afc79e6ecb8de95345ca6c7e5c70d61e78e73b51cb86440c401f2dfad",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/san-francisco-main-library.json",
+      "glbFile": "landmarks/san-francisco-main-library.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-bill-graham-civic-auditorium",
+      "slug": "bill-graham-civic-auditorium",
+      "tier": "LoD3-Hero",
+      "name": "比尔·格雷厄姆市政礼堂",
+      "nameEn": "Bill Graham Civic Auditorium",
+      "lon": -122.4173274548541,
+      "lat": 37.77805263796376,
+      "heightM": 37.078,
+      "triangles": 25091,
+      "bytes": 1897896,
+      "sha256": "d1fca6744270ddda41964df12dffc08e03f8a03103ed02c6db3e9f4d82c5f038",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/bill-graham-civic-auditorium.json",
+      "glbFile": "landmarks/bill-graham-civic-auditorium.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-earl-warren-building",
+      "slug": "earl-warren-building",
+      "tier": "LoD3-Hero",
+      "name": "厄尔·沃伦大厦（加州最高法院）",
+      "nameEn": "Earl Warren Building / California Supreme Court",
+      "lon": -122.41783733724779,
+      "lat": 37.7806656093044,
+      "heightM": 26.66,
+      "triangles": 30673,
+      "bytes": 2370192,
+      "sha256": "c921ba23c8f923f4f7564b0ac9a72f9773492c08e43e9ac8e9a1958712bb6d75",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/earl-warren-building.json",
+      "glbFile": "landmarks/earl-warren-building.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "06075-osm-dsm-urban-buildings",
+      "buildingsCount": 54,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

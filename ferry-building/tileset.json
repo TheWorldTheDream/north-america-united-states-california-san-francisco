@@ -1,0 +1,399 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        -2.136277678,
+        0.659588905,
+        -2.136073565,
+        0.659710023,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      0.8443863701,
+      -0.5357346899,
+      0.0,
+      0.0,
+      0.3283208446,
+      0.5174756301,
+      0.7902052868,
+      0.0,
+      -0.4233403843,
+      -0.6672385737,
+      0.6128422348,
+      0.0,
+      -2703523.7691,
+      -4261099.1316,
+      3887514.9556,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            -2.136277678,
+            0.659588905,
+            -2.136073565,
+            0.659710023,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            -2.136277678,
+            0.659588905,
+            -2.136073565,
+            0.659710023,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "water/water.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            -2.136277678,
+            0.659588905,
+            -2.136073565,
+            0.659710023,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            -2.136277678,
+            0.659588905,
+            -2.136073565,
+            0.659710023,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136277678,
+                0.659588905,
+                -2.136073565,
+                0.659710023,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136189451,
+                0.65963554,
+                -2.136147563,
+                0.659677428,
+                -20.0,
+                108.143
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              27.323,
+              25.802,
+              3.467,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/ferry-building.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136231182,
+                0.659614849,
+                -2.136189294,
+                0.659656737,
+                -20.0,
+                116.707
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -183.269,
+              -105.784,
+              3.707,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/hyatt-regency.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136277678,
+                0.659626189,
+                -2.13623579,
+                0.659668077,
+                -20.0,
+                159.718
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -417.905,
+              -33.664,
+              3.718,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/two-embarcadero-center.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136258091,
+                0.659628422,
+                -2.136216203,
+                0.65967031,
+                -20.0,
+                159.785
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -319.063,
+              -19.465,
+              3.785,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/three-embarcadero-center.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136237715,
+                0.659631438,
+                -2.136195827,
+                0.659673326,
+                -20.0,
+                207.434
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -216.236,
+              -0.285,
+              3.734,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/four-embarcadero-center.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136271757,
+                0.659588905,
+                -2.13622987,
+                0.659630793,
+                -20.0,
+                216.939
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -388.028,
+              -270.77,
+              3.939,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/101-california.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136213443,
+                0.65960565,
+                -2.136171555,
+                0.659647538,
+                -20.0,
+                93.424
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -93.748,
+              -164.284,
+              3.374,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/southern-pacific-building.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136177844,
+                0.659596952,
+                -2.136135956,
+                0.65963884,
+                -20.0,
+                46.653
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              85.895,
+              -219.593,
+              3.153,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/audiffred-building.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

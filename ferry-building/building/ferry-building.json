@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-ferry-building",
+  "slug": "ferry-building",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/ferry-building",
+  "adcode": "06075",
+  "name": "旧金山渡轮大厦",
+  "nameEn": "San Francisco Ferry Building",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39343978386457,
+    "lat": 37.79553246842596,
+    "baseAltM": 3.467,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      558731934
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "San Francisco Ferry Building",
+    "architect": "A. Page Brown",
+    "architecturalHeightM": 74.676,
+    "floors": 2,
+    "structuralSystem": "Historic steel-frame Beaux-Arts terminal with long skylit nave, stone-faced clocktower inspired by the Giralda.",
+    "keyFeaturesVerified": [
+      "National Register nomination describes a 659-ft building length and 235-ft tower, while operator and Library of Congress describe 245 ft and four 22-ft clock dials.",
+      "Bay Bridge elevated photo shows the long terminal and real coast. Library of Congress close photo shows the warm grey sandstone facade, stacked arched galleries, long mostly solid square shaft, and tiered columned clocktower. The high viewpoint along Embarcadero shows three parallel end gables."
+    ],
+    "modelAssumptions": [
+      "The model uses operator 245ft=74.676m and OSM tower part contours: square shaft way/404449724 and successive ways 406710833–406710838. The tall flagpole OSM tag 83.1m is excluded from architectural height; no flag or dynamic clock replicated. Nomination 235ft measurement uses a different or unresolved datum.",
+      "Clock dials 22ft=6.71m diameter; tower center exact OSM. Roof profile, arch repetition, stone bands and clock hands are visual estimates.",
+      "Original deterministic geometry built from exact OSM footprint and actual tagged building parts where available. Each interior layout, window spacing, mechanical detail and local plaza props are exterior visual estimates, not an engineering reconstruction.",
+      "USGS 1m bare-earth NAVD88 samples set the location and local ground. Actual facade materials observed in photographs are represented by shared TheWorld PBR materials, without image projection.",
+      "No photograph AGL independently confirmed. Higher camera sources are identified when available."
+    ],
+    "referenceSources": [
+      "https://www.ferrybuildingmarketplace.com/about/",
+      "https://npgallery.nps.gov/GetAsset/c61103ba-92dd-401a-9fce-439251eda839/",
+      "https://www.loc.gov/resource/highsm.20934/",
+      "https://www.openstreetmap.org/way/558731934"
+    ],
+    "nightLighting": {
+      "signature": "Original controllable warm window, entrance and architectural edge illumination; specific individual luminaire positions are exterior visual estimates.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary",
+        "architectural_luminaire"
+      ]
+    },
+    "photoReferences": [
+      {
+        "license": "CC BY-SA 4.0",
+        "observation": "桥上高位实景显示渡轮大厦钟塔、长翼、码头水面与后方金融塔楼的实际位置和高度关系。近岸较高塔楼为白灰网格外墙、中部逐级顶层退台。",
+        "cameraView": "2021-08-07 Bay Bridge 37.792044,-122.384560，heading292.5°；离地高度未记录。",
+        "cameraHeightAGLM": null,
+        "url": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+        "author": "Pi.1415926535"
+      },
+      {
+        "license": "CC BY-SA 4.0",
+        "observation": "2017年高位海岸实景显示钟塔四方立面、三座山墙端面及低矮长翼，码头平台、停车道路和海岸连续。",
+        "cameraView": "楼上或高位固定相机，AGL未公布。",
+        "cameraHeightAGLM": null,
+        "url": "https://commons.wikimedia.org/wiki/File:The_Embarcadero,_San_Francisco.jpg",
+        "author": "Bob Collowan"
+      },
+      {
+        "license": "No known restrictions on publication",
+        "observation": "钟塔主段为几乎实墙的浅暖灰石材方塔，细窄竖向窗，四方钟盘上端柱式开放钟廊、逐级收分灯亭和小圆顶。长立面上下两列细高圆拱。",
+        "cameraView": "2012年左右地面视角（见馆藏），相机高度未知。",
+        "cameraHeightAGLM": null,
+        "url": "https://www.loc.gov/resource/highsm.20934/",
+        "author": "Carol M. Highsmith / Library of Congress"
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/ferry-building.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/ferry-building/landmarks/ferry-building.glb",
+    "sha256": "2d5e2d9f26f7752bb6093c56831ce2080cb2879611fd5687d6d11096f6f579f1",
+    "bytes": 2086868,
+    "vertices": 54264,
+    "triangles": 28251,
+    "primitives": 8,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "architectural_luminaire",
+      "clock_face_ivory",
+      "mat_metal_champagne_bronze"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_ferry_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T15:21:16Z"
+  }
+}

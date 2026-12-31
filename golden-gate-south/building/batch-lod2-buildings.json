@@ -1,0 +1,283 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "06075-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "north-america/united-states/california/san-francisco/golden-gate-south",
+  "adcode": "06075",
+  "name": "旧金山 · 金门大桥南岸与普雷西迪奥 112 栋开源矢量三维化建筑群",
+  "nameEn": "San Francisco · Golden Gate South and Presidio 112 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    -122.481,
+    37.805,
+    -122.4704,
+    37.812
+  ],
+  "buildingCounts": {
+    "lod1Total": 112,
+    "lod2WithLandmarkCutouts": 92,
+    "landmarkCutoutsExcluded": 20,
+    "heightInferenceBreakdown": {
+      "osm": 64,
+      "dsm": 0,
+      "typology": 0,
+      "reference": 48
+    },
+    "maxInferredHeightM": 15.0
+  },
+  "sourceLineage": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "name": "City and County of San Francisco Building Footprints",
+      "license": "PDDL-1.0",
+      "url": "https://data.sfgov.org/api/views/ynuv-fyni.json",
+      "dataAsOf": "2023-09-11",
+      "note": "Historic 2010 model. Supplements only within the four detailed blocks.",
+      "queries": [
+        {
+          "name": "civic-center",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.423+37.776%2C+-122.414+37.776%2C+-122.414+37.783%2C+-122.423+37.783%2C+-122.423+37.776%29%29%27%29&%24limit=30000",
+          "sha256": "71aec434c0ae6935a038ced2b5028082c43f5f755a0b6f57dd4881787df71220",
+          "rows": 282
+        },
+        {
+          "name": "fishermans-wharf",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.423+37.805%2C+-122.407+37.805%2C+-122.407+37.813%2C+-122.423+37.813%2C+-122.423+37.805%29%29%27%29&%24limit=30000",
+          "sha256": "1163fcc2e4b647f72495ffc5c92068948e21cea1f8a1b3bfcc1dd1dc6a08e79e",
+          "rows": 426
+        },
+        {
+          "name": "ferry-building-embarcadero",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.403+37.789%2C+-122.387+37.789%2C+-122.387+37.8%2C+-122.403+37.8%2C+-122.403+37.789%29%29%27%29&%24limit=30000",
+          "sha256": "2aa18da0836e3a255f310b98723a4b7e78f1b7bc445b7aaca633e04afa9c91d0",
+          "rows": 531
+        },
+        {
+          "name": "golden-gate-presidio",
+          "url": "https://data.sfgov.org/resource/ynuv-fyni.geojson?%24select=sf16_bldgid%2Cshape%2Chgt_median_m%2Cp2010_name&%24where=intersects%28shape%2C+%27POLYGON+%28%28-122.486+37.804%2C+-122.466+37.804%2C+-122.466+37.835%2C+-122.486+37.835%2C+-122.486+37.804%29%29%27%29&%24limit=30000",
+          "sha256": "b1dffd9dbac634af74a9cf215fa95c0e4462590a0ab7d71b409ca87e5a25e7d0",
+          "rows": 110
+        }
+      ]
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x54y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x54y419_CA_SanFrancisco_B23.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_NoCAL_Wildfires_B5b_2018/TIFF/USGS_1m_x54y419_CA_NoCAL_Wildfires_B5b_2018.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n38w123/USGS_13_n38w123.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "NOAA Center for Operational Oceanographic Products and Services, Station 9414290",
+      "license": "Public Domain (US Government)",
+      "url": "https://tidesandcurrents.noaa.gov/datums.html?id=9414290",
+      "notes": "MSL 0.969 m NAVD88; MLLW 0.018 m, MHHW 1.798 m. Static average surface; not current tide."
+    },
+    {
+      "name": "USGS Class 17 bridge deck elevations",
+      "license": "Public Domain (USGS)",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "sha256": "6928d22aabb3be00944f09b90b5452ac72520d39fa08fa24ebdd35caab5719db",
+      "sourceChunkSha256": {
+        "3-1-6-3.laz": "25a1998729a6d47e96d7fda9651e7c3da5eba9dd3401d9c87458bf3636d91d46",
+        "3-1-7-3.laz": "e0f6a789472e6d30f61d35623b6b2ec7f7993e5fdbef6f266053eeb0e47d7e30",
+        "4-2-14-7.laz": "fbf7c327678a6479eefba9bd3882031025981c73278a90a372c51d459ed6c273",
+        "4-2-15-7.laz": "1f03b236ffbdf900669b012a7ed57f5e92548f8922f51e682d7717f804487bb6",
+        "4-3-12-7.laz": "77eb4fcf4fb4a202f56141d7e28e937201cad19dbba88882a7ca429e2487cf3c",
+        "4-3-13-7.laz": "1f643262d8d2539fdc910e8f87852d812e39f5fb1b1fafb872f0a4c4bd29bddc",
+        "4-3-14-7.laz": "6e119e10350f5eca5751e2996643123f942b11699669b461143371bb52f04fdb",
+        "4-3-15-7.laz": "36be3ce7a0eef5e4da692abf28e69311ae8c34a7b4e7c15884a25b47b3de3545",
+        "5-5-29-15.laz": "21e7798fbf973d1bfa50eba8aa2eedfd4db50941e8aa022d4055fe0fab03084e",
+        "5-5-30-15.laz": "3399908e7ba00cbf5f3dab376403c0c19b580c3ed941672a453a7f724616f390",
+        "5-6-24-15.laz": "bb367cf16ba6c0de6e51a770ec3a0f100ab8c3f64d5243fa7afed81338aee61a",
+        "5-6-25-15.laz": "0df9f963237e10890ec589ea2e38164b25a5f7d21a4aaa8cc7479e10d11591a2",
+        "5-6-26-15.laz": "835de0c131bb9c0e6eee3cea677ae71954dc9a96d52f116ae2225e0ddf50dc85",
+        "5-6-27-15.laz": "c6e40f7b29dd6c16c3f3eb51be99a05491ffcb5993f03c453083aa8b4b6cfdea",
+        "5-6-28-15.laz": "f536fda0ba467f9b77d647f401095c51fb7bd121c264469e10bab077f0212188",
+        "5-6-29-15.laz": "33b6e9451c88cefef1f5e1cff2ef27fef4238427708eb910d2beec4024d9814c",
+        "5-6-30-15.laz": "ad67ac7c9ab337b323a38e527d1543bf892afbba3edeaf41eeb691b2ce2a7ce6",
+        "5-7-24-15.laz": "d1cbc913f04a3cba641cef929eaf040c699e10952685af21310f507b793c18ce"
+      },
+      "notes": "Median class 17 returns within each latitude bin (+/-0.00025 deg) near Golden Gate Bridge, subset of EPT levels 3-5. Use linear interpolation by latitude. Longitude is sample median, not lane centerline. No extrapolation past endpoints. The south transition preceding the measured span is a short linear approximation."
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "notes": "Original procedural architectural geometry; photographs inspected as visual sources and not distributed."
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "buildings/low.glb",
+      "sha256": "f7b429f6a3d5079810daa7c9bdd87a3f89905185a4814714ea464b0bf67fdef9",
+      "bytes": 253992,
+      "vertices": 4986,
+      "triangles": 2768,
+      "primitives": 1,
+      "materialSlots": [
+        "buildings_lod1_massing"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "buildings/mid.glb",
+      "sha256": "044ee43cf059dc8cee1d9eea76ae7b1d5ba115220d22ea67a506f5555cb8176c",
+      "bytes": 354596,
+      "vertices": 9006,
+      "triangles": 4634,
+      "primitives": 6,
+      "materialSlots": [
+        "mat_facade_office_stone",
+        "mat_facade_residential_modern",
+        "mat_facade_residential_warm",
+        "mat_facade_jiangnan_whitewall",
+        "mat_concrete_architectural",
+        "mat_roof_clay_tile_jiangnan"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2026-12-31T15:26:01Z"
+}

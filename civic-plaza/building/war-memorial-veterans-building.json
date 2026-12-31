@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-war-memorial-veterans-building",
+  "slug": "war-memorial-veterans-building",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/civic-plaza",
+  "adcode": "06075",
+  "name": "战争纪念退伍军人楼（赫布斯特剧院）",
+  "nameEn": "War Memorial Veterans Building / Herbst Theatre",
+  "category": "theatre",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.42102073487453,
+    "lat": 37.779545779360554,
+    "baseAltM": 20.707,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      32865757
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "战争纪念退伍军人楼（赫布斯特剧院）",
+    "officialNameEn": "War Memorial Veterans Building / Herbst Theatre",
+    "architect": "Arthur Brown Jr.",
+    "yearCompleted": 1932,
+    "architecturalHeightM": 29.37,
+    "heightNote": "OSM height 28 m and DataSF 2010 median 28.15 m; roof and limited plant represented at approximately 29.4 m.",
+    "floors": "Historic four stories",
+    "structuralSystem": "Beaux-Arts civic performance and office building, shared east-facade articulation with Opera House, metal mansard and rooftop skylights.",
+    "realDimensions": "OSM oriented footprint 82.8 × 67.6 m. Independent physical building adjoining formal War Memorial Court.",
+    "keyFeaturesVerified": [
+      "Independent twin facade, plan and foundations",
+      "Historic fluted columns and upper arcade",
+      "Dark sloping metal roof (public works 2017 roof replacement)",
+      "Light court and warm entrance lamps"
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_metal_anodized_silver",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm"
+    ],
+    "referenceSources": [
+      "https://sfplanninggis.org/docs/landmarks_and_districts/LM84.pdf",
+      "https://sfwarmemorial.org/about/history/",
+      "https://sfpublicworks.org/sites/default/files/Commissions/July%2024%2C%202025/Item%205_PWC%20War%20Memorial%20Opera%20-%20Presentation%20Attachment%20-%207-24-25%20v717.pdf",
+      "https://www.sgh.com/project/san-francisco-war-memorial-veterans-building/",
+      "https://data.sfgov.org/api/views/ynuv-fyni.json",
+      "https://commons.wikimedia.org/wiki/File:War_Memorial_Veterans_Building.jpg",
+      "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+      "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:War Memorial Veterans Building.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:War_Memorial_Veterans_Building.jpg",
+        "artistHtml": "Yair-haklai",
+        "license": "CC BY-SA 4.0",
+        "discoveryMode": "visualReview",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/War_Memorial_Veterans_Building.jpg/960px-War_Memorial_Veterans_Building.jpg",
+        "observation": "Independent east facade with paired column sets, large round-headed galleries, layered entrance stairs, dark slate-like mansard, no fly tower.",
+        "viewHeightEvidence": "Street-level view; precise height not documented.",
+        "usage": "Reference-only visual inspection; no images included in GLBs."
+      },
+      {
+        "title": "File:San Francisco City Hall, aerial shot.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
+        "artistHtml": "Kitchen",
+        "license": "CC BY 2.0",
+        "discoveryMode": "visualReview",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/San_Francisco_City_Hall%2C_aerial_shot.jpg/960px-San_Francisco_City_Hall%2C_aerial_shot.jpg",
+        "observation": "Aerial from west: dark gilded dome, raised drum, projecting porticoes, pale granite facades, green perimeter roof and actual light courts. The adjacent Opera House/Veterans roof and Asian Art Museum also visible.",
+        "viewHeightEvidence": "Aerial/elevated photograph, 2006-02-05; no camera altitude recorded.",
+        "usage": "Reference-only visual inspection; no images included in GLBs."
+      },
+      {
+        "title": "File:Aerial view of the Beaux Arts Civic Center of SF.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+        "artistHtml": "Dllu",
+        "license": "CC BY-SA 4.0",
+        "discoveryMode": "visualReview",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg/960px-Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg",
+        "observation": "2016 dusk view from 100 Van Ness: warm illuminated City Hall rotunda/dome, horizontal gold lighting at War Memorial arches, dark roof and lantern; Earl Warren light stone facade behind plaza.",
+        "viewHeightEvidence": "High building vantage; camera coordinate published, floor and altitude not documented.",
+        "usage": "Reference-only visual inspection; no images included in GLBs.",
+        "cameraLonLat": [
+          -122.419261,
+          37.77688
+        ],
+        "date": "2016-12-17"
+      }
+    ],
+    "nightLighting": {
+      "signature": "Warm window and lamp illumination matching public evening photographs.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/32865757",
+      "pivotWGS84": [
+        -122.42102073487453,
+        37.779545779360554
+      ],
+      "baseAltM": 20.707,
+      "groundDatum": "NAVD88",
+      "centroidGroundM": 20.656,
+      "perimeterGroundM": {
+        "min": 20.444,
+        "max": 21.265
+      },
+      "method": "Median available USGS 1m bare-earth samples at actual mapped footprint perimeter; baked -9° street-grid orientation. Foundation extends 2.8 m below base."
+    },
+    "modelAssumptions": [
+      "Photo-determined window divisions, ridge and plant geometry are approximate.",
+      "Facade openings and ornaments are independently modeled; photos are references only.",
+      "Centroid-in-box selection preserves full source outlines at geographical boundary."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/war-memorial-veterans-building.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/civic-plaza/landmarks/war-memorial-veterans-building.glb",
+    "sha256": "5d26c58e2eee45452112de38fe53ee06767a1dc3358a5382645f0fadf22acf57",
+    "bytes": 2466608,
+    "vertices": 64011,
+    "triangles": 33886,
+    "primitives": 8,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_civic_plaza_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T15:25:04Z"
+  }
+}

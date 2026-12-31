@@ -1,0 +1,494 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "north-america/united-states/california/san-francisco/civic-plaza",
+  "name": "旧金山市 · 市政广场（Civic Center Plaza）",
+  "nameEn": "San Francisco, California — Civic Center Plaza",
+  "wgs84Origin": {
+    "lon": -122.41815,
+    "lat": 37.7799,
+    "altM": 0.0
+  },
+  "bounds": [
+    -122.4214,
+    37.778,
+    -122.4149,
+    37.7818
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "san-francisco-city-hall",
+      "name": "旧金山市政厅",
+      "nameEn": "San Francisco City Hall",
+      "file": "landmarks/san-francisco-city-hall.glb",
+      "wgs84": {
+        "lon": -122.41923927072455,
+        "lat": 37.779276316428565,
+        "baseAltM": 19.095
+      },
+      "threejs": {
+        "positionM": [
+          -95.959,
+          19.095,
+          69.224
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          95.959,
+          19.095,
+          69.224
+        ],
+        "worldEnuPositionM": [
+          -95.959,
+          19.095,
+          -69.224
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -6922.41,
+          -9595.87,
+          1909.5
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "war-memorial-opera-house",
+      "name": "战争纪念歌剧院",
+      "nameEn": "War Memorial Opera House",
+      "file": "landmarks/war-memorial-opera-house.glb",
+      "wgs84": {
+        "lon": -122.42090460519178,
+        "lat": 37.778575123926174,
+        "baseAltM": 20.555
+      },
+      "threejs": {
+        "positionM": [
+          -242.665,
+          20.555,
+          147.051
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          242.665,
+          20.555,
+          147.051
+        ],
+        "worldEnuPositionM": [
+          -242.665,
+          20.555,
+          -147.051
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -14705.1,
+          -24266.53,
+          2055.5
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "war-memorial-veterans-building",
+      "name": "战争纪念退伍军人楼（赫布斯特剧院）",
+      "nameEn": "War Memorial Veterans Building / Herbst Theatre",
+      "file": "landmarks/war-memorial-veterans-building.glb",
+      "wgs84": {
+        "lon": -122.42102073487453,
+        "lat": 37.779545779360554,
+        "baseAltM": 20.707
+      },
+      "threejs": {
+        "positionM": [
+          -252.896,
+          20.707,
+          39.316
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          252.896,
+          20.707,
+          39.316
+        ],
+        "worldEnuPositionM": [
+          -252.896,
+          20.707,
+          -39.316
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -3931.58,
+          -25289.57,
+          2070.7
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "asian-art-museum",
+      "name": "旧金山亚洲艺术博物馆（旧中央图书馆）",
+      "nameEn": "Asian Art Museum of San Francisco",
+      "file": "landmarks/asian-art-museum.glb",
+      "wgs84": {
+        "lon": -122.41604412408441,
+        "lat": 37.78025326008589,
+        "baseAltM": 17.572
+      },
+      "threejs": {
+        "positionM": [
+          185.516,
+          17.572,
+          -39.209
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -185.516,
+          17.572,
+          -39.209
+        ],
+        "worldEnuPositionM": [
+          185.516,
+          17.572,
+          39.209
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          3920.91,
+          18551.59,
+          1757.2
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "san-francisco-main-library",
+      "name": "旧金山中央图书馆",
+      "nameEn": "San Francisco Public Library — Main Library",
+      "file": "landmarks/san-francisco-main-library.glb",
+      "wgs84": {
+        "lon": -122.4157711683656,
+        "lat": 37.77912758235572,
+        "baseAltM": 18.869
+      },
+      "threejs": {
+        "positionM": [
+          209.562,
+          18.869,
+          85.732
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -209.562,
+          18.869,
+          85.732
+        ],
+        "worldEnuPositionM": [
+          209.562,
+          18.869,
+          -85.732
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -8573.24,
+          20956.18,
+          1886.9
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "bill-graham-civic-auditorium",
+      "name": "比尔·格雷厄姆市政礼堂",
+      "nameEn": "Bill Graham Civic Auditorium",
+      "file": "landmarks/bill-graham-civic-auditorium.glb",
+      "wgs84": {
+        "lon": -122.4173274548541,
+        "lat": 37.77805263796376,
+        "baseAltM": 18.682
+      },
+      "threejs": {
+        "positionM": [
+          72.462,
+          18.682,
+          205.043
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -72.462,
+          18.682,
+          205.043
+        ],
+        "worldEnuPositionM": [
+          72.462,
+          18.682,
+          -205.043
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -20504.29,
+          7246.16,
+          1868.2
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "earl-warren-building",
+      "name": "厄尔·沃伦大厦（加州最高法院）",
+      "nameEn": "Earl Warren Building / California Supreme Court",
+      "file": "landmarks/earl-warren-building.glb",
+      "wgs84": {
+        "lon": -122.41783733724779,
+        "lat": 37.7806656093044,
+        "baseAltM": 20.655
+      },
+      "threejs": {
+        "positionM": [
+          27.544,
+          20.655,
+          -84.977
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -27.544,
+          20.655,
+          -84.977
+        ],
+        "worldEnuPositionM": [
+          27.544,
+          20.655,
+          84.977
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          8497.67,
+          2754.38,
+          2065.5
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

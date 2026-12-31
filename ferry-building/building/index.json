@@ -1,0 +1,197 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "north-america/united-states/california/san-francisco/ferry-building",
+  "adcode": "06075",
+  "name": "旧金山市 · 渡轮大厦与内河码头金融区",
+  "nameEn": "San Francisco, California — Ferry Building · Embarcadero",
+  "updatedAt": "2026-12-31T15:21:16Z",
+  "summary": {
+    "heroLandmarksCount": 8,
+    "batchBuildingsCount": 130
+  },
+  "landmarks": [
+    {
+      "buildingId": "06075-ferry-building",
+      "slug": "ferry-building",
+      "tier": "LoD3-Hero",
+      "name": "旧金山渡轮大厦",
+      "nameEn": "San Francisco Ferry Building",
+      "lon": -122.39343978386457,
+      "lat": 37.79553246842596,
+      "heightM": 74.676,
+      "triangles": 28251,
+      "bytes": 2086868,
+      "sha256": "2d5e2d9f26f7752bb6093c56831ce2080cb2879611fd5687d6d11096f6f579f1",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/ferry-building.json",
+      "glbFile": "landmarks/ferry-building.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-hyatt-regency",
+      "slug": "hyatt-regency",
+      "tier": "LoD3-Hero",
+      "name": "旧金山凯悦酒店",
+      "nameEn": "Hyatt Regency San Francisco",
+      "lon": -122.39583079936865,
+      "lat": 37.7943469314644,
+      "heightM": 83.0,
+      "triangles": 52040,
+      "bytes": 3966808,
+      "sha256": "f3ce7a589a58b2b608780a8c6aef069e3f2d27faf2c808d4b9667b1035f4b6ad",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hyatt-regency.json",
+      "glbFile": "landmarks/hyatt-regency.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-two-embarcadero-center",
+      "slug": "two-embarcadero-center",
+      "tier": "LoD3-Hero",
+      "name": "内河码头中心二号楼",
+      "nameEn": "Two Embarcadero Center",
+      "lon": -122.39849481969189,
+      "lat": 37.79499670054344,
+      "heightM": 126.0,
+      "triangles": 50290,
+      "bytes": 3831920,
+      "sha256": "800d8553427686daa13ba2a856375af1dbee5b0d1741dbb68deb1ba2de25eaca",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/two-embarcadero-center.json",
+      "glbFile": "landmarks/two-embarcadero-center.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-three-embarcadero-center",
+      "slug": "three-embarcadero-center",
+      "tier": "LoD3-Hero",
+      "name": "内河码头中心三号楼",
+      "nameEn": "Three Embarcadero Center",
+      "lon": -122.39737257751618,
+      "lat": 37.79512462655833,
+      "heightM": 126.0,
+      "triangles": 49692,
+      "bytes": 3786408,
+      "sha256": "db9e5958cc5a9bdd7cdad7cf1ad2bd0815e0165921c72899e01a1f47c64706cb",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/three-embarcadero-center.json",
+      "glbFile": "landmarks/three-embarcadero-center.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-four-embarcadero-center",
+      "slug": "four-embarcadero-center",
+      "tier": "LoD3-Hero",
+      "name": "内河码头中心四号楼",
+      "nameEn": "Four Embarcadero Center",
+      "lon": -122.3962051085588,
+      "lat": 37.79529742970248,
+      "heightM": 173.7,
+      "triangles": 57828,
+      "bytes": 4405016,
+      "sha256": "87b0fe78493dac7fdee2e541997f50b9c4cfb9392c7307e7f045a7008d4acab2",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/four-embarcadero-center.json",
+      "glbFile": "landmarks/four-embarcadero-center.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-101-california",
+      "slug": "101-california",
+      "tier": "LoD3-Hero",
+      "name": "加利福尼亚街101号",
+      "nameEn": "101 California Street",
+      "lon": -122.39815559497767,
+      "lat": 37.792860471583815,
+      "heightM": 183.0,
+      "triangles": 50694,
+      "bytes": 3867428,
+      "sha256": "05ffe45b812917080974480269d236e58e2000e18b0bd194a2613841ed7ad6e8",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/101-california.json",
+      "glbFile": "landmarks/101-california.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-southern-pacific-building",
+      "slug": "southern-pacific-building",
+      "tier": "LoD3-Hero",
+      "name": "南太平洋铁路大楼",
+      "nameEn": "Southern Pacific Building",
+      "lon": -122.3948144019691,
+      "lat": 37.793819867696804,
+      "heightM": 60.05,
+      "triangles": 17114,
+      "bytes": 1298012,
+      "sha256": "099be25310c9a55c9fc10c548a80d2bf493a29493f6b85afdbd4f7492939850c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/southern-pacific-building.json",
+      "glbFile": "landmarks/southern-pacific-building.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-audiffred-building",
+      "slug": "audiffred-building",
+      "tier": "LoD3-Hero",
+      "name": "奥迪弗雷德历史建筑",
+      "nameEn": "Audiffred Building",
+      "lon": -122.39277476148915,
+      "lat": 37.793321548474204,
+      "heightM": 13.5,
+      "triangles": 6210,
+      "bytes": 471252,
+      "sha256": "9b573ffa7c405fe870ab416f109898d0df747d964e1aa8e110318b8f947c1616",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/audiffred-building.json",
+      "glbFile": "landmarks/audiffred-building.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "06075-osm-dsm-urban-buildings",
+      "buildingsCount": 130,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

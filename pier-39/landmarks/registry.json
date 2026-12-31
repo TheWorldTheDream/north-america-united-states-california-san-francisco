@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "north-america/united-states/california/san-francisco/pier-39",
+  "landmarks": [
+    {
+      "id": "aquarium-of-the-bay",
+      "name": "旧金山湾水族馆",
+      "nameEn": "Aquarium of the Bay",
+      "category": "civic",
+      "lon": -122.40931930511886,
+      "lat": 37.80878133338692,
+      "replacesOsmIds": [
+        288396169
+      ],
+      "heightM": 14.21,
+      "floors": null,
+      "extentRadiusM": 46,
+      "focusYawDeg": -6,
+      "focusPitchDeg": 9,
+      "focusDistanceM": 67,
+      "description": "蓝色码头水族馆主体，真实三圆形舷窗、凹槽窗、白色技术层与分段屋顶。",
+      "descriptionEn": "Blue waterfront aquarium, three deep circular portholes, recessed windows and raised white technical enclosure.",
+      "file": "landmarks/aquarium-of-the-bay.glb",
+      "baseAltM": 3.497,
+      "yawDeg": 0,
+      "scale": 1,
+      "countsTowardBuildingCoverage": true,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_san_francisco_pier39.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 57534,
+        "triangles": 29062,
+        "primitives": 10,
+        "bytes": 2202672
+      }
+    },
+    {
+      "id": "fog-harbor-fish-house",
+      "name": "雾港海鲜餐厅所在建筑",
+      "nameEn": "Fog Harbor Fish House Building",
+      "category": "commercial",
+      "lon": -122.41029900724,
+      "lat": 37.8089958782384,
+      "replacesOsmIds": [
+        128240149
+      ],
+      "heightM": 11.84,
+      "floors": 2,
+      "extentRadiusM": 24,
+      "focusYawDeg": 110,
+      "focusPitchDeg": 13,
+      "focusDistanceM": 44,
+      "description": "海港蓝木板二层餐厅、三连山墙、白色檐口、红窗梃与真实外廊。",
+      "descriptionEn": "Blue timber seafood building with triple gables, pale trims, red frames and real balcony railings.",
+      "file": "landmarks/fog-harbor-fish-house.glb",
+      "baseAltM": 3.745,
+      "yawDeg": 0,
+      "scale": 1,
+      "countsTowardBuildingCoverage": true,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_san_francisco_pier39.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 58938,
+        "triangles": 29720,
+        "primitives": 11,
+        "bytes": 2256224
+      }
+    },
+    {
+      "id": "pier39-building-m",
+      "name": "39号码头 M 栋",
+      "nameEn": "Pier 39 Building M (Bubba Gump / 7D)",
+      "category": "commercial",
+      "lon": -122.41037807856063,
+      "lat": 37.81104186563193,
+      "replacesOsmIds": [
+        128240119
+      ],
+      "heightM": 11.89,
+      "floors": 3,
+      "extentRadiusM": 46,
+      "focusYawDeg": 100,
+      "focusPitchDeg": 20,
+      "focusDistanceM": 75,
+      "description": "港口北端三层商业建筑，灰色竖向压型金属曲线山墙、红蓝挑檐、木外廊和真实屋顶设备。",
+      "descriptionEn": "Bay-end retail building with corrugated scalloped parapets, red/blue awnings and timber galleries.",
+      "file": "landmarks/pier39-building-m.glb",
+      "baseAltM": 3.842,
+      "yawDeg": 0,
+      "scale": 1,
+      "countsTowardBuildingCoverage": true,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_san_francisco_pier39.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 91247,
+        "triangles": 46223,
+        "primitives": 12,
+        "bytes": 3489132
+      }
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "TheWorld Contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/TheWorldTheDream.github.io",
+      "notes": "Original parametric 3D geometry. External reference photos were viewed for building shape, roof and facade parameters only."
+    }
+  ]
+}
