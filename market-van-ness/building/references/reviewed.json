@@ -1,0 +1,216 @@
+{
+  "usage": "Direct observations from the credited open photographs and design documentation. Reference imagery is excluded from all assets.",
+  "photos": {
+    "mission": {
+      "title": "File:Fifteen Fifty San Francisco.jpg",
+      "date": "2021-04-11",
+      "source": "https://commons.wikimedia.org/wiki/File:Fifteen_Fifty_San_Francisco.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Fifteen_Fifty_San_Francisco.jpg",
+      "author": "Dead.rabbit",
+      "artistHtml": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "observation": "White punched masonry grids frame a much darker, folded blue glass recess. The projecting side screens continue past the occupied roof. The ground floor has tall glazing.",
+      "viewpoint": "Street level looking up",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "No measured camera height above ground."
+    },
+    "fox": {
+      "title": "File:Fox Plaza San Francisco.jpg",
+      "date": "2021-06-17",
+      "source": "https://commons.wikimedia.org/wiki/File:Fox_Plaza_San_Francisco.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Fox_Plaza_San_Francisco.jpg",
+      "author": "Dead.rabbit",
+      "artistHtml": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "observation": "Twilight view shows stacked open balconies above framed office strips, a recessed blue transfer level and pink-violet light down the return beside the narrow end tower.",
+      "viewpoint": "Street level looking up",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "No measured camera height above ground."
+    },
+    "van": {
+      "title": "File:100 Van Ness.jpg",
+      "date": "2021-04-19",
+      "source": "https://commons.wikimedia.org/wiki/File:100_Van_Ness.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:100_Van_Ness.jpg",
+      "author": "Dead.rabbit",
+      "artistHtml": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "observation": "White vertical outlines turn into stepped horizontal bands on the dark curtain glazing. The rooftop has a projecting open steel frame around the service penthouse.",
+      "viewpoint": "Street level looking up",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "No measured camera height above ground."
+    },
+    "market": {
+      "title": "File:NEMA San Francisco.jpg",
+      "date": "2021-06-17",
+      "source": "https://commons.wikimedia.org/wiki/File:NEMA_San_Francisco.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:NEMA_San_Francisco.jpg",
+      "author": "Dead.rabbit",
+      "artistHtml": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "observation": "Angled glazed planes meet at a recessed vertical slot with narrow balconies. Silver blade edges, stepped parapets and charcoal mid-rise frontage enclose a warmly luminous portal.",
+      "viewpoint": "Street level looking up",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "No measured camera height above ground."
+    },
+    "centre": {
+      "title": "File:1455marketstreet.jpg",
+      "date": "2021-02-27",
+      "source": "https://commons.wikimedia.org/wiki/File:1455marketstreet.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1455marketstreet.jpg",
+      "author": "Coolcaesar",
+      "artistHtml": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "observation": "The cream octagonal tower has broad blind returns with horizontal joints. Three smoked-glass bays span each long elevation, with a dark louvred mechanical level beneath a solid parapet. Inverted triangular windows mark the base of the clipped corners.",
+      "viewpoint": "Street level looking up",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "No measured camera height above ground."
+    }
+  },
+  "landmarkViews": {
+    "fifteen-fifty": [
+      "mission"
+    ],
+    "100-van-ness": [
+      "van"
+    ],
+    "nema-north-tower": [
+      "market"
+    ],
+    "fox-plaza": [
+      "fox"
+    ],
+    "1455-market-street": [
+      "centre"
+    ]
+  },
+  "externalReferencePhotos": {
+    "fifteen-fifty": [
+      {
+        "source": "https://www.som.com/projects/1550-mission/",
+        "descriptionUrl": "https://www.som.com/projects/1550-mission/",
+        "author": "Jason O’Rear / SOM",
+        "artistHtml": "Jason O’Rear / SOM",
+        "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+        "viewpoint": "High oblique view of the crown",
+        "observation": "The pale grid rounds the western corner while the opposite edge extends as a thin screen above the faceted curtain wall.",
+        "date": null,
+        "cameraHeightAGLM": null,
+        "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+      },
+      {
+        "source": "https://www.som.com/projects/1550-mission/",
+        "descriptionUrl": "https://www.som.com/projects/1550-mission/",
+        "author": "Jason O’Rear / SOM",
+        "artistHtml": "Jason O’Rear / SOM",
+        "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+        "viewpoint": "Pavement at number 1550",
+        "observation": "Stone portals, vertical bronze grilles, a projecting canopy and two planters articulate the lobby.",
+        "date": null,
+        "cameraHeightAGLM": null,
+        "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+      }
+    ],
+    "100-van-ness": [
+      {
+        "source": "https://scb.com/project/100-van-ness/",
+        "descriptionUrl": "https://scb.com/project/100-van-ness/",
+        "author": "Bruce Damonte / SCB",
+        "artistHtml": "Bruce Damonte / SCB",
+        "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+        "viewpoint": "Elevated views across Civic Center",
+        "observation": "The roof terraces have an open perimeter frame and a narrow equipment enclosure. Floor bands are staggered around a vertical white bay.",
+        "date": null,
+        "cameraHeightAGLM": null,
+        "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+      }
+    ],
+    "nema-north-tower": [
+      {
+        "source": "https://www.sgh.com/project/nema-at-10th-and-market-streets/",
+        "descriptionUrl": "https://www.sgh.com/project/nema-at-10th-and-market-streets/",
+        "author": "Simpson Gumpertz & Heger",
+        "artistHtml": "Simpson Gumpertz & Heger",
+        "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+        "viewpoint": "Intersection looking upward and deck level",
+        "observation": "A glazed fin stands above the angular tower. The dark annex has light, square cut-in windows and a retreating glass corner. The rooftop terrace has a perimeter parapet.",
+        "date": null,
+        "cameraHeightAGLM": null,
+        "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+      }
+    ],
+    "fox-plaza": [
+      {
+        "source": "https://www.saifulbouquet.com/portfolio/fox-plaza-tower/",
+        "descriptionUrl": "https://www.saifulbouquet.com/portfolio/fox-plaza-tower/",
+        "author": "Saiful Bouquet Structural Engineers",
+        "artistHtml": "Saiful Bouquet Structural Engineers",
+        "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+        "viewpoint": "Street and close views of the lower bays",
+        "observation": "Regular structural columns separate eight broad bays on the long elevation. Inverted V bracing sits just inside low office windows above the planted curb.",
+        "date": null,
+        "cameraHeightAGLM": null,
+        "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+      }
+    ],
+    "1455-market-street": []
+  },
+  "overrides": {
+    "693627612": {
+      "reference": "mission",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 128.6,
+      "heightSource": "See building/fifteen-fifty.json for the height evidence."
+    },
+    "35174722": {
+      "reference": "van",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 122.0,
+      "heightSource": "See building/100-van-ness.json for the height evidence."
+    },
+    "285840933": {
+      "reference": "market",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 118.0,
+      "heightSource": "See building/nema-north-tower.json for the height evidence."
+    },
+    "33790323": {
+      "reference": "fox",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 107.9,
+      "heightSource": "See building/fox-plaza.json for the height evidence."
+    },
+    "103538672": {
+      "reference": "centre",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 29.3,
+      "heightSource": "USGS 3DEP B23 broad podium return cluster. The low proxy retains the podium. The high model includes the 96 m tower and replaces the parent once.",
+      "architecturalHeightM": 96,
+      "source": "https://www.skyscrapercenter.com/building/1455-market-street/32372",
+      "sourceIds": [
+        "way/103538672",
+        "way/308162685"
+      ]
+    }
+  }
+}

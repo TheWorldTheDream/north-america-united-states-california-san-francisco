@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-555-mission-street",
+  "slug": "555-mission-street",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
+  "adcode": "06075",
+  "name": "使命街555号",
+  "nameEn": "555 Mission Street",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39855667874566,
+    "lat": 37.78853605452302,
+    "baseAltM": 5.865,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      80296761
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "555 Mission Street",
+    "architect": "Kohn Pedersen Fox; Heller Manus Architects.",
+    "architecturalHeightM": 148.4,
+    "floors": 33,
+    "structuralSystem": "Steel-framed office tower with glazed exterior, vertical glazed/metal fins and stepbacks.",
+    "keyFeaturesVerified": [
+      "Glass facade extends from the tall lobby to upper screening; slim dark blue-gray vertical mullions and accent fins.",
+      "Lower mass projects further; sculpted setback shoulder gives a distinct narrow principal shaft.",
+      "Roof parapet and screened mechanical structure are represented geometrically."
+    ],
+    "modelAssumptions": [
+      "Geometry follows real OSM polygon and separately mapped tower part where available, with reconstructed approximate floor-level contours; specific photographs were downloaded and visually reviewed. Glazing refractive/reflective appearance, individual reveal depth, frame width, roof screen offset and balcony count are simulated from visual evidence, not fabrication drawings.",
+      "USGS CA_SanFrancisco_1_B23 local classified point-cloud relative-height quantiles (P20, P50, P75, P90, P95, P99, P99.9): [6.8, 56.5, 115.9, 142.9, 148.2, 162.2, 178.2] m; local roof returns can include neighboring facade returns. NAVD88 bare-earth sampled origin ground 5.865 m. Source shape, profile and sampled height statistics in building/references/south-tower-geometry.json.",
+      "Night lighting is a restrained individual-window interior illumination simulation and standard project scene modes, with no claimed exact dynamic facade choreography; no exact nighttime operating pattern verified.",
+      "No reference image pixels included; geometry and materials are original. Reference-only photo citation respects the listed source license."
+    ],
+    "referenceSources": [
+      "https://www.kpf.com/project/555-mission-street",
+      "https://www.skyscrapercenter.com/building/555-mission-street/9085",
+      "https://www.skyscrapercenter.com/building/555-mission-street/9085",
+      "https://www.openstreetmap.org/way/80296761",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    ],
+    "photoReferences": [
+      {
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:555_Mission_Street_from_Salesforce_Park.jpg",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/555_Mission_Street_from_Salesforce_Park.jpg",
+        "date": "2021-04-04 18:43:08",
+        "observation": "Elevated 2021 Salesforce Park photograph confirms angular setback mass, blue-gray glazing and close-spaced vertical fins.",
+        "cameraView": "Photo date 2021-04-04 18:43:08; coordinates -122.398444, 37.787819. Actual AGL unavailable.",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Cheers. Trance addict - Armin van Buuren - Oceanlab",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:555_Mission_Street,_San_Francisco.JPG",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/555_Mission_Street,_San_Francisco.JPG",
+        "date": "2008-01-19",
+        "observation": "January 2008 construction photograph confirms steel floor framing and the tiered crown; temporary crane is excluded.",
+        "cameraView": "Photo date 2008-01-19; coordinates , . Actual AGL unavailable.",
+        "cameraHeightAGLM": null
+      }
+    ],
+    "nightLighting": {
+      "signature": "Scenario-based selective window occupancy glow, warm entrance lighting. Actual lighting program unknown.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/555-mission-street.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/salesforce-transbay/landmarks/555-mission-street.glb",
+    "sha256": "2d8596b6d75353530a2fce03246cfe69dab2ab21d70233e2e4d70004a2da4231",
+    "bytes": 3863888,
+    "vertices": 101419,
+    "triangles": 50635,
+    "primitives": 8,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "dark_shadowed_sill",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_transbay_south_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

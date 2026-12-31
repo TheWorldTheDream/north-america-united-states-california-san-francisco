@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-199-fremont-street",
+  "slug": "199-fremont-street",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
+  "adcode": "06075",
+  "name": "Fremont街199号",
+  "nameEn": "199 Fremont Street",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39486546767431,
+    "lat": 37.78999596927518,
+    "baseAltM": 4.18,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      192883913
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "199 Fremont Street",
+    "architect": "Kaplan McLaughlin Diaz",
+    "architecturalHeightM": 111.3,
+    "floors": 27,
+    "structuralSystem": "Stepped stone-clad tower with repetitive vertical piers and recessed glass window bays.",
+    "tallBuildingRank": 74,
+    "keyFeaturesVerified": [
+      "CVU architectural height 111.3 m, 27 floors; OSM mapped footprint way/192883913.",
+      "CVU 111.3m & 27 storeys. Original irregular footprint, lidar p99.5 110.9m, and sectional contraction along V above 80m verify the stepped upper shape. Exact piers spacing, penthouse internals and individual ornamental details inferred visually.",
+      "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。"
+    ],
+    "modelAssumptions": [
+      "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated."
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/199-fremont-street/17633",
+      "https://www.openstreetmap.org/way/192883913",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    ],
+    "photoReferences": [
+      {
+        "author": "Nathaniel Lindsey / CVU",
+        "license": "Reference-only; photographer rights retained, no image redistribution",
+        "url": "https://www.skyscrapercenter.com/building/199-fremont-street/17633",
+        "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47535_500x650.jpg",
+        "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
+        "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Nathaniel Lindsey / CVU",
+        "license": "Reference-only; photographer rights retained, no image redistribution",
+        "url": "https://www.skyscrapercenter.com/building/199-fremont-street/17633",
+        "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47536_500x650.jpg",
+        "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
+        "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:199_Fremont_Street.jpg",
+        "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
+        "cameraView": "2021-05-09 37.789647,-122.394906 heading352.77° ground perspective, AGL unknown.",
+        "cameraHeightAGLM": null
+      }
+    ],
+    "nightLighting": {
+      "signature": "Individual warm interior window light subsets and architectural envelope lights; approximate original patterns.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/199-fremont-street.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/salesforce-transbay/landmarks/199-fremont-street.glb",
+    "sha256": "7985a6c041db921e3b1138b207baba0878e661365452f683465f4c9ac7ecf2dc",
+    "bytes": 1758592,
+    "vertices": 46050,
+    "triangles": 23004,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_salesforce_eight.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "north-america/united-states/california/san-francisco/market-van-ness",
+  "scoutedAt": "2026-12-31T16:07:50Z",
+  "landmarks": [
+    {
+      "id": "fifteen-fifty",
+      "name": "使命街1550号",
+      "nameEn": "Fifteen Fifty",
+      "lon": -122.41824887611817,
+      "lat": 37.77393114394896,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Fifteen Fifty San Francisco.jpg",
+          "date": "2021-04-11",
+          "source": "https://commons.wikimedia.org/wiki/File:Fifteen_Fifty_San_Francisco.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Fifteen_Fifty_San_Francisco.jpg",
+          "author": "Dead.rabbit",
+          "artistHtml": "Dead.rabbit",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "observation": "White punched masonry grids frame a much darker, folded blue glass recess. The projecting side screens continue past the occupied roof. The ground floor has tall glazing.",
+          "viewpoint": "Street level looking up",
+          "cameraHeightAGLM": null,
+          "heightEvidence": "No measured camera height above ground."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.773931&lng=-122.418249&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.773931&mlon=-122.418249#map=18/37.773931/-122.418249",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.418249,
+            "camLat": 37.773162,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.419215,
+            "camLat": 37.773931,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.418249,
+            "camLat": 37.7747,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.417283,
+            "camLat": 37.773931,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      },
+      "externalReferencePhotos": [
+        {
+          "source": "https://www.som.com/projects/1550-mission/",
+          "descriptionUrl": "https://www.som.com/projects/1550-mission/",
+          "author": "Jason O’Rear / SOM",
+          "artistHtml": "Jason O’Rear / SOM",
+          "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+          "viewpoint": "High oblique view of the crown",
+          "observation": "The pale grid rounds the western corner while the opposite edge extends as a thin screen above the faceted curtain wall.",
+          "date": null,
+          "cameraHeightAGLM": null,
+          "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+        },
+        {
+          "source": "https://www.som.com/projects/1550-mission/",
+          "descriptionUrl": "https://www.som.com/projects/1550-mission/",
+          "author": "Jason O’Rear / SOM",
+          "artistHtml": "Jason O’Rear / SOM",
+          "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+          "viewpoint": "Pavement at number 1550",
+          "observation": "Stone portals, vertical bronze grilles, a projecting canopy and two planters articulate the lobby.",
+          "date": null,
+          "cameraHeightAGLM": null,
+          "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+        }
+      ]
+    },
+    {
+      "id": "100-van-ness",
+      "name": "范尼斯大道100号",
+      "nameEn": "100 Van Ness Avenue",
+      "lon": -122.41919811140671,
+      "lat": 37.77672459550743,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:100 Van Ness.jpg",
+          "date": "2021-04-19",
+          "source": "https://commons.wikimedia.org/wiki/File:100_Van_Ness.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:100_Van_Ness.jpg",
+          "author": "Dead.rabbit",
+          "artistHtml": "Dead.rabbit",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "observation": "White vertical outlines turn into stepped horizontal bands on the dark curtain glazing. The rooftop has a projecting open steel frame around the service penthouse.",
+          "viewpoint": "Street level looking up",
+          "cameraHeightAGLM": null,
+          "heightEvidence": "No measured camera height above ground."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.776725&lng=-122.419198&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.776725&mlon=-122.419198#map=18/37.776725/-122.419198",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.419198,
+            "camLat": 37.775956,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.420164,
+            "camLat": 37.776725,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.419198,
+            "camLat": 37.777494,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.418232,
+            "camLat": 37.776725,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      },
+      "externalReferencePhotos": [
+        {
+          "source": "https://scb.com/project/100-van-ness/",
+          "descriptionUrl": "https://scb.com/project/100-van-ness/",
+          "author": "Bruce Damonte / SCB",
+          "artistHtml": "Bruce Damonte / SCB",
+          "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+          "viewpoint": "Elevated views across Civic Center",
+          "observation": "The roof terraces have an open perimeter frame and a narrow equipment enclosure. Floor bands are staggered around a vertical white bay.",
+          "date": null,
+          "cameraHeightAGLM": null,
+          "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+        }
+      ]
+    },
+    {
+      "id": "nema-north-tower",
+      "name": "NEMA 北塔",
+      "nameEn": "NEMA North Tower",
+      "lon": -122.41749541344889,
+      "lat": 37.77603324740919,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:NEMA San Francisco.jpg",
+          "date": "2021-06-17",
+          "source": "https://commons.wikimedia.org/wiki/File:NEMA_San_Francisco.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:NEMA_San_Francisco.jpg",
+          "author": "Dead.rabbit",
+          "artistHtml": "Dead.rabbit",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "observation": "Angled glazed planes meet at a recessed vertical slot with narrow balconies. Silver blade edges, stepped parapets and charcoal mid-rise frontage enclose a warmly luminous portal.",
+          "viewpoint": "Street level looking up",
+          "cameraHeightAGLM": null,
+          "heightEvidence": "No measured camera height above ground."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.776033&lng=-122.417495&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.776033&mlon=-122.417495#map=18/37.776033/-122.417495",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.417495,
+            "camLat": 37.775264,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.418461,
+            "camLat": 37.776033,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.417495,
+            "camLat": 37.776802,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.416529,
+            "camLat": 37.776033,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      },
+      "externalReferencePhotos": [
+        {
+          "source": "https://www.sgh.com/project/nema-at-10th-and-market-streets/",
+          "descriptionUrl": "https://www.sgh.com/project/nema-at-10th-and-market-streets/",
+          "author": "Simpson Gumpertz & Heger",
+          "artistHtml": "Simpson Gumpertz & Heger",
+          "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+          "viewpoint": "Intersection looking upward and deck level",
+          "observation": "A glazed fin stands above the angular tower. The dark annex has light, square cut-in windows and a retreating glass corner. The rooftop terrace has a perimeter parapet.",
+          "date": null,
+          "cameraHeightAGLM": null,
+          "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+        }
+      ]
+    },
+    {
+      "id": "fox-plaza",
+      "name": "福克斯广场大厦",
+      "nameEn": "Fox Plaza",
+      "lon": -122.41767642052123,
+      "lat": 37.77711522197267,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Fox Plaza San Francisco.jpg",
+          "date": "2021-06-17",
+          "source": "https://commons.wikimedia.org/wiki/File:Fox_Plaza_San_Francisco.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Fox_Plaza_San_Francisco.jpg",
+          "author": "Dead.rabbit",
+          "artistHtml": "Dead.rabbit",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "observation": "Twilight view shows stacked open balconies above framed office strips, a recessed blue transfer level and pink-violet light down the return beside the narrow end tower.",
+          "viewpoint": "Street level looking up",
+          "cameraHeightAGLM": null,
+          "heightEvidence": "No measured camera height above ground."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.777115&lng=-122.417676&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.777115&mlon=-122.417676#map=18/37.777115/-122.417676",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.417676,
+            "camLat": 37.776346,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.418642,
+            "camLat": 37.777115,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.417676,
+            "camLat": 37.777884,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.41671,
+            "camLat": 37.777115,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      },
+      "externalReferencePhotos": [
+        {
+          "source": "https://www.saifulbouquet.com/portfolio/fox-plaza-tower/",
+          "descriptionUrl": "https://www.saifulbouquet.com/portfolio/fox-plaza-tower/",
+          "author": "Saiful Bouquet Structural Engineers",
+          "artistHtml": "Saiful Bouquet Structural Engineers",
+          "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+          "viewpoint": "Street and close views of the lower bays",
+          "observation": "Regular structural columns separate eight broad bays on the long elevation. Inverted V bracing sits just inside low office windows above the planted curb.",
+          "date": null,
+          "cameraHeightAGLM": null,
+          "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+        }
+      ]
+    },
+    {
+      "id": "1455-market-street",
+      "name": "市场街1455号",
+      "nameEn": "1455 Market Street",
+      "lon": -122.41752254344404,
+      "lat": 37.77523820303294,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:1455marketstreet.jpg",
+          "date": "2021-02-27",
+          "source": "https://commons.wikimedia.org/wiki/File:1455marketstreet.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1455marketstreet.jpg",
+          "author": "Coolcaesar",
+          "artistHtml": "Coolcaesar",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "observation": "The cream octagonal tower has broad blind returns with horizontal joints. Three smoked-glass bays span each long elevation, with a dark louvred mechanical level beneath a solid parapet. Inverted triangular windows mark the base of the clipped corners.",
+          "viewpoint": "Street level looking up",
+          "cameraHeightAGLM": null,
+          "heightEvidence": "No measured camera height above ground."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.775238&lng=-122.417523&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.775238&mlon=-122.417523#map=18/37.775238/-122.417523",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.417523,
+            "camLat": 37.774469,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.418489,
+            "camLat": 37.775238,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.417523,
+            "camLat": 37.776007,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.416557,
+            "camLat": 37.775238,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      },
+      "externalReferencePhotos": []
+    }
+  ]
+}

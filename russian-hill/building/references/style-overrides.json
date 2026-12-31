@@ -1,0 +1,1280 @@
+{
+  "schemaVersion": "theworld.building-style-overrides/v1",
+  "regionId": "north-america/united-states/california/san-francisco/russian-hill",
+  "generatedAt": "2026-12-31T16:07:49Z",
+  "summary": {
+    "totalOverrides": 36,
+    "byArchetype": {
+      "residential_balcony_tower": 35,
+      "modern_curtain_tower": 1
+    }
+  },
+  "overrides": {
+    "257026409": {
+      "osmId": "257026409",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.66,
+        0.72,
+        0.7
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 351,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "257026412": {
+      "osmId": "257026412",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.61,
+        0.66,
+        0.67
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 81,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "257026415": {
+      "osmId": "257026415",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.61,
+        0.66,
+        0.67
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 81,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "257026417": {
+      "osmId": "257026417",
+      "name": "Royal Towers",
+      "reference": "royal",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 100.6,
+      "heightSource": "See building/royal-towers.json for the height evidence.",
+      "rationale": "Alternating pale structural columns and dark mullioned window walls define two offset wings. Narrow projecting window ledges, blue-grey infill strips and tall white service walls interrupt the glazing."
+    },
+    "257026420": {
+      "osmId": "257026420",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.66,
+        0.72,
+        0.7
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 351,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "257026422": {
+      "osmId": "257026422",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.66,
+        0.72,
+        0.7
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 351,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "257026425": {
+      "osmId": "257026425",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 14.4,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/257026425",
+      "gersId": "gers/47a485cf-19b4-4bcd-9fdb-e7ae25d1aacd",
+      "osmRecord": "w257026425@3",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "257027394": {
+      "osmId": "257027394",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "257027395": {
+      "osmId": "257027395",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.66,
+        0.72,
+        0.7
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 351,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "257027396": {
+      "osmId": "257027396",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "257027397": {
+      "osmId": "257027397",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.61,
+        0.66,
+        0.67
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 81,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 11.6,
+      "heightSource": "USGS 3DEP B23 Class 1 P80 inside footprint minus 1 m DTM at centroid. This roof candidate can include vegetation.",
+      "sampleCount": 61
+    },
+    "257027400": {
+      "osmId": "257027400",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "257027401": {
+      "osmId": "257027401",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "19212872": {
+      "osmId": "19212872",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 14.37,
+      "heightSource": "USGS 3DEP B23 Class 1 P80 inside footprint minus 1 m DTM at centroid. This roof candidate can include vegetation.",
+      "sampleCount": 27
+    },
+    "257029183": {
+      "osmId": "257029183",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 16.0,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/257029183",
+      "gersId": "gers/42d84c1c-c2f0-4a00-8b99-12348134a9ca",
+      "osmRecord": "w257029183@2",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "257029189": {
+      "osmId": "257029189",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 12.36,
+      "heightSource": "USGS 3DEP B23 Class 1 P80 inside footprint minus 1 m DTM at centroid. This roof candidate can include vegetation.",
+      "sampleCount": 130
+    },
+    "257029194": {
+      "osmId": "257029194",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 14.66,
+      "heightSource": "USGS 3DEP B23 Class 1 P80 inside footprint minus 1 m DTM at centroid. This roof candidate can include vegetation.",
+      "sampleCount": 124
+    },
+    "257029639": {
+      "osmId": "257029639",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 11.79,
+      "heightSource": "USGS 3DEP B23 Class 1 P80 inside footprint minus 1 m DTM at centroid. This roof candidate can include vegetation.",
+      "sampleCount": 39
+    },
+    "257029640": {
+      "osmId": "257029640",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 13.25,
+      "heightSource": "USGS 3DEP B23 Class 1 P80 inside footprint minus 1 m DTM at centroid. This roof candidate can include vegetation.",
+      "sampleCount": 103
+    },
+    "257029641": {
+      "osmId": "257029641",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 13.5,
+      "heightSource": "USGS 3DEP B23 Class 1 P80 inside footprint minus 1 m DTM at centroid. This roof candidate can include vegetation.",
+      "sampleCount": 53
+    },
+    "257030480": {
+      "osmId": "257030480",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "257030481": {
+      "osmId": "257030481",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.61,
+        0.66,
+        0.67
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 81,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "257030482": {
+      "osmId": "257030482",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "257030483": {
+      "osmId": "257030483",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "257030484": {
+      "osmId": "257030484",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.61,
+        0.66,
+        0.67
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 81,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "257031712": {
+      "osmId": "257031712",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "940055305": {
+      "osmId": "940055305",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.66,
+        0.72,
+        0.7
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 351,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": false,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 2.5,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/940055305",
+      "gersId": "gers/c140dfd8-94eb-4122-8cc3-e143e8a0f75a",
+      "osmRecord": "w940055305@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "940057621": {
+      "osmId": "940057621",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.66,
+        0.72,
+        0.7
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 351,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 6.7,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/940057621",
+      "gersId": "gers/3d531108-68b8-42f0-8c79-3100b6650d9b",
+      "osmRecord": "w940057621@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "940057622": {
+      "osmId": "940057622",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 8.1,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/940057622",
+      "gersId": "gers/4414502c-67a0-4cf0-84a5-ce3221fcdc5f",
+      "osmRecord": "w940057622@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "940057623": {
+      "osmId": "940057623",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 9.5,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/940057623",
+      "gersId": "gers/d0f4ab25-9a19-46f6-8903-a2dd49c955aa",
+      "osmRecord": "w940057623@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "940057624": {
+      "osmId": "940057624",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 6.837673664093018,
+      "heightSource": "Overture Maps 2026-12-16.0 / Microsoft ML Buildings",
+      "uid": "way/940057624",
+      "gersId": "gers/34448014-d4a2-43d3-b065-6329c948dccb",
+      "osmRecord": "w940057624@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "Microsoft ML Buildings",
+        "license": "ODbL-1.0",
+        "record_id": null,
+        "update_time": null,
+        "confidence": 0.9857000112533569,
+        "between": null,
+        "provider": "microsoft",
+        "resource": "ml_buildings",
+        "version": "2026-12-04"
+      }
+    },
+    "1392270799": {
+      "osmId": "1392270799",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 12.14,
+      "heightSource": "USGS 3DEP B23 Class 1 P80 inside footprint minus 1 m DTM at centroid. This roof candidate can include vegetation.",
+      "sampleCount": 89
+    },
+    "1392406731": {
+      "osmId": "1392406731",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 12.53,
+      "heightSource": "USGS 3DEP B23 Class 1 P80 inside footprint minus 1 m DTM at centroid. This roof candidate can include vegetation.",
+      "sampleCount": 88
+    },
+    "1392406732": {
+      "osmId": "1392406732",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 11.26,
+      "heightSource": "USGS 3DEP B23 Class 1 P80 inside footprint minus 1 m DTM at centroid. This roof candidate can include vegetation.",
+      "sampleCount": 39
+    },
+    "1392406733": {
+      "osmId": "1392406733",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 12.19,
+      "heightSource": "USGS 3DEP B23 Class 1 P80 inside footprint minus 1 m DTM at centroid. This roof candidate can include vegetation.",
+      "sampleCount": 43
+    },
+    "1392406739": {
+      "osmId": "1392406739",
+      "name": "",
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added.",
+      "rationale": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream.",
+      "heightM": 9.65,
+      "heightSource": "USGS 3DEP B23 Class 1 P80 inside footprint minus 1 m DTM at centroid. This roof candidate can include vegetation.",
+      "sampleCount": 77
+    }
+  }
+}

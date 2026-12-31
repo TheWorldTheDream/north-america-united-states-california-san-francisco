@@ -1,0 +1,443 @@
+{
+  "regionId": "north-america/united-states/california/san-francisco/union-square",
+  "note": "All listed photos visually reviewed; no photo textures, architecture modeled independently.",
+  "landmarkViews": {
+    "beacon-grand": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Sir_Francis_Drake_Hotel_San_Francisco_01.jpg",
+        "author": "Stilfehler",
+        "license": "CC BY-SA 4.0",
+        "date": "2020-02-02 17:36:17",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "真实酒店西南街角米黄竖向砖石、长条开窗、底层石雕与商铺。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Sir_Francis_Drake_Hotel_San_Francisco_02.jpg",
+        "author": "Stilfehler",
+        "license": "CC BY-SA 4.0",
+        "date": "2020-02-02 17:37:22",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "入口装饰石雕、原招牌、深色金边雨棚及旁边红色入口。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:The_Beacon_Grand_Hotel_-_main_entrance.jpg",
+        "author": "Joltex",
+        "license": "CC0",
+        "date": "2024-03-19",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2022改名后实际深色和金色BEACON GRAND雨棚、尖拱装饰及灯具。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Top_of_Beacon_Grand_Hotel%2C_San_Francisco_2023-07-13.jpg",
+        "author": "The wub",
+        "license": "CC BY-SA 4.0",
+        "date": "2023-07-13 20:44:28",
+        "viewpoint": "elevatedStreet",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "上部阶梯收分、尖顶竖向冠饰、金星、顶层连续透明玻璃与外露消防梯。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Dewey_Monument%2C_San_Francisco.jpg",
+        "author": "advencap",
+        "license": "CC BY-SA 2.0",
+        "date": "Taken on 25 October 2009, 15:20:38",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "高位塔冠近照，浅米色砖、浅灰石饰、冠部多边形装饰和星标。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2027-01-01",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射图未公布本次航空摄影相机高度。",
+        "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
+      }
+    ],
+    "flood-building": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_-_Flood_Building_from_Hallidie_Plaza.jpg",
+        "author": "Joe Mabel",
+        "license": "CC BY-SA 3.0",
+        "date": "Taken on 7 August 2009",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2009实拍南侧弧形街角、石柱、层间大檐口、凹槽窗、深色首层店面及顶部圆角。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2027-01-01",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射图未公布本次航空摄影相机高度。",
+        "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
+      }
+    ],
+    "curran-theatre": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Curran_Theatre_445_Geary_Street.jpg",
+        "author": "Beyond My Ken",
+        "license": "CC BY-SA 4.0",
+        "date": "2017-04-22",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2017近景真实暖黄砖饰、通高三拱窗、线脚与铜灰高檐顶，竖向CURRAN字牌。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Curran_Theatre_1.jpg",
+        "author": "Photo: Andreas Praefcke",
+        "license": "CC BY 3.0",
+        "date": "2008-10",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "确认三连拱开窗、深色悬挑矩形雨棚和屋檐端部装饰。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Curran_Theatre_night.jpg",
+        "author": "Photo: Andreas Praefcke",
+        "license": "CC BY 3.0",
+        "date": "2008-10",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "夜间实拍记录红白竖招牌、入口暖白点灯与立面上照。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2027-01-01",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射图未公布本次航空摄影相机高度。",
+        "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
+      }
+    ],
+    "toni-rembe-theater": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:2017_ACT_Geary_Theater_from_east.jpg",
+        "author": "Beyond My Ken",
+        "license": "CC BY-SA 4.0",
+        "date": "2017-04-22",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2017东侧实拍三座巨大拱窗、科林斯式柱、浅暖砖墙，三重弧形雨棚。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:2017_ACT_Geary_Theater_from_west.jpg",
+        "author": "Beyond My Ken",
+        "license": "CC BY-SA 4.0",
+        "date": "2017-04-22",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "西侧实拍确认横向顶部女儿墙、小方窗、栏杆与三段波状雨棚。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Angled_facade%2C_ACT_Geary_Theater%2C_SF.jpg",
+        "author": "UncleVinny",
+        "license": "CC BY 3.0",
+        "date": "Taken on 9 September 2012",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2012近景确认彩色镶饰拱窗刻纹、细部柱头与立面真实分区。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2027-01-01",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射图未公布本次航空摄影相机高度。",
+        "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
+      }
+    ],
+    "apple-union-square": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Back_entrance_of_Apple_Store%2C_San_Francisco_%282018%29_zoomed.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "date": "Taken on 27 September 2018, 21:51:05",
+        "viewpoint": "elevatedStreet",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2018背面真实高透玻璃、细竖缝、大尺度灰色钢门、金属边壳和广场台阶。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_%282018%29_-_003.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "date": "Taken on 27 September 2018, 21:51:17",
+        "viewpoint": "elevatedStreet",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2018高位背面图，灰色金属屋面及玻璃立面，与原位相邻建筑吻合。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Apple_Store_San_Francisco_Union_Square_Store_Interior_201605.jpg",
+        "author": "Mark Hogan from San Francisco, USA",
+        "license": "CC BY-SA 2.0",
+        "date": "2016-05-22 16:17",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2016实拍上层树池、木台、无柱玻璃及大白色分区发光顶棚。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Apple_Store%2C_San_Francisco_1_2017-01-16.jpg",
+        "author": "FASTILY",
+        "license": "CC BY-SA 4.0",
+        "date": "2017-01-12 04:14:43",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2017实拍入口大厅原位，浅色水磨石、玻璃楼梯、矩形木桌和大面积LED顶棚。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2027-01-01",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射图未公布本次航空摄影相机高度。",
+        "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
+      }
+    ],
+    "hilton-union-square-tower-i": [
+      {
+        "author": "Eric in SF",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Hilton_San_Francisco_and_Towers.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Hilton_San_Francisco_Union_Square_Tower_I_02.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "HILTON SAN FRANCISCO UNION SQUARE (CA): opiniones y precios 2026",
+        "url": "https://www.tripadvisor.com.mx/Hotel_Review-g60713-d81295-Reviews-Hilton_San_Francisco_Union_Square-San_Francisco_California.html",
+        "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/2f/0f/0a/welcome-to-hilton-san.jpg?h=800&s=1&w=1400",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "Hilton San Francisco Union Square - WestJet Vacations",
+        "url": "https://westjetvacations.com/en/hotels/united-states/san-francisco/hilton-san-francisco-union-square",
+        "image": "https://assets.vacationvaults.ca/image/upload/c_fill%2Cg_auto%2Ch_600%2Cw_600/f_auto/q_auto/v1/hotel-images/SFOHI3/001.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "Hilton San Francisco Union Square | £19pp Deposits",
+        "url": "https://www.onthebeach.co.uk/hotels/usa/san-francisco/union-square/hilton-san-francisco-union-square",
+        "image": "https://bynder.onthebeach.co.uk/m/690677d68dab20dc/original/Hilton-San-Francisco-Union-Square-United-States-SAN-FRANCISCO-General-view-7.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "Hilton San Francisco Union Square, Parc 55 hotels close in on buyer - San Francisco Business Times",
+        "url": "https://www.bizjournals.com/sanfrancisco/news/2024/11/18/hilton-parc-55-hotel-unionsquare-eastdil-buy-offer.html",
+        "image": "https://media.bizj.us/view/img/12860782/dji202409171846210046d%2A900xx5280-2963-0-90.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      }
+    ],
+    "westin-st-francis-tower": [
+      {
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_The_Westin_St._Francis_--_2022_--_2912.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "author": "prayitno",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Westin_St._Francis_Hotel_San_Francisco.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "The Westin St. Francis San Francisco on Union Square | Wota Luxe | Club Wota",
+        "url": "https://wota.co/ja/hotel/detail/the-westin-st-francis-san-francisco-on-union-square/san-francisco-us",
+        "image": "https://travelport.leonardocontentcloud.com/imageRepo/6/0/101/52/664/sfouw-exterior-1716-hor-clsc_S.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      }
+    ],
+    "grand-hyatt-san-francisco": [
+      {
+        "author": "Michael Rivera",
+        "license": "CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Hotel_San_Francisco.JPG",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "Hotel in Union Square Downtown SFO | Grand Hyatt San Francisco",
+        "url": "https://www.hyatt.com/en-US/hotel/california/grand-hyatt-san-francisco/sfous",
+        "image": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2019/04/16/1015/Grand-Hyatt-San-Francisco-P419-Hotel-Exterior.jpg/Grand-Hyatt-San-Francisco-P419-Hotel-Exterior.4x3.jpg?imwidth=1280",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      }
+    ],
+    "450-sutter-street": [
+      {
+        "author": "BrokenSphere",
+        "license": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:450_Sutter_St._front_1.JPG",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "author": "The wub",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:450_Sutter_Street,_San_Francisco_2023-07-20_(1).jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:450_Sutter_Street.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "author": "BriefEdits",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:450_Sutter_Street,_architectural_detail,_San_Francisco_(April_2023).jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "San Francisco Area Art Deco & Streamline Moderne Buildings | RoadsideArchitecture.com",
+        "url": "https://www.roadarch.com/deco/casf4.html",
+        "image": "https://www.roadarch.com/22/4/4503.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      }
+    ],
+    "parc-55-san-francisco": [
+      {
+        "author": "mutante",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Parc_55_Hilton_Hotel.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "author": "Stilfehler",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Parc_55_San_Francisco_02.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "author": "Stilfehler",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Parc_55_San_Francisco_03.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "Owner giving up 2 SF hotels expects city’s recovery to take 7 years",
+        "url": "https://www.sfchronicle.com/sf/article/s-f-hotel-owner-city-recovery-to-take-7-years-18279484.php",
+        "image": "https://s.hdnux.com/photos/01/33/15/23/23909587/3/rawImage.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "Parc 55 San Francisco - a Hilton Hotel, 55 Cyril Magnin St, San Francisco, CA 94102, US - MapQuest",
+        "url": "https://www.mapquest.com/us/california/parc-55-san-francisco-a-hilton-hotel-11750021",
+        "image": "https://a.mktgcdn.com/p/EehcHCrlTx61yyNY0rUMtgeW3PrdD51i8M7WEQXHDkM/1890x3000.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      }
+    ],
+    "hilton-union-square-tower-ii": [
+      {
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Hilton_San_Francisco_Union_Square_03.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "Two of S.F.’s biggest downtown hotels are being sold",
+        "url": "https://www.sfchronicle.com/realestate/article/sf-hotels-sold-21026990.php",
+        "image": "https://s.hdnux.com/photos/01/40/43/26/25310603/5/rawImage.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "Hilton San Francisco Union Square | £19pp Deposits",
+        "url": "https://www.onthebeach.co.uk/hotels/usa/san-francisco/union-square/hilton-san-francisco-union-square",
+        "image": "https://bynder.onthebeach.co.uk/m/690677d68dab20dc/original/Hilton-San-Francisco-Union-Square-United-States-SAN-FRANCISCO-General-view-7.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      }
+    ],
+    "marriott-union-square": [
+      {
+        "author": "Stilfehler",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:San_Francisco_Marriott_Union_Square_02.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "Review: San Francisco Marriott Union Square | Marriott Bonvoy | Milesopedia",
+        "url": "https://milesopedia.com/en/reviews/hotels/san-francisco-marriott-union-square/",
+        "image": "https://milesopedia.com/wp-content/uploads/2023/05/Marriott-Union-Square-San-Francisco-25.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "San Francisco Marriott Union Square | WestJet official site",
+        "url": "https://www.westjet.com/en-kr/hotels/san-francisco/SFOMA3/san-francisco-marriott-union-square",
+        "image": "https://www.westjet.com/content/dam/westjet/images/hotels/sfo/sfoma3-san-francisco-marriott-union-square/main/sfo-marriott-exterior-hero.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      }
+    ],
+    "union-square-plaza": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Union_Square_San_Francisco_3_with_Dewey_Monument.jpg",
+        "author": "Beyond My Ken",
+        "license": "CC BY-SA 4.0",
+        "date": "2017-04-22",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "实拍暖灰双拼花岗岩、广场台阶、中心纪念柱及周边建筑。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Union_Square%2C_San_Francisco%2C_with_Dewey_Monument_2016.jpg",
+        "author": "Pierre André Leclercq",
+        "license": "CC BY-SA 4.0",
+        "date": "2016-10-17 19:08:48",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "实拍真实浅灰花岗岩柱、雕饰柱头与青铜胜利女神，双色横向铺装。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Union_Square%2C_San_Francisco._%2839776431142%29.jpg",
+        "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+        "license": "CC0",
+        "date": "2017-10-18 10:54",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "实际广场坐阶、边缘种植、历史石柱及街坊。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "摄影高度未知。",
+        "observation": "实际广场完整边界和中央条纹铺装、绿植、附属亭的位置。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-399-fremont-street",
+  "slug": "399-fremont-street",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
+  "adcode": "06075",
+  "name": "弗里蒙特街399号",
+  "nameEn": "399 Fremont Street",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39209769884039,
+    "lat": 37.787143711563154,
+    "baseAltM": 18.274,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      251587650
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "399 Fremont Street",
+    "architect": "Solomon Cordwell Buenz.",
+    "architecturalHeightM": 134.1,
+    "floors": 42,
+    "structuralSystem": "42-story residential tower over eight-story podium with floor-to-ceiling curtain wall.",
+    "keyFeaturesVerified": [
+      "Two diagonally opposite curved corners, blue reflective curtain wall, narrow balcony recesses running vertically.",
+      "Visible rounded/sloping crown and glazed screen rise above main occupied roof.",
+      "Source footprint records distinct rectangular podium and curving tower part."
+    ],
+    "modelAssumptions": [
+      "Geometry follows real OSM polygon and separately mapped tower part where available, with reconstructed approximate floor-level contours; specific photographs were downloaded and visually reviewed. Glazing refractive/reflective appearance, individual reveal depth, frame width, roof screen offset and balcony count are simulated from visual evidence, not fabrication drawings.",
+      "USGS CA_SanFrancisco_1_B23 local classified point-cloud relative-height quantiles (P20, P50, P75, P90, P95, P99, P99.9): [10.1, 42.3, 114.6, 132.8, 137.2, 159.7, 175.7] m; local roof returns can include neighboring facade returns. NAVD88 bare-earth sampled origin ground 18.274 m. Source shape, profile and sampled height statistics in building/references/south-tower-geometry.json.",
+      "Night lighting is a restrained individual-window interior illumination simulation and standard project scene modes, with no claimed exact dynamic facade choreography; no exact nighttime operating pattern verified.",
+      "No reference image pixels included; geometry and materials are original. Reference-only photo citation respects the listed source license.",
+      "The CVU tall list reports 121.9m, matching the occupied roof datum; OSM tower part records 134m and builder-derived 440ft/134.1m structural top includes the visible mechanical/screen crown. Model overall height is 134.1m, retains the rank 61 reference."
+    ],
+    "referenceSources": [
+      "https://scb.com/project/399-fremont/",
+      "https://commissions.sfplanning.org/cpcpackets/2012.0645X.pdf#page=68",
+      "https://sfyimby.com/2021/03/number-43-399-fremont-street-soma-san-francisco.html",
+      "https://www.skyscrapercenter.com/building/399-fremont/17439",
+      "https://www.openstreetmap.org/way/251587650",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://www.openstreetmap.org/way/436648437"
+    ],
+    "photoReferences": [
+      {
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:399_Fremont_Street.jpg",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/399_Fremont_Street.jpg",
+        "date": "2021-03-09 15:38:48",
+        "observation": "Street-level photograph shows round corners, blue glazed bands, narrow vertical balcony recess and clean curve at crown.",
+        "cameraView": "Photo date 2021-03-09 15:38:48; coordinates -122.393350, 37.787553. Actual AGL unavailable.",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:399_Fremont_Street_from_Harrison_and_1st.jpg",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/399_Fremont_Street_from_Harrison_and_1st.jpg",
+        "date": "2021-04-03 14:44:48",
+        "observation": "View from Harrison and First Street confirms asymmetrically curved upper screen and the lower podium mass.",
+        "cameraView": "Photo date 2021-04-03 14:44:48; coordinates -122.393097, 37.785953. Actual AGL unavailable.",
+        "cameraHeightAGLM": null
+      }
+    ],
+    "nightLighting": {
+      "signature": "Scenario-based selective window occupancy glow, warm entrance lighting. Actual lighting program unknown.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/399-fremont-street.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/salesforce-transbay/landmarks/399-fremont-street.glb",
+    "sha256": "efad5dc2e088a2655383f11dd344efc3ff04ba8c4d9c5ae75ff508f43de502f6",
+    "bytes": 2885720,
+    "vertices": 75664,
+    "triangles": 37784,
+    "primitives": 8,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_transbay_south_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-181-fremont",
+  "slug": "181-fremont",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
+  "adcode": "06075",
+  "name": "弗里蒙特街181号",
+  "nameEn": "181 Fremont",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39533256572132,
+    "lat": 37.78976527473868,
+    "baseAltM": 3.593,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      445566153
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "181 Fremont",
+    "architect": "Heller Manus Architects; Arup structural engineer",
+    "architecturalHeightM": 246.9,
+    "floors": 56,
+    "structuralSystem": "Shaped steel exoskeleton with diagonal megabraces, outrigger/transfer belt, tapered glazed faces and sloping roof lantern.",
+    "keyFeaturesVerified": [
+      "CVU records 246.9m architectural top, 250.1m physical tip including technical elements and occupied top 209.1m. Heller Manus records 802ft and Arup about 800ft; source measurement conventions differ. Model uses CVU architectural height, consistent with the lidar highest observation 254.15 NAVD88 minus 3.593m ground ≈ 250.56m total tip.",
+      "Heller Manus documents 56 floors, upper 17 floors as residences, 67 luxury units, lower offices and external megabraces.",
+      "Night close-up verifies triangular bright glazing, asymmetrical roof slope, long tapering western mast; external diagonal braces and upper horizontal transfer band are confirmed by park photo."
+    ],
+    "modelAssumptions": [
+      "The upper crown and facade face offsets fit approximate lidar cross sections and professional photographs. The 3.2m technical antenna beyond architectural height is excluded; the structural upper mast remains. Actual OSM floor tag 57 and h244.4m are distinguishable from published CVU definitions.",
+      "Exact full OSM parent footprint, deterministic original geometry in ENU Y-up meters; reference photos support facts only. Shared PBR facades and individual physical relief.",
+      "Ground datum from USGS 1m NAVD88 bare-earth raster. Architectural dimensions have published or measured basis; detail spacing, fit, glazing reflectance and LED placement are exterior visual approximations."
+    ],
+    "referenceSources": [
+      "https://www.hellermanus.com/181-fremont",
+      "https://www.arup.com/en-us/projects/181-fremont-tower/",
+      "https://www.skyscrapercenter.com/building/181-fremont/664",
+      "https://www.openstreetmap.org/way/445566153",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    ],
+    "photoReferences": [
+      {
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:181_Fremont_from_Salesforce_Park.jpg",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/181_Fremont_from_Salesforce_Park.jpg",
+        "observation": "由空中公园仰拍的实际外立面呈灰银巨型斜撑、尖顶坡面、横向转换带与深蓝绿玻璃，结构连接侧面为三角形。",
+        "cameraView": "2021-04-04 公园37.788914,-122.396928 heading81.24°。相机实际AGL未测。",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Jay Paul Company / Arup",
+        "license": "Reference-only; photographer rights retained, no image redistribution",
+        "url": "https://www.arup.com/en-us/projects/181-fremont-tower/",
+        "imageUrl": "https://www.arup.com/globalassets/images/projects/1/181-freemont-tower/181-freemont-tower-header.webp",
+        "observation": "湾桥前高位夜景显露西侧斜尖塔冠、斜向外露钢梁、亮白灯带及三角形玻璃冠部，对比立面转折。",
+        "cameraView": "高位冠部实景照，时间及AGL未公布。",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Heller Manus Architects / project photographer",
+        "license": "Reference-only; photographer rights retained, no image redistribution",
+        "url": "https://www.hellermanus.com/181-fremont",
+        "imageUrl": "https://www.hellermanus.com/181-fremont",
+        "observation": "项目照片中上段晶体冠部斜坡、斜向巨撑、横向三角带及分层玻璃外立面清晰。",
+        "cameraView": "高位专业建筑摄影实景，AGL未公布。",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Yair92002",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Salesforce_Tower_alongside_181_Fremont.jpg",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salesforce_Tower_alongside_181_Fremont.jpg",
+        "observation": "2018年高处远摄显示Salesforce连续收分平滑冠与181 Fremont的晶体斜撑体量及湾桥，181仍有施工吊机因此未将施工设备作为常设结构。",
+        "cameraView": "2018-02-19 Twin Peaks 高位照片，实际相机AGL未公布。",
+        "cameraHeightAGLM": null
+      }
+    ],
+    "nightLighting": {
+      "signature": "Original restrained window illumination and documented exterior crown, walkway and entrance luminaires.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary",
+        "architectural_luminaire"
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/181-fremont.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/salesforce-transbay/landmarks/181-fremont.glb",
+    "sha256": "5fdfd61d29215d0a57c27b263323577a6667c6a5fd352b3faef63e424134e662",
+    "bytes": 1994264,
+    "vertices": 52194,
+    "triangles": 26144,
+    "primitives": 8,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary",
+      "architectural_luminaire",
+      "aviation_obstruction_luminaire"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_salesforce_core.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

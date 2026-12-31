@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "north-america/united-states/california/san-francisco/rincon-hill",
+  "adcode": "06075",
+  "name": "旧金山市 · 林康山（斯皮尔街与比尔街）",
+  "nameEn": "San Francisco, California — Rincon Hill",
+  "updatedAt": "2026-12-31T16:10:48Z",
+  "summary": {
+    "heroLandmarksCount": 6,
+    "batchBuildingsCount": 38
+  },
+  "landmarks": [
+    {
+      "buildingId": "06075-mira",
+      "slug": "mira",
+      "tier": "LoD3-Hero",
+      "name": "米拉公寓",
+      "nameEn": "MIRA",
+      "lon": -122.39172313467458,
+      "lat": 37.789967260283575,
+      "heightM": 130.0,
+      "triangles": 95540,
+      "bytes": 7323148,
+      "sha256": "ecf8e3d9b3c91f160e8d3b0891755743ae2c7ea3d265c1b42bc36abd16f68830",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/mira.json",
+      "glbFile": "landmarks/mira.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-infinity-ii",
+      "slug": "infinity-ii",
+      "tier": "LoD3-Hero",
+      "name": "无限公寓二号塔",
+      "nameEn": "The Infinity II",
+      "lon": -122.39064874917001,
+      "lat": 37.78942271464738,
+      "heightM": 128.0,
+      "triangles": 48778,
+      "bytes": 3736092,
+      "sha256": "89952294650c6f7763a565671a3ced14aca29f1daf9def1c46c3b13739b8c8f1",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/infinity-ii.json",
+      "glbFile": "landmarks/infinity-ii.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-lumina-i",
+      "slug": "lumina-i",
+      "tier": "LoD3-Hero",
+      "name": "露米娜公寓一号塔",
+      "nameEn": "LUMINA I",
+      "lon": -122.39185476878679,
+      "lat": 37.78869141547969,
+      "heightM": 121.9,
+      "triangles": 58589,
+      "bytes": 4442176,
+      "sha256": "9a23d516102c5bb78309ebad73d6d86a8ad57c77dcfaccbe0d44dbd1bd22b332",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/lumina-i.json",
+      "glbFile": "landmarks/lumina-i.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-infinity-i",
+      "slug": "infinity-i",
+      "tier": "LoD3-Hero",
+      "name": "无限公寓一号塔",
+      "nameEn": "The Infinity I",
+      "lon": -122.39139078839405,
+      "lat": 37.78938425322266,
+      "heightM": 106.7,
+      "triangles": 43450,
+      "bytes": 3331156,
+      "sha256": "a006567a200a8f9fb4df7124c054a1755c9218c323f6b714e7ac80114a084aa2",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/infinity-i.json",
+      "glbFile": "landmarks/infinity-i.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-lumina-ii",
+      "slug": "lumina-ii",
+      "tier": "LoD3-Hero",
+      "name": "露米娜公寓二号塔",
+      "nameEn": "LUMINA II",
+      "lon": -122.39149907529665,
+      "lat": 37.78869625543559,
+      "heightM": 106.7,
+      "triangles": 36644,
+      "bytes": 2808548,
+      "sha256": "677be18a16feb01495ab6a27b9c816c4077b1d83f7d121d0d163ccb351088e35",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/lumina-ii.json",
+      "glbFile": "landmarks/lumina-ii.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-bridgeview",
+      "slug": "bridgeview",
+      "tier": "LoD3-Hero",
+      "name": "桥景公寓",
+      "nameEn": "Bridgeview",
+      "lon": -122.39092706388824,
+      "lat": 37.78693060746858,
+      "heightM": 101.4,
+      "triangles": 71736,
+      "bytes": 5468272,
+      "sha256": "be411b70acfc41e0891a368bd487b05b3a53db9111b6797fe5c5ef37a3367aff",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/bridgeview.json",
+      "glbFile": "landmarks/bridgeview.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "06075-osm-dsm-urban-buildings",
+      "buildingsCount": 38,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

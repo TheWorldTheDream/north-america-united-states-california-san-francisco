@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "north-america/united-states/california/san-francisco/market-van-ness",
+  "adcode": "06075",
+  "name": "旧金山市 · 市场街与范尼斯大道",
+  "nameEn": "San Francisco · Market and Van Ness",
+  "updatedAt": "2026-12-31T16:10:48Z",
+  "summary": {
+    "heroLandmarksCount": 5,
+    "batchBuildingsCount": 70
+  },
+  "landmarks": [
+    {
+      "buildingId": "06075-fifteen-fifty",
+      "slug": "fifteen-fifty",
+      "tier": "LoD3-Hero",
+      "name": "使命街1550号",
+      "nameEn": "Fifteen Fifty",
+      "lon": -122.41824887611817,
+      "lat": 37.77393114394896,
+      "heightM": 128.6,
+      "triangles": 55263,
+      "bytes": 4151916,
+      "sha256": "dcef79a90703426ce79c09437414254d1beece83e4682eaa3e2d8b2c69dfc0c8",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/fifteen-fifty.json",
+      "glbFile": "landmarks/fifteen-fifty.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-100-van-ness",
+      "slug": "100-van-ness",
+      "tier": "LoD3-Hero",
+      "name": "范尼斯大道100号",
+      "nameEn": "100 Van Ness Avenue",
+      "lon": -122.41919811140671,
+      "lat": 37.77672459550743,
+      "heightM": 122.0,
+      "triangles": 35323,
+      "bytes": 2666552,
+      "sha256": "a84ad6e7896088d6b92823dda8c26a0cac4cb8d5263485f5d73295143111a72d",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/100-van-ness.json",
+      "glbFile": "landmarks/100-van-ness.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-nema-north-tower",
+      "slug": "nema-north-tower",
+      "tier": "LoD3-Hero",
+      "name": "NEMA 北塔",
+      "nameEn": "NEMA North Tower",
+      "lon": -122.41749541344889,
+      "lat": 37.77603324740919,
+      "heightM": 118.0,
+      "triangles": 66464,
+      "bytes": 5026764,
+      "sha256": "f344c48afd35be32beba077b8c3098e945d8b30440266a11361823c014244427",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/nema-north-tower.json",
+      "glbFile": "landmarks/nema-north-tower.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-fox-plaza",
+      "slug": "fox-plaza",
+      "tier": "LoD3-Hero",
+      "name": "福克斯广场大厦",
+      "nameEn": "Fox Plaza",
+      "lon": -122.41767642052123,
+      "lat": 37.77711522197267,
+      "heightM": 107.9,
+      "triangles": 54545,
+      "bytes": 4049936,
+      "sha256": "6f2dfe1234db8c5a15fb051326a4d2da8aa558c8885aafbee328df32d3fb46df",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/fox-plaza.json",
+      "glbFile": "landmarks/fox-plaza.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-1455-market-street",
+      "slug": "1455-market-street",
+      "tier": "LoD3-Hero",
+      "name": "市场街1455号",
+      "nameEn": "1455 Market Street",
+      "lon": -122.41752254344404,
+      "lat": 37.77523820303294,
+      "heightM": 96.0,
+      "triangles": 54942,
+      "bytes": 3784404,
+      "sha256": "b35903eba6daa9bcfd205c54ee602c7a82722e8c7001e1cbf38ef8a1111c802a",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/1455-market-street.json",
+      "glbFile": "landmarks/1455-market-street.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "06075-osm-dsm-urban-buildings",
+      "buildingsCount": 70,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

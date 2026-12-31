@@ -1,0 +1,181 @@
+{
+  "slug": "union-square",
+  "bounds": [
+    -122.4119,
+    37.7844,
+    -122.4065,
+    37.79
+  ],
+  "count": 227,
+  "minimum": 12,
+  "tallCount": 7,
+  "sha256": "5bf661516767b934d916ced60fc2a298b96973e3fedb36364e6f64c96b0ef425",
+  "buildings": [
+    {
+      "name": "Hilton San Francisco Union Square",
+      "rank": 26,
+      "heightM": 150.3,
+      "uid": "way/700791868",
+      "ref": [
+        -122.410968,
+        37.785399
+      ],
+      "parts": [
+        "way/79375246"
+      ],
+      "sourceIds": [
+        "way/700791868"
+      ],
+      "osmHeight": null,
+      "levels": null,
+      "osmUrl": "https://www.openstreetmap.org/way/700791868",
+      "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "references": [
+        "https://www.skyscrapercenter.com/building/hilton-san-francisco-union-square/3978"
+      ],
+      "sharedPodium": true,
+      "physicalTowerPart": "way/79375246",
+      "referenceFloors": 46
+    },
+    {
+      "name": "Westin-St. Francis Hotel Tower",
+      "rank": 59,
+      "heightM": 121.9,
+      "uid": "way/332378158",
+      "ref": [
+        -122.409309,
+        37.787701
+      ],
+      "parts": [
+        "way/435582543"
+      ],
+      "sourceIds": [
+        "way/332378158"
+      ],
+      "osmHeight": "60",
+      "levels": "13",
+      "osmUrl": "https://www.openstreetmap.org/way/332378158",
+      "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "references": [
+        "https://www.skyscrapercenter.com/building/westin-st-francis-hotel-tower/17629"
+      ],
+      "referenceFloors": 32
+    },
+    {
+      "name": "Grand Hyatt San Francisco",
+      "rank": 81,
+      "heightM": 108.2,
+      "uid": "way/32863494",
+      "ref": [
+        -122.407247,
+        37.789132
+      ],
+      "parts": [],
+      "sourceIds": [
+        "way/32863494"
+      ],
+      "osmHeight": "94",
+      "levels": "36",
+      "osmUrl": "https://www.openstreetmap.org/way/32863494",
+      "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "references": [
+        "https://www.skyscrapercenter.com/building/grand-hyatt-san-francisco/17637"
+      ],
+      "referenceFloors": 35
+    },
+    {
+      "name": "450 Sutter Street",
+      "rank": 85,
+      "heightM": 106.7,
+      "uid": "way/1186086081",
+      "ref": [
+        -122.407852,
+        37.789551
+      ],
+      "parts": [
+        "way/32946778"
+      ],
+      "sourceIds": [
+        "way/1186086081"
+      ],
+      "osmHeight": "105",
+      "levels": "29",
+      "osmUrl": "https://www.openstreetmap.org/way/1186086081",
+      "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "references": [
+        "https://www.skyscrapercenter.com/building/450-sutter-street/17642"
+      ],
+      "referenceFloors": 26
+    },
+    {
+      "name": "Parc 55 San Francisco",
+      "rank": 86,
+      "heightM": 106.7,
+      "uid": "way/288512967",
+      "ref": [
+        -122.408936,
+        37.785084
+      ],
+      "parts": [],
+      "sourceIds": [
+        "way/288512967"
+      ],
+      "osmHeight": "125",
+      "levels": null,
+      "osmUrl": "https://www.openstreetmap.org/way/288512967",
+      "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "references": [
+        "https://www.skyscrapercenter.com/building/parc-55-san-francisco/26564"
+      ],
+      "referenceFloors": 32
+    },
+    {
+      "name": "Hilton San Francisco Union Square Tower II",
+      "rank": 90,
+      "heightM": 106.0,
+      "uid": "way/700791868",
+      "ref": [
+        -122.410904,
+        37.785851
+      ],
+      "parts": [
+        "way/436647632"
+      ],
+      "sourceIds": [
+        "way/700791868"
+      ],
+      "osmHeight": null,
+      "levels": null,
+      "osmUrl": "https://www.openstreetmap.org/way/700791868",
+      "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "references": [
+        "https://www.skyscrapercenter.com/building/hilton-san-francisco-union-square-tower-ii/17561"
+      ],
+      "sharedPodium": true,
+      "physicalTowerPart": "way/436647632",
+      "referenceFloors": 23
+    },
+    {
+      "name": "San Francisco Marriott Union Square",
+      "rank": 98,
+      "heightM": 100.3,
+      "uid": "way/32946774",
+      "ref": [
+        -122.408346,
+        37.7894795
+      ],
+      "parts": [],
+      "sourceIds": [
+        "way/32946774"
+      ],
+      "osmHeight": "95",
+      "levels": "28",
+      "osmUrl": "https://www.openstreetmap.org/way/32946774",
+      "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "references": [
+        "https://www.skyscrapercenter.com/building/san-francisco-marriott-union-square/19522"
+      ],
+      "referenceFloors": 29
+    }
+  ]
+}

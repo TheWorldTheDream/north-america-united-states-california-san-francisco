@@ -4,9 +4,9 @@
   "adcode": "06075",
   "name": "旧金山市 · 渡轮大厦与内河码头金融区",
   "nameEn": "San Francisco, California — Ferry Building · Embarcadero",
-  "updatedAt": "2026-12-31T15:21:16Z",
+  "updatedAt": "2026-12-31T16:10:48Z",
   "summary": {
-    "heroLandmarksCount": 8,
+    "heroLandmarksCount": 16,
     "batchBuildingsCount": 130
   },
   "landmarks": [
@@ -184,6 +184,182 @@
       ],
       "recordFile": "building/audiffred-building.json",
       "glbFile": "landmarks/audiffred-building.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-spear-tower",
+      "slug": "spear-tower",
+      "tier": "LoD3-Hero",
+      "name": "斯皮尔塔楼",
+      "nameEn": "Spear Tower",
+      "lon": -122.39452907274122,
+      "lat": 37.79328680809012,
+      "heightM": 172.0,
+      "triangles": 91114,
+      "bytes": 6933732,
+      "sha256": "392c0d023198f9be7a57905e4edcab61b5f88f4fbbc6f336049cc15d23e70ba2",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/spear-tower.json",
+      "glbFile": "landmarks/spear-tower.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-steuart-tower",
+      "slug": "steuart-tower",
+      "tier": "LoD3-Hero",
+      "name": "斯图尔特塔楼",
+      "nameEn": "Steuart Tower",
+      "lon": -122.39384254707242,
+      "lat": 37.79335449295646,
+      "heightM": 111.0,
+      "triangles": 48294,
+      "bytes": 3678888,
+      "sha256": "42a798172c5d18a422471db26730da5d058a3def4d8fdbd127535a48d6e8981e",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/steuart-tower.json",
+      "glbFile": "landmarks/steuart-tower.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-50-california-street",
+      "slug": "50-california-street",
+      "tier": "LoD3-Hero",
+      "name": "加利福尼亚街50号",
+      "nameEn": "50 California Street",
+      "lon": -122.39744083292832,
+      "lat": 37.794075269406704,
+      "heightM": 148.4,
+      "triangles": 36165,
+      "bytes": 2757468,
+      "sha256": "85306dddb12ca8e729aa9a0af0c41c949617848796f3fb80970e1a86b12af559",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/50-california-street.json",
+      "glbFile": "landmarks/50-california-street.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-100-pine-center",
+      "slug": "100-pine-center",
+      "tier": "LoD3-Hero",
+      "name": "派恩街100号中心",
+      "nameEn": "100 Pine Center",
+      "lon": -122.39900173893153,
+      "lat": 37.79261366619402,
+      "heightM": 145.1,
+      "triangles": 77598,
+      "bytes": 5907176,
+      "sha256": "c7e1e04788a1287e72137da942d6e91af2c2577c81a45b14bf7ffc29c768e789",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/100-pine-center.json",
+      "glbFile": "landmarks/100-pine-center.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-one-california",
+      "slug": "one-california",
+      "tier": "LoD3-Hero",
+      "name": "加利福尼亚街1号",
+      "nameEn": "One California",
+      "lon": -122.39718031835142,
+      "lat": 37.79323297131113,
+      "heightM": 133.5,
+      "triangles": 62572,
+      "bytes": 4764352,
+      "sha256": "07ac9a0bdc0435c9c80c92d07095e389d35994eb87f4fe39579555fd1265edbd",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/one-california.json",
+      "glbFile": "landmarks/one-california.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-one-maritime-plaza",
+      "slug": "one-maritime-plaza",
+      "tier": "LoD3-Hero",
+      "name": "海事广场一号塔",
+      "nameEn": "One Maritime Plaza",
+      "lon": -122.39924939403522,
+      "lat": 37.795618110243936,
+      "heightM": 121.3,
+      "triangles": 73452,
+      "bytes": 5592096,
+      "sha256": "63b8c769ecec56d11c0c46bdf8561f6926a4797e0946290b58d07e87b5cb0c5c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/one-maritime-plaza.json",
+      "glbFile": "landmarks/one-maritime-plaza.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-388-market-street",
+      "slug": "388-market-street",
+      "tier": "LoD3-Hero",
+      "name": "市场街388号",
+      "nameEn": "388 Market Street",
+      "lon": -122.39814119932214,
+      "lat": 37.7922529238608,
+      "heightM": 114.3,
+      "triangles": 85457,
+      "bytes": 6506036,
+      "sha256": "30ff3af975101752f0af5396911c9a90ef80b9b38f5bd82946d7fb444e8a7205",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/388-market-street.json",
+      "glbFile": "landmarks/388-market-street.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-150-california-street",
+      "slug": "150-california-street",
+      "tier": "LoD3-Hero",
+      "name": "加利福尼亚街150号",
+      "nameEn": "150 California Street",
+      "lon": -122.39841089060491,
+      "lat": 37.7936278278037,
+      "heightM": 100.6,
+      "triangles": 55010,
+      "bytes": 4189700,
+      "sha256": "92ccb15b5ee80dd8a056055f91815ed2201cc14f41ab2ad34219278f14312d9a",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/150-california-street.json",
+      "glbFile": "landmarks/150-california-street.glb",
       "license": "CC-BY-4.0"
     }
   ],

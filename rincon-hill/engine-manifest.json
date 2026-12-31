@@ -1,0 +1,430 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "north-america/united-states/california/san-francisco/rincon-hill",
+  "name": "旧金山市 · 林康山（斯皮尔街与比尔街）",
+  "nameEn": "San Francisco, California — Rincon Hill",
+  "wgs84Origin": {
+    "lon": -122.3905,
+    "lat": 37.788,
+    "altM": 0.0
+  },
+  "bounds": [
+    -122.392,
+    37.785,
+    -122.389,
+    37.791
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "mira",
+      "name": "米拉公寓",
+      "nameEn": "MIRA",
+      "file": "landmarks/mira.glb",
+      "wgs84": {
+        "lon": -122.39172313467458,
+        "lat": 37.789967260283575,
+        "baseAltM": 4.05
+      },
+      "threejs": {
+        "positionM": [
+          -107.74,
+          4.05,
+          -218.351
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          107.74,
+          4.05,
+          -218.351
+        ],
+        "worldEnuPositionM": [
+          -107.74,
+          4.05,
+          218.351
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          21835.1,
+          -10773.96,
+          405.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "infinity-ii",
+      "name": "无限公寓二号塔",
+      "nameEn": "The Infinity II",
+      "file": "landmarks/infinity-ii.glb",
+      "wgs84": {
+        "lon": -122.39064874917001,
+        "lat": 37.78942271464738,
+        "baseAltM": 4.07
+      },
+      "threejs": {
+        "positionM": [
+          -13.103,
+          4.07,
+          -157.911
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          13.103,
+          4.07,
+          -157.911
+        ],
+        "worldEnuPositionM": [
+          -13.103,
+          4.07,
+          157.911
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          15791.06,
+          -1310.25,
+          407.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "lumina-i",
+      "name": "露米娜公寓一号塔",
+      "nameEn": "LUMINA I",
+      "file": "landmarks/lumina-i.glb",
+      "wgs84": {
+        "lon": -122.39185476878679,
+        "lat": 37.78869141547969,
+        "baseAltM": 5.59
+      },
+      "threejs": {
+        "positionM": [
+          -119.335,
+          5.59,
+          -76.742
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          119.335,
+          5.59,
+          -76.742
+        ],
+        "worldEnuPositionM": [
+          -119.335,
+          5.59,
+          76.742
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          7674.19,
+          -11933.45,
+          559.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "infinity-i",
+      "name": "无限公寓一号塔",
+      "nameEn": "The Infinity I",
+      "file": "landmarks/infinity-i.glb",
+      "wgs84": {
+        "lon": -122.39139078839405,
+        "lat": 37.78938425322266,
+        "baseAltM": 4.37
+      },
+      "threejs": {
+        "positionM": [
+          -78.465,
+          4.37,
+          -153.642
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          78.465,
+          4.37,
+          -153.642
+        ],
+        "worldEnuPositionM": [
+          -78.465,
+          4.37,
+          153.642
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          15364.16,
+          -7846.49,
+          437.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "lumina-ii",
+      "name": "露米娜公寓二号塔",
+      "nameEn": "LUMINA II",
+      "file": "landmarks/lumina-ii.glb",
+      "wgs84": {
+        "lon": -122.39149907529665,
+        "lat": 37.78869625543559,
+        "baseAltM": 5.59
+      },
+      "threejs": {
+        "positionM": [
+          -88.003,
+          5.59,
+          -77.279
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          88.003,
+          5.59,
+          -77.279
+        ],
+        "worldEnuPositionM": [
+          -88.003,
+          5.59,
+          77.279
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          7727.91,
+          -8800.33,
+          559.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "bridgeview",
+      "name": "桥景公寓",
+      "nameEn": "Bridgeview",
+      "file": "landmarks/bridgeview.glb",
+      "wgs84": {
+        "lon": -122.39092706388824,
+        "lat": 37.78693060746858,
+        "baseAltM": 7.26
+      },
+      "threejs": {
+        "positionM": [
+          -37.618,
+          7.26,
+          118.694
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          37.618,
+          7.26,
+          118.694
+        ],
+        "worldEnuPositionM": [
+          -37.618,
+          7.26,
+          -118.694
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -11869.45,
+          -3761.78,
+          726.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

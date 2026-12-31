@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-spear-tower",
+  "slug": "spear-tower",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/ferry-building",
+  "adcode": "06075",
+  "name": "斯皮尔塔楼",
+  "nameEn": "Spear Tower",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39452907274122,
+    "lat": 37.79328680809012,
+    "baseAltM": 3.175,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      132238424,
+      132238423
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "Spear Tower",
+    "architect": "Cesar Pelli & Associates; Welton Becket",
+    "architecturalHeightM": 172.0,
+    "floors": 42,
+    "structuralSystem": "Broad pale rectangular structural window grid, dark recessed glazing and a substantial continuous white parapet band.",
+    "tallBuildingRank": 16,
+    "keyFeaturesVerified": [
+      "Broad pale rectangular structural window grid, dark recessed glazing and a substantial continuous white parapet band.",
+      "Distinct 42-storey shaft mapped by part 132238423; adjacent 27-storey Steuart shaft has a separate measured outline."
+    ],
+    "modelAssumptions": [
+      "Roof slab, bay spacing, glass recess dimensions, service rooftop equipment and floor-to-floor divisions are exterior approximations derived from the observed details. Architectural total uses CVU source height; actual interior/engineering dimensions are not represented.",
+      "Exact OSM mapped building parts provide horizontal massing, in NAVD88 ground sample coordinates. Original geometric façades use shared PBR surfaces, not image textures.",
+      "No source confirms the exact luminaire positions or capture AGL; warm internal and entrance lighting is a controllable original approximation.",
+      "Both independently identified physical towers claim the same outer OSM podium footprint, plus their own distinct tower part. The shared six-level mapped podium is modeled once by Spear Tower. Steuart has its own foundation and shaft, avoiding duplicate geometry."
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/spear-tower/2625",
+      "https://www.openstreetmap.org/way/132238424",
+      "https://www.openstreetmap.org/way/132238423",
+      "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg"
+    ],
+    "photoReferences": [
+      {
+        "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+        "observation": "Bayward street view identifies the taller white-grid shaft and shorter neighboring tower.",
+        "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+        "cameraHeightAGLM": null,
+        "url": "https://www.skyscrapercenter.com/building/spear-tower/2625",
+        "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/17400_500x650.jpg",
+        "author": "Nathaniel Lindsey / Council on Vertical Urbanism",
+        "usage": " Architectural observation only; no photograph pixels reused."
+      },
+      {
+        "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+        "observation": "Both flat crowns and the shared low commercial podium are visible.",
+        "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+        "cameraHeightAGLM": null,
+        "url": "https://www.skyscrapercenter.com/building/spear-tower/2625",
+        "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/46249_500x650.jpg",
+        "author": "Dan Safarik / Council on Vertical Urbanism",
+        "usage": " Architectural observation only; no photograph pixels reused."
+      },
+      {
+        "license": "CC BY-SA 4.0",
+        "observation": "August 2021 Bay Bridge elevated photo distinguishes the two independent white-grid towers, their relative heights and shoreward context.",
+        "cameraView": "Bridge-level camera 37.792044,-122.384560, bearing 292.5°, actual AGL unknown.",
+        "cameraHeightAGLM": null,
+        "url": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+        "author": "Pi.1415926535",
+        "date": "2021-08-07",
+        "usage": "Reviewed actual image in raw cache. No pixels redistributed."
+      }
+    ],
+    "nightLighting": {
+      "signature": "Warm controllable interior-window and entrance lighting, individual fixture positions estimated.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/spear-tower.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/ferry-building/landmarks/spear-tower.glb",
+    "sha256": "392c0d023198f9be7a57905e4edcab61b5f88f4fbbc6f336049cc15d23e70ba2",
+    "bytes": 6933732,
+    "vertices": 182248,
+    "triangles": 91114,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_ferry_towers.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

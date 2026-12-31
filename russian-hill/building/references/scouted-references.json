@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "north-america/united-states/california/san-francisco/russian-hill",
+  "scoutedAt": "2026-12-31T16:07:49Z",
+  "landmarks": [
+    {
+      "id": "royal-towers",
+      "name": "皇家公寓大厦",
+      "nameEn": "Royal Towers Apartments",
+      "lon": -122.41307750772157,
+      "lat": 37.798678558255666,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:View of the San Francisco Bay from the Russian Hill-Vallejo Street Crest District.jpg",
+          "artistHtml": "Ronnie Macdonald",
+          "author": "Ronnie Macdonald",
+          "date": "2009-09-18",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_the_San_Francisco_Bay_from_the_Russian_Hill-Vallejo_Street_Crest_District.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_San_Francisco_Bay_from_the_Russian_Hill-Vallejo_Street_Crest_District.jpg",
+          "viewpoint": "Oblique from higher terrain west of the tower",
+          "cameraHeightAGLM": null,
+          "heightEvidence": "The image description identifies the subject. The listed geotag is far from the named viewpoint. Flight and camera height are unconfirmed.",
+          "observation": "Alternating pale structural columns and dark mullioned window walls define two offset wings. Narrow projecting window ledges, blue-grey infill strips and tall white service walls interrupt the glazing."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.798679&lng=-122.413078&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.798679&mlon=-122.413078#map=18/37.798679/-122.413078",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.413078,
+            "camLat": 37.79791,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.414044,
+            "camLat": 37.798679,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.413078,
+            "camLat": 37.799448,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.412111,
+            "camLat": 37.798679,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      },
+      "externalReferencePhotos": [
+        {
+          "source": "https://www.sanfranciscocondomarket.com/building/royal-towers",
+          "descriptionUrl": "https://www.sanfranciscocondomarket.com/building/royal-towers",
+          "author": "Condo Market SF building gallery",
+          "artistHtml": "Condo Market SF building gallery",
+          "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+          "viewpoint": "Elevated oblique from the southwest",
+          "observation": "The roof is set back behind the glazed elevations, with the white vertical fins continuing to parapet height. The main lobby has a flat entrance canopy and an adjacent long vaulted translucent roof.",
+          "date": null,
+          "cameraHeightAGLM": null,
+          "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+        }
+      ]
+    },
+    {
+      "id": "the-cloisters",
+      "name": "格林街899号公寓",
+      "nameEn": "The Cloisters, 899 Green Street",
+      "lon": -122.41356371995187,
+      "lat": 37.79877728371841,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.798777&lng=-122.413564&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.798777&mlon=-122.413564#map=18/37.798777/-122.413564",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.413564,
+            "camLat": 37.798008,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.41453,
+            "camLat": 37.798777,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.413564,
+            "camLat": 37.799546,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.412597,
+            "camLat": 37.798777,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      },
+      "externalReferencePhotos": [
+        {
+          "source": "https://www.ballast.com/media-articles/RD_Russian_Hill.pdf#page=1",
+          "descriptionUrl": "https://www.ballast.com/media-articles/RD_Russian_Hill.pdf#page=1",
+          "author": "Compass, Getty / The Real Deal, reproduced by Ballast Investments",
+          "artistHtml": "Compass, Getty / The Real Deal, reproduced by Ballast Investments",
+          "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+          "viewpoint": "Elevated oblique toward the corner of Green and Taylor",
+          "observation": "The cream façade steps down the hill. The photograph shows small divided lights grouped in threes, a deeply bracketed cornice, an arched stone door with pinnacles and two adjacent arch openings. Steel fire escapes are attached to both visible façades.",
+          "date": "2022-10-25 (article publication, exposure date unknown)",
+          "cameraHeightAGLM": null,
+          "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+        },
+        {
+          "source": "https://www.sanfranciscocondomarket.com/building/royal-towers",
+          "descriptionUrl": "https://www.sanfranciscocondomarket.com/building/royal-towers",
+          "author": "Condo Market SF building gallery",
+          "artistHtml": "Condo Market SF building gallery",
+          "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+          "viewpoint": "High view toward Royal Towers",
+          "observation": "Immediately west of the shared tower podium, the pale block presents a flat roof with individual vents, a raised service enclosure and divided window groups on its uphill wall.",
+          "date": null,
+          "cameraHeightAGLM": null,
+          "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+        }
+      ]
+    }
+  ]
+}

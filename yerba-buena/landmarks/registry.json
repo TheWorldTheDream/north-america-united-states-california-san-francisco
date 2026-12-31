@@ -1,0 +1,581 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "north-america/united-states/california/san-francisco/yerba-buena",
+  "landmarks": [
+    {
+      "id": "four-seasons-706-mission",
+      "name": "四季私人公寓·教会街706",
+      "nameEn": "Four Seasons Private Residences at 706 Mission Street",
+      "category": "residential",
+      "file": "landmarks/four-seasons-706-mission.glb",
+      "sourceUid": "way/693632325",
+      "tallBuildingRank": 23,
+      "lon": -122.40281625128117,
+      "lat": 37.78604172081541,
+      "baseAltM": 9.454,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 155.546,
+      "replacesOsmIds": [
+        693632325
+      ],
+      "cutoutRadiusM": 0,
+      "focusDistanceM": 315,
+      "focusYawDeg": 220,
+      "focusPitchDeg": 18,
+      "description": "Contemporary residential shaft with light stone vertical fins, contrasting floor-to-ceiling glazed bays, and dark diamond-screened podium.",
+      "descriptionEn": "Contemporary residential shaft with light stone vertical fins, contrasting floor-to-ceiling glazed bays, and dark diamond-screened podium.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_yerba_buena_landmarks.py",
+      "extentRadiusM": 31.19,
+      "stats": {
+        "sha256": "2fe0c7be6051538bbf235d57f126bdae158624181f60c7a3b312662d0f34345c",
+        "bytes": 4565332,
+        "vertices": 119844,
+        "triangles": 59876,
+        "primitives": 8,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "st-regis-museum-tower",
+      "name": "瑞吉博物馆大厦",
+      "nameEn": "St. Regis Museum Tower",
+      "category": "hotel",
+      "file": "landmarks/st-regis-museum-tower.glb",
+      "sourceUid": "way/436648188",
+      "tallBuildingRank": 30,
+      "lon": -122.40137639879461,
+      "lat": 37.786311509421026,
+      "baseAltM": 8.341,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 147.5,
+      "replacesOsmIds": [
+        436648188
+      ],
+      "cutoutRadiusM": 0,
+      "focusDistanceM": 300,
+      "focusYawDeg": 210,
+      "focusPitchDeg": 17,
+      "description": "Concrete tower clad with architectural punched precast panels, two-tone grid and teal-glazed corner bays above separate low podium.",
+      "descriptionEn": "Concrete tower clad with architectural punched precast panels, two-tone grid and teal-glazed corner bays above separate low podium.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_yerba_buena_landmarks.py",
+      "towerPartId": "way/436648187",
+      "extentRadiusM": 44.95,
+      "stats": {
+        "sha256": "326904d9edce05041e036068503fde1482d0dc966f366a996bfa61a0de55b4e9",
+        "bytes": 3295252,
+        "vertices": 86392,
+        "triangles": 43162,
+        "primitives": 9,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "marriott-marquis",
+      "name": "旧金山万豪侯爵酒店",
+      "nameEn": "San Francisco Marriott Marquis",
+      "category": "hotel",
+      "file": "landmarks/marriott-marquis.glb",
+      "sourceUid": "relation/6483285",
+      "tallBuildingRank": 38,
+      "lon": -122.4044492320635,
+      "lat": 37.78532695418697,
+      "baseAltM": 11.3,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 132.965,
+      "replacesOsmIds": [
+        6483285
+      ],
+      "cutoutRadiusM": 0,
+      "focusDistanceM": 315,
+      "focusYawDeg": 220,
+      "focusPitchDeg": 18,
+      "description": "Postmodern hotel with stepped stone wings and the glazed curved jukebox sky lounge crown, real wide podium footprint.",
+      "descriptionEn": "Postmodern hotel with stepped stone wings and the glazed curved jukebox sky lounge crown, real wide podium footprint.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_yerba_buena_landmarks.py",
+      "towerPartId": "way/436648569",
+      "extentRadiusM": 103.25,
+      "stats": {
+        "sha256": "ec48827071007eea10019a95ce340777dfdde52f4ea124184ffb54ac7c0791f0",
+        "bytes": 7034432,
+        "vertices": 184902,
+        "triangles": 92246,
+        "primitives": 7,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "140-new-montgomery",
+      "name": "新蒙哥马利街140号·太平洋电话大楼",
+      "nameEn": "140 New Montgomery",
+      "category": "office_tower",
+      "file": "landmarks/140-new-montgomery.glb",
+      "sourceUid": "way/80296766",
+      "tallBuildingRank": 39,
+      "lon": -122.40000986841852,
+      "lat": 37.786679303530114,
+      "baseAltM": 7.774,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 132.7,
+      "replacesOsmIds": [
+        80296766
+      ],
+      "cutoutRadiusM": 0,
+      "focusDistanceM": 285,
+      "focusYawDeg": 140,
+      "focusPitchDeg": 19,
+      "description": "Historic Art Deco steel structure with ornamental cream terra cotta cladding, deep vertical piers, narrow window rows and tiered roof.",
+      "descriptionEn": "Historic Art Deco steel structure with ornamental cream terra cotta cladding, deep vertical piers, narrow window rows and tiered roof.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_yerba_buena_landmarks.py",
+      "towerPartId": "way/684195506",
+      "extentRadiusM": 40.69,
+      "stats": {
+        "sha256": "d5bc7286a89a011719ac8ee81cd06ba136934c608710d6f394e565d6e47c4a8f",
+        "bytes": 4264100,
+        "vertices": 111921,
+        "triangles": 55928,
+        "primitives": 8,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_led_accent_secondary",
+          "mat_led_accent_primary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "415-natoma",
+      "name": "纳托马街415号办公楼",
+      "nameEn": "415 Natoma Street",
+      "category": "office_tower",
+      "file": "landmarks/415-natoma.glb",
+      "sourceUid": "way/1122226053",
+      "tallBuildingRank": 42,
+      "lon": -122.40569479950483,
+      "lat": 37.78140499881234,
+      "baseAltM": 7.805,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 132.646,
+      "replacesOsmIds": [
+        1122226053
+      ],
+      "cutoutRadiusM": 0,
+      "focusDistanceM": 300,
+      "focusYawDeg": 245,
+      "focusPitchDeg": 18,
+      "description": "Dark blue vertical and sloped unitized curtainwall on two intersecting and progressively contracting volumes, forming distinct terraces.",
+      "descriptionEn": "Dark blue vertical and sloped unitized curtainwall on two intersecting and progressively contracting volumes, forming distinct terraces.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_yerba_buena_landmarks.py",
+      "extentRadiusM": 51.4,
+      "stats": {
+        "sha256": "314c9c9ef7c15d1cabec25621c856443f294301cc02a06386b4a27c88faaeee9",
+        "bytes": 4220632,
+        "vertices": 110790,
+        "triangles": 55362,
+        "primitives": 8,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_led_accent_secondary",
+          "mat_led_accent_primary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "the-paramount",
+      "name": "派拉蒙公寓大厦",
+      "nameEn": "The Paramount",
+      "category": "residential",
+      "file": "landmarks/the-paramount.glb",
+      "sourceUid": "way/160673823",
+      "tallBuildingRank": 49,
+      "lon": -122.40202308326015,
+      "lat": 37.78671840223003,
+      "baseAltM": 9.25,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 127.446,
+      "replacesOsmIds": [
+        160673823
+      ],
+      "cutoutRadiusM": 0,
+      "focusDistanceM": 280,
+      "focusYawDeg": 210,
+      "focusPitchDeg": 19,
+      "description": "Tall central residential block with lower side shoulders, light horizontal balcony bands, projecting roof cornice and dark glazed bays.",
+      "descriptionEn": "Tall central residential block with lower side shoulders, light horizontal balcony bands, projecting roof cornice and dark glazed bays.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_yerba_buena_landmarks.py",
+      "towerPartId": "way/436648859",
+      "extentRadiusM": 40.01,
+      "stats": {
+        "sha256": "2a2c8b8128c5d5029725c5042846d0d35346114d6cd8233690cfcf4911b7ed6e",
+        "bytes": 6729960,
+        "vertices": 176836,
+        "triangles": 88390,
+        "primitives": 7,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "four-seasons-hotel",
+      "name": "旧金山四季酒店及公寓",
+      "nameEn": "Four Seasons Hotel & Residences",
+      "category": "hotel",
+      "file": "landmarks/four-seasons-hotel.glb",
+      "sourceUid": "way/149332498",
+      "tallBuildingRank": 63,
+      "lon": -122.40429022925868,
+      "lat": 37.78621976687041,
+      "baseAltM": 12.839,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 121.346,
+      "replacesOsmIds": [
+        149332498
+      ],
+      "cutoutRadiusM": 0,
+      "focusDistanceM": 275,
+      "focusYawDeg": 215,
+      "focusPitchDeg": 19,
+      "description": "Broad irregular hotel and residence tower with pale concrete rectangular panels, teal blue glazing and offset vertical bays above low podium.",
+      "descriptionEn": "Broad irregular hotel and residence tower with pale concrete rectangular panels, teal blue glazing and offset vertical bays above low podium.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_yerba_buena_landmarks.py",
+      "towerPartId": "way/435591307",
+      "extentRadiusM": 59.63,
+      "stats": {
+        "sha256": "903d5b7d47c2b201f4712a627be7828a06e1e3b496cbbf426d7b1dcd9e86ce05",
+        "bytes": 5375028,
+        "vertices": 141156,
+        "triangles": 70526,
+        "primitives": 8,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "hyatt-regency-downtown-soma",
+      "name": "旧金山市中心索玛凯悦酒店",
+      "nameEn": "Hyatt Regency San Francisco Downtown SOMA",
+      "category": "hotel",
+      "file": "landmarks/hyatt-regency-downtown-soma.glb",
+      "sourceUid": "way/118480404",
+      "tallBuildingRank": 71,
+      "lon": -122.40309770089756,
+      "lat": 37.786561561199115,
+      "baseAltM": 11.456,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 114.0,
+      "replacesOsmIds": [
+        118480404
+      ],
+      "cutoutRadiusM": 0,
+      "focusDistanceM": 265,
+      "focusYawDeg": 205,
+      "focusPitchDeg": 18,
+      "description": "Broad diagonal rose-beige slab with narrow punched windows and flat roof, formerly Park Central/Westin Market Street hotel.",
+      "descriptionEn": "Broad diagonal rose-beige slab with narrow punched windows and flat roof, formerly Park Central/Westin Market Street hotel.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_yerba_buena_landmarks.py",
+      "towerPartId": "way/436648856",
+      "extentRadiusM": 45.78,
+      "stats": {
+        "sha256": "5ab07c7fdec28dcd9ea0c4c0d9090134318a933e99e23b1fcd72314b29bceb33",
+        "bytes": 3441232,
+        "vertices": 90264,
+        "triangles": 45104,
+        "primitives": 8,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_led_accent_secondary",
+          "mat_led_accent_primary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "intercontinental-san-francisco",
+      "name": "旧金山洲际酒店",
+      "nameEn": "The InterContinental San Francisco",
+      "category": "hotel",
+      "file": "landmarks/intercontinental-san-francisco.glb",
+      "sourceUid": "way/256029743",
+      "tallBuildingRank": 92,
+      "lon": -122.40477898257569,
+      "lat": 37.782075255586676,
+      "baseAltM": 7.703,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 103.646,
+      "replacesOsmIds": [
+        256029743
+      ],
+      "cutoutRadiusM": 0,
+      "focusDistanceM": 230,
+      "focusYawDeg": 235,
+      "focusPitchDeg": 18,
+      "description": "Blue-green curtain wall with narrow pale vertical fins above low asymmetric podium, rounded protruding glass corner.",
+      "descriptionEn": "Blue-green curtain wall with narrow pale vertical fins above low asymmetric podium, rounded protruding glass corner.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_yerba_buena_landmarks.py",
+      "towerPartId": "way/940199783",
+      "extentRadiusM": 52.43,
+      "stats": {
+        "sha256": "39282cc147554a7340d0d1a29acf2b2f5f0b1cc38483926adab66dc75aa6fdbe",
+        "bytes": 3775508,
+        "vertices": 99114,
+        "triangles": 49492,
+        "primitives": 7,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_stone_granite_plaza",
+          "mat_metal_anodized_silver",
+          "mat_metal_anodized_silver",
+          "mat_glass_clear_structural",
+          "mat_led_accent_secondary",
+          "mat_led_accent_primary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Independent geometry and photo observation; no photos reused."
+    }
+  ]
+}

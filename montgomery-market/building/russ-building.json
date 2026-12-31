@@ -1,0 +1,877 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-russ-building",
+  "slug": "russ-building",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "adcode": "06075",
+  "name": "拉斯大厦",
+  "nameEn": "Russ Building",
+  "category": "office",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40286242494768,
+    "lat": 37.79141915225075,
+    "baseAltM": 10.103,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      129142347
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "拉斯大厦",
+    "officialNameEn": "Russ Building",
+    "tallBuildingRank": 40,
+    "architect": "George W. Kelham",
+    "yearCompleted": 1927,
+    "architecturalHeightM": 132.6,
+    "modelMaximumY": 132.6,
+    "heightNote": "Published ranked architectural height and CTBUH reference. The source OSM height/levels may differ; 3DEP exterior returns include unclassified roof structures and are useful independent cross-checks, not an architectural definition.",
+    "floors": "Ranked data 32 stories; OSM tag 32. 1927 Neo-Gothic stepped office tower, historic stone facade, carved crown and tiered wings.",
+    "structuralSystem": "1927 Neo-Gothic stepped office tower, historic stone facade, carved crown and tiered wings.",
+    "realDimensions": "Mapped oriented footprint 45.89 × 82.85 m, area 3504.2 m²; published architectural height 132.6m.",
+    "keyFeaturesVerified": [
+      "Neo-Gothic tan tower, Gothic upper crown, deep lancet-like window bands and stepped U-shaped lower west wings; actual OSM tier polygons record 16, 22, 24, 27 and 32 storeys and highest crown.",
+      "Exact independent OSM parent footprint",
+      "Geometric windows, recessed panes and architectural façade articulation",
+      "Source component geometry supplies multiple 16/22/24/27/32-storey wings and 132.6m crown. Model uses layer union to retain stepped silhouette."
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_stone_travertine_warm"
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/russ-building/12795",
+      "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "https://www.openstreetmap.org/way/129142347",
+      "https://www.sfculturalheritage.org/report/7bbd456b-d676-4904-88ec-1d3aeef5e617",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://commons.wikimedia.org/wiki/File:Russ_Building_San_Francisco_May_2014.jpg"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:Russ Building San Francisco May 2014.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Russ_Building_San_Francisco_May_2014.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Russ_Building_San_Francisco_May_2014.jpg/250px-Russ_Building_San_Francisco_May_2014.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Grizzlehizzle&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Grizzlehizzle (page does not exist)\">grizzlehizzle</a>",
+        "license": "CC BY-SA 3.0",
+        "date": "2014-05-14 15:19:57",
+        "observation": "Neo-Gothic tan tower, Gothic upper crown, deep lancet-like window bands and stepped U-shaped lower west wings; actual OSM tier polygons record 16, 22, 24, 27 and 32 storeys and highest crown.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Elevated urban photograph shows upper roof/crown; precise location, camera height and AGL unavailable."
+      }
+    ],
+    "nightLighting": {
+      "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/129142347",
+      "pivotWGS84": [
+        -122.40286242494768,
+        37.79141915225075
+      ],
+      "baseAltM": 10.103,
+      "groundDatum": "NAVD88",
+      "centroidGroundM": 9.824,
+      "perimeterGroundM": {
+        "min": 7.677,
+        "max": 11.486
+      },
+      "bakedYawDeg": -9.283808,
+      "lowestLocalY": -4.926,
+      "method": "Median of 1m USGS bare-earth footprint-perimeter samples. Foundation side bottoms below sampled ground."
+    },
+    "heightEvidence": {
+      "sourceInventoryRank": 40,
+      "publishedArchitecturalHeightM": 132.6,
+      "osmRawHeight": "132.6",
+      "osmRawLevels": "32",
+      "sourceReferences": [
+        "https://www.skyscrapercenter.com/building/russ-building/12795"
+      ],
+      "lidar": {
+        "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+        "sourceArchiveSHA256": "5ca7ada1e0a1d464636d6ec633b654d7f533a3e912fb5c1438df6e0cc19d4305",
+        "class": 1,
+        "percentiles": [
+          50,
+          90,
+          95,
+          98,
+          99,
+          99.5,
+          100
+        ],
+        "nearHeightM": [
+          74.87,
+          120.84,
+          125.35,
+          126.27,
+          127.79,
+          131.23,
+          141.7
+        ],
+        "nearReturnCount": 771,
+        "footprintReturnCount": 1741,
+        "referenceGroundNAVD88M": 9.25,
+        "referenceLonLat": [
+          -122.402733,
+          37.791426
+        ],
+        "note": "Near return samples within 23 m of verified reference; tall returns may be antennas or roof equipment. Lower quantiles include exterior side-wall returns."
+      }
+    },
+    "focusCameraAudit": {
+      "yaw": 225,
+      "pitch": 22,
+      "distance": 205.53,
+      "focusAltM": 84.36,
+      "blockers": 0
+    },
+    "modelMassTiers": [
+      {
+        "baseM": 0.18,
+        "topM": 8.5,
+        "floorCount": 2,
+        "areaM2": 3504.35,
+        "outlineLocalXZ": [
+          [
+            [
+              -24.58,
+              2.16
+            ],
+            [
+              -17.4,
+              2.16
+            ],
+            [
+              -17.36,
+              7.57
+            ],
+            [
+              -17.36,
+              43.15
+            ],
+            [
+              21.31,
+              43.19
+            ],
+            [
+              21.31,
+              22.47
+            ],
+            [
+              21.31,
+              18.62
+            ],
+            [
+              21.31,
+              18.22
+            ],
+            [
+              21.31,
+              18.0
+            ],
+            [
+              21.31,
+              14.13
+            ],
+            [
+              21.31,
+              -14.17
+            ],
+            [
+              21.31,
+              -39.62
+            ],
+            [
+              -24.58,
+              -39.66
+            ],
+            [
+              -24.58,
+              2.16
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 8.5,
+        "topM": 66.3,
+        "floorCount": 14,
+        "areaM2": 2364.83,
+        "outlineLocalXZ": [
+          [
+            [
+              2.42,
+              -14.08
+            ],
+            [
+              2.49,
+              -9.66
+            ],
+            [
+              2.57,
+              -4.36
+            ],
+            [
+              -17.46,
+              -4.28
+            ],
+            [
+              -17.36,
+              7.57
+            ],
+            [
+              2.72,
+              7.49
+            ],
+            [
+              2.7,
+              4.15
+            ],
+            [
+              2.85,
+              14.03
+            ],
+            [
+              2.84,
+              18.29
+            ],
+            [
+              5.92,
+              18.28
+            ],
+            [
+              18.1,
+              18.22
+            ],
+            [
+              21.31,
+              18.22
+            ],
+            [
+              21.31,
+              14.13
+            ],
+            [
+              21.31,
+              -10.22
+            ],
+            [
+              21.31,
+              -14.17
+            ],
+            [
+              17.46,
+              -14.15
+            ],
+            [
+              5.9,
+              -14.1
+            ],
+            [
+              2.42,
+              -14.08
+            ]
+          ],
+          [
+            [
+              2.42,
+              -14.08
+            ],
+            [
+              21.31,
+              -14.17
+            ],
+            [
+              21.31,
+              -19.21
+            ],
+            [
+              2.4,
+              -19.22
+            ],
+            [
+              2.42,
+              -14.08
+            ]
+          ],
+          [
+            [
+              21.31,
+              -19.21
+            ],
+            [
+              21.31,
+              -39.62
+            ],
+            [
+              -24.58,
+              -39.66
+            ],
+            [
+              -24.58,
+              -25.22
+            ],
+            [
+              5.75,
+              -25.09
+            ],
+            [
+              5.73,
+              -19.27
+            ],
+            [
+              21.31,
+              -19.21
+            ]
+          ],
+          [
+            [
+              21.31,
+              18.22
+            ],
+            [
+              2.84,
+              18.29
+            ],
+            [
+              2.84,
+              22.45
+            ],
+            [
+              6.42,
+              22.45
+            ],
+            [
+              6.41,
+              31.23
+            ],
+            [
+              -17.35,
+              31.2
+            ],
+            [
+              -17.36,
+              43.15
+            ],
+            [
+              21.31,
+              43.19
+            ],
+            [
+              21.31,
+              22.47
+            ],
+            [
+              21.31,
+              18.22
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 66.3,
+        "topM": 91.162,
+        "floorCount": 6,
+        "areaM2": 1015.29,
+        "outlineLocalXZ": [
+          [
+            [
+              2.4,
+              -19.22
+            ],
+            [
+              2.42,
+              -14.08
+            ],
+            [
+              21.31,
+              -14.17
+            ],
+            [
+              21.31,
+              -19.21
+            ],
+            [
+              2.4,
+              -19.22
+            ]
+          ],
+          [
+            [
+              2.42,
+              -14.08
+            ],
+            [
+              2.49,
+              -9.66
+            ],
+            [
+              2.57,
+              -4.36
+            ],
+            [
+              -17.46,
+              -4.28
+            ],
+            [
+              -17.36,
+              7.57
+            ],
+            [
+              2.72,
+              7.49
+            ],
+            [
+              2.7,
+              4.15
+            ],
+            [
+              2.85,
+              14.03
+            ],
+            [
+              2.84,
+              18.29
+            ],
+            [
+              5.92,
+              18.28
+            ],
+            [
+              18.1,
+              18.22
+            ],
+            [
+              21.31,
+              18.22
+            ],
+            [
+              21.31,
+              14.13
+            ],
+            [
+              21.31,
+              -10.22
+            ],
+            [
+              21.31,
+              -14.17
+            ],
+            [
+              17.46,
+              -14.15
+            ],
+            [
+              5.9,
+              -14.1
+            ],
+            [
+              2.42,
+              -14.08
+            ]
+          ],
+          [
+            [
+              21.31,
+              18.22
+            ],
+            [
+              2.84,
+              18.29
+            ],
+            [
+              2.84,
+              22.45
+            ],
+            [
+              21.31,
+              22.47
+            ],
+            [
+              21.31,
+              18.22
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 91.162,
+        "topM": 99.45,
+        "floorCount": 2,
+        "areaM2": 841.4,
+        "outlineLocalXZ": [
+          [
+            [
+              21.31,
+              -14.17
+            ],
+            [
+              17.46,
+              -14.15
+            ],
+            [
+              5.9,
+              -14.1
+            ],
+            [
+              2.42,
+              -14.08
+            ],
+            [
+              2.49,
+              -9.66
+            ],
+            [
+              2.57,
+              -4.36
+            ],
+            [
+              -17.46,
+              -4.28
+            ],
+            [
+              -17.36,
+              7.57
+            ],
+            [
+              2.72,
+              7.49
+            ],
+            [
+              2.7,
+              4.15
+            ],
+            [
+              2.85,
+              14.03
+            ],
+            [
+              2.84,
+              18.29
+            ],
+            [
+              5.92,
+              18.28
+            ],
+            [
+              18.1,
+              18.22
+            ],
+            [
+              21.31,
+              18.22
+            ],
+            [
+              21.31,
+              14.13
+            ],
+            [
+              21.31,
+              -10.22
+            ],
+            [
+              21.31,
+              -14.17
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 99.45,
+        "topM": 111.881,
+        "floorCount": 3,
+        "areaM2": 603.71,
+        "outlineLocalXZ": [
+          [
+            [
+              17.46,
+              -14.15
+            ],
+            [
+              5.9,
+              -14.1
+            ],
+            [
+              2.42,
+              -14.08
+            ],
+            [
+              2.49,
+              -9.66
+            ],
+            [
+              2.85,
+              14.03
+            ],
+            [
+              2.84,
+              18.29
+            ],
+            [
+              5.92,
+              18.28
+            ],
+            [
+              18.1,
+              18.22
+            ],
+            [
+              21.31,
+              18.22
+            ],
+            [
+              21.31,
+              14.13
+            ],
+            [
+              21.31,
+              -10.22
+            ],
+            [
+              21.31,
+              -14.17
+            ],
+            [
+              17.46,
+              -14.15
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 111.881,
+        "topM": 127.4,
+        "floorCount": 4,
+        "areaM2": 547.15,
+        "outlineLocalXZ": [
+          [
+            [
+              2.85,
+              14.03
+            ],
+            [
+              5.85,
+              13.98
+            ],
+            [
+              5.92,
+              18.28
+            ],
+            [
+              18.1,
+              18.22
+            ],
+            [
+              18.11,
+              14.11
+            ],
+            [
+              21.31,
+              14.13
+            ],
+            [
+              21.31,
+              -10.22
+            ],
+            [
+              17.51,
+              -10.19
+            ],
+            [
+              17.46,
+              -14.15
+            ],
+            [
+              5.9,
+              -14.1
+            ],
+            [
+              5.89,
+              -9.66
+            ],
+            [
+              2.49,
+              -9.66
+            ],
+            [
+              2.85,
+              14.03
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 127.4,
+        "topM": 132.6,
+        "floorCount": 1,
+        "areaM2": 3.08,
+        "outlineLocalXZ": [
+          [
+            [
+              9.38,
+              2.58
+            ],
+            [
+              9.71,
+              3.17
+            ],
+            [
+              10.66,
+              3.39
+            ],
+            [
+              11.25,
+              3.0
+            ],
+            [
+              11.46,
+              2.34
+            ],
+            [
+              11.19,
+              1.69
+            ],
+            [
+              10.24,
+              1.34
+            ],
+            [
+              9.46,
+              1.92
+            ],
+            [
+              9.38,
+              2.58
+            ]
+          ]
+        ]
+      }
+    ],
+    "sourceBuildingParts": [
+      {
+        "uid": "way/941918062",
+        "sourceHeightM": null,
+        "sourceLevels": "2",
+        "modeledTopM": 8.287
+      },
+      {
+        "uid": "way/941918063",
+        "sourceHeightM": null,
+        "sourceLevels": "2",
+        "modeledTopM": 8.287
+      },
+      {
+        "uid": "way/1091964668",
+        "sourceHeightM": null,
+        "sourceLevels": "16",
+        "modeledTopM": 66.3
+      },
+      {
+        "uid": "way/1091964669",
+        "sourceHeightM": null,
+        "sourceLevels": "16",
+        "modeledTopM": 66.3
+      },
+      {
+        "uid": "way/1091964670",
+        "sourceHeightM": null,
+        "sourceLevels": "22",
+        "modeledTopM": 91.162
+      },
+      {
+        "uid": "way/1091964671",
+        "sourceHeightM": null,
+        "sourceLevels": "22",
+        "modeledTopM": 91.162
+      },
+      {
+        "uid": "way/1091964672",
+        "sourceHeightM": "127.4",
+        "sourceLevels": "32",
+        "modeledTopM": 127.4
+      },
+      {
+        "uid": "way/1091964673",
+        "sourceHeightM": null,
+        "sourceLevels": "27",
+        "modeledTopM": 111.881
+      },
+      {
+        "uid": "way/1091964674",
+        "sourceHeightM": null,
+        "sourceLevels": "27",
+        "modeledTopM": 111.881
+      },
+      {
+        "uid": "way/1091964675",
+        "sourceHeightM": null,
+        "sourceLevels": "27",
+        "modeledTopM": 111.881
+      },
+      {
+        "uid": "way/1091964676",
+        "sourceHeightM": null,
+        "sourceLevels": "27",
+        "modeledTopM": 111.881
+      },
+      {
+        "uid": "way/1091964677",
+        "sourceHeightM": "132.6",
+        "sourceLevels": null,
+        "modeledTopM": 132.6
+      },
+      {
+        "uid": "way/1091964678",
+        "sourceHeightM": null,
+        "sourceLevels": "24",
+        "modeledTopM": 99.45
+      }
+    ],
+    "modelAssumptions": [
+      "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
+      "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
+      "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
+      "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
+      "Source component geometry supplies multiple 16/22/24/27/32-storey wings and 132.6m crown. Model uses layer union to retain stepped silhouette."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/russ-building.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/montgomery-market/landmarks/russ-building.glb",
+    "sha256": "7f8dd3635c5705031820ee668b91fe5b47331015e039bb00055db3dd5fccd141",
+    "bytes": 3817448,
+    "vertices": 100226,
+    "triangles": 50137,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

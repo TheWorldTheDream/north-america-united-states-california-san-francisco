@@ -1,0 +1,413 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "north-america/united-states/california/san-francisco/market-van-ness",
+  "landmarks": [
+    {
+      "id": "fifteen-fifty",
+      "name": "使命街1550号",
+      "nameEn": "Fifteen Fifty",
+      "category": "tower",
+      "file": "landmarks/fifteen-fifty.glb",
+      "lon": -122.41824887611817,
+      "lat": 37.77393114394896,
+      "baseAltM": 13.356,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 128.6,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        693627612
+      ],
+      "focusDistanceM": 283,
+      "focusYawDeg": 23,
+      "focusPitchDeg": 18,
+      "description": "Concrete residential tower with a white masonry grid and recessed curtain glazing.",
+      "descriptionEn": "Concrete residential tower with a white masonry grid and recessed curtain glazing.",
+      "author": "TheWorld contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_market_van_ness.py",
+      "stats": {
+        "sha256": "dcef79a90703426ce79c09437414254d1beece83e4682eaa3e2d8b2c69dfc0c8",
+        "bytes": 4151916,
+        "vertices": 108516,
+        "triangles": 55263,
+        "primitives": 12,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_stone_granite_plaza",
+          "mat_glass_clear_structural",
+          "glass_shadow_reveal",
+          "dark_anodized",
+          "pale_enamel",
+          "occupied_suites",
+          "entrance_lighting",
+          "mat_foliage_canopy_lush"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "tallBuildingRank": 46,
+      "towerPartId": "way/945365790"
+    },
+    {
+      "id": "100-van-ness",
+      "name": "范尼斯大道100号",
+      "nameEn": "100 Van Ness Avenue",
+      "category": "tower",
+      "file": "landmarks/100-van-ness.glb",
+      "lon": -122.41919811140671,
+      "lat": 37.77672459550743,
+      "baseAltM": 17.775,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 122.0,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        35174722
+      ],
+      "focusDistanceM": 277,
+      "focusYawDeg": 242,
+      "focusPitchDeg": 21,
+      "description": "Former office frame retained and reclad with a blue glass residential curtain wall.",
+      "descriptionEn": "Former office frame retained and reclad with a blue glass residential curtain wall.",
+      "author": "TheWorld contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_market_van_ness.py",
+      "stats": {
+        "sha256": "a84ad6e7896088d6b92823dda8c26a0cac4cb8d5263485f5d73295143111a72d",
+        "bytes": 2666552,
+        "vertices": 69577,
+        "triangles": 35323,
+        "primitives": 12,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_stone_granite_plaza",
+          "mat_glass_clear_structural",
+          "glass_shadow_reveal",
+          "dark_anodized",
+          "pale_enamel",
+          "occupied_suites",
+          "entrance_lighting",
+          "mat_foliage_canopy_lush"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "tallBuildingRank": 58
+    },
+    {
+      "id": "nema-north-tower",
+      "name": "NEMA 北塔",
+      "nameEn": "NEMA North Tower",
+      "category": "tower",
+      "file": "landmarks/nema-north-tower.glb",
+      "lon": -122.41749541344889,
+      "lat": 37.77603324740919,
+      "baseAltM": 16.517,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 118.0,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        285840933
+      ],
+      "focusDistanceM": 247,
+      "focusYawDeg": 132,
+      "focusPitchDeg": 19,
+      "description": "Residential glass tower with angled perimeter screens and a connected lower wing.",
+      "descriptionEn": "Residential glass tower with angled perimeter screens and a connected lower wing.",
+      "author": "TheWorld contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_market_van_ness.py",
+      "stats": {
+        "sha256": "f344c48afd35be32beba077b8c3098e945d8b30440266a11361823c014244427",
+        "bytes": 5026764,
+        "vertices": 131685,
+        "triangles": 66464,
+        "primitives": 11,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_stone_granite_plaza",
+          "mat_glass_clear_structural",
+          "glass_shadow_reveal",
+          "dark_anodized",
+          "occupied_suites",
+          "entrance_lighting",
+          "mat_foliage_canopy_lush"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "tallBuildingRank": 64,
+      "towerPartId": "way/679283973"
+    },
+    {
+      "id": "fox-plaza",
+      "name": "福克斯广场大厦",
+      "nameEn": "Fox Plaza",
+      "category": "tower",
+      "file": "landmarks/fox-plaza.glb",
+      "lon": -122.41767642052123,
+      "lat": 37.77711522197267,
+      "baseAltM": 17.588,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 107.9,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        33790323
+      ],
+      "focusDistanceM": 252,
+      "focusYawDeg": 126,
+      "focusPitchDeg": 20,
+      "description": "Steel moment frame over basement parking, with a lower office stack and upper residential balconies.",
+      "descriptionEn": "Steel moment frame over basement parking, with a lower office stack and upper residential balconies.",
+      "author": "TheWorld contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_market_van_ness.py",
+      "stats": {
+        "sha256": "6f2dfe1234db8c5a15fb051326a4d2da8aa558c8885aafbee328df32d3fb46df",
+        "bytes": 4049936,
+        "vertices": 105569,
+        "triangles": 54545,
+        "primitives": 13,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_stone_granite_plaza",
+          "mat_glass_clear_structural",
+          "glass_shadow_reveal",
+          "dark_anodized",
+          "occupied_suites",
+          "entrance_lighting",
+          "led_rose",
+          "led_violet",
+          "mat_foliage_canopy_lush"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "tallBuildingRank": 83
+    },
+    {
+      "id": "1455-market-street",
+      "name": "市场街1455号",
+      "nameEn": "1455 Market Street",
+      "category": "tower",
+      "file": "landmarks/1455-market-street.glb",
+      "lon": -122.41752254344404,
+      "lat": 37.77523820303294,
+      "baseAltM": 15.91,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 96.0,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        103538672
+      ],
+      "focusDistanceM": 247,
+      "focusYawDeg": 235,
+      "focusPitchDeg": 23,
+      "description": "Chamfered office tower with precast panel bands over a long former computer-processing centre. The concealed frame is unverified.",
+      "descriptionEn": "Chamfered office tower with precast panel bands over a long former computer-processing centre. The concealed frame is unverified.",
+      "author": "TheWorld contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_market_van_ness.py",
+      "stats": {
+        "sha256": "b35903eba6daa9bcfd205c54ee602c7a82722e8c7001e1cbf38ef8a1111c802a",
+        "bytes": 3784404,
+        "vertices": 97153,
+        "triangles": 54942,
+        "primitives": 12,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_stone_granite_plaza",
+          "mat_glass_clear_structural",
+          "glass_shadow_reveal",
+          "dark_anodized",
+          "occupied_suites",
+          "entrance_lighting",
+          "mat_foliage_canopy_lush",
+          "smoked_vision_glass"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "towerPartId": "way/308162685",
+      "focusLon": -122.41787609,
+      "focusLat": 37.7754661
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "USGS 3DEP CA San Francisco 1 B23 point cloud",
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "notes": "2023 lidar. Class 1 samples within mapped outlines were checked for roof and setback estimates."
+    },
+    {
+      "name": "TheWorld contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Original architecture in metres. Photo observations only. No reference photographs embedded."
+    }
+  ]
+}

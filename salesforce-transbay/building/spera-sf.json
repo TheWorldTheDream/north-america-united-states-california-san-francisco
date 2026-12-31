@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-spera-sf",
+  "slug": "spera-sf",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
+  "adcode": "06075",
+  "name": "斯佩拉公寓",
+  "nameEn": "Spera SF (33 Tehama)",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.3962907456062,
+    "lat": 37.78726984903502,
+    "baseAltM": 8.768,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      441638842
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "Spera SF (33 Tehama)",
+    "architect": "Arquitectonica.",
+    "architecturalHeightM": 115.8,
+    "floors": 35,
+    "structuralSystem": "35-storey glazed residential tower with a slender geometric meander in the patterned curtain wall.",
+    "keyFeaturesVerified": [
+      "Broad multi-bay green-blue facade with dark narrow vertical fields and white angular border following central inset.",
+      "Repeated edge balconies, pale slab edges, separate enclosed upper roof volumes.",
+      "Podium and tapered/stepped roof plan fit the actual rectangular site and elevated photo."
+    ],
+    "modelAssumptions": [
+      "Geometry follows real OSM polygon and separately mapped tower part where available, with reconstructed approximate floor-level contours; specific photographs were downloaded and visually reviewed. Glazing refractive/reflective appearance, individual reveal depth, frame width, roof screen offset and balcony count are simulated from visual evidence, not fabrication drawings.",
+      "USGS CA_SanFrancisco_1_B23 local classified point-cloud relative-height quantiles (P20, P50, P75, P90, P95, P99, P99.9): [-2.4, 23.5, 69.9, 106.2, 111.7, 116.6, 126.6] m; local roof returns can include neighboring facade returns. NAVD88 bare-earth sampled origin ground 8.768 m. Source shape, profile and sampled height statistics in building/references/south-tower-geometry.json.",
+      "Night lighting is a restrained individual-window interior illumination simulation and standard project scene modes, with no claimed exact dynamic facade choreography; no exact nighttime operating pattern verified.",
+      "No reference image pixels included; geometry and materials are original. Reference-only photo citation respects the listed source license."
+    ],
+    "referenceSources": [
+      "https://arquitectonica.com/architecture/project/33-tehama/",
+      "https://www.skyscrapercenter.com/building/33-tehama/20613",
+      "https://www.skyscrapercenter.com/building/33-tehama/20613",
+      "https://www.openstreetmap.org/way/441638842",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    ],
+    "photoReferences": [
+      {
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:33_Tehama.jpg",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/33_Tehama.jpg",
+        "date": "2021-04-24 11:51:05",
+        "observation": "Street view confirms slate-green glass, stacked balconies, central dark strips and pale meander curling around vertical fields.",
+        "cameraView": "Photo date 2021-04-24 11:51:05; coordinates -122.395486, 37.786433. Actual AGL unavailable.",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:33_Tehama_from_Salesforce_Park.jpg",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/33_Tehama_from_Salesforce_Park.jpg",
+        "date": "2021-04-04 18:45:27",
+        "observation": "Elevated view from Salesforce Park confirms two roof-level volumes, vertical dark bands and white framing that crosses the facade in a squared-off line.",
+        "cameraView": "Photo date 2021-04-04 18:45:27; coordinates -122.397606, 37.788311. Actual AGL unavailable.",
+        "cameraHeightAGLM": null
+      }
+    ],
+    "nightLighting": {
+      "signature": "Scenario-based selective window occupancy glow, warm entrance lighting. Actual lighting program unknown.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/spera-sf.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/salesforce-transbay/landmarks/spera-sf.glb",
+    "sha256": "bbb9b3e53b98c8343ae329ae39fe49467751c60e662e85ee0d3437f308c0a0d4",
+    "bytes": 3178332,
+    "vertices": 83300,
+    "triangles": 41642,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "dark_shadowed_sill",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_transbay_south_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

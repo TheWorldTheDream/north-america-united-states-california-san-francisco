@@ -1,0 +1,364 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "north-america/united-states/california/san-francisco/market-van-ness",
+  "name": "旧金山市 · 市场街与范尼斯大道",
+  "nameEn": "San Francisco · Market and Van Ness",
+  "wgs84Origin": {
+    "lon": -122.4183,
+    "lat": 37.7755,
+    "altM": 0.0
+  },
+  "bounds": [
+    -122.4202,
+    37.773,
+    -122.4164,
+    37.778
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "fifteen-fifty",
+      "name": "使命街1550号",
+      "nameEn": "Fifteen Fifty",
+      "file": "landmarks/fifteen-fifty.glb",
+      "wgs84": {
+        "lon": -122.41824887611817,
+        "lat": 37.77393114394896,
+        "baseAltM": 13.356
+      },
+      "threejs": {
+        "positionM": [
+          4.504,
+          13.356,
+          174.131
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -4.504,
+          13.356,
+          174.131
+        ],
+        "worldEnuPositionM": [
+          4.504,
+          13.356,
+          -174.131
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -17413.08,
+          450.4,
+          1335.6
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "100-van-ness",
+      "name": "范尼斯大道100号",
+      "nameEn": "100 Van Ness Avenue",
+      "file": "landmarks/100-van-ness.glb",
+      "wgs84": {
+        "lon": -122.41919811140671,
+        "lat": 37.77672459550743,
+        "baseAltM": 17.775
+      },
+      "threejs": {
+        "positionM": [
+          -79.123,
+          17.775,
+          -135.921
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          79.123,
+          17.775,
+          -135.921
+        ],
+        "worldEnuPositionM": [
+          -79.123,
+          17.775,
+          135.921
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          13592.06,
+          -7912.33,
+          1777.5
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "nema-north-tower",
+      "name": "NEMA 北塔",
+      "nameEn": "NEMA North Tower",
+      "file": "landmarks/nema-north-tower.glb",
+      "wgs84": {
+        "lon": -122.41749541344889,
+        "lat": 37.77603324740919,
+        "baseAltM": 16.517
+      },
+      "threejs": {
+        "positionM": [
+          70.884,
+          16.517,
+          -59.186
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -70.884,
+          16.517,
+          -59.186
+        ],
+        "worldEnuPositionM": [
+          70.884,
+          16.517,
+          59.186
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          5918.63,
+          7088.38,
+          1651.7
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "fox-plaza",
+      "name": "福克斯广场大厦",
+      "nameEn": "Fox Plaza",
+      "file": "landmarks/fox-plaza.glb",
+      "wgs84": {
+        "lon": -122.41767642052123,
+        "lat": 37.77711522197267,
+        "baseAltM": 17.588
+      },
+      "threejs": {
+        "positionM": [
+          54.937,
+          17.588,
+          -179.277
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -54.937,
+          17.588,
+          -179.277
+        ],
+        "worldEnuPositionM": [
+          54.937,
+          17.588,
+          179.277
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          17927.71,
+          5493.71,
+          1758.8
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "1455-market-street",
+      "name": "市场街1455号",
+      "nameEn": "1455 Market Street",
+      "file": "landmarks/1455-market-street.glb",
+      "wgs84": {
+        "lon": -122.41752254344404,
+        "lat": 37.77523820303294,
+        "baseAltM": 15.91
+      },
+      "threejs": {
+        "positionM": [
+          68.494,
+          15.91,
+          29.057
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -68.494,
+          15.91,
+          29.057
+        ],
+        "worldEnuPositionM": [
+          68.494,
+          15.91,
+          -29.057
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -2905.74,
+          6849.36,
+          1591.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

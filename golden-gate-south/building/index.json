@@ -4,7 +4,7 @@
   "adcode": "06075",
   "name": "旧金山 · 金门大桥南岸与普雷西迪奥",
   "nameEn": "San Francisco · Golden Gate South and Presidio",
-  "updatedAt": "2026-12-31T15:26:01Z",
+  "updatedAt": "2026-12-31T16:10:48Z",
   "summary": {
     "heroLandmarksCount": 7,
     "batchBuildingsCount": 112
@@ -151,9 +151,9 @@
       "lon": -122.47735822221554,
       "lat": 37.80941467963322,
       "heightM": 227.8,
-      "triangles": 83822,
-      "bytes": 6386212,
-      "sha256": "4a63e762779032aa7eeb8834e91f44811eb9745f920ca7f261dbab3cda11e1df",
+      "triangles": 125162,
+      "bytes": 7066008,
+      "sha256": "d9584d542c72780950694e888f20cbd8e652160e4af8bc6607bae60502dee6cb",
       "nightModes": [
         "daily",
         "asian_games",

@@ -1,0 +1,884 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "north-america/united-states/california/san-francisco/transamerica",
+  "name": "旧金山 · 泛美金字塔与北金融区",
+  "nameEn": "San Francisco · Transamerica and the Northern Financial District",
+  "wgs84Origin": {
+    "lon": -122.4025,
+    "lat": 37.79415,
+    "altM": 0.0
+  },
+  "bounds": [
+    -122.4055,
+    37.792,
+    -122.3995,
+    37.7963
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "transamerica-pyramid",
+      "name": "泛美金字塔",
+      "nameEn": "Transamerica Pyramid",
+      "file": "landmarks/transamerica-pyramid.glb",
+      "wgs84": {
+        "lon": -122.40278580290332,
+        "lat": 37.795166309954254,
+        "baseAltM": 5.414
+      },
+      "threejs": {
+        "positionM": [
+          -25.173,
+          5.414,
+          -112.803
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          25.173,
+          5.414,
+          -112.803
+        ],
+        "worldEnuPositionM": [
+          -25.173,
+          5.414,
+          112.803
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          11280.28,
+          -2517.28,
+          541.4
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "555-california",
+      "name": "加利福尼亚街555号",
+      "nameEn": "555 California Street",
+      "file": "landmarks/555-california.glb",
+      "wgs84": {
+        "lon": -122.40371221396701,
+        "lat": 37.79211331623335,
+        "baseAltM": 14.797
+      },
+      "threejs": {
+        "positionM": [
+          -106.769,
+          14.797,
+          226.057
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          106.769,
+          14.797,
+          226.057
+        ],
+        "worldEnuPositionM": [
+          -106.769,
+          14.797,
+          -226.057
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -22605.67,
+          -10676.88,
+          1479.7
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "345-california",
+      "name": "加利福尼亚中心",
+      "nameEn": "345 California Center",
+      "file": "landmarks/345-california.glb",
+      "wgs84": {
+        "lon": -122.40045639446559,
+        "lat": 37.7925879326507,
+        "baseAltM": 4.669
+      },
+      "threejs": {
+        "positionM": [
+          179.996,
+          4.669,
+          173.378
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -179.996,
+          4.669,
+          173.378
+        ],
+        "worldEnuPositionM": [
+          179.996,
+          4.669,
+          -173.378
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -17337.79,
+          17999.57,
+          466.9
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "one-embarcadero-center",
+      "name": "内河码头中心一号楼",
+      "nameEn": "One Embarcadero Center",
+      "file": "landmarks/one-embarcadero-center.glb",
+      "wgs84": {
+        "lon": -122.39963690420072,
+        "lat": 37.79448391980986,
+        "baseAltM": 3.846
+      },
+      "threejs": {
+        "positionM": [
+          252.174,
+          3.846,
+          -37.063
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -252.174,
+          3.846,
+          -37.063
+        ],
+        "worldEnuPositionM": [
+          252.174,
+          3.846,
+          37.063
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          3706.26,
+          25217.43,
+          384.6
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "650-california",
+      "name": "加利福尼亚街650号",
+      "nameEn": "650 California Street",
+      "file": "landmarks/650-california.glb",
+      "wgs84": {
+        "lon": -122.4052191429915,
+        "lat": 37.792866994510156,
+        "baseAltM": 20.118
+      },
+      "threejs": {
+        "positionM": [
+          -239.495,
+          20.118,
+          142.404
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          239.495,
+          20.118,
+          142.404
+        ],
+        "worldEnuPositionM": [
+          -239.495,
+          20.118,
+          -142.404
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -14240.41,
+          -23949.53,
+          2011.8
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "505-montgomery",
+      "name": "蒙哥马利街505号",
+      "nameEn": "505 Montgomery Street",
+      "file": "landmarks/505-montgomery.glb",
+      "wgs84": {
+        "lon": -122.40335963928729,
+        "lat": 37.79397427759507,
+        "baseAltM": 6.514
+      },
+      "threejs": {
+        "positionM": [
+          -75.715,
+          6.514,
+          19.504
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          75.715,
+          6.514,
+          19.504
+        ],
+        "worldEnuPositionM": [
+          -75.715,
+          6.514,
+          -19.504
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -1950.39,
+          -7571.49,
+          651.4
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "embarcadero-center-west",
+      "name": "内河码头中心西楼",
+      "nameEn": "Embarcadero Center West, 275 Battery Street",
+      "file": "landmarks/embarcadero-center-west.glb",
+      "wgs84": {
+        "lon": -122.40046742696761,
+        "lat": 37.79385992605864,
+        "baseAltM": 4.449
+      },
+      "threejs": {
+        "positionM": [
+          179.024,
+          4.449,
+          32.196
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -179.024,
+          4.449,
+          32.196
+        ],
+        "worldEnuPositionM": [
+          179.024,
+          4.449,
+          -32.196
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -3219.6,
+          17902.39,
+          444.9
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "456-montgomery",
+      "name": "蒙哥马利街456号",
+      "nameEn": "456 Montgomery Street",
+      "file": "landmarks/456-montgomery.glb",
+      "wgs84": {
+        "lon": -122.4026319958769,
+        "lat": 37.79359871526929,
+        "baseAltM": 5.597
+      },
+      "threejs": {
+        "positionM": [
+          -11.626,
+          5.597,
+          61.189
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          11.626,
+          5.597,
+          61.189
+        ],
+        "worldEnuPositionM": [
+          -11.626,
+          5.597,
+          -61.189
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -6118.85,
+          -1162.59,
+          559.7
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "hilton-financial-district",
+      "name": "金融区希尔顿酒店",
+      "nameEn": "San Francisco Hilton Hotel Financial District",
+      "file": "landmarks/hilton-financial-district.glb",
+      "wgs84": {
+        "lon": -122.4042707914673,
+        "lat": 37.7951506814413,
+        "baseAltM": 9.573
+      },
+      "threejs": {
+        "positionM": [
+          -155.967,
+          9.573,
+          -111.068
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          155.967,
+          9.573,
+          -111.068
+        ],
+        "worldEnuPositionM": [
+          -155.967,
+          9.573,
+          111.068
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          11106.82,
+          -15596.69,
+          957.3
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "two-transamerica-plaza",
+      "name": "泛美中心二号楼",
+      "nameEn": "Two Transamerica Plaza",
+      "file": "landmarks/two-transamerica-plaza.glb",
+      "wgs84": {
+        "lon": -122.40183098088572,
+        "lat": 37.795075724361595,
+        "baseAltM": 4.581
+      },
+      "threejs": {
+        "positionM": [
+          58.926,
+          4.581,
+          -102.749
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -58.926,
+          4.581,
+          -102.749
+        ],
+        "worldEnuPositionM": [
+          58.926,
+          4.581,
+          102.749
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          10274.85,
+          5892.55,
+          458.1
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "425-california",
+      "name": "加利福尼亚街425号",
+      "nameEn": "425 California Street",
+      "file": "landmarks/425-california.glb",
+      "wgs84": {
+        "lon": -122.40137287259628,
+        "lat": 37.79281079396848,
+        "baseAltM": 4.882
+      },
+      "threejs": {
+        "positionM": [
+          99.275,
+          4.882,
+          148.642
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -99.275,
+          4.882,
+          148.642
+        ],
+        "worldEnuPositionM": [
+          99.275,
+          4.882,
+          -148.642
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -14864.19,
+          9927.46,
+          488.2
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "580-california",
+      "name": "加利福尼亚街580号",
+      "nameEn": "580 California Street",
+      "file": "landmarks/580-california.glb",
+      "wgs84": {
+        "lon": -122.40415200000001,
+        "lat": 37.79298435,
+        "baseAltM": 12.601
+      },
+      "threejs": {
+        "positionM": [
+          -145.504,
+          12.601,
+          129.378
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          145.504,
+          12.601,
+          129.378
+        ],
+        "worldEnuPositionM": [
+          -145.504,
+          12.601,
+          -129.378
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -12937.85,
+          -14550.4,
+          1260.1
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "601-california",
+      "name": "加利福尼亚街601号",
+      "nameEn": "601 California Street",
+      "file": "landmarks/601-california.glb",
+      "wgs84": {
+        "lon": -122.40479917533293,
+        "lat": 37.79230124367674,
+        "baseAltM": 19.368
+      },
+      "threejs": {
+        "positionM": [
+          -202.506,
+          19.368,
+          205.198
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          202.506,
+          19.368,
+          205.198
+        ],
+        "worldEnuPositionM": [
+          -202.506,
+          19.368,
+          -205.198
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -20519.82,
+          -20250.56,
+          1936.8
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

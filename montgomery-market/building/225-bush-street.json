@@ -1,0 +1,283 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-225-bush-street",
+  "slug": "225-bush-street",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "adcode": "06075",
+  "name": "布什街225号",
+  "nameEn": "225 Bush Street",
+  "category": "office",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40130938805632,
+    "lat": 37.79083710122505,
+    "baseAltM": 8.641,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      942665601
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "布什街225号",
+    "officialNameEn": "225 Bush Street",
+    "tallBuildingRank": 99,
+    "architect": "George W. Kelham",
+    "yearCompleted": 1922,
+    "architecturalHeightM": 100.0,
+    "modelMaximumY": 100.0,
+    "heightNote": "Published ranked architectural height and CTBUH reference. The source OSM height/levels may differ; 3DEP exterior returns include unclassified roof structures and are useful independent cross-checks, not an architectural definition.",
+    "floors": "Ranked data 22 stories; OSM tag 22. 1922 heritage Standard Oil tower in broad rectangular plan, masonry grid and prominent classical cornice, historical offices and lower retail.",
+    "structuralSystem": "1922 heritage Standard Oil tower in broad rectangular plan, masonry grid and prominent classical cornice, historical offices and lower retail.",
+    "realDimensions": "Mapped oriented footprint 83.87 × 43.35 m, area 3633.6 m²; published architectural height 100.0m.",
+    "keyFeaturesVerified": [
+      "1920s broad masonry office tower, square punched windows and ornate projecting cornice with an upper classical colonnaded attic; actual broad source footprint.",
+      "Exact independent OSM parent footprint",
+      "Geometric windows, recessed panes and architectural façade articulation"
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_stone_travertine_warm"
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/225-bush-street/20780",
+      "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "https://www.openstreetmap.org/way/942665601",
+      "https://kylli.com/projects/225-bush/",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://commons.wikimedia.org/wiki/File:Eastern_side_of_225_Bush_Street.jpg"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:Eastern side of 225 Bush Street.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Eastern_side_of_225_Bush_Street.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Eastern_side_of_225_Bush_Street.jpg/250px-Eastern_side_of_225_Bush_Street.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Minesweeper\" title=\"User:Minesweeper\">Minesweeper</a>",
+        "license": "CC BY-SA 3.0",
+        "date": "2013-12-05 16:33:16",
+        "observation": "1920s broad masonry office tower, square punched windows and ornate projecting cornice with an upper classical colonnaded attic; actual broad source footprint.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
+    ],
+    "nightLighting": {
+      "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/942665601",
+      "pivotWGS84": [
+        -122.40130938805632,
+        37.79083710122505
+      ],
+      "baseAltM": 8.641,
+      "groundDatum": "NAVD88",
+      "centroidGroundM": 8.291,
+      "perimeterGroundM": {
+        "min": 7.164,
+        "max": 8.834
+      },
+      "bakedYawDeg": -8.869931,
+      "lowestLocalY": -3.977,
+      "method": "Median of 1m USGS bare-earth footprint-perimeter samples. Foundation side bottoms below sampled ground."
+    },
+    "heightEvidence": {
+      "sourceInventoryRank": 99,
+      "publishedArchitecturalHeightM": 100.0,
+      "osmRawHeight": "100",
+      "osmRawLevels": "22",
+      "sourceReferences": [
+        "https://www.skyscrapercenter.com/building/225-bush-street/20780"
+      ],
+      "lidar": {
+        "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+        "sourceArchiveSHA256": "5ca7ada1e0a1d464636d6ec633b654d7f533a3e912fb5c1438df6e0cc19d4305",
+        "class": 1,
+        "percentiles": [
+          50,
+          90,
+          95,
+          98,
+          99,
+          99.5,
+          100
+        ],
+        "nearHeightM": [
+          44.64,
+          92.78,
+          96.18,
+          99.04,
+          100.45,
+          100.7,
+          101.07
+        ],
+        "nearReturnCount": 1024,
+        "footprintReturnCount": 2388,
+        "referenceGroundNAVD88M": 8.3,
+        "referenceLonLat": [
+          -122.401344,
+          37.790871
+        ],
+        "note": "Near return samples within 23 m of verified reference; tall returns may be antennas or roof equipment. Lower quantiles include exterior side-wall returns."
+      }
+    },
+    "focusCameraAudit": {
+      "yaw": 155,
+      "pitch": 22,
+      "distance": 170,
+      "focusAltM": 64.64,
+      "blockers": 0
+    },
+    "modelMassTiers": [
+      {
+        "baseM": 0.18,
+        "topM": 8.0,
+        "floorCount": 2,
+        "areaM2": 3633.63,
+        "outlineLocalXZ": [
+          [
+            [
+              -41.89,
+              21.67
+            ],
+            [
+              41.94,
+              21.67
+            ],
+            [
+              41.9,
+              -21.67
+            ],
+            [
+              -41.94,
+              -21.67
+            ],
+            [
+              -41.89,
+              21.67
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 8.0,
+        "topM": 100.0,
+        "floorCount": 20,
+        "areaM2": 2675.35,
+        "outlineLocalXZ": [
+          [
+            [
+              -41.94,
+              -21.67
+            ],
+            [
+              -41.89,
+              21.67
+            ],
+            [
+              -18.44,
+              21.67
+            ],
+            [
+              -18.39,
+              -2.44
+            ],
+            [
+              6.28,
+              -2.36
+            ],
+            [
+              6.27,
+              0.46
+            ],
+            [
+              9.24,
+              5.08
+            ],
+            [
+              14.77,
+              5.1
+            ],
+            [
+              17.37,
+              0.5
+            ],
+            [
+              17.37,
+              -2.31
+            ],
+            [
+              24.35,
+              -2.29
+            ],
+            [
+              24.33,
+              21.67
+            ],
+            [
+              41.94,
+              21.67
+            ],
+            [
+              41.9,
+              -21.67
+            ],
+            [
+              -41.94,
+              -21.67
+            ]
+          ]
+        ]
+      }
+    ],
+    "sourceBuildingParts": [
+      {
+        "uid": "way/260288933",
+        "sourceHeightM": "100",
+        "sourceLevels": "22",
+        "modeledTopM": 100.0
+      }
+    ],
+    "modelAssumptions": [
+      "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
+      "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
+      "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
+      "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/225-bush-street.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/montgomery-market/landmarks/225-bush-street.glb",
+    "sha256": "88e91f5ff0c97914497f9e355062ddf464913c9f65227b35cb5bc6737f78dcd0",
+    "bytes": 2545760,
+    "vertices": 66766,
+    "triangles": 33392,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

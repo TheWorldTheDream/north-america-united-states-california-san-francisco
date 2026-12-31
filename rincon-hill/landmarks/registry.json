@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "north-america/united-states/california/san-francisco/rincon-hill",
+  "landmarks": [
+    {
+      "id": "mira",
+      "name": "米拉公寓",
+      "nameEn": "MIRA",
+      "category": "tower",
+      "lon": -122.39172313467458,
+      "lat": 37.789967260283575,
+      "file": "landmarks/mira.glb",
+      "heightM": 130.0,
+      "floors": 39,
+      "baseAltM": 4.05,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        939499092,
+        693630796
+      ],
+      "extentRadiusM": 52,
+      "focusPitchDeg": 22,
+      "focusYawDeg": -114,
+      "focusDistanceM": 277,
+      "description": "白色折面凸窗每层变换角度，楼顶由圆角机房围屏收束。",
+      "descriptionEn": "White folded bay windows spiral past recessed balconies below a rounded rooftop screen.",
+      "tallBuildingRank": 44,
+      "countsTowardBuildingCoverage": true,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_san_francisco_rincon.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 192564,
+        "triangles": 95540,
+        "primitives": 11,
+        "textures": 13,
+        "bytes": 7323148
+      }
+    },
+    {
+      "id": "infinity-ii",
+      "name": "无限公寓二号塔",
+      "nameEn": "The Infinity II",
+      "category": "tower",
+      "lon": -122.39064874917001,
+      "lat": 37.78942271464738,
+      "file": "landmarks/infinity-ii.glb",
+      "heightM": 128.0,
+      "floors": 41,
+      "baseAltM": 4.07,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        421816061
+      ],
+      "extentRadiusM": 27,
+      "focusPitchDeg": 22,
+      "focusYawDeg": 99,
+      "focusDistanceM": 265,
+      "description": "较高的东塔有深青色曲面窗带和浅色圆形屋顶屏。",
+      "descriptionEn": "The taller eastern tower has teal glass lobes and a pale circular rooftop screen.",
+      "tallBuildingRank": 48,
+      "countsTowardBuildingCoverage": true,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_san_francisco_rincon.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 98054,
+        "triangles": 48778,
+        "primitives": 10,
+        "textures": 10,
+        "bytes": 3736092
+      }
+    },
+    {
+      "id": "lumina-i",
+      "name": "露米娜公寓一号塔",
+      "nameEn": "LUMINA I",
+      "category": "tower",
+      "lon": -122.39185476878679,
+      "lat": 37.78869141547969,
+      "file": "landmarks/lumina-i.glb",
+      "heightM": 121.9,
+      "floors": 42,
+      "baseAltM": 5.59,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        1328554757,
+        421816060
+      ],
+      "extentRadiusM": 62,
+      "focusPitchDeg": 24,
+      "focusYawDeg": -72,
+      "focusDistanceM": 306,
+      "description": "西塔带有上扬的蓝色玻璃翼墙，下方连接两组中层公寓和中央庭院。",
+      "descriptionEn": "The western tower rises behind a swept glass crown above a landscaped common base.",
+      "tallBuildingRank": 60,
+      "countsTowardBuildingCoverage": true,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_san_francisco_rincon.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 116391,
+        "triangles": 58589,
+        "primitives": 11,
+        "textures": 13,
+        "bytes": 4442176
+      },
+      "towerPartId": "way/421816060"
+    },
+    {
+      "id": "infinity-i",
+      "name": "无限公寓一号塔",
+      "nameEn": "The Infinity I",
+      "category": "tower",
+      "lon": -122.39139078839405,
+      "lat": 37.78938425322266,
+      "file": "landmarks/infinity-i.glb",
+      "heightM": 106.7,
+      "floors": 35,
+      "baseAltM": 4.37,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        421816062
+      ],
+      "extentRadiusM": 27,
+      "focusPitchDeg": 24,
+      "focusYawDeg": -99,
+      "focusDistanceM": 231,
+      "description": "西塔围绕四瓣平面展开，中央凹槽上部有弧形阳台。",
+      "descriptionEn": "Four rounded lobes and upper recessed balconies distinguish the western tower.",
+      "tallBuildingRank": 87,
+      "countsTowardBuildingCoverage": true,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_san_francisco_rincon.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 87398,
+        "triangles": 43450,
+        "primitives": 10,
+        "textures": 10,
+        "bytes": 3331156
+      }
+    },
+    {
+      "id": "lumina-ii",
+      "name": "露米娜公寓二号塔",
+      "nameEn": "LUMINA II",
+      "category": "tower",
+      "lon": -122.39149907529665,
+      "lat": 37.78869625543559,
+      "file": "landmarks/lumina-ii.glb",
+      "heightM": 106.7,
+      "floors": 37,
+      "baseAltM": 5.59,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        1328554757,
+        421816059
+      ],
+      "extentRadiusM": 28,
+      "focusPitchDeg": 24,
+      "focusYawDeg": 66,
+      "focusDistanceM": 243,
+      "description": "东塔的弧形玻璃外壳与西塔错向，阳台嵌在竖直板缝。",
+      "descriptionEn": "The eastern tower turns across its partner, with a narrow stack of balconies at the glass seam.",
+      "tallBuildingRank": 88,
+      "countsTowardBuildingCoverage": true,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_san_francisco_rincon.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 73680,
+        "triangles": 36644,
+        "primitives": 8,
+        "textures": 10,
+        "bytes": 2808548
+      },
+      "towerPartId": "way/421816059"
+    },
+    {
+      "id": "bridgeview",
+      "name": "桥景公寓",
+      "nameEn": "Bridgeview",
+      "category": "tower",
+      "lon": -122.39092706388824,
+      "lat": 37.78693060746858,
+      "file": "landmarks/bridgeview.glb",
+      "heightM": 101.4,
+      "floors": 26,
+      "baseAltM": 7.26,
+      "yawDeg": 0,
+      "scale": 1,
+      "replacesOsmIds": [
+        1474572306
+      ],
+      "extentRadiusM": 56,
+      "focusPitchDeg": 21,
+      "focusYawDeg": 56,
+      "focusDistanceM": 256,
+      "description": "高塔北端切角，成列的石色窗垛与玻璃转角阳台交替，南侧逐级降低。",
+      "descriptionEn": "A chamfered north end, stone-toned piers and glazed corner terraces step down to a lower south wing.",
+      "tallBuildingRank": 94,
+      "countsTowardBuildingCoverage": true,
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_san_francisco_rincon.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 143562,
+        "triangles": 71736,
+        "primitives": 10,
+        "textures": 13,
+        "bytes": 5468272
+      }
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "USGS 3DEP CA San Francisco 1 B23 airborne lidar",
+      "license": "Public domain",
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    },
+    {
+      "name": "USDA NAIP via USGS The National Map",
+      "license": "Public domain",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.3927,37.7862,-122.3899,37.7907&bboxSR=4326&imageSR=4326&size=820,1667&format=jpg&adjustAspectRatio=false&f=image"
+    }
+  ]
+}

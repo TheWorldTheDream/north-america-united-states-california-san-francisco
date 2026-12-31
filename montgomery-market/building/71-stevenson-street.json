@@ -1,0 +1,400 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-71-stevenson-street",
+  "slug": "71-stevenson-street",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "adcode": "06075",
+  "name": "史蒂文森街71号（Stevenson Place）",
+  "nameEn": "71 Stevenson Street",
+  "category": "office",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39973460962547,
+    "lat": 37.78934362012119,
+    "baseAltM": 7.021,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      149840694
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "史蒂文森街71号（Stevenson Place）",
+    "officialNameEn": "71 Stevenson Street",
+    "tallBuildingRank": 93,
+    "architect": "Kaplan McLaughlin Diaz",
+    "yearCompleted": 1987,
+    "architecturalHeightM": 103.0,
+    "modelMaximumY": 103.049,
+    "heightNote": "Published ranked architectural height and CTBUH reference. The source OSM height/levels may differ; 3DEP exterior returns include unclassified roof structures and are useful independent cross-checks, not an architectural definition.",
+    "floors": "Ranked data 26 stories; OSM tag unavailable. Stevenson Place, completed 1987 (ranking table reports 1986); postmodern tower shaped by distinctive base, shaft and worked-out crown under San Francisco Downtown Plan. Published counts 24–26 storeys.",
+    "structuralSystem": "Stevenson Place, completed 1987 (ranking table reports 1986); postmodern tower shaped by distinctive base, shaft and worked-out crown under San Francisco Downtown Plan. Published counts 24–26 storeys.",
+    "realDimensions": "Mapped oriented footprint 43.77 × 41.31 m, area 1635.3 m²; published architectural height 103.0m.",
+    "keyFeaturesVerified": [
+      "Postmodern cream masonry high-rise, tall pale vertical piers and dark stacked windows, asymmetric upper setbacks, deep dark shadow slots and central projecting pitched gable roof, confirmed by CTBUH street and elevated photos.",
+      "Exact independent OSM parent footprint",
+      "Geometric windows, recessed panes and architectural façade articulation",
+      "Published architectural height 103m; elevated CTBUH photograph shows pitched gable over set-back upper tier. LiDAR high returns extend above the listed height and may include structures/neighboring façade returns; source target retained."
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_metal_anodized_silver",
+      "mat_stone_travertine_warm"
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
+      "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "https://www.openstreetmap.org/way/149840694",
+      "https://en.wikipedia.org/wiki/Stevenson_Place",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://archives.sfplanning.org/documents/4039-Final%20Transit%20Center.pdf#page=51"
+    ],
+    "photoReferences": [
+      {
+        "title": "71 Stevenson Street — stevenson0.jpg",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
+        "originalUrl": "https://images.skyscrapercenter.com/building/71-stevenson-street_nathaniel-lindsey2.jpg",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47531_500x650.jpg",
+        "artistHtml": "Nathaniel Lindsey",
+        "license": "Copyright retained by photographer; reference only, no redistribution",
+        "observation": "White/tan bands, slender projecting vertical stone ribs and deep window recesses, upper tier setbacks and central gabled rooftop.",
+        "usage": "Source photograph viewed as research; no image included or used for textures.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
+      },
+      {
+        "title": "71 Stevenson Street — stevenson1.jpg",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
+        "originalUrl": "https://images.skyscrapercenter.com/building/71-stevenson-street_nathaniel-lindsey1.jpg",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47530_500x650.jpg",
+        "artistHtml": "Nathaniel Lindsey",
+        "license": "Copyright retained by photographer; reference only, no redistribution",
+        "observation": "White/tan bands, slender projecting vertical stone ribs and deep window recesses, upper tier setbacks and central gabled rooftop.",
+        "usage": "Source photograph viewed as research; no image included or used for textures.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
+      },
+      {
+        "title": "71 Stevenson Street — stevenson2.jpg",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
+        "originalUrl": "https://images.skyscrapercenter.com/building/nathaniel-lindsey_9105.jpg",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79180_500x650.jpg",
+        "artistHtml": "Nathaniel Lindsey",
+        "license": "Copyright retained by photographer; reference only, no redistribution",
+        "observation": "White/tan bands, slender projecting vertical stone ribs and deep window recesses, upper tier setbacks and central gabled rooftop.",
+        "usage": "Source photograph viewed as research; no image included or used for textures.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Oblique elevated photograph shows pitched rooftop and tiered side wings. Exact camera altitude unavailable."
+      },
+      {
+        "title": "71 Stevenson Street — stevenson3.jpg",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
+        "originalUrl": "https://images.skyscrapercenter.com/building/nathaniel-lindsey_8379.jpg",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79181_500x650.jpg",
+        "artistHtml": "Nathaniel Lindsey",
+        "license": "Copyright retained by photographer; reference only, no redistribution",
+        "observation": "White/tan bands, slender projecting vertical stone ribs and deep window recesses, upper tier setbacks and central gabled rooftop.",
+        "usage": "Source photograph viewed as research; no image included or used for textures.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
+      }
+    ],
+    "nightLighting": {
+      "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/149840694",
+      "pivotWGS84": [
+        -122.39973460962547,
+        37.78934362012119
+      ],
+      "baseAltM": 7.021,
+      "groundDatum": "NAVD88",
+      "centroidGroundM": 6.907,
+      "perimeterGroundM": {
+        "min": 0.0,
+        "max": 7.59
+      },
+      "bakedYawDeg": 44.645102,
+      "lowestLocalY": -9.521,
+      "method": "Median of 1m USGS bare-earth footprint-perimeter samples. Foundation side bottoms below sampled ground."
+    },
+    "heightEvidence": {
+      "sourceInventoryRank": 93,
+      "publishedArchitecturalHeightM": 103.0,
+      "osmRawHeight": "103",
+      "osmRawLevels": null,
+      "sourceReferences": [
+        "https://www.skyscrapercenter.com/building/71-stevenson-street/17645"
+      ],
+      "lidar": {
+        "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+        "sourceArchiveSHA256": "5ca7ada1e0a1d464636d6ec633b654d7f533a3e912fb5c1438df6e0cc19d4305",
+        "class": 1,
+        "percentiles": [
+          50,
+          90,
+          95,
+          98,
+          99,
+          99.5,
+          100
+        ],
+        "nearHeightM": [
+          63.47,
+          105.17,
+          109.86,
+          112.36,
+          112.7,
+          113.27,
+          114.37
+        ],
+        "nearReturnCount": 847,
+        "footprintReturnCount": 1146,
+        "referenceGroundNAVD88M": 6.78,
+        "referenceLonLat": [
+          -122.399673,
+          37.789349
+        ],
+        "note": "Near return samples within 23 m of verified reference; tall returns may be antennas or roof equipment. Lower quantiles include exterior side-wall returns."
+      }
+    },
+    "focusCameraAudit": {
+      "yaw": 10,
+      "pitch": 22,
+      "distance": 170,
+      "focusAltM": 64.7,
+      "blockers": 0
+    },
+    "modelMassTiers": [
+      {
+        "baseM": 0.18,
+        "topM": 8.0,
+        "floorCount": 2,
+        "areaM2": 1635.37,
+        "outlineLocalXZ": [
+          [
+            [
+              -20.46,
+              22.27
+            ],
+            [
+              3.94,
+              22.27
+            ],
+            [
+              3.96,
+              17.03
+            ],
+            [
+              12.89,
+              17.03
+            ],
+            [
+              12.92,
+              10.54
+            ],
+            [
+              23.22,
+              10.54
+            ],
+            [
+              23.31,
+              -19.05
+            ],
+            [
+              -20.33,
+              -19.05
+            ],
+            [
+              -20.46,
+              22.27
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 8.0,
+        "topM": 72.1,
+        "floorCount": 16,
+        "areaM2": 1635.37,
+        "outlineLocalXZ": [
+          [
+            [
+              -20.46,
+              22.27
+            ],
+            [
+              3.94,
+              22.27
+            ],
+            [
+              3.96,
+              17.03
+            ],
+            [
+              12.89,
+              17.03
+            ],
+            [
+              12.92,
+              10.54
+            ],
+            [
+              23.22,
+              10.54
+            ],
+            [
+              23.31,
+              -19.05
+            ],
+            [
+              -20.33,
+              -19.05
+            ],
+            [
+              -20.46,
+              22.27
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 72.1,
+        "topM": 93.0,
+        "floorCount": 5,
+        "areaM2": 1033.22,
+        "outlineLocalXZ": [
+          [
+            [
+              -16.34,
+              17.79
+            ],
+            [
+              2.69,
+              17.79
+            ],
+            [
+              2.71,
+              13.55
+            ],
+            [
+              9.67,
+              13.55
+            ],
+            [
+              9.69,
+              8.29
+            ],
+            [
+              17.73,
+              8.29
+            ],
+            [
+              17.8,
+              -15.67
+            ],
+            [
+              -16.24,
+              -15.67
+            ],
+            [
+              -16.34,
+              17.79
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 93.0,
+        "topM": 103.0,
+        "floorCount": 0,
+        "areaM2": 505.35,
+        "outlineLocalXZ": [
+          [
+            [
+              -10.71,
+              13.27
+            ],
+            [
+              2.04,
+              13.27
+            ],
+            [
+              2.05,
+              10.18
+            ],
+            [
+              6.72,
+              10.18
+            ],
+            [
+              6.74,
+              6.34
+            ],
+            [
+              12.12,
+              6.34
+            ],
+            [
+              12.17,
+              -11.16
+            ],
+            [
+              -10.64,
+              -11.15
+            ],
+            [
+              -10.71,
+              13.27
+            ]
+          ]
+        ]
+      }
+    ],
+    "sourceBuildingParts": [],
+    "modelAssumptions": [
+      "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
+      "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
+      "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
+      "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
+      "Published architectural height 103m; elevated CTBUH photograph shows pitched gable over set-back upper tier. LiDAR high returns extend above the listed height and may include structures/neighboring façade returns; source target retained."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/71-stevenson-street.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/montgomery-market/landmarks/71-stevenson-street.glb",
+    "sha256": "e25fae56602b217ffd007ac46f1ffc58126e189b6ccf366f88ae9c8677ffda8c",
+    "bytes": 1240884,
+    "vertices": 32382,
+    "triangles": 16210,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

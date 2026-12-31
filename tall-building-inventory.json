@@ -1,0 +1,2162 @@
+{
+  "schemaVersion": 1,
+  "city": "San Francisco",
+  "scope": "Completed individual buildings with architectural height at least 100 m within the frozen metro bounds. Inventory of source targets only. Compare to the region registries for model coverage.",
+  "thresholdM": 100,
+  "bounds": [
+    -122.49,
+    37.735,
+    -122.38,
+    37.835
+  ],
+  "sourceDate": "2026-12-31",
+  "metroSha256": "d28bd83d996136e8eac8001e87fe49c5314129a6dd27325379355b601bf7bdb2",
+  "count": 100,
+  "distinctParentFootprints": 96,
+  "method": [
+    "Match the published city list by name, position and exterior geometry. Use the architectural height reported for each building by the Council on Vertical Urbanism (formerly CTBUH). Check all source polygons and building parts for additional height or storey candidates.",
+    "Assign each complete footprint to a single district using the frozen source centroid in [west,east) and [south,north). Keep every footprint in the district denominator.",
+    "Count structurally distinct towers on a shared base by tower part ID, with the common base modeled once. A part and the outer polygon of a single tower earn one credit in total.",
+    "A height inferred from floors alone does not qualify. OSM and lidar may refer to a different rooftop level or include antennas and returns from neighboring walls. Lidar values are diagnostics from the 99.5th percentile of unclassified returns near the reference point, minus local bare ground. They do not measure architectural height."
+  ],
+  "sources": {
+    "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+    "indexCredit": "Wikipedia contributors, CC BY-SA 4.0. Used to locate candidates and references.",
+    "height": "https://www.skyscrapercenter.com/city/san-francisco",
+    "osm": "https://www.openstreetmap.org/copyright",
+    "osmCredit": "© OpenStreetMap contributors, ODbL 1.0, BBBike 2026-12-26T00:00:00Z.",
+    "overture": "https://docs.overturemaps.org/attribution/",
+    "overtureCredit": "Overture Maps Foundation Buildings 2026-12-16.0, ODbL 1.0. Height references include USGS lidar and Microsoft ML Buildings.",
+    "dataSF": "https://data.sfgov.org/api/views/ynuv-fyni.json",
+    "dataSFCredit": "City and County of San Francisco, PDDL 1.0. Historic municipal heights reviewed only within the four source windows.",
+    "lidar": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+    "lidarCredit": "USGS CA San Francisco 1 B23, public domain. Local AGL estimates are affected by point density, slope and adjoining towers."
+  },
+  "districts": [
+    {
+      "slug": "salesforce-transbay",
+      "bounds": [
+        -122.3995,
+        37.785,
+        -122.392,
+        37.792
+      ],
+      "footprintCount": 188,
+      "minimumDistinctLandmarks": 10,
+      "tallBuildings": 31,
+      "sourceSha256": "27ba89c50e1f31786b8ba049c0c677d2f86f3d929588de5bcb2047fad4ebe670"
+    },
+    {
+      "slug": "ferry-building",
+      "bounds": [
+        -122.3995,
+        37.792,
+        -122.388,
+        37.7986
+      ],
+      "footprintCount": 130,
+      "minimumDistinctLandmarks": 7,
+      "tallBuildings": 12,
+      "sourceSha256": "f9a18f213a695a55c576774cfc6623987a9e72cde86d665f283f41c48f714981"
+    },
+    {
+      "slug": "transamerica",
+      "bounds": [
+        -122.4055,
+        37.792,
+        -122.3995,
+        37.7963
+      ],
+      "footprintCount": 205,
+      "minimumDistinctLandmarks": 11,
+      "tallBuildings": 13,
+      "sourceSha256": "2d83ef774a1432d0736438e07a275c8b43c1c738408b08b6875bf66226539a47"
+    },
+    {
+      "slug": "montgomery-market",
+      "bounds": [
+        -122.4055,
+        37.7875,
+        -122.3995,
+        37.792
+      ],
+      "footprintCount": 195,
+      "minimumDistinctLandmarks": 10,
+      "tallBuildings": 17,
+      "sourceSha256": "19f0b798ca12f2fc564ca9da11ce2cc0b80fae441339b613125da892dead18cf"
+    },
+    {
+      "slug": "yerba-buena",
+      "bounds": [
+        -122.4065,
+        37.7807,
+        -122.3995,
+        37.7875
+      ],
+      "footprintCount": 172,
+      "minimumDistinctLandmarks": 9,
+      "tallBuildings": 9,
+      "sourceSha256": "28fd34f9dbd1b7d210fd1e64acd0dd69c05c625aa6c4c00f5582105ea08aa171"
+    },
+    {
+      "slug": "rincon-hill",
+      "bounds": [
+        -122.392,
+        37.785,
+        -122.389,
+        37.791
+      ],
+      "footprintCount": 38,
+      "minimumDistinctLandmarks": 2,
+      "tallBuildings": 6,
+      "sourceSha256": "64a814cd44c8b2b12f9cd4bb0dc2c59e356c8242e06c6f2e465aba04dc553e76"
+    },
+    {
+      "slug": "union-square",
+      "bounds": [
+        -122.4119,
+        37.7844,
+        -122.4065,
+        37.79
+      ],
+      "footprintCount": 227,
+      "minimumDistinctLandmarks": 12,
+      "tallBuildings": 7,
+      "sourceSha256": "5bf661516767b934d916ced60fc2a298b96973e3fedb36364e6f64c96b0ef425"
+    },
+    {
+      "slug": "market-van-ness",
+      "bounds": [
+        -122.4202,
+        37.773,
+        -122.4164,
+        37.778
+      ],
+      "footprintCount": 70,
+      "minimumDistinctLandmarks": 4,
+      "tallBuildings": 4,
+      "sourceSha256": "f8ad2d35e4ebff7b29fc9fec0310b885a2801810b8a35bc19a3cf8978cf24b36"
+    },
+    {
+      "slug": "russian-hill",
+      "bounds": [
+        -122.4137,
+        37.798,
+        -122.4124,
+        37.7994
+      ],
+      "footprintCount": 37,
+      "minimumDistinctLandmarks": 2,
+      "tallBuildings": 1,
+      "sourceSha256": "e5a6724354d6259b2fb26465ad924bb5252861581fa26663b08165286093d7bc"
+    }
+  ],
+  "buildings": [
+    {
+      "rank": 1,
+      "district": "salesforce-transbay",
+      "name": "Salesforce Tower",
+      "heightM": 326.1,
+      "sourceIds": [
+        "way/431972186"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/salesforce-tower/290",
+      "localLidarP995M": 329.71,
+      "referenceFloors": 61,
+      "referencePoint": [
+        -122.3969,
+        37.7899
+      ],
+      "osmPartIds": [
+        "way/1053143805"
+      ]
+    },
+    {
+      "rank": 2,
+      "district": "transamerica",
+      "name": "Transamerica Pyramid",
+      "heightM": 260.0,
+      "sourceIds": [
+        "way/24222973"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/transamerica-pyramid-center/772",
+      "localLidarP995M": 259.09,
+      "referenceFloors": 48,
+      "referencePoint": [
+        -122.40279,
+        37.795167
+      ],
+      "osmPartIds": [
+        "way/136615987",
+        "way/1568330382",
+        "way/1568330383",
+        "way/1568330384",
+        "way/1568330385"
+      ]
+    },
+    {
+      "rank": 3,
+      "district": "salesforce-transbay",
+      "name": "181 Fremont",
+      "heightM": 246.9,
+      "sourceIds": [
+        "way/445566153"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/181-fremont/664",
+      "localLidarP995M": 227.2,
+      "referenceFloors": 56,
+      "referencePoint": [
+        -122.39535,
+        37.7897
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 4,
+      "district": "transamerica",
+      "name": "555 California Street",
+      "heightM": 237.4,
+      "sourceIds": [
+        "way/288511106"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/555-california-street/1027",
+      "localLidarP995M": 239.2,
+      "referenceFloors": 52,
+      "referencePoint": [
+        -122.40377,
+        37.7921036
+      ],
+      "osmPartIds": [
+        "way/1243267628",
+        "way/1244283836"
+      ]
+    },
+    {
+      "rank": 5,
+      "district": "transamerica",
+      "name": "345 California Center",
+      "heightM": 211.8,
+      "sourceIds": [
+        "way/588355355"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/345-california-center/1420",
+      "localLidarP995M": 214.91,
+      "referenceFloors": 48,
+      "referencePoint": [
+        -122.400463,
+        37.7926
+      ],
+      "osmPartIds": [
+        "way/616812360",
+        "way/616812361"
+      ]
+    },
+    {
+      "rank": 6,
+      "district": "salesforce-transbay",
+      "name": "Millennium Tower",
+      "heightM": 196.6,
+      "sourceIds": [
+        "way/72963089"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/millennium-tower/1801",
+      "localLidarP995M": 194.72,
+      "referenceFloors": 58,
+      "referencePoint": [
+        -122.396187,
+        37.79042
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 7,
+      "district": "salesforce-transbay",
+      "name": "The Avery",
+      "heightM": 188.4,
+      "sourceIds": [
+        "way/693629257"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/the-avery/17392",
+      "localLidarP995M": 177.93,
+      "referenceFloors": 56,
+      "referencePoint": [
+        -122.394564,
+        37.787759
+      ],
+      "osmPartIds": [
+        "way/945194177"
+      ]
+    },
+    {
+      "rank": 8,
+      "district": "salesforce-transbay",
+      "name": "Park Tower at Transbay",
+      "heightM": 184.5,
+      "sourceIds": [
+        "way/611390934"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/park-tower-at-transbay/20058",
+      "localLidarP995M": 184.55,
+      "referenceFloors": 43,
+      "referencePoint": [
+        -122.394305,
+        37.7903676
+      ],
+      "osmPartIds": [
+        "way/693630045"
+      ]
+    },
+    {
+      "rank": 9,
+      "district": "salesforce-transbay",
+      "name": "One Rincon Hill",
+      "heightM": 184.4,
+      "sourceIds": [
+        "way/260320982"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/one-rincon-hill-south-tower/2161",
+      "towerPartId": "way/944990390",
+      "sharedPodium": "way/260320982",
+      "localLidarP995M": 184.91,
+      "referenceFloors": 54,
+      "referencePoint": [
+        -122.392162,
+        37.785766
+      ],
+      "osmPartIds": [
+        "way/944990390"
+      ]
+    },
+    {
+      "rank": 10,
+      "district": "ferry-building",
+      "name": "101 California Street",
+      "heightM": 183.0,
+      "sourceIds": [
+        "way/1279505488"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/101-california-street/2208",
+      "localLidarP995M": 190.4,
+      "referenceFloors": 48,
+      "referencePoint": [
+        -122.397956,
+        37.7928646
+      ],
+      "osmPartIds": [
+        "way/436484078"
+      ],
+      "initialLandmarkId": "101-california"
+    },
+    {
+      "rank": 11,
+      "district": "salesforce-transbay",
+      "name": "Salesforce West",
+      "heightM": 183.0,
+      "sourceIds": [
+        "way/288716396"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/50-fremont-center/2217",
+      "localLidarP995M": 191.21,
+      "referenceFloors": 43,
+      "referencePoint": [
+        -122.397272,
+        37.790515
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 12,
+      "district": "montgomery-market",
+      "name": "575 Market Street",
+      "heightM": 174.7,
+      "sourceIds": [
+        "way/32963382"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/575-market-street/2552",
+      "localLidarP995M": 176.43,
+      "referenceFloors": 40,
+      "referencePoint": [
+        -122.40038,
+        37.78957
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 13,
+      "district": "ferry-building",
+      "name": "Four Embarcadero Center",
+      "heightM": 173.7,
+      "sourceIds": [
+        "way/616812910"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/four-embarcadero-center/2589",
+      "localLidarP995M": 176.95,
+      "referenceFloors": 45,
+      "referencePoint": [
+        -122.396198,
+        37.795306
+      ],
+      "osmPartIds": [
+        "way/616812906"
+      ],
+      "initialLandmarkId": "four-embarcadero-center"
+    },
+    {
+      "rank": 14,
+      "district": "transamerica",
+      "name": "One Embarcadero Center",
+      "heightM": 173.4,
+      "sourceIds": [
+        "way/32612608"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/one-embarcadero-center/2595",
+      "localLidarP995M": 172.98,
+      "referenceFloors": 45,
+      "referencePoint": [
+        -122.39962,
+        37.794485
+      ],
+      "osmPartIds": [
+        "way/944870412"
+      ]
+    },
+    {
+      "rank": 15,
+      "district": "montgomery-market",
+      "name": "44 Montgomery Street",
+      "heightM": 172.3,
+      "sourceIds": [
+        "way/32963370"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/44-montgomery/2624",
+      "localLidarP995M": 178.1,
+      "referenceFloors": 43,
+      "referencePoint": [
+        -122.401877,
+        37.789848
+      ],
+      "osmPartIds": [
+        "way/690644023"
+      ]
+    },
+    {
+      "rank": 16,
+      "district": "ferry-building",
+      "name": "Spear Tower",
+      "heightM": 172.0,
+      "sourceIds": [
+        "way/132238424"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/spear-tower/2625",
+      "towerPartId": "way/132238423",
+      "sharedPodium": "way/132238424",
+      "localLidarP995M": 181.48,
+      "referenceFloors": 42,
+      "referencePoint": [
+        -122.394531,
+        37.793294
+      ],
+      "osmPartIds": [
+        "way/132238423"
+      ]
+    },
+    {
+      "rank": 17,
+      "district": "montgomery-market",
+      "name": "One Sansome Street",
+      "heightM": 168.0,
+      "sourceIds": [
+        "way/32963344"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/one-sansome-street/2915",
+      "localLidarP995M": 181.7,
+      "referenceFloors": 43,
+      "referencePoint": [
+        -122.401278,
+        37.790422
+      ],
+      "osmPartIds": [
+        "way/942665599"
+      ]
+    },
+    {
+      "rank": 18,
+      "district": "salesforce-transbay",
+      "name": "The Harrison",
+      "heightM": 165.0,
+      "sourceIds": [
+        "way/260320982"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/one-rincon-hill-north-tower/3047",
+      "towerPartId": "way/944990391",
+      "sharedPodium": "way/260320982",
+      "localLidarP995M": 159.05,
+      "referenceFloors": 45,
+      "referencePoint": [
+        -122.392044,
+        37.786417
+      ],
+      "osmPartIds": [
+        "way/944990391"
+      ]
+    },
+    {
+      "rank": 19,
+      "district": "salesforce-transbay",
+      "name": "One Front Street",
+      "heightM": 164.0,
+      "sourceIds": [
+        "way/148710877"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/shaklee-terrace-building/3125",
+      "localLidarP995M": 166.97,
+      "referenceFloors": 38,
+      "referencePoint": [
+        -122.39884,
+        37.791833
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 20,
+      "district": "montgomery-market",
+      "name": "McKesson Plaza",
+      "heightM": 161.2,
+      "sourceIds": [
+        "way/32946671"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/mckesson-plaza/3256",
+      "localLidarP995M": 163.97,
+      "referenceFloors": 38,
+      "referencePoint": [
+        -122.402673,
+        37.7887828
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 21,
+      "district": "salesforce-transbay",
+      "name": "First Market Tower",
+      "heightM": 161.2,
+      "sourceIds": [
+        "way/32946570"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/first-market-tower/3255",
+      "localLidarP995M": 163.42,
+      "referenceFloors": 38,
+      "referencePoint": [
+        -122.39918,
+        37.790521
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 22,
+      "district": "salesforce-transbay",
+      "name": "425 Market Street",
+      "heightM": 159.7,
+      "sourceIds": [
+        "way/32946526"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/425-market-street/3391",
+      "localLidarP995M": 158.93,
+      "referenceFloors": 38,
+      "referencePoint": [
+        -122.39816,
+        37.791214
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 23,
+      "district": "yerba-buena",
+      "name": "Four Seasons Private Residences at 706 Mission Street",
+      "heightM": 155.5,
+      "sourceIds": [
+        "way/693632325"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/706-mission/15255",
+      "localLidarP995M": 155.28,
+      "referenceFloors": 43,
+      "referencePoint": [
+        -122.4027877,
+        37.786059
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 24,
+      "district": "montgomery-market",
+      "name": "One Montgomery Tower",
+      "heightM": 152.4,
+      "sourceIds": [
+        "way/148716020"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/telesis-tower/3847",
+      "localLidarP995M": 159.16,
+      "referenceFloors": 38,
+      "referencePoint": [
+        -122.4033186,
+        37.789216
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 25,
+      "district": "montgomery-market",
+      "name": "333 Bush Street",
+      "heightM": 150.9,
+      "sourceIds": [
+        "way/132125167"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/333-bush-street/3923",
+      "localLidarP995M": 157.97,
+      "referenceFloors": 43,
+      "referencePoint": [
+        -122.40309,
+        37.79061
+      ],
+      "osmPartIds": [
+        "way/1112133711"
+      ]
+    },
+    {
+      "rank": 26,
+      "district": "union-square",
+      "name": "Hilton San Francisco Union Square",
+      "heightM": 150.3,
+      "sourceIds": [
+        "way/700791868"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/hilton-san-francisco-union-square/3978",
+      "towerPartId": "way/79375246",
+      "sharedPodium": "way/700791868",
+      "localLidarP995M": 155.7,
+      "referenceFloors": 46,
+      "referencePoint": [
+        -122.410968,
+        37.785399
+      ],
+      "osmPartIds": [
+        "way/79375246"
+      ]
+    },
+    {
+      "rank": 27,
+      "district": "salesforce-transbay",
+      "name": "Pacific Gas & Electric Building",
+      "heightM": 150.0,
+      "sourceIds": [
+        "way/260291405"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/pacific-gas-electric-building/4049",
+      "localLidarP995M": 167.68,
+      "referenceFloors": 34,
+      "referencePoint": [
+        -122.395772,
+        37.79178
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 28,
+      "district": "ferry-building",
+      "name": "50 California Street",
+      "heightM": 148.4,
+      "sourceIds": [
+        "way/32612484"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/50-california-street/9929",
+      "localLidarP995M": 157.41,
+      "referenceFloors": 37,
+      "referencePoint": [
+        -122.39744,
+        37.794083
+      ],
+      "osmPartIds": [
+        "way/944093113"
+      ]
+    },
+    {
+      "rank": 29,
+      "district": "salesforce-transbay",
+      "name": "555 Mission Street",
+      "heightM": 148.4,
+      "sourceIds": [
+        "way/80296761"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/555-mission-street/9085",
+      "localLidarP995M": 148.72,
+      "referenceFloors": 33,
+      "referencePoint": [
+        -122.3985507,
+        37.78853
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 30,
+      "district": "yerba-buena",
+      "name": "St. Regis Museum Tower",
+      "heightM": 147.5,
+      "sourceIds": [
+        "way/436648188"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/st-regis-san-francisco/9930",
+      "localLidarP995M": 145.78,
+      "referenceFloors": 42,
+      "referencePoint": [
+        -122.40133,
+        37.786359
+      ],
+      "osmPartIds": [
+        "way/436648187"
+      ]
+    },
+    {
+      "rank": 31,
+      "district": "ferry-building",
+      "name": "100 Pine Center",
+      "heightM": 145.1,
+      "sourceIds": [
+        "way/944025918"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/100-pine-center/12689",
+      "localLidarP995M": 146.12,
+      "referenceFloors": 34,
+      "referencePoint": [
+        -122.399003,
+        37.79261
+      ],
+      "osmPartIds": [
+        "way/32946479"
+      ]
+    },
+    {
+      "rank": 32,
+      "district": "salesforce-transbay",
+      "name": "45 Fremont Street",
+      "heightM": 145.0,
+      "sourceIds": [
+        "way/32946535"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/45-fremont-center/12690",
+      "localLidarP995M": 146.63,
+      "referenceFloors": 34,
+      "referencePoint": [
+        -122.397162,
+        37.791237
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 33,
+      "district": "salesforce-transbay",
+      "name": "333 Market Street",
+      "heightM": 144.0,
+      "sourceIds": [
+        "way/288505729"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/333-market-building/12691",
+      "localLidarP995M": 146.22,
+      "referenceFloors": 33,
+      "referencePoint": [
+        -122.39742,
+        37.791945
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 34,
+      "district": "transamerica",
+      "name": "650 California Street",
+      "heightM": 142.0,
+      "sourceIds": [
+        "way/260520160"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/650-california-street/12775",
+      "localLidarP995M": 159.39,
+      "referenceFloors": 33,
+      "referencePoint": [
+        -122.405216,
+        37.79287
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 35,
+      "district": "salesforce-transbay",
+      "name": "100 First Plaza",
+      "heightM": 136.2,
+      "sourceIds": [
+        "way/91626348"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/100-first-plaza/12780",
+      "localLidarP995M": 120.9,
+      "referenceFloors": 27,
+      "referencePoint": [
+        -122.39756,
+        37.789297
+      ],
+      "osmPartIds": [
+        "way/1410929341"
+      ]
+    },
+    {
+      "rank": 36,
+      "district": "salesforce-transbay",
+      "name": "340 Fremont Street",
+      "heightM": 134.1,
+      "sourceIds": [
+        "way/359267373"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/340-fremont-street/17150",
+      "localLidarP995M": 133.44,
+      "referenceFloors": 40,
+      "referencePoint": [
+        -122.3928,
+        37.78703
+      ],
+      "osmPartIds": [
+        "way/945361243"
+      ]
+    },
+    {
+      "rank": 37,
+      "district": "ferry-building",
+      "name": "One California",
+      "heightM": 133.5,
+      "sourceIds": [
+        "way/32612471"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/one-california/12783",
+      "localLidarP995M": 136.62,
+      "referenceFloors": 32,
+      "referencePoint": [
+        -122.397213,
+        37.793225
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 38,
+      "district": "yerba-buena",
+      "name": "San Francisco Marriott Marquis",
+      "heightM": 132.9,
+      "sourceIds": [
+        "relation/6483285"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/san-francisco-marriott/12790",
+      "localLidarP995M": 128.94,
+      "referenceFloors": 39,
+      "referencePoint": [
+        -122.404299,
+        37.785381
+      ],
+      "osmPartIds": [
+        "way/436648569"
+      ]
+    },
+    {
+      "rank": 39,
+      "district": "yerba-buena",
+      "name": "140 New Montgomery",
+      "heightM": 132.7,
+      "sourceIds": [
+        "way/80296766"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/140-new-montgomery-street/12796",
+      "localLidarP995M": 131.43,
+      "referenceFloors": 26,
+      "referencePoint": [
+        -122.400012,
+        37.786735
+      ],
+      "osmPartIds": [
+        "way/684195506"
+      ]
+    },
+    {
+      "rank": 40,
+      "district": "montgomery-market",
+      "name": "Russ Building",
+      "heightM": 132.6,
+      "sourceIds": [
+        "way/129142347"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/russ-building/12795",
+      "localLidarP995M": 131.23,
+      "referenceFloors": 32,
+      "referencePoint": [
+        -122.402733,
+        37.791426
+      ],
+      "osmPartIds": [
+        "way/1091964672"
+      ]
+    },
+    {
+      "rank": 41,
+      "district": "salesforce-transbay",
+      "name": "500 Folsom",
+      "heightM": 132.6,
+      "sourceIds": [
+        "way/438098525"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/500-folsom/16460",
+      "localLidarP995M": 135.95,
+      "referenceFloors": 42,
+      "referencePoint": [
+        -122.39511,
+        37.78727
+      ],
+      "osmPartIds": [
+        "way/693629259"
+      ]
+    },
+    {
+      "rank": 42,
+      "district": "yerba-buena",
+      "name": "415 Natoma Street",
+      "heightM": 132.6,
+      "sourceIds": [
+        "way/1122226053"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/415-natoma-street/18747",
+      "localLidarP995M": 140.59,
+      "referenceFloors": 25,
+      "referencePoint": [
+        -122.40587,
+        37.7814
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 43,
+      "district": "salesforce-transbay",
+      "name": "Jasper",
+      "heightM": 131.0,
+      "sourceIds": [
+        "way/227689990"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/jasper/15456",
+      "localLidarP995M": 131.44,
+      "referenceFloors": 39,
+      "referencePoint": [
+        -122.39375,
+        37.785853
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 44,
+      "district": "rincon-hill",
+      "name": "MIRA",
+      "heightM": 130.0,
+      "sourceIds": [
+        "way/939499092",
+        "way/693630796"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/mira/17166",
+      "localLidarP995M": 131.09,
+      "note": "MIRA includes way/693630796, tagged building:part, inside way/939499092. Both footprints represent one tower.",
+      "referenceFloors": 39,
+      "referencePoint": [
+        -122.3915,
+        37.79012
+      ],
+      "osmPartIds": [
+        "way/693630796"
+      ]
+    },
+    {
+      "rank": 45,
+      "district": "transamerica",
+      "name": "505 Montgomery Street",
+      "heightM": 129.5,
+      "sourceIds": [
+        "way/260925344"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/505-montgomery/20781",
+      "localLidarP995M": 117.88,
+      "referenceFloors": 24,
+      "referencePoint": [
+        -122.40336,
+        37.793983
+      ],
+      "osmPartIds": [
+        "way/1279459283",
+        "way/1279459284"
+      ]
+    },
+    {
+      "rank": 46,
+      "district": "market-van-ness",
+      "name": "Fifteen Fifty",
+      "heightM": 128.6,
+      "sourceIds": [
+        "way/693627612"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/fifteen-fifty/41760",
+      "localLidarP995M": 128.46,
+      "referenceFloors": 37,
+      "referencePoint": [
+        -122.418341,
+        37.773755
+      ],
+      "osmPartIds": [
+        "way/945365790"
+      ]
+    },
+    {
+      "rank": 47,
+      "district": "salesforce-transbay",
+      "name": "JPMorgan Chase Building",
+      "heightM": 128.0,
+      "sourceIds": [
+        "way/79377216"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/jpmorgan-chase-building/12797",
+      "localLidarP995M": 129.16,
+      "referenceFloors": 31,
+      "referencePoint": [
+        -122.39947,
+        37.788805
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 48,
+      "district": "rincon-hill",
+      "name": "The Infinity II",
+      "heightM": 128.0,
+      "sourceIds": [
+        "way/421816061"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/san-francisco/the-infinity-ii/12776/",
+      "localLidarP995M": 128.96,
+      "referenceFloors": 41,
+      "referencePoint": [
+        -122.390644,
+        37.789427
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 49,
+      "district": "yerba-buena",
+      "name": "The Paramount",
+      "heightM": 127.4,
+      "sourceIds": [
+        "way/160673823"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/the-paramount/12798",
+      "localLidarP995M": 128.82,
+      "referenceFloors": 40,
+      "referencePoint": [
+        -122.401956,
+        37.786728
+      ],
+      "osmPartIds": [
+        "way/436648859"
+      ]
+    },
+    {
+      "rank": 50,
+      "district": "salesforce-transbay",
+      "name": "Providian Financial Building",
+      "heightM": 127.0,
+      "sourceIds": [
+        "way/32862919"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/providian-financial-building/12799",
+      "localLidarP995M": 136.46,
+      "referenceFloors": 30,
+      "referencePoint": [
+        -122.395006,
+        37.791244
+      ],
+      "osmPartIds": [
+        "way/616813259"
+      ]
+    },
+    {
+      "rank": 51,
+      "district": "ferry-building",
+      "name": "Two Embarcadero Center",
+      "heightM": 126.0,
+      "sourceIds": [
+        "way/32612520"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/two-embarcadero-center/12800",
+      "localLidarP995M": 127.29,
+      "referenceFloors": 31,
+      "referencePoint": [
+        -122.398478,
+        37.794998
+      ],
+      "osmPartIds": [
+        "way/944870410"
+      ],
+      "initialLandmarkId": "two-embarcadero-center"
+    },
+    {
+      "rank": 52,
+      "district": "ferry-building",
+      "name": "Three Embarcadero Center",
+      "heightM": 126.0,
+      "sourceIds": [
+        "way/32612538"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/three-embarcadero-center/12801",
+      "localLidarP995M": 127.71,
+      "referenceFloors": 31,
+      "referencePoint": [
+        -122.397368,
+        37.795136
+      ],
+      "osmPartIds": [
+        "way/944870408"
+      ],
+      "initialLandmarkId": "three-embarcadero-center"
+    },
+    {
+      "rank": 53,
+      "district": "salesforce-transbay",
+      "name": "350 Mission Street",
+      "heightM": 125.9,
+      "sourceIds": [
+        "way/226514310"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/350-mission-street/2929",
+      "localLidarP995M": 128.31,
+      "referenceFloors": 27,
+      "referencePoint": [
+        -122.3967,
+        37.790877
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 54,
+      "district": "montgomery-market",
+      "name": "595 Market Street",
+      "heightM": 125.0,
+      "sourceIds": [
+        "way/941649701"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/595-market-street/12811",
+      "localLidarP995M": 131.73,
+      "referenceFloors": 30,
+      "referencePoint": [
+        -122.400812,
+        37.789252
+      ],
+      "osmPartIds": [
+        "way/32946637"
+      ]
+    },
+    {
+      "rank": 55,
+      "district": "salesforce-transbay",
+      "name": "123 Mission Street",
+      "heightM": 124.0,
+      "sourceIds": [
+        "way/192026933"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/123-mission-building/12812",
+      "localLidarP995M": 126.78,
+      "referenceFloors": 29,
+      "referencePoint": [
+        -122.394483,
+        37.791853
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 56,
+      "district": "montgomery-market",
+      "name": "101 Montgomery",
+      "heightM": 123.0,
+      "sourceIds": [
+        "way/132125159"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/101-montgomery-street/12813",
+      "localLidarP995M": 125.0,
+      "referenceFloors": 28,
+      "referencePoint": [
+        -122.402517,
+        37.790443
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 57,
+      "district": "transamerica",
+      "name": "275 Battery Street",
+      "heightM": 123.0,
+      "sourceIds": [
+        "way/32947500"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/embarcadero-center-west/12803",
+      "localLidarP995M": 126.89,
+      "referenceFloors": 33,
+      "referencePoint": [
+        -122.400463,
+        37.793863
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 58,
+      "district": "market-van-ness",
+      "name": "100 Van Ness Avenue",
+      "heightM": 122.0,
+      "sourceIds": [
+        "way/35174722"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/100-van-ness/17628",
+      "localLidarP995M": 127.09,
+      "referenceFloors": 30,
+      "referencePoint": [
+        -122.41919,
+        37.7767243
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 59,
+      "district": "union-square",
+      "name": "Westin-St. Francis Hotel Tower",
+      "heightM": 121.9,
+      "sourceIds": [
+        "way/332378158"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/westin-st-francis-hotel-tower/17629",
+      "localLidarP995M": 192.12,
+      "referenceFloors": 32,
+      "referencePoint": [
+        -122.409309,
+        37.787701
+      ],
+      "osmPartIds": [
+        "way/435582543"
+      ]
+    },
+    {
+      "rank": 60,
+      "district": "rincon-hill",
+      "name": "LUMINA I",
+      "heightM": 121.9,
+      "sourceIds": [
+        "way/1328554757"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/lumina-i/15454",
+      "towerPartId": "way/421816060",
+      "sharedPodium": "way/1328554757",
+      "localLidarP995M": 132.77,
+      "referenceFloors": 42,
+      "referencePoint": [
+        -122.392256,
+        37.788696
+      ],
+      "osmPartIds": [
+        "way/421816060"
+      ]
+    },
+    {
+      "rank": 61,
+      "district": "salesforce-transbay",
+      "name": "399 Fremont Street",
+      "heightM": 121.9,
+      "sourceIds": [
+        "way/251587650"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/399-fremont/17439",
+      "localLidarP995M": 138.25,
+      "referenceFloors": 42,
+      "referencePoint": [
+        -122.392097,
+        37.787132
+      ],
+      "osmPartIds": [
+        "way/436648437"
+      ]
+    },
+    {
+      "rank": 62,
+      "district": "ferry-building",
+      "name": "One Maritime Plaza",
+      "heightM": 121.3,
+      "sourceIds": [
+        "way/28240176"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/one-maritime-plaza/12805",
+      "localLidarP995M": 121.6,
+      "referenceFloors": 25,
+      "referencePoint": [
+        -122.399231,
+        37.795593
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 63,
+      "district": "yerba-buena",
+      "name": "Four Seasons Hotel & Residences",
+      "heightM": 121.3,
+      "sourceIds": [
+        "way/149332498"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/four-seasons-hotel-residences/15324",
+      "localLidarP995M": 130.69,
+      "referenceFloors": 40,
+      "referencePoint": [
+        -122.404495,
+        37.78632
+      ],
+      "osmPartIds": [
+        "way/435591307"
+      ]
+    },
+    {
+      "rank": 64,
+      "district": "market-van-ness",
+      "name": "8 NEMA",
+      "heightM": 118.0,
+      "sourceIds": [
+        "way/285840933"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/8-nema/16340",
+      "localLidarP995M": 117.87,
+      "referenceFloors": 37,
+      "referencePoint": [
+        -122.417378,
+        37.776041
+      ],
+      "osmPartIds": [
+        "way/679283973"
+      ]
+    },
+    {
+      "rank": 65,
+      "district": "montgomery-market",
+      "name": "33 New Montgomery",
+      "heightM": 116.5,
+      "sourceIds": [
+        "way/79377223"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/33-new-montgomery/26570",
+      "localLidarP995M": 102.87,
+      "referenceFloors": 21,
+      "referencePoint": [
+        -122.40141,
+        37.78858
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 66,
+      "district": "salesforce-transbay",
+      "name": "Spera SF",
+      "heightM": 115.8,
+      "sourceIds": [
+        "way/441638842"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/33-tehama/20613",
+      "localLidarP995M": 116.62,
+      "referenceFloors": 35,
+      "referencePoint": [
+        -122.396286,
+        37.787251
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 67,
+      "district": "salesforce-transbay",
+      "name": "535 Mission Street",
+      "heightM": 115.4,
+      "sourceIds": [
+        "way/127460048"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/535-mission-street/18048",
+      "localLidarP995M": 115.45,
+      "referenceFloors": 26,
+      "referencePoint": [
+        -122.398178,
+        37.788952
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 68,
+      "district": "montgomery-market",
+      "name": "Shell Building",
+      "heightM": 115.2,
+      "sourceIds": [
+        "way/260282390"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/shell-building/16088",
+      "localLidarP995M": 125.25,
+      "referenceFloors": 29,
+      "referencePoint": [
+        -122.39991,
+        37.791481
+      ],
+      "osmPartIds": [
+        "way/1258748458"
+      ]
+    },
+    {
+      "rank": 69,
+      "district": "transamerica",
+      "name": "456 Montgomery Street",
+      "heightM": 115.2,
+      "sourceIds": [
+        "way/151183779"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/456-montgomery-street/17630",
+      "localLidarP995M": 115.88,
+      "referenceFloors": 26,
+      "referencePoint": [
+        -122.402672,
+        37.793606
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 70,
+      "district": "ferry-building",
+      "name": "388 Market Street",
+      "heightM": 114.3,
+      "sourceIds": [
+        "way/1279504526"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/388-market-street/14158",
+      "localLidarP995M": 114.74,
+      "referenceFloors": 26,
+      "referencePoint": [
+        -122.39817,
+        37.792265
+      ],
+      "osmPartIds": [
+        "way/288505730"
+      ]
+    },
+    {
+      "rank": 71,
+      "district": "yerba-buena",
+      "name": "Hyatt Regency San Francisco Downtown SOMA",
+      "heightM": 114.0,
+      "sourceIds": [
+        "way/118480404"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/the-westin-san-francisco-market-street/17631",
+      "localLidarP995M": 118.95,
+      "referenceFloors": 34,
+      "referencePoint": [
+        -122.4031,
+        37.786598
+      ],
+      "osmPartIds": [
+        "way/436648856"
+      ]
+    },
+    {
+      "rank": 72,
+      "district": "salesforce-transbay",
+      "name": "222 Second Street",
+      "heightM": 112.8,
+      "sourceIds": [
+        "way/80296717"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/222-second-street/17459",
+      "localLidarP995M": 115.17,
+      "referenceFloors": 26,
+      "referencePoint": [
+        -122.398239,
+        37.786346
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 73,
+      "district": "transamerica",
+      "name": "San Francisco Hilton Hotel Financial District",
+      "heightM": 111.3,
+      "sourceIds": [
+        "way/260922316"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/san-francisco-hilton-hotel-financial-district/17634",
+      "localLidarP995M": 95.26,
+      "note": "The local highest surface samples disagree with the published architectural height. Retained for individual review and modeling.",
+      "referenceFloors": 30,
+      "referencePoint": [
+        -122.404224,
+        37.795182
+      ],
+      "osmPartIds": [
+        "way/1092160236"
+      ]
+    },
+    {
+      "rank": 74,
+      "district": "salesforce-transbay",
+      "name": "199 Fremont Street",
+      "heightM": 111.3,
+      "sourceIds": [
+        "way/192883913"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/199-fremont-street/17633",
+      "localLidarP995M": 111.34,
+      "referenceFloors": 27,
+      "referencePoint": [
+        -122.394783,
+        37.789978
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 75,
+      "district": "ferry-building",
+      "name": "Steuart Tower",
+      "heightM": 111.0,
+      "sourceIds": [
+        "way/132238424"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/steuart-tower/16109",
+      "towerPartId": "way/132238431",
+      "sharedPodium": "way/132238424",
+      "localLidarP995M": 120.7,
+      "referenceFloors": 27,
+      "referencePoint": [
+        -122.393822,
+        37.793301
+      ],
+      "osmPartIds": [
+        "way/132238431"
+      ]
+    },
+    {
+      "rank": 76,
+      "district": "montgomery-market",
+      "name": "88 Kearny Street",
+      "heightM": 110.6,
+      "sourceIds": [
+        "relation/3492880"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/88-kearny-street/32347",
+      "localLidarP995M": 100.64,
+      "referenceFloors": 22,
+      "referencePoint": [
+        -122.40337,
+        37.788688
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 77,
+      "district": "transamerica",
+      "name": "Two Transamerica Plaza",
+      "heightM": 110.3,
+      "sourceIds": [
+        "way/32859283"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/two-transamerica-plaza/32343",
+      "localLidarP995M": 79.5,
+      "ownerUrl": "https://www.shvo.com/portfolio/transamerica-pyramid-center/",
+      "note": "The completed 20-storey 505 Sansome tower is reported as 362 ft by the property owner. OSM has 74 m and local lidar peaks at 79.9 m. The discrepancy is unresolved. Retain this target conservatively.",
+      "referenceFloors": 20,
+      "referencePoint": [
+        -122.401836,
+        37.795092
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 78,
+      "district": "montgomery-market",
+      "name": "180 Montgomery Street",
+      "heightM": 109.8,
+      "sourceIds": [
+        "way/132125163"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/180-montgomery-street/39286",
+      "localLidarP995M": 112.94,
+      "referenceFloors": 25,
+      "referencePoint": [
+        -122.40208,
+        37.7907923
+      ],
+      "osmPartIds": [
+        "way/942665596"
+      ]
+    },
+    {
+      "rank": 79,
+      "district": "transamerica",
+      "name": "425 California Street",
+      "heightM": 109.4,
+      "sourceIds": [
+        "way/260283289"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/425-california-street/17636",
+      "localLidarP995M": 113.78,
+      "referenceFloors": 27,
+      "referencePoint": [
+        -122.401375,
+        37.79277
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 80,
+      "district": "montgomery-market",
+      "name": "100 Montgomery Street",
+      "heightM": 108.5,
+      "sourceIds": [
+        "way/132125166"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/100-montgomery-street/17638",
+      "localLidarP995M": 111.65,
+      "referenceFloors": 25,
+      "referencePoint": [
+        -122.40188,
+        37.7903143
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 81,
+      "district": "union-square",
+      "name": "Grand Hyatt San Francisco",
+      "heightM": 108.2,
+      "sourceIds": [
+        "way/32863494"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/grand-hyatt-san-francisco/17637",
+      "localLidarP995M": 140.55,
+      "referenceFloors": 35,
+      "referencePoint": [
+        -122.407247,
+        37.789132
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 82,
+      "district": "salesforce-transbay",
+      "name": "101 Second Street",
+      "heightM": 108.0,
+      "sourceIds": [
+        "way/80296740"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/101-second-street/16102",
+      "localLidarP995M": 111.39,
+      "referenceFloors": 26,
+      "referencePoint": [
+        -122.399055,
+        37.788101
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 83,
+      "district": "market-van-ness",
+      "name": "Fox Plaza",
+      "heightM": 107.9,
+      "sourceIds": [
+        "way/33790323"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/fox-plaza/17635",
+      "localLidarP995M": 110.55,
+      "referenceFloors": 29,
+      "referencePoint": [
+        -122.417679,
+        37.77705
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 84,
+      "district": "transamerica",
+      "name": "580 California Street",
+      "heightM": 107.0,
+      "sourceIds": [
+        "way/148741786"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/580-california-street/17640",
+      "localLidarP995M": 102.58,
+      "referenceFloors": 23,
+      "referencePoint": [
+        -122.404144,
+        37.792927
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 85,
+      "district": "union-square",
+      "name": "450 Sutter Street",
+      "heightM": 106.7,
+      "sourceIds": [
+        "way/1186086081"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/450-sutter-street/17642",
+      "localLidarP995M": 111.97,
+      "referenceFloors": 26,
+      "referencePoint": [
+        -122.407852,
+        37.789551
+      ],
+      "osmPartIds": [
+        "way/32946778"
+      ]
+    },
+    {
+      "rank": 86,
+      "district": "union-square",
+      "name": "Parc 55 San Francisco",
+      "heightM": 106.7,
+      "sourceIds": [
+        "way/288512967"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/parc-55-san-francisco/26564",
+      "localLidarP995M": 105.56,
+      "referenceFloors": 32,
+      "referencePoint": [
+        -122.408936,
+        37.785084
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 87,
+      "district": "rincon-hill",
+      "name": "The Infinity I",
+      "heightM": 106.7,
+      "sourceIds": [
+        "way/421816062"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/the-infinity-i/12777",
+      "localLidarP995M": 113.37,
+      "referenceFloors": 35,
+      "referencePoint": [
+        -122.391388,
+        37.789345
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 88,
+      "district": "rincon-hill",
+      "name": "LUMINA II",
+      "heightM": 106.7,
+      "sourceIds": [
+        "way/1328554757"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/lumina-ii/15455",
+      "towerPartId": "way/421816059",
+      "sharedPodium": "way/1328554757",
+      "localLidarP995M": 115.11,
+      "referenceFloors": 37,
+      "referencePoint": [
+        -122.391495,
+        37.788738
+      ],
+      "osmPartIds": [
+        "way/421816059"
+      ]
+    },
+    {
+      "rank": 89,
+      "district": "transamerica",
+      "name": "601 California Street",
+      "heightM": 106.4,
+      "sourceIds": [
+        "way/32859640"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/601-california-street/17641",
+      "localLidarP995M": 126.29,
+      "referenceFloors": 22,
+      "referencePoint": [
+        -122.404724,
+        37.792309
+      ],
+      "osmPartIds": [
+        "way/1244281564"
+      ]
+    },
+    {
+      "rank": 90,
+      "district": "union-square",
+      "name": "Hilton San Francisco Union Square Tower II",
+      "heightM": 106.0,
+      "sourceIds": [
+        "way/700791868"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/hilton-san-francisco-union-square-tower-ii/17561",
+      "towerPartId": "way/436647632",
+      "sharedPodium": "way/700791868",
+      "localLidarP995M": 87.64,
+      "note": "The local highest surface samples disagree with the published architectural height. Retained for individual review and modeling.",
+      "referenceFloors": 23,
+      "referencePoint": [
+        -122.410904,
+        37.785851
+      ],
+      "osmPartIds": [
+        "way/436647632"
+      ]
+    },
+    {
+      "rank": 91,
+      "district": "salesforce-transbay",
+      "name": "135 Main Street",
+      "heightM": 103.6,
+      "sourceIds": [
+        "way/192026935"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/135-main-street/17643",
+      "localLidarP995M": 101.1,
+      "referenceFloors": 22,
+      "referencePoint": [
+        -122.394127,
+        37.791534
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 92,
+      "district": "yerba-buena",
+      "name": "The InterContinental San Francisco",
+      "heightM": 103.6,
+      "sourceIds": [
+        "way/256029743"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/the-intercontinental-san-francisco/17149",
+      "localLidarP995M": 106.17,
+      "referenceFloors": 31,
+      "referencePoint": [
+        -122.40484,
+        37.781872
+      ],
+      "osmPartIds": [
+        "way/940199783"
+      ]
+    },
+    {
+      "rank": 93,
+      "district": "montgomery-market",
+      "name": "71 Stevenson Street",
+      "heightM": 103.0,
+      "sourceIds": [
+        "way/149840694"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
+      "localLidarP995M": 113.27,
+      "referenceFloors": 26,
+      "referencePoint": [
+        -122.399673,
+        37.789349
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 94,
+      "district": "rincon-hill",
+      "name": "Bridgeview",
+      "heightM": 101.4,
+      "sourceIds": [
+        "way/1474572306"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/bridgeview/17520",
+      "localLidarP995M": 79.11,
+      "note": "The local highest surface samples disagree with the published architectural height. Retained for individual review and modeling.",
+      "referenceFloors": 26,
+      "referencePoint": [
+        -122.391113,
+        37.787064
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 95,
+      "district": "russian-hill",
+      "name": "Royal Towers Apartments",
+      "heightM": 100.6,
+      "sourceIds": [
+        "way/257026417"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/royal-towers-apartments/17646",
+      "localLidarP995M": 123.13,
+      "referenceFloors": 24,
+      "referencePoint": [
+        -122.413094,
+        37.79871
+      ],
+      "osmPartIds": [
+        "way/940057617"
+      ]
+    },
+    {
+      "rank": 96,
+      "district": "montgomery-market",
+      "name": "KPMG Building",
+      "heightM": 100.6,
+      "sourceIds": [
+        "way/79377189"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/55-second-street/13995",
+      "localLidarP995M": 111.77,
+      "referenceFloors": 25,
+      "referencePoint": [
+        -122.400352,
+        37.788742
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 97,
+      "district": "ferry-building",
+      "name": "150 California Street",
+      "heightM": 100.6,
+      "sourceIds": [
+        "way/1279447597"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/150-california-street/17647",
+      "localLidarP995M": 101.24,
+      "referenceFloors": 23,
+      "referencePoint": [
+        -122.398445,
+        37.793621
+      ],
+      "osmPartIds": [
+        "way/260288462"
+      ]
+    },
+    {
+      "rank": 98,
+      "district": "union-square",
+      "name": "San Francisco Marriott Union Square",
+      "heightM": 100.3,
+      "sourceIds": [
+        "way/32946774"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/san-francisco-marriott-union-square/19522",
+      "localLidarP995M": 98.49,
+      "referenceFloors": 29,
+      "referencePoint": [
+        -122.408346,
+        37.7894795
+      ],
+      "osmPartIds": []
+    },
+    {
+      "rank": 99,
+      "district": "montgomery-market",
+      "name": "225 Bush Street",
+      "heightM": 100.0,
+      "sourceIds": [
+        "way/942665601"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/225-bush-street/20780",
+      "localLidarP995M": 100.7,
+      "referenceFloors": 22,
+      "referencePoint": [
+        -122.401344,
+        37.790871
+      ],
+      "osmPartIds": [
+        "way/260288933"
+      ]
+    },
+    {
+      "rank": 100,
+      "district": "salesforce-transbay",
+      "name": "50 Beale Street",
+      "heightM": 100.0,
+      "sourceIds": [
+        "way/256065251"
+      ],
+      "heightUrl": "https://www.skyscrapercenter.com/building/bechtel-building/18829",
+      "localLidarP995M": 103.23,
+      "referenceFloors": 23,
+      "referencePoint": [
+        -122.396535,
+        37.7912903
+      ],
+      "osmPartIds": []
+    }
+  ],
+  "reviewedExceptions": [
+    {
+      "sourceIds": [
+        "way/260291408"
+      ],
+      "name": "58 Main Street",
+      "reason": "Three-storey parking garage next to the PG&E tower. All five lidar samples above 100 m fall within 2.8 m of the adjacent footprint. Maximum with a 3 m inset is 23.2 m. Reject the 151 m tag.",
+      "source": "https://archives.sfplanning.org/CDG/docs/transit_center/Survey_A_and_B_forms.pdf#page=9",
+      "correctedHeightM": 18.65,
+      "correctionAppliesTo": "way/260291408",
+      "heightSource": "USGS 3DEP CA_SanFrancisco_1_B23. Median ground-relative return across the three-storey garage.",
+      "lidarSource": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    },
+    {
+      "sourceIds": [
+        "way/436648857"
+      ],
+      "name": "Mission Street beside The Paramount",
+      "reason": "Overture gives 100.6 m. All returns above 100 m fall within 4.2 m of The Paramount. A 5 m inset peaks at 31.0 m. No independent tower identified.",
+      "correctedHeightM": 24.1,
+      "correctionAppliesTo": "way/436648857",
+      "heightSource": "USGS 3DEP CA_SanFrancisco_1_B23. Median ground-relative return after five-metre inward offset to avoid the adjoining Paramount tower.",
+      "lidarSource": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    },
+    {
+      "sourceIds": [
+        "way/256487870"
+      ],
+      "name": "Post Street",
+      "reason": "105 m OSM tag conflicts with local lidar maximum 31.82 m. Possible imperial unit error.",
+      "correctedHeightM": 30.97,
+      "correctionAppliesTo": "way/256487870",
+      "heightSource": "USGS 3DEP CA_SanFrancisco_1_B23. 99th percentile of unclassified returns minus 63.3 m local grade.",
+      "lidarSource": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    },
+    {
+      "sourceIds": [
+        "way/159280395",
+        "way/1410934053"
+      ],
+      "name": "Central Plaza",
+      "reason": "96.9 m architectural height. Overture 98.1 m, municipal median 95.7 m. Reject isolated 160 m part height.",
+      "source": "https://www.skyscrapercenter.com/building/central-plaza/24155",
+      "correctedHeightM": 96.9,
+      "correctionAppliesTo": "way/159280395",
+      "heightSource": "CVU / The Skyscraper Center, architectural height"
+    },
+    {
+      "sourceIds": [
+        "way/256042681",
+        "way/165846556",
+        "relation/2210469"
+      ],
+      "name": "McAllister Tower and nearby low-rise",
+      "reason": "94.5 m architectural height. Local lidar maxima 98.81 and 46.15 m. No second tower.",
+      "source": "https://www.skyscrapercenter.com/building/mcallister-tower-apartments/26571",
+      "correctedHeightM": 94.5,
+      "correctionAppliesTo": "way/256042681",
+      "heightSource": "CVU / The Skyscraper Center, architectural height"
+    },
+    {
+      "sourceIds": [
+        "way/32946577"
+      ],
+      "name": "555 Market Street",
+      "reason": "94.8 m architectural height. Local maximum 99.86 m.",
+      "source": "https://www.skyscrapercenter.com/building/555-market-street/32341",
+      "correctedHeightM": 94.8,
+      "correctionAppliesTo": "way/32946577",
+      "heightSource": "CVU / The Skyscraper Center, architectural height"
+    },
+    {
+      "sourceIds": [
+        "way/32859357"
+      ],
+      "name": "Bank of America Center Annex",
+      "reason": "94.2 m architectural height. Local maximum 91.97 m.",
+      "source": "https://www.skyscrapercenter.com/building/bank-of-america-center-annex-building/32342",
+      "correctedHeightM": 94.2,
+      "correctionAppliesTo": "way/32859357",
+      "heightSource": "CVU / The Skyscraper Center, architectural height"
+    },
+    {
+      "sourceIds": [
+        "way/256072715"
+      ],
+      "name": "Montgomery-Washington Tower",
+      "reason": "91.5 m architectural height. Local maximum 97.91 m.",
+      "source": "https://www.skyscrapercenter.com/building/montgomery-washington-tower/32338",
+      "correctedHeightM": 91.5,
+      "correctionAppliesTo": "way/256072715",
+      "heightSource": "CVU / The Skyscraper Center, architectural height"
+    },
+    {
+      "sourceIds": [
+        "way/103538672",
+        "way/308162685"
+      ],
+      "name": "1455 Market Street",
+      "reason": "96 m architectural height. The local roof surface is near 97 m.",
+      "source": "https://www.skyscrapercenter.com/building/1455-market-street/32372",
+      "correctedHeightM": 96,
+      "correctionAppliesTo": "way/103538672",
+      "heightSource": "CVU / The Skyscraper Center, architectural height"
+    },
+    {
+      "sourceIds": [
+        "way/197462674",
+        "way/436473931"
+      ],
+      "name": "Holiday Inn Golden Gateway",
+      "reason": "81 m architectural height. Local maximum 84.07 m.",
+      "source": "https://www.skyscrapercenter.com/building/wd/41751",
+      "correctedHeightM": 81,
+      "correctionAppliesTo": "way/197462674",
+      "heightSource": "CVU / The Skyscraper Center, architectural height"
+    },
+    {
+      "sourceIds": [
+        "relation/16217497",
+        "way/436477702"
+      ],
+      "name": "Fairmont San Francisco",
+      "reason": "99.1 m architectural height. High localized returns may include rooftop equipment or antennas.",
+      "source": "https://www.skyscrapercenter.com/building/wd/13714",
+      "correctedHeightM": 99.1,
+      "correctionAppliesTo": "relation/16217497",
+      "heightSource": "CVU / The Skyscraper Center, architectural height"
+    },
+    {
+      "sourceIds": [
+        "way/945361247",
+        "way/288647269"
+      ],
+      "name": "The Metropolitan",
+      "reason": "102 m part tag. Local lidar maximum over the tower footprint was 91.21 m relative to parent grade. No corroborating height at or above the threshold.",
+      "correctedHeightM": 85,
+      "correctionAppliesTo": "way/945361247",
+      "heightSource": "OpenStreetMap building:part 260318167 and parent height, scale supported by 3DEP roof returns.",
+      "lidarSource": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    },
+    {
+      "sourceIds": [
+        "relation/3829019"
+      ],
+      "name": "Sutro Tower",
+      "reason": "Broadcast tower, outside the occupied-building count."
+    },
+    {
+      "sourceIds": [
+        "way/432712476",
+        "way/432712477"
+      ],
+      "name": "San Francisco–Oakland Bay Bridge",
+      "reason": "Bridge support towers, outside the occupied-building count."
+    },
+    {
+      "sourceIds": [
+        "way/1560010162",
+        "way/1560010163",
+        "way/1560010164",
+        "way/1560010165",
+        "way/1560010167"
+      ],
+      "name": "Golden Gate Bridge",
+      "reason": "Bridge structures, outside the occupied-building count. Bridge refinement is a separate requirement."
+    }
+  ]
+}

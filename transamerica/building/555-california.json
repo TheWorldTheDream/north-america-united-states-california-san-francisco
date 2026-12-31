@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-555-california",
+  "slug": "555-california",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/transamerica",
+  "adcode": "06075",
+  "name": "加利福尼亚街555号",
+  "nameEn": "555 California Street",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40371221396701,
+    "lat": 37.79211331623335,
+    "baseAltM": 14.797,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      288511106
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "555 California Street",
+    "architect": "SOM / Wurster, Bernardi & Emmons",
+    "architecturalHeightM": 237.4,
+    "floors": 52,
+    "structuralSystem": "Steel frame with dark granite spandrels and bronze-tinted vertical bay windows.",
+    "keyFeaturesVerified": [
+      "Deep brown, narrow projecting corner piers. The central crown extends above two successively lower shoulder levels.",
+      "The long facade has alternating sawtooth modules and a band of doubled service windows above the midpoint. A compact row of roof plant crests rises above the parapet."
+    ],
+    "modelAssumptions": [
+      "Published CVU architectural height and floors supersede generic OSM labels. Point-cloud elevations are cross-checks only, not surveyed roof datums.",
+      "Panel spacing, individual interior lights, site furniture and landscaping are representative exterior reconstructions. No image pixels are embedded."
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/555-california-street/1027",
+      "https://www.openstreetmap.org/way/288511106",
+      "https://www.openstreetmap.org/way/1243267628",
+      "https://www.openstreetmap.org/way/1244283832",
+      "https://www.openstreetmap.org/way/1244283833",
+      "https://www.openstreetmap.org/way/1244283834",
+      "https://www.openstreetmap.org/way/1244283835",
+      "https://www.openstreetmap.org/way/1244283836",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    ],
+    "nightLighting": {
+      "signature": "Interpreted office and lobby light, selective warm room occupancy and restrained architectural edge highlights. Exact circuitry not verified.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural"
+      ]
+    },
+    "photoReferences": [
+      {
+        "title": "555 California Street",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/555-california-street/1027",
+        "artistHtml": "© Nathaniel Lindsey",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/78975_500x650.jpg",
+        "license": "Reference only. Photographer rights retained. No image redistributed.",
+        "discoveryMode": "visualReview",
+        "cameraHeightAGLM": null,
+        "observation": "Deep brown, narrow projecting corner piers. The central crown extends above two successively lower shoulder levels.",
+        "cameraView": "Exterior architectural photograph. Camera AGL not established."
+      },
+      {
+        "title": "555 California Street",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/555-california-street/1027",
+        "artistHtml": "© Nate Lindsey",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/8811_500x650.jpg",
+        "license": "Reference only. Photographer rights retained. No image redistributed.",
+        "discoveryMode": "visualReview",
+        "cameraHeightAGLM": null,
+        "observation": "The long facade has alternating sawtooth modules and a band of doubled service windows above the midpoint. A compact row of roof plant crests rises above the parapet.",
+        "cameraView": "Exterior architectural photograph. Camera AGL not established."
+      }
+    ],
+    "surveyCheck": {
+      "count": 5521,
+      "navd88BaseM": 14.797,
+      "heightPercentiles": [
+        94.17,
+        218.22,
+        228.49,
+        235.64,
+        237.39,
+        238.66,
+        240.16
+      ],
+      "sourceTagHeightM": "226 m",
+      "tagLevels": "52",
+      "method": "USGS 3DEP CA San Francisco B23. Vertical NAVD88, Class 1 unclassified LiDAR returns within the full OSM outline minus local DEM at centroid. Percentiles 50/90/95/98/99/99.5/100. Can include plant and adjacent objects."
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/555-california.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/transamerica/landmarks/555-california.glb",
+    "sha256": "3a726833a3bf4e4e53784f5daaa8db8a4a026d54ea3a2c9ab6598550b0730326",
+    "bytes": 5537928,
+    "vertices": 145115,
+    "triangles": 73195,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_led_accent_secondary",
+      "mat_stone_granite_plaza",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_transamerica.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

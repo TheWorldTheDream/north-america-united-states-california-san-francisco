@@ -1,0 +1,901 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "landmarks": [
+    {
+      "id": "575-market-street",
+      "name": "市场街575号（Market Center）",
+      "nameEn": "575 Market Street",
+      "category": "office",
+      "file": "landmarks/575-market-street.glb",
+      "lon": -122.4003788423307,
+      "lat": 37.78954527242663,
+      "baseAltM": 8.422,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 174.7,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        32963382
+      ],
+      "tallBuildingRank": 12,
+      "focusDistanceM": 270.78,
+      "focusYawDeg": 80,
+      "focusPitchDeg": 22,
+      "focusAltM": 106.25,
+      "description": "40-storey concrete and steel office tower; municipal survey identifies smoked glass and white spandrels, eight major bays and a 573ft architectural height.",
+      "descriptionEn": "40-storey concrete and steel office tower; municipal survey identifies smoked glass and white spandrels, eight major bays and a 573ft architectural height.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "8ef39f707a4f5e0b49305b40a7f6a3709d1d7f2332a29cfec12bbdc87b95836d",
+        "bytes": 1878804,
+        "vertices": 49212,
+        "triangles": 24620,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "44-montgomery",
+      "name": "蒙哥马利街44号",
+      "nameEn": "44 Montgomery Street",
+      "category": "office",
+      "file": "landmarks/44-montgomery.glb",
+      "lon": -122.40183270376026,
+      "lat": 37.78970160520611,
+      "baseAltM": 10.699,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 172.3,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        32963370
+      ],
+      "tallBuildingRank": 15,
+      "focusDistanceM": 267.06,
+      "focusYawDeg": 45,
+      "focusPitchDeg": 22,
+      "focusAltM": 107.19,
+      "description": "Modern office tower with strong repetitive vertical framing. The owner identifies John Graham and 42 stories; OSM and tower inventory identify 43.",
+      "descriptionEn": "Modern office tower with strong repetitive vertical framing. The owner identifies John Graham and 42 stories; OSM and tower inventory identify 43.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "e88f03613a7f46e16b3975e1a64154478edcdd0ba918d68c7cf4ce27de9098aa",
+        "bytes": 3351220,
+        "vertices": 87960,
+        "triangles": 43988,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "one-sansome-street",
+      "name": "桑索姆街1号",
+      "nameEn": "One Sansome Street",
+      "category": "office",
+      "file": "landmarks/one-sansome-street.glb",
+      "lon": -122.4011425464332,
+      "lat": 37.79044905298138,
+      "baseAltM": 8.328,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 168.0,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        32963344
+      ],
+      "tallBuildingRank": 17,
+      "focusDistanceM": 260.4,
+      "focusYawDeg": 225,
+      "focusPitchDeg": 22,
+      "focusAltM": 102.41,
+      "description": "Office tower and adjacent historic granite-clad bank conservatory. The bank and tower are separately expressed; OSM part geometry controls their height distinctions.",
+      "descriptionEn": "Office tower and adjacent historic granite-clad bank conservatory. The bank and tower are separately expressed; OSM part geometry controls their height distinctions.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "b999848c45eb789a6bd20ed6cea077b60f8f0374f668acea8ffcc7cbb96965bf",
+        "bytes": 2228956,
+        "vertices": 58430,
+        "triangles": 29218,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "mckesson-plaza",
+      "name": "麦克森广场",
+      "nameEn": "McKesson Plaza",
+      "category": "office",
+      "file": "landmarks/mckesson-plaza.glb",
+      "lon": -122.40265974117139,
+      "lat": 37.788781577077316,
+      "baseAltM": 12.294,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 161.2,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        32946671
+      ],
+      "tallBuildingRank": 20,
+      "focusDistanceM": 249.86,
+      "focusYawDeg": 45,
+      "focusPitchDeg": 22,
+      "focusAltM": 102.57,
+      "description": "38-story modern stone-clad geometric office tower, with distinctive chamfered outline and plaza/transport entrance context.",
+      "descriptionEn": "38-story modern stone-clad geometric office tower, with distinctive chamfered outline and plaza/transport entrance context.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "32f24e0b2685b6e1a517882e38d9d345f1562875e1cf7da0a54b8d4c262bcab1",
+        "bytes": 1991432,
+        "vertices": 52176,
+        "triangles": 26100,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "one-montgomery-tower",
+      "name": "蒙哥马利一号塔楼",
+      "nameEn": "One Montgomery Tower",
+      "category": "office",
+      "file": "landmarks/one-montgomery-tower.glb",
+      "lon": -122.40333696166377,
+      "lat": 37.789191696907615,
+      "baseAltM": 15.297,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 152.4,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        148716020
+      ],
+      "tallBuildingRank": 24,
+      "focusDistanceM": 236.22,
+      "focusYawDeg": 135,
+      "focusPitchDeg": 22,
+      "focusAltM": 100.64,
+      "description": "Steel-framed office tower with warm red-granite cladding, squared tempered glazing and aluminum frames; occupies Post Montgomery Center.",
+      "descriptionEn": "Steel-framed office tower with warm red-granite cladding, squared tempered glazing and aluminum frames; occupies Post Montgomery Center.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "41da8d73841a5321ee07a9a7f2d7d878fbaa1d0a92e3857b007083ada8acf007",
+        "bytes": 2162884,
+        "vertices": 56688,
+        "triangles": 28356,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "333-bush-street",
+      "name": "布什街333号",
+      "nameEn": "333 Bush Street",
+      "category": "office",
+      "file": "landmarks/333-bush-street.glb",
+      "lon": -122.40305471756058,
+      "lat": 37.790594930151165,
+      "baseAltM": 12.018,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 150.9,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        132125167
+      ],
+      "tallBuildingRank": 25,
+      "focusDistanceM": 233.9,
+      "focusYawDeg": 135,
+      "focusPitchDeg": 22,
+      "focusAltM": 96.52,
+      "description": "1986 mixed office/residential tower with distinctive late-modern Postmodern stepped masonry crown. Precisely mapped OSM parts state individual tier floor counts.",
+      "descriptionEn": "1986 mixed office/residential tower with distinctive late-modern Postmodern stepped masonry crown. Precisely mapped OSM parts state individual tier floor counts.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "bd9f2ea118aa0c9a791c570b95c6ae449f230de96a7bea027eae8bc936922cab",
+        "bytes": 3027572,
+        "vertices": 79434,
+        "triangles": 39755,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "russ-building",
+      "name": "拉斯大厦",
+      "nameEn": "Russ Building",
+      "category": "office",
+      "file": "landmarks/russ-building.glb",
+      "lon": -122.40286242494768,
+      "lat": 37.79141915225075,
+      "baseAltM": 10.103,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 132.6,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        129142347
+      ],
+      "tallBuildingRank": 40,
+      "focusDistanceM": 205.53,
+      "focusYawDeg": 225,
+      "focusPitchDeg": 22,
+      "focusAltM": 84.36,
+      "description": "1927 Neo-Gothic stepped office tower, historic stone facade, carved crown and tiered wings.",
+      "descriptionEn": "1927 Neo-Gothic stepped office tower, historic stone facade, carved crown and tiered wings.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "7f8dd3635c5705031820ee668b91fe5b47331015e039bb00055db3dd5fccd141",
+        "bytes": 3817448,
+        "vertices": 100226,
+        "triangles": 50137,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "595-market-street",
+      "name": "市场街595号",
+      "nameEn": "595 Market Street",
+      "category": "office",
+      "file": "landmarks/595-market-street.glb",
+      "lon": -122.40079162938233,
+      "lat": 37.789229154677265,
+      "baseAltM": 9.031,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 125.0,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        941649701
+      ],
+      "tallBuildingRank": 54,
+      "focusDistanceM": 193.75,
+      "focusYawDeg": 10,
+      "focusPitchDeg": 22,
+      "focusAltM": 79.03,
+      "description": "1979 30-storey office tower, white horizontal spandrel ribbons and dark continuous window bands.",
+      "descriptionEn": "1979 30-storey office tower, white horizontal spandrel ribbons and dark continuous window bands.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "29a35372d619c297340a38be88d16d5ea09ccf9a4603892a9f134279ade4225f",
+        "bytes": 1494500,
+        "vertices": 39104,
+        "triangles": 19552,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "101-montgomery",
+      "name": "蒙哥马利街101号",
+      "nameEn": "101 Montgomery",
+      "category": "office",
+      "file": "landmarks/101-montgomery.glb",
+      "lon": -122.40249046549494,
+      "lat": 37.79036477888792,
+      "baseAltM": 10.799,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 123.0,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        132125159
+      ],
+      "tallBuildingRank": 56,
+      "focusDistanceM": 190.65,
+      "focusYawDeg": 315,
+      "focusPitchDeg": 22,
+      "focusAltM": 79.68,
+      "description": "1984 concrete and steel high-rise with bay windows, offset center core and tall narrow plan. Owner describes 29 storeys; source ranking 28.",
+      "descriptionEn": "1984 concrete and steel high-rise with bay windows, offset center core and tall narrow plan. Owner describes 29 storeys; source ranking 28.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "6971b854d04c9a330ce89ec002a8ed2cb8c59caf48c05046220a9846ab6f4d8c",
+        "bytes": 1196268,
+        "vertices": 31254,
+        "triangles": 15632,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "33-new-montgomery",
+      "name": "新蒙哥马利街33号",
+      "nameEn": "33 New Montgomery",
+      "category": "office",
+      "file": "landmarks/33-new-montgomery.glb",
+      "lon": -122.40147263125063,
+      "lat": 37.78864668354355,
+      "baseAltM": 9.644,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 116.5,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        79377223
+      ],
+      "tallBuildingRank": 65,
+      "focusDistanceM": 170,
+      "focusYawDeg": 10,
+      "focusPitchDeg": 22,
+      "focusAltM": 74.88,
+      "description": "1986 L-shaped office tower. SEC property report verifies signature 45-foot high clock tower above the roof; property floor count 20 versus ranking 21.",
+      "descriptionEn": "1986 L-shaped office tower. SEC property report verifies signature 45-foot high clock tower above the roof; property floor count 20 versus ranking 21.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "27364e917fe3bdab3cf9a4a017d183256492dc87d37d5a60ab198f2c7c2e43c0",
+        "bytes": 1085580,
+        "vertices": 28319,
+        "triangles": 14104,
+        "primitives": 7,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "shell-building",
+      "name": "壳牌大厦",
+      "nameEn": "Shell Building",
+      "category": "office",
+      "file": "landmarks/shell-building.glb",
+      "lon": -122.39998015105797,
+      "lat": 37.79157150307181,
+      "baseAltM": 5.173,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 115.2,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        260282390
+      ],
+      "tallBuildingRank": 68,
+      "focusDistanceM": 170,
+      "focusYawDeg": 135,
+      "focusPitchDeg": 22,
+      "focusAltM": 69.69,
+      "description": "1929 Gothic Moderne/Art Deco office tower. Heritage restoration documentation 28 levels, preserved original details, external shell cornice decorations.",
+      "descriptionEn": "1929 Gothic Moderne/Art Deco office tower. Heritage restoration documentation 28 levels, preserved original details, external shell cornice decorations.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "8bada2816bc85287a9ba046576d8de88a0d3161e5d65db2f16a4084375f37659",
+        "bytes": 1989228,
+        "vertices": 52118,
+        "triangles": 26072,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "88-kearny-street",
+      "name": "卡尼街88号",
+      "nameEn": "88 Kearny Street",
+      "category": "office",
+      "file": "landmarks/88-kearny-street.glb",
+      "lon": -122.40334734048876,
+      "lat": 37.788687759982736,
+      "baseAltM": 15.295,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 110.6,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        3492880
+      ],
+      "tallBuildingRank": 76,
+      "focusDistanceM": 170,
+      "focusYawDeg": 45,
+      "focusPitchDeg": 22,
+      "focusAltM": 77.23,
+      "description": "1986 financial-district modern office block with rounded street corner, pale masonry/grid, horizontal bands on corner.",
+      "descriptionEn": "1986 financial-district modern office block with rounded street corner, pale masonry/grid, horizontal bands on corner.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "1628e9583fbcf7a033d73e669cd8be6946bd18406ee757ceb7db41817b559e19",
+        "bytes": 1448288,
+        "vertices": 37840,
+        "triangles": 19066,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "180-montgomery-street",
+      "name": "蒙哥马利街180号",
+      "nameEn": "180 Montgomery Street",
+      "category": "office",
+      "file": "landmarks/180-montgomery-street.glb",
+      "lon": -122.40201552219531,
+      "lat": 37.790747742102006,
+      "baseAltM": 9.116,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 109.8,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        132125163
+      ],
+      "tallBuildingRank": 78,
+      "focusDistanceM": 170,
+      "focusYawDeg": 155,
+      "focusPitchDeg": 22,
+      "focusAltM": 70.6,
+      "description": "1979 contemporary commercial slab with gray projecting horizontal bands and broad dark strip windows.",
+      "descriptionEn": "1979 contemporary commercial slab with gray projecting horizontal bands and broad dark strip windows.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "033b141e46803d1563801e511f9018724d44590b13ae0dbdfeafe48a4d07d941",
+        "bytes": 1016332,
+        "vertices": 26518,
+        "triangles": 13264,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "100-montgomery-street",
+      "name": "蒙哥马利街100号",
+      "nameEn": "100 Montgomery Street",
+      "category": "office",
+      "file": "landmarks/100-montgomery-street.glb",
+      "lon": -122.40187009749164,
+      "lat": 37.790343341661504,
+      "baseAltM": 9.439,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 108.5,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        132125166
+      ],
+      "tallBuildingRank": 80,
+      "focusDistanceM": 170,
+      "focusYawDeg": 65,
+      "focusPitchDeg": 22,
+      "focusAltM": 70.2,
+      "description": "1955 modern office tower with repetitive tall vertical metal/stone fins and glazed window strips.",
+      "descriptionEn": "1955 modern office tower with repetitive tall vertical metal/stone fins and glazed window strips.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "531d969d1323152bb765f7d6c777fe379f429dc503cfac45d2f444315d3805be",
+        "bytes": 1632120,
+        "vertices": 42724,
+        "triangles": 21366,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_concrete_architectural",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "71-stevenson-street",
+      "name": "史蒂文森街71号（Stevenson Place）",
+      "nameEn": "71 Stevenson Street",
+      "category": "office",
+      "file": "landmarks/71-stevenson-street.glb",
+      "lon": -122.39973460962547,
+      "lat": 37.78934362012119,
+      "baseAltM": 7.021,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 103.0,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        149840694
+      ],
+      "tallBuildingRank": 93,
+      "focusDistanceM": 170,
+      "focusYawDeg": 10,
+      "focusPitchDeg": 22,
+      "focusAltM": 64.7,
+      "description": "Stevenson Place, completed 1987 (ranking table reports 1986); postmodern tower shaped by distinctive base, shaft and worked-out crown under San Francisco Downtown Plan. Published counts 24–26 storeys.",
+      "descriptionEn": "Stevenson Place, completed 1987 (ranking table reports 1986); postmodern tower shaped by distinctive base, shaft and worked-out crown under San Francisco Downtown Plan. Published counts 24–26 storeys.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "e25fae56602b217ffd007ac46f1ffc58126e189b6ccf366f88ae9c8677ffda8c",
+        "bytes": 1240884,
+        "vertices": 32382,
+        "triangles": 16210,
+        "primitives": 7,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_metal_anodized_silver",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "kpmg-building",
+      "name": "毕马威大厦",
+      "nameEn": "KPMG Building",
+      "category": "office",
+      "file": "landmarks/kpmg-building.glb",
+      "lon": -122.40033358157602,
+      "lat": 37.788814571024794,
+      "baseAltM": 8.084,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 100.6,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        79377189
+      ],
+      "tallBuildingRank": 96,
+      "focusDistanceM": 170,
+      "focusYawDeg": 10,
+      "focusPitchDeg": 22,
+      "focusAltM": 64.42,
+      "description": "2002 25-storey office tower, granite, green-tinted glazing and aluminum framing; stepped upper structure and historic adjoining lobby/solarium.",
+      "descriptionEn": "2002 25-storey office tower, granite, green-tinted glazing and aluminum framing; stepped upper structure and historic adjoining lobby/solarium.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "c6fda1d955f792ef8d040c3db55262e357620f91fdc5a357be4895f69c80f964",
+        "bytes": 1343020,
+        "vertices": 35104,
+        "triangles": 17594,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    },
+    {
+      "id": "225-bush-street",
+      "name": "布什街225号",
+      "nameEn": "225 Bush Street",
+      "category": "office",
+      "file": "landmarks/225-bush-street.glb",
+      "lon": -122.40130938805632,
+      "lat": 37.79083710122505,
+      "baseAltM": 8.641,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 100.0,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        942665601
+      ],
+      "tallBuildingRank": 99,
+      "focusDistanceM": 170,
+      "focusYawDeg": 155,
+      "focusPitchDeg": 22,
+      "focusAltM": 64.64,
+      "description": "1922 heritage Standard Oil tower in broad rectangular plan, masonry grid and prominent classical cornice, historical offices and lower retail.",
+      "descriptionEn": "1922 heritage Standard Oil tower in broad rectangular plan, masonry grid and prominent classical cornice, historical offices and lower retail.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+      "stats": {
+        "sha256": "88e91f5ff0c97914497f9e355062ddf464913c9f65227b35cb5bc6737f78dcd0",
+        "bytes": 2545760,
+        "vertices": 66766,
+        "triangles": 33392,
+        "primitives": 6,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_stone_travertine_warm",
+          "mat_glass_clear_structural",
+          "mat_glass_clear_structural",
+          "mat_concrete_architectural",
+          "mat_led_accent_secondary"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "USGS 3DEP CA San Francisco 1 B23 EPT",
+      "license": "Public Domain (USGS)",
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "notes": "Class 1 exterior point returns; roof validation only. Classes 7/18 excluded."
+    },
+    {
+      "name": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Original architectural geometry from measured and photo-reviewed sources."
+    }
+  ]
+}

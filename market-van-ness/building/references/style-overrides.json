@@ -1,0 +1,573 @@
+{
+  "schemaVersion": "theworld.building-style-overrides/v1",
+  "regionId": "north-america/united-states/california/san-francisco/market-van-ness",
+  "generatedAt": "2026-12-31T16:07:50Z",
+  "summary": {
+    "totalOverrides": 40,
+    "byArchetype": {
+      "modern_curtain_tower": 22,
+      "residential_balcony_tower": 5,
+      "academic_campus": 2,
+      "heightOnly": 11
+    }
+  },
+  "overrides": {
+    "32945894": {
+      "osmId": "32945894",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "32945902": {
+      "osmId": "32945902",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "33790323": {
+      "osmId": "33790323",
+      "name": "Fox Plaza",
+      "reference": "fox",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 107.9,
+      "heightSource": "See building/fox-plaza.json for the height evidence.",
+      "rationale": "Twilight view shows stacked open balconies above framed office strips, a recessed blue transfer level and pink-violet light down the return beside the narrow end tower."
+    },
+    "35111927": {
+      "osmId": "35111927",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "35111929": {
+      "osmId": "35111929",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "35111933": {
+      "osmId": "35111933",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "35174716": {
+      "osmId": "35174716",
+      "name": "SOMA Self Storage",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "35174721": {
+      "osmId": "35174721",
+      "name": "New Conservatory Theatre Center",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "35174722": {
+      "osmId": "35174722",
+      "name": "",
+      "reference": "van",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 122.0,
+      "heightSource": "See building/100-van-ness.json for the height evidence.",
+      "rationale": "White vertical outlines turn into stepped horizontal bands on the dark curtain glazing. The rooftop has a projecting open steel frame around the service penthouse."
+    },
+    "35176282": {
+      "osmId": "35176282",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "35176284": {
+      "osmId": "35176284",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "103538672": {
+      "osmId": "103538672",
+      "name": "1455 Market St.",
+      "reference": "centre",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 29.3,
+      "heightSource": "USGS 3DEP B23 broad podium return cluster. The low proxy retains the podium. The high model includes the 96 m tower and replaces the parent once.",
+      "architecturalHeightM": 96,
+      "source": "https://www.skyscrapercenter.com/building/1455-market-street/32372",
+      "sourceIds": [
+        "way/103538672",
+        "way/308162685"
+      ],
+      "rationale": "The cream octagonal tower has broad blind returns with horizontal joints. Three smoked-glass bays span each long elevation, with a dark louvred mechanical level beneath a solid parapet. Inverted triangular windows mark the base of the clipped corners."
+    },
+    "148545702": {
+      "osmId": "148545702",
+      "name": "",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "255951622": {
+      "osmId": "255951622",
+      "name": "Firestone",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 10.2,
+      "heightSource": "USGS 3DEP B23 Class 1 P80 inside footprint minus 1 m DTM at centroid. This roof candidate can include vegetation.",
+      "sampleCount": 138
+    },
+    "255958582": {
+      "osmId": "255958582",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 7.121606826782227,
+      "heightSource": "Overture Maps 2026-12-16.0 / Microsoft ML Buildings",
+      "uid": "way/255958582",
+      "gersId": "gers/6b71e276-444d-4320-8397-70801b44b0eb",
+      "osmRecord": "w255958582@10",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "Microsoft ML Buildings",
+        "license": "ODbL-1.0",
+        "record_id": null,
+        "update_time": null,
+        "confidence": 0.998199999332428,
+        "between": null,
+        "provider": "microsoft",
+        "resource": "ml_buildings",
+        "version": "2026-12-04"
+      }
+    },
+    "3437225": {
+      "osmId": "3437225",
+      "name": "Civic Center Hotel",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 16.87,
+      "heightSource": "USGS 3DEP B23 Class 1 P80 inside footprint minus 1 m DTM at centroid. This roof candidate can include vegetation.",
+      "sampleCount": 186
+    },
+    "260500565": {
+      "osmId": "260500565",
+      "name": "Tony's Collision Center",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "284932384": {
+      "osmId": "284932384",
+      "name": "1400 Mission",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "285840933": {
+      "osmId": "285840933",
+      "name": "NEMA North Tower",
+      "reference": "market",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 118.0,
+      "heightSource": "See building/nema-north-tower.json for the height evidence.",
+      "rationale": "Angled glazed planes meet at a recessed vertical slot with narrow balconies. Silver blade edges, stepped parapets and charcoal mid-rise frontage enclose a warmly luminous portal."
+    },
+    "285840934": {
+      "osmId": "285840934",
+      "name": "NEMA South Tower",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "693627612": {
+      "osmId": "693627612",
+      "name": "1550 Mission",
+      "reference": "mission",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 128.6,
+      "heightSource": "See building/fifteen-fifty.json for the height evidence.",
+      "rationale": "White punched masonry grids frame a much darker, folded blue glass recess. The projecting side screens continue past the occupied roof. The ground floor has tall glazing."
+    },
+    "940206079": {
+      "osmId": "940206079",
+      "name": "",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "940206083": {
+      "osmId": "940206083",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 12.1,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/940206083",
+      "gersId": "gers/ea188412-cfe4-4484-aeed-acdb22d4bf51",
+      "osmRecord": "w940206083@4",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "940206084": {
+      "osmId": "940206084",
+      "name": "Argenta",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "940206560": {
+      "osmId": "940206560",
+      "name": "The Bowes Center",
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_brick_academic",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "cornice_parapet",
+      "rationale": "Academic / medical campus -> terracotta brick & pale stone horizontal spandrel banding"
+    },
+    "940206561": {
+      "osmId": "940206561",
+      "name": "The Civic",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_balcony",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "parapet_penthouse",
+      "rationale": "Chinese urban residential community -> recessed glazed balconies & warm evening occupancy"
+    },
+    "1288526233": {
+      "osmId": "1288526233",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1395085601": {
+      "osmId": "1395085601",
+      "name": "Jazzie Collins Apartments",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "1547771521": {
+      "osmId": "1547771521",
+      "name": "The Kelsey Civic Center",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_teal",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+    },
+    "172111614": {
+      "heightM": 15.540487289428711,
+      "heightSource": "Overture Maps 2026-12-16.0 / Microsoft ML Buildings",
+      "uid": "way/172111614",
+      "gersId": "gers/4bd354ac-ad70-4670-a493-6761a0fbed38",
+      "osmRecord": "w172111614@7",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "Microsoft ML Buildings",
+        "license": "ODbL-1.0",
+        "record_id": null,
+        "update_time": null,
+        "confidence": 0.9908000230789185,
+        "between": null,
+        "provider": "microsoft",
+        "resource": "ml_buildings",
+        "version": "2026-12-04"
+      }
+    },
+    "255951609": {
+      "heightM": 14.2,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/255951609",
+      "gersId": "gers/01b9ff36-bcd9-49ed-87fc-8786ca580a88",
+      "osmRecord": "w255951609@2",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "255951615": {
+      "heightM": 12.7,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/255951615",
+      "gersId": "gers/0fe34795-9fb3-409a-9021-74038d21b386",
+      "osmRecord": "w255951615@2",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "255951621": {
+      "heightM": 6.4,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/255951621",
+      "gersId": "gers/067c9e69-8f50-48c2-b289-7efeac1cb3b4",
+      "osmRecord": "w255951621@2",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "255955495": {
+      "heightM": 10.4,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/255955495",
+      "gersId": "gers/84354296-2a14-46f7-bd72-0fa3dc644a48",
+      "osmRecord": "w255955495@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "255955498": {
+      "heightM": 10.8,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/255955498",
+      "gersId": "gers/eec0c983-1d13-4342-86f3-864b8de42c25",
+      "osmRecord": "w255955498@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "260500567": {
+      "heightM": 5.2,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/260500567",
+      "gersId": "gers/892ea85c-d626-461b-80d0-430e38753060",
+      "osmRecord": "w260500567@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "260500572": {
+      "heightM": 12.4,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/260500572",
+      "gersId": "gers/c7a9dfbe-1cd0-4a7e-a59a-210fc1b07e8b",
+      "osmRecord": "w260500572@2",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "260500574": {
+      "heightM": 8.4,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/260500574",
+      "gersId": "gers/8ab2c7e8-0f28-4d4e-8a5a-58c7afc8d647",
+      "osmRecord": "w260500574@2",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "939462518": {
+      "heightM": 10.2,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/939462518",
+      "gersId": "gers/9366bd2b-eee5-47b1-b4bf-b71c0fc75bbe",
+      "osmRecord": "w939462518@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "939462519": {
+      "heightM": 6.4,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/939462519",
+      "gersId": "gers/334d5490-8509-40c8-ae7d-0b32bcfb75da",
+      "osmRecord": "w939462519@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    }
+  }
+}

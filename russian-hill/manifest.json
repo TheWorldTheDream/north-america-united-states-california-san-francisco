@@ -1,0 +1,293 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-0d0bb8d1040b",
+  "id": "north-america/united-states/california/san-francisco/russian-hill",
+  "adcode": "06075",
+  "name": "旧金山市 · 俄国山格林街",
+  "nameEn": "San Francisco · Russian Hill at Green Street",
+  "description": "沿陡峭的格林街，皇家公寓大厦的双翼玻璃塔楼立在多层停车平台上。西侧是格林街899号的拱廊与浅色装饰檐口。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "NAVD88 orthometric"
+  },
+  "origin": {
+    "lon": -122.41305,
+    "lat": 37.7987,
+    "altM": 0.0
+  },
+  "bounds": [
+    -122.4137,
+    37.798,
+    -122.4124,
+    37.7994
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "沿格林街望向皇家公寓大厦",
+      "lon": -122.41145,
+      "lat": 37.80012,
+      "altM": 201.0,
+      "headingDeg": 222,
+      "pitchDeg": -22,
+      "distanceM": 232
+    },
+    "drone": {
+      "name": "沿俄国山北坡向西飞行",
+      "lon": -122.41248,
+      "lat": 37.79912,
+      "altM": 115.652,
+      "headingDeg": 248,
+      "pitchDeg": -6,
+      "endLon": -122.41339,
+      "endLat": 37.79905,
+      "endAltM": 128.523
+    },
+    "drive": {
+      "name": "沿格林街向东下坡",
+      "lon": -122.41358,
+      "lat": 37.798944,
+      "altM": 66.71,
+      "headingDeg": 81,
+      "pitchDeg": -8,
+      "endLon": -122.41254,
+      "endLat": 37.799073,
+      "endAltM": 51.961
+    },
+    "walk": {
+      "name": "格林街南侧人行道",
+      "lon": -122.41361,
+      "lat": 37.798895,
+      "altM": 67.159,
+      "headingDeg": 81,
+      "pitchDeg": -7,
+      "endLon": -122.41323,
+      "endLat": 37.798942,
+      "endAltM": 61.763
+    }
+  },
+  "stats": {
+    "buildingsCount": 37,
+    "buildingsMidCount": 35,
+    "landmarkCutouts": 2,
+    "landmarksCount": 2,
+    "landmarkBuildingsCount": 2,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 17,
+      "dsm": 0,
+      "typology": 0,
+      "reference": 20
+    },
+    "buildingArchetypes": {
+      "residential_balcony_tower": 35
+    },
+    "maxBuildingHeightM": 100.6,
+    "elevationRangeM": [
+      34.767,
+      107.627
+    ],
+    "bytes": {
+      "terrainLow": 279232,
+      "terrainMid": 1328108,
+      "water": 0,
+      "roads": 6468,
+      "buildingsLow": 127984,
+      "buildingsMid": 9229736
+    },
+    "triangles": {
+      "terrainLow": 7120,
+      "terrainMid": 36592,
+      "water": 0,
+      "roads": 44,
+      "buildingsLow": 1420,
+      "buildingsMid": 92941
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "USGS 3DEP CA San Francisco 1 B23 point cloud",
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "notes": "2023 lidar. Class 1 samples within mapped outlines were checked for roof and setback estimates."
+    },
+    {
+      "name": "TheWorld contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Original architecture in metres. Photo observations only. No reference photographs embedded."
+    }
+  ],
+  "waterLevelM": 0.969,
+  "minimumBuildingAreaM2": 0.1,
+  "lighting": {
+    "glassGain": 0.24,
+    "facadeGain": 0.7,
+    "roadGain": 0.39
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-222-second-street",
+  "slug": "222-second-street",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
+  "adcode": "06075",
+  "name": "Second街222号",
+  "nameEn": "222 Second Street",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39824843554304,
+    "lat": 37.78632787855833,
+    "baseAltM": 7.989,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      80296717
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "222 Second Street",
+    "architect": "Thomas Phifer and Partners / Gensler",
+    "architecturalHeightM": 112.8,
+    "floors": 26,
+    "structuralSystem": "Shingled glazed facade around three offset rectilinear office volumes.",
+    "tallBuildingRank": 72,
+    "keyFeaturesVerified": [
+      "CVU architectural height 112.8 m, 26 floors; OSM mapped footprint way/80296717.",
+      "The aerial photograph confirms the broad intermediate terrace. Lidar section measurements in the street grid show upper mass U approx −18 to +17m, V approx −23 to +12m, relative to centroid; this informs the actual outline clipping above 69m. P99.5 114.1m, max 116.9m relative to grade include plant. Published height 112.8 and 26 floors.",
+      "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。"
+    ],
+    "modelAssumptions": [
+      "Deterministic original geometry from complete real-world footprints. Lidar uses unclassified Class 1 returns from EPT; adjacent elements can influence upper percentiles. Estimated visible relief and roof detail follow the independently reviewed photos. Foundation buried into actual 1m USGS NAVD88 ground; individual facade occupancy and night lighting pattern approximated."
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/222-second-street/17459",
+      "https://www.openstreetmap.org/way/80296717",
+      "https://www.heintges.com/featured-projects/222-second-street",
+      "https://commissions.sfplanning.org/cpcpackets/222%202nd%20Street.pdf",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    ],
+    "photoReferences": [
+      {
+        "author": "Nathaniel Lindsey / CVU",
+        "license": "Reference-only; photographer rights retained, no image redistribution",
+        "url": "https://www.skyscrapercenter.com/building/222-second-street/17459",
+        "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79102_500x650.jpg",
+        "observation": "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。",
+        "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Tishman Speyer / CVU",
+        "license": "Reference-only; photographer rights retained, no image redistribution",
+        "url": "https://www.skyscrapercenter.com/building/222-second-street/17459",
+        "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/39502_500x650.jpg",
+        "observation": "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。",
+        "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Mx. Granger",
+        "license": "CC0 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:222_Second_Street_from_Salesforce_Tower.jpg",
+        "observation": "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。",
+        "cameraView": "2025-08-04 tower-level camera 37.789661,-122.396894, file camera heading81°; exact floor/AGL unknown.",
+        "cameraHeightAGLM": null
+      }
+    ],
+    "nightLighting": {
+      "signature": "Individual warm interior window light subsets and architectural envelope lights; approximate original patterns.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/222-second-street.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/salesforce-transbay/landmarks/222-second-street.glb",
+    "sha256": "2c1604c1c569f12c7e0463e6ca23f5f813b46e41efc2f9da8ffbd059ece6de7c",
+    "bytes": 816536,
+    "vertices": 21268,
+    "triangles": 10626,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_salesforce_eight.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

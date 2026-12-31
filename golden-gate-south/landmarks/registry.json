@@ -243,23 +243,23 @@
       ],
       "countsTowardBuildingCoverage": false,
       "heightM": 227.8,
-      "description": "Main span 1,280 m, side spans 343 m each, overall engineering length approximately 2,737 m; Tower height 227 m above water; 27 m deck width with six traffic lanes and separate sidewalks; Mapped tower/pylon/anchorage positions; classified lidar 50-station roadway profile, crossbracing, stiffening trusses, cable/vertical suspenders and Fort Point arch; International Orange paint, continuous warm roadway lamps, tower obstruction lamps and approximate underdeck protective net",
+      "description": "Main span 1,280 m, side spans 343 m each, overall engineering length approximately 2,737 m; Tower height 227 m above water; 27 m deck width with six traffic lanes and separate sidewalks; Mapped tower/pylon/anchorage positions; classified lidar 50-station roadway profile, crossbracing, stiffening trusses, cable/vertical suspenders and Fort Point arch; Painted International Orange steel, stepped Art Deco portal haunches, chevron-shaped transom relief, representative riveted plate splices, double suspenders, I-section stiffening trusses, pedestrian balusters and protective net",
       "author": "TheWorld Contributors (Codex)",
       "generator": "pipeline/build_sf_golden_gate_south.py",
       "license": "CC-BY-4.0",
       "stats": {
-        "vertices": 167692,
-        "triangles": 83822,
-        "primitives": 12,
-        "bytes": 6386212
+        "vertices": 236656,
+        "triangles": 125162,
+        "primitives": 13,
+        "bytes": 7066008
       },
       "extentRadiusM": 2600,
       "focusLon": -122.47856,
       "focusLat": 37.81975,
       "focusAltM": 104,
-      "focusDistanceM": 2850,
-      "focusYawDeg": 90,
-      "focusPitchDeg": 12
+      "focusDistanceM": 2100,
+      "focusYawDeg": 42,
+      "focusPitchDeg": 11
     }
   ],
   "attribution": [

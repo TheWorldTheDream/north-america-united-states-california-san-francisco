@@ -41,7 +41,7 @@
       "Main span 1,280 m, side spans 343 m each, overall engineering length approximately 2,737 m",
       "Tower height 227 m above water; 27 m deck width with six traffic lanes and separate sidewalks",
       "Mapped tower/pylon/anchorage positions; classified lidar 50-station roadway profile, crossbracing, stiffening trusses, cable/vertical suspenders and Fort Point arch",
-      "International Orange paint, continuous warm roadway lamps, tower obstruction lamps and approximate underdeck protective net"
+      "Painted International Orange steel, stepped Art Deco portal haunches, chevron-shaped transom relief, representative riveted plate splices, double suspenders, I-section stiffening trusses, pedestrian balusters and protective net"
     ],
     "nightLighting": {
       "signature": "Open photo shows amber road lights and tower illumination with small obstruction beacons. Rendered practical lamps and subtle emissive tower ribs; four engine modes are artistic approximations.",
@@ -111,22 +111,72 @@
         "viewpoint": "High oblique above historic fort, facing west",
         "altitudeEvidence": "Elevated photograph; AGL unknown.",
         "observation": "Irregular brick outer walls, open central parade court, wall-top artillery emplacements, bridge arch straddles historic fort."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Rivets_on_the_Golden_Gate_bridge_in_San_Francisco_106.jpg",
+        "title": "File:Rivets on the Golden Gate bridge in San Francisco 106.jpg",
+        "author": "Guillaume Paumier",
+        "license": "CC BY-3.0",
+        "date": "2010-09-25",
+        "viewpoint": "East sidewalk close-up of southern tower",
+        "altitudeEvidence": "Unknown above-ground camera height",
+        "observation": "Rounded rivet heads rise from orange painted overlapping steel plates; visible bands and vertical seams."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Cables_of_the_Golden_Gate_bridge_in_San_Francisco_125.jpg",
+        "title": "File:Cables of the Golden Gate bridge in San Francisco 125.jpg",
+        "author": "Guillaume Paumier",
+        "license": "CC BY-3.0",
+        "date": "2010-09-25",
+        "viewpoint": "East sidewalk detail of suspender cables",
+        "altitudeEvidence": "Unknown above-ground camera height",
+        "observation": "Paired red-orange wire ropes and rectangular connector plate with two large rounded bolt heads."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Line2003_-_Flickr_-_NOAA_Photo_Library.jpg",
+        "title": "File:Line2003 - Flickr - NOAA Photo Library.jpg",
+        "author": "NOAA Photo Library",
+        "license": "Public domain, U.S. Government",
+        "date": "Date not recorded",
+        "viewpoint": "View down from top of southern tower",
+        "altitudeEvidence": "Elevated tower viewpoint; approximately the 227m tower elevation over water, AGL not established.",
+        "observation": "Six road lanes, twin separate concrete pedestrian walkways, substantial outer railings and circular protective fender."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_bridge_pillar.jpg",
+        "title": "File:Golden Gate bridge pillar.jpg",
+        "author": "Calibas",
+        "license": "CC BY-SA 4.0",
+        "date": "2007-11-25",
+        "viewpoint": "Deck-level viewpoint looking up tower",
+        "altitudeEvidence": "Unknown above-ground camera height",
+        "observation": "International Orange box columns, repeated raised chevrons, three stepped portal knees, vertical plate seams and narrow service ledges."
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge%2C_detail_South_tower.jpg",
+        "title": "File:Golden Gate Bridge, detail South tower.jpg",
+        "author": "Louis H. G.",
+        "license": "CC BY-SA 4.0",
+        "date": "2018-07-20",
+        "viewpoint": "Upward close-up of southern tower steelwork",
+        "altitudeEvidence": "Unknown above-ground camera height",
+        "observation": "Overlapping riveted plate splices and deep chevron panel and bracket relief."
       }
     ],
-    "modelingNotes": "Full span is a single non-building landmark. Centreline interpolates mapped OSM carriageways; USGS classified point-cloud roadway measured in NAVD88, median 50 sampled latitude stations. Main cable sag, tower taper, fender dimensions, anchorage mass and truss member sizes are visually fitted engineering approximations, not fabrication drawings. South tower foundation extends to reported approximate depth; other submerged supports are schematic, and no bathymetry is inferred. North end visually connects to shared city context rather than an artificial in-pilot terrain extension. Protective wire net geometry is coarsened at city scene scale."
+    "modelingNotes": "Full span is a single non-building landmark. Centreline interpolates mapped OSM carriageways; USGS classified point-cloud roadway measured in NAVD88, median 50 sampled latitude stations. Main cable sag, tower taper, fender dimensions, anchorage mass and truss member sizes are visually fitted engineering approximations, not fabrication drawings. South tower foundation extends to reported approximate depth; other submerged supports are schematic, and no bathymetry is inferred. North end visually connects to shared city context rather than an artificial in-pilot terrain extension. Protective wire net geometry is coarsened at city scene scale. Detailed tower panels, stepped portal knees, pressed chevrons, representative rivet heads, rolled I-shaped beams and cable clamps reproduce photograph-observed assembly; rivet counts and steel section dimensions are visual approximations. Solid dielectric paint PBR avoids metallic silver reflections."
   },
   "modelArtifact": {
     "file": "landmarks/golden-gate-bridge.glb",
     "regionPath": "north-america/united-states/california/san-francisco/golden-gate-south/landmarks/golden-gate-bridge.glb",
-    "sha256": "4a63e762779032aa7eeb8834e91f44811eb9745f920ca7f261dbab3cda11e1df",
-    "bytes": 6386212,
-    "vertices": 167692,
-    "triangles": 83822,
-    "primitives": 12,
+    "sha256": "d9584d542c72780950694e888f20cbd8e652160e4af8bc6607bae60502dee6cb",
+    "bytes": 7066008,
+    "vertices": 236656,
+    "triangles": 125162,
+    "primitives": 13,
     "materialSlots": [
-      "mat_metal_anodized_silver",
-      "mat_metal_anodized_silver",
-      "mat_metal_anodized_silver",
+      "ggb-international-orange-paint",
+      "ggb-orange-shadowed-steel",
+      "ggb-orange-painted-flanges",
       "mat_concrete_architectural",
       "mat_asphalt_road_lanes",
       "mat_concrete_architectural",
@@ -135,7 +185,8 @@
       "ggb-deck-barrier",
       "mat_metal_anodized_silver",
       "ggb-navigation-green",
-      "ggb-navigation-white"
+      "ggb-navigation-white",
+      "ggb-int-orange-balusters"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
@@ -145,6 +196,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T15:26:01Z"
+    "verifiedAt": "2026-12-31T16:10:48Z"
   }
 }

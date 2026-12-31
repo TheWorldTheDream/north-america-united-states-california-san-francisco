@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-parc-55-san-francisco",
+  "slug": "parc-55-san-francisco",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/union-square",
+  "adcode": "06075",
+  "name": "旧金山帕克55酒店",
+  "nameEn": "Parc 55 San Francisco",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40897483870252,
+    "lat": 37.78489787012013,
+    "baseAltM": 14.38,
+    "yawDeg": 9,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      288512967
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "Parc 55 San Francisco",
+    "yearBuilt": 1984,
+    "architecturalHeightM": 106.7,
+    "floors": 32,
+    "structuralSystem": "Only exterior geometry represented. Internal frame not established by photographs.",
+    "dimensionStatus": "Architectural height, above-ground floors and completion per CVU.",
+    "keyFeaturesVerified": [
+      "Two uneven banks of angular projecting room bays meet at a raised corner. The south arm steps down to lower roofs. Deep stone arches line the street.",
+      "折面凸窗沿两翼展开，在角部升高。南翼向低层退台，街面设置连续石拱。"
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/parc-55-san-francisco/26564",
+      "https://www.openstreetmap.org/way/288512967"
+    ],
+    "photoReferences": [
+      {
+        "author": "mutante",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Parc_55_Hilton_Hotel.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "author": "Stilfehler",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Parc_55_San_Francisco_02.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "author": "Stilfehler",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Parc_55_San_Francisco_03.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "Owner giving up 2 SF hotels expects city’s recovery to take 7 years",
+        "url": "https://www.sfchronicle.com/sf/article/s-f-hotel-owner-city-recovery-to-take-7-years-18279484.php",
+        "image": "https://s.hdnux.com/photos/01/33/15/23/23909587/3/rawImage.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "Parc 55 San Francisco - a Hilton Hotel, 55 Cyril Magnin St, San Francisco, CA 94102, US - MapQuest",
+        "url": "https://www.mapquest.com/us/california/parc-55-san-francisco-a-hilton-hotel-11750021",
+        "image": "https://a.mktgcdn.com/p/EehcHCrlTx61yyNY0rUMtgeW3PrdD51i8M7WEQXHDkM/1890x3000.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      }
+    ],
+    "heightCrossCheck": {
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "credit": "USGS 3DEP, public domain. San Francisco B23.",
+      "sampleSha256": "3b43f486d376fab3dee91ce6bf37616e1f46631934ce7eefd2ebba10891fae8e",
+      "points": 1859,
+      "footprint": "way/288512967",
+      "p75M": 77.67,
+      "p90M": 95.13,
+      "p95M": 98.98,
+      "p99M": 105.19,
+      "method": "Returns within this OSM polygon less parent centroid terrain, excluding classes 7/18 and points below grade minus 1 m. Includes adjacent clutter and aerials.",
+      "baseSampleLonLat": [
+        -122.40897483870252,
+        37.78489787012013
+      ],
+      "baseAltM": 14.38
+    },
+    "nightLighting": {
+      "signature": "Warm light beneath the entry canopy and occasional guestroom lights are interpreted from the openings.",
+      "status": "No measured photometry or verified operating schedules.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "modelAssumptions": [
+      "OSM 125 m differs from CVU 106.7 m. Profile fitted to an oblique photo and the roof clusters. Service volumes, steps and blind wall width are estimates.",
+      "Bay counts, relief depths, inaccessible roofs and mechanical details estimated."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/parc-55-san-francisco.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/union-square/landmarks/parc-55-san-francisco.glb",
+    "sha256": "cf4f66a60189f86367c1fb594da48fca188ab374fb7690d915a8f414787cc669",
+    "bytes": 4882028,
+    "vertices": 127636,
+    "triangles": 65262,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_travertine_warm",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "aircraft_warning_lights",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_union_square_towers.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:12:25Z"
+  }
+}

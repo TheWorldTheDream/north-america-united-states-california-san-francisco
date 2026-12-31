@@ -1,0 +1,178 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "TheWorld Cross-Engine Exporter (Unreal / Unity / Cesium 3D Tiles 1.1)"
+  },
+  "geometricError": 1200.0,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        -2.13654068,
+        0.65969045,
+        -2.136490306,
+        0.659734061,
+        -30.0,
+        420.0
+      ]
+    },
+    "geometricError": 480.0,
+    "refine": "ADD",
+    "transform": [
+      0.8442058608,
+      -0.5360190898,
+      0.0,
+      0.0,
+      0.3285202712,
+      0.5174045917,
+      0.7901689186,
+      0.0,
+      -0.4235456246,
+      -0.6670652321,
+      0.6128891254,
+      0.0,
+      -2704834.9902,
+      -4259992.9638,
+      3887813.1524,
+      1.0
+    ],
+    "children": [
+      {
+        "boundingVolume": {
+          "region": [
+            -2.13654068,
+            0.65969045,
+            -2.136490306,
+            0.659734061,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "terrain/terrain-mid.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            -2.13654068,
+            0.65969045,
+            -2.136490306,
+            0.659734061,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "roads/roads.glb"
+        }
+      },
+      {
+        "boundingVolume": {
+          "region": [
+            -2.13654068,
+            0.65969045,
+            -2.136490306,
+            0.659734061,
+            -30.0,
+            420.0
+          ]
+        },
+        "geometricError": 95.0,
+        "refine": "REPLACE",
+        "content": {
+          "uri": "buildings/low.glb"
+        },
+        "children": [
+          {
+            "boundingVolume": {
+              "region": [
+                -2.13654068,
+                0.65969045,
+                -2.136490306,
+                0.659734061,
+                -30.0,
+                420.0
+              ]
+            },
+            "geometricError": 0.0,
+            "content": {
+              "uri": "buildings/mid.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.136532194,
+                0.65969045,
+                -2.136490306,
+                0.659732338,
+                -20.0,
+                194.384
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -2.423,
+              -2.38,
+              63.784,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/royal-towers.glb"
+            }
+          },
+          {
+            "boundingVolume": {
+              "region": [
+                -2.13654068,
+                0.659692173,
+                -2.136498792,
+                0.659734061,
+                -20.0,
+                118.909
+              ]
+            },
+            "geometricError": 0.0,
+            "transform": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              -0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              -45.244,
+              8.578,
+              72.909,
+              1.0
+            ],
+            "content": {
+              "uri": "landmarks/the-cloisters.glb"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

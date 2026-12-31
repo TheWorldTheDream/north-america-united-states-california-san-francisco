@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-388-market-street",
+  "slug": "388-market-street",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/ferry-building",
+  "adcode": "06075",
+  "name": "市场街388号",
+  "nameEn": "388 Market Street",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39814119932214,
+    "lat": 37.7922529238608,
+    "baseAltM": 3.956,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      1279504526,
+      288505730
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "388 Market Street",
+    "architect": "Skidmore, Owings & Merrill",
+    "architecturalHeightM": 114.3,
+    "floors": 26,
+    "structuralSystem": "SOM mixed-use flatiron; red granite cladding and continuously rounded triangular tip, distinct from surrounding pale office towers.",
+    "tallBuildingRank": 70,
+    "keyFeaturesVerified": [
+      "SOM mixed-use flatiron; red granite cladding and continuously rounded triangular tip, distinct from surrounding pale office towers.",
+      "Architect Magazine describes projecting commercial windows, flush office windows and recessed residential balconies; upper photograph shows smaller dark openings and solid reddish top band."
+    ],
+    "modelAssumptions": [
+      "Roof slab, bay spacing, glass recess dimensions, service rooftop equipment and floor-to-floor divisions are exterior approximations derived from the observed details. Architectural total uses CVU source height; actual interior/engineering dimensions are not represented.",
+      "Exact OSM mapped building parts provide horizontal massing, in NAVD88 ground sample coordinates. Original geometric façades use shared PBR surfaces, not image textures.",
+      "No source confirms the exact luminaire positions or capture AGL; warm internal and entrance lighting is a controllable original approximation.",
+      "Figures differ between source summaries: CVU 114.3m/26 floors, OSM 118m/24 levels and owner 27 storeys. This rendition uses the primary CVU architectural measurement and models the seven visually differentiated upper residential floors."
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/388-market-street/14158",
+      "https://www.openstreetmap.org/way/1279504526",
+      "https://www.openstreetmap.org/way/288505730",
+      "https://www.architectmagazine.com/project-gallery/388-market-street-551/",
+      "https://388-market-street.cbre-properties.com/"
+    ],
+    "photoReferences": [
+      {
+        "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+        "observation": "Narrow rounded facade tip is visible against street; red granite frame.",
+        "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+        "cameraHeightAGLM": null,
+        "url": "https://www.skyscrapercenter.com/building/388-market-street/14158",
+        "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/6893_500x650.jpg",
+        "author": "Nathaniel Lindsey / Council on Vertical Urbanism",
+        "usage": " Architectural observation only; no photograph pixels reused."
+      },
+      {
+        "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+        "observation": "Rounded upper crown, inset dark residential balcony openings and red granite panel rhythm are unmistakable.",
+        "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+        "cameraHeightAGLM": null,
+        "url": "https://www.skyscrapercenter.com/building/388-market-street/14158",
+        "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/20922_500x650.jpg",
+        "author": "Terri Meyer Boake / Council on Vertical Urbanism",
+        "usage": " Architectural observation only; no photograph pixels reused."
+      }
+    ],
+    "nightLighting": {
+      "signature": "Warm controllable interior-window and entrance lighting, individual fixture positions estimated.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/388-market-street.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/ferry-building/landmarks/388-market-street.glb",
+    "sha256": "30ff3af975101752f0af5396911c9a90ef80b9b38f5bd82946d7fb444e8a7205",
+    "bytes": 6506036,
+    "vertices": 170987,
+    "triangles": 85457,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_ferry_towers.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

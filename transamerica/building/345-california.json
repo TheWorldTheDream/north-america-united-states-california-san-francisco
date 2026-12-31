@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-345-california",
+  "slug": "345-california",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/transamerica",
+  "adcode": "06075",
+  "name": "加利福尼亚中心",
+  "nameEn": "345 California Center",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40045639446559,
+    "lat": 37.7925879326507,
+    "baseAltM": 4.669,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      588355355
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "345 California Center",
+    "architect": "Skidmore, Owings & Merrill",
+    "architecturalHeightM": 211.8,
+    "floors": 48,
+    "structuralSystem": "Composite office tower and hotel above a broad plinth with split upper wings, two flag masts and a glazed central link.",
+    "keyFeaturesVerified": [
+      "Broad brown office wall below much paler projecting hotel shafts and a pair of slender flagpoles.",
+      "Two tall interlocking wings separated by a recessed dark glazed skybridge. Each flagpole has a white rectangular base tapering to a slim mast."
+    ],
+    "modelAssumptions": [
+      "Published CVU architectural height and floors supersede generic OSM labels. Point-cloud elevations are cross-checks only, not surveyed roof datums.",
+      "Panel spacing, individual interior lights, site furniture and landscaping are representative exterior reconstructions. No image pixels are embedded."
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/345-california-center/1420",
+      "https://www.openstreetmap.org/way/588355355",
+      "https://www.openstreetmap.org/way/616812351",
+      "https://www.openstreetmap.org/way/616812352",
+      "https://www.openstreetmap.org/way/616812353",
+      "https://www.openstreetmap.org/way/616812354",
+      "https://www.openstreetmap.org/way/616812355",
+      "https://www.openstreetmap.org/way/616812356",
+      "https://www.openstreetmap.org/way/616812357",
+      "https://www.openstreetmap.org/way/616812358",
+      "https://www.openstreetmap.org/way/616812359",
+      "https://www.openstreetmap.org/way/616812360",
+      "https://www.openstreetmap.org/way/616812361",
+      "https://www.openstreetmap.org/way/616812362",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    ],
+    "nightLighting": {
+      "signature": "Interpreted office and lobby light, selective warm room occupancy and restrained architectural edge highlights. Exact circuitry not verified.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural"
+      ]
+    },
+    "photoReferences": [
+      {
+        "title": "345 California Center",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/345-california-center/1420",
+        "artistHtml": "© Nate Lindsey",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47386_500x650.jpg",
+        "license": "Reference only. Photographer rights retained. No image redistributed.",
+        "discoveryMode": "visualReview",
+        "cameraHeightAGLM": null,
+        "observation": "Broad brown office wall below much paler projecting hotel shafts and a pair of slender flagpoles.",
+        "cameraView": "Exterior architectural photograph. Camera AGL not established."
+      },
+      {
+        "title": "345 California Center",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/345-california-center/1420",
+        "artistHtml": "© Nathaniel Lindsey",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/44623_500x650.jpg",
+        "license": "Reference only. Photographer rights retained. No image redistributed.",
+        "discoveryMode": "visualReview",
+        "cameraHeightAGLM": null,
+        "observation": "Two tall interlocking wings separated by a recessed dark glazed skybridge. Each flagpole has a white rectangular base tapering to a slim mast.",
+        "cameraView": "Exterior architectural photograph. Camera AGL not established."
+      }
+    ],
+    "surveyCheck": {
+      "count": 4180,
+      "navd88BaseM": 4.669,
+      "heightPercentiles": [
+        79.78,
+        207.49,
+        210.05,
+        210.21,
+        213.16,
+        214.41,
+        218.68
+      ],
+      "sourceTagHeightM": "212",
+      "tagLevels": "48",
+      "method": "USGS 3DEP CA San Francisco B23. Vertical NAVD88, Class 1 unclassified LiDAR returns within the full OSM outline minus local DEM at centroid. Percentiles 50/90/95/98/99/99.5/100. Can include plant and adjacent objects."
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/345-california.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/transamerica/landmarks/345-california.glb",
+    "sha256": "702aee27c5780a8931caa2ecd47294cecc4f993aee1f437e5996b516771e85a0",
+    "bytes": 3437940,
+    "vertices": 89794,
+    "triangles": 45560,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "mat_led_accent_secondary",
+      "mat_stone_granite_plaza",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_transamerica.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

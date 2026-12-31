@@ -1,0 +1,604 @@
+{
+  "photos": {
+    "transamerica-pyramid-1": {
+      "title": "Transamerica Pyramid, San Francisco, United States (Unsplash).jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid,_San_Francisco,_United_States_(Unsplash).jpg",
+      "artistHtml": "Chris Leipelt cleipelt",
+      "license": "CC0",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Transamerica_Pyramid%2C_San_Francisco%2C_United_States_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "observation": "Aerial oblique shows the square pyramid, narrow shoulder roofs, cross-braced base, and orientation to Montgomery Street.",
+      "cameraView": "Aerial view. Neither flight platform nor verified AGL recorded.",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    "transamerica-pyramid-2": {
+      "title": "View from 555 California Street in San Francisco - panoramio (2).jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:View_from_555_California_Street_in_San_Francisco_-_panoramio_(2).jpg",
+      "artistHtml": "Eduardo Manchon",
+      "license": "CC BY-SA 3.0",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/View_from_555_California_Street_in_San_Francisco_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "observation": "From the upper floors opposite, the bright pyramid cap is enclosed by pale corner beams. The east and west service wings finish in dark, flat equipment decks.",
+      "cameraView": "Elevated building view from 555 California Street. No AGL measurement.",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    "transamerica-pyramid-3": {
+      "title": "Transamerica Pyramid top.JPG",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid_top.JPG",
+      "artistHtml": "BrokenSphere",
+      "license": "CC BY-SA 4.0",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Transamerica_Pyramid_top.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "observation": "Fine silver spire ribs and lateral joints, approximately eight narrow windows per side just below the cap, individual joints in the wing panels.",
+      "cameraView": "Public street view. No AGL measurement.",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    "transamerica-pyramid-4": {
+      "title": "Transamerica Pyramid windows.JPG",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid_windows.JPG",
+      "artistHtml": "BrokenSphere",
+      "license": "CC BY-SA 4.0",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Transamerica_Pyramid_windows.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "observation": "Repeated, deeply set rectangular glazing with dark upper transoms and bevelled precast sills. Triangular folds bridge adjacent modules.",
+      "cameraView": "Public street view. No AGL measurement.",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    "transamerica-pyramid-5": {
+      "title": "Transamerica Pyramid base architecture 1.JPG",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid_base_architecture_1.JPG",
+      "artistHtml": "BrokenSphere",
+      "license": "CC BY-SA 4.0",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Transamerica_Pyramid_base_architecture_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "observation": "The street-facing truss has faceted concrete diagonal legs and an inset second tier, framing recessed lobby glazing.",
+      "cameraView": "Public street view. No AGL measurement.",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    "transamerica-pyramid-6": {
+      "title": "Transamerica Pyramid base walkway.JPG",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid_base_walkway.JPG",
+      "artistHtml": "BrokenSphere",
+      "license": "CC BY-SA 4.0",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Transamerica_Pyramid_base_walkway.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "observation": "The underside of the arcade has crossing beams, tapered piers and clusters of downlights at the joints.",
+      "cameraView": "Public street view. No AGL measurement.",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    "transamerica-pyramid-7": {
+      "title": "Transamerica Pyramid base.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid_base.jpg",
+      "artistHtml": "tian2992",
+      "license": "CC BY-SA 2.0",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Transamerica_Pyramid_base.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "observation": "Warm downlights in groups of four under the exposed X-braced lobby canopy.",
+      "cameraView": "Ground-level night photograph. No AGL measurement.",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    "transamerica-pyramid-8": {
+      "title": "Transamerica Redwood Park Dusk.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Redwood_Park_Dusk.jpg",
+      "artistHtml": "Mrbeastmodeallday",
+      "license": "CC BY-SA 4.0",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Transamerica_Redwood_Park_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "observation": "A raised entrance terrace, steps, benches and mature redwood grove are visible alongside the east side.",
+      "cameraView": "Park at dusk. Phone GPS altitude is not a measurement of AGL.",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    "transamerica-pyramid-9": {
+      "title": "View of the Transamerica Pyramid and Coit Tower.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_Transamerica_Pyramid_and_Coit_Tower.jpg",
+      "artistHtml": "Jiuguang Wang",
+      "license": "CC BY-SA 2.0",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/View_of_the_Transamerica_Pyramid_and_Coit_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "observation": "Warm floor lights at irregular intervals and a small red obstruction light on the pyramid tip.",
+      "cameraView": "Elevated night photograph, no reliable AGL. Not used as evidence of the current lighting sequence.",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    "555-california-1": {
+      "title": "555 California Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/555-california-street/1027",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/78975_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Deep brown, narrow projecting corner piers. The central crown extends above two successively lower shoulder levels.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "555-california-2": {
+      "title": "555 California Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/555-california-street/1027",
+      "artistHtml": "© Nate Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/8811_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "The long facade has alternating sawtooth modules and a band of doubled service windows above the midpoint. A compact row of roof plant crests rises above the parapet.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "345-california-1": {
+      "title": "345 California Center",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/345-california-center/1420",
+      "artistHtml": "© Nate Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47386_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Broad brown office wall below much paler projecting hotel shafts and a pair of slender flagpoles.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "345-california-2": {
+      "title": "345 California Center",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/345-california-center/1420",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/44623_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Two tall interlocking wings separated by a recessed dark glazed skybridge. Each flagpole has a white rectangular base tapering to a slim mast.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "one-embarcadero-center-1": {
+      "title": "One Embarcadero Center",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/one-embarcadero-center/2595",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/9831_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "The central slab is tallest, flanked by two lower tiers on each side. Offset vertical reveals continue to the roof beams.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "one-embarcadero-center-2": {
+      "title": "One Embarcadero Center",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/one-embarcadero-center/2595",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47393_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Street-level view confirms deep white piers framing narrow dark vertical groups. The outer tier exposes a long, thin end face.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "650-california-1": {
+      "title": "650 California Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/650-california-street/12775",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/17006_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Approximately twelve deeply recessed bays per face, with longer openings at the top level and visible roof plant.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "650-california-2": {
+      "title": "650 California Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/650-california-street/12775",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/21675_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Low-angle view confirms the thick square precast surrounds and taller double-height arcade at the lower end.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "505-montgomery-1": {
+      "title": "505 Montgomery Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/505-montgomery/20781",
+      "artistHtml": "© Terri Meyer Boake",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/10553_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "The upper zone tapers back in dark glazed planes crossed by silver fins. The narrow central tower supports an antenna-like beacon.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "505-montgomery-2": {
+      "title": "505 Montgomery Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/505-montgomery/20781",
+      "artistHtml": "© Terri Meyer Boake",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/15355_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Gleaming granite vertical bands divide tall dark windows. A separate horizontal band above the lobby features circular ornaments.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "505-montgomery-3": {
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:505_Montgomery_Street.jpg",
+      "artistHtml": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "observation": "From southeast looking NW: bright cool-gray stone grid with deeply dark rectangular windows, projecting vertical piers, shallow setbacks into serrated crown shoulders and taller peaked glazed center. Large lower-level glazed bays framed in heavy stone; round mechanical grille in the podium band.",
+      "cameraView": "ground-level street photograph, visually inspected from downloaded 500px thumbnail",
+      "cameraHeightAGLM": null,
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/505_Montgomery_Street.jpg/500px-505_Montgomery_Street.jpg",
+      "title": "File:505 Montgomery Street.jpg"
+    },
+    "embarcadero-center-west-1": {
+      "title": "275 Battery Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/embarcadero-center-west/12803",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47419_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Five tall bay groups march up to a central peak. Three tiers of angular roof bands return down the sides.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "embarcadero-center-west-2": {
+      "title": "275 Battery Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/embarcadero-center-west/12803",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79065_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Low angle confirms multiple narrow vertical fins within each broad opening and shadowed dark glazing behind.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "456-montgomery-1": {
+      "title": "456 Montgomery Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/456-montgomery-street/17630",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47475_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Narrow light-coloured ribs sweep vertically into larger open bays beneath a flat rim. The service core is a large opaque blade.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "456-montgomery-2": {
+      "title": "456 Montgomery Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/456-montgomery-street/17630",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/22250_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Rear aspect confirms a blank pale shaft with high roof overrun, beside a strongly modelled upper colonnade.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "456-montgomery-3": {
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:456_Montgomery_Street.jpg",
+      "artistHtml": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "observation": "Upward oblique street view: narrow light gray vertical fins, dark narrow continuous window bands, chamfered acute corner, simple flat upper roof with a small horizontal mechanical band. Modern shaft visibly cantilevers over retained classical bank façades with heavy stone cornice and columns.",
+      "cameraView": "ground-level street photograph, visually inspected from downloaded 500px thumbnail",
+      "cameraHeightAGLM": null,
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/456_Montgomery_Street.jpg/500px-456_Montgomery_Street.jpg",
+      "title": "File:456 Montgomery Street.jpg"
+    },
+    "hilton-financial-district-1": {
+      "title": "San Francisco Hilton Hotel Financial District",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/san-francisco-hilton-hotel-financial-district/17634",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79116_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Six broad stacked room bays divided by dark shadow lines and concrete fins, flanked by tall solid end projections.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "hilton-financial-district-2": {
+      "title": "San Francisco Hilton Hotel Financial District",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/san-francisco-hilton-hotel-financial-district/17634",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/2592_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "The capital projects above recessed bands, with a roof-level gallery split by widely spaced piers.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "two-transamerica-plaza-1": {
+      "title": "Two Transamerica Plaza",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/two-transamerica-plaza/32343",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/87252_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "A closely spaced ripple of shallow faceted panels wraps both elevations. The outside corners have distinct stacked panes.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "two-transamerica-plaza-2": {
+      "title": "Two Transamerica Plaza",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/two-transamerica-plaza/32343",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/87253_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Near-vertical view identifies three facets to each projecting apron, deeply inset window surrounds and a band of rails over the entrance.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "425-california-1": {
+      "title": "425 California Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/425-california-street/17636",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/34000_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "From above the broad west elevation is a tight grid of bronze-grey glass with a flat roof and setback ventilation equipment.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "425-california-2": {
+      "title": "425 California Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/425-california-street/17636",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79122_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "A low-angle view confirms repeated dark, narrow projected window bays and a lighter service grille below the cornice.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "425-california-3": {
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:425_California_St_-_Looking_Up.jpg",
+      "artistHtml": "Douglaswth",
+      "license": "CC BY-SA 4.0",
+      "observation": "Street view upward: dark brown/charcoal continuous vertical piers and reflective blue-gray narrow bay strips; deep stepped bay glazing alternating with black mullions, straight rectangular top. No stepped crown.",
+      "cameraView": "ground-level street photograph, visually inspected from downloaded 500px thumbnail",
+      "cameraHeightAGLM": null,
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/425_California_St_-_Looking_Up.jpg/500px-425_California_St_-_Looking_Up.jpg",
+      "title": "File:425 California St - Looking Up.jpg"
+    },
+    "580-california-1": {
+      "title": "580 California Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/580-california-street/17640",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79133_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Pale piers flank four curving central window groups with three small figurative ornaments in front of a dark inclined roof.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "580-california-2": {
+      "title": "580 California Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/580-california-street/17640",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/33850_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "The entrance is through tall masonry arches. The close view shows curved glazing and contrasting light spandrels.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "580-california-3": {
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:580_California_Street%2C_2016.jpg",
+      "artistHtml": "Dllu",
+      "license": "CC BY-SA 4.0",
+      "observation": "Ground-level corner: warm gray stone facade with rectangular windows arranged in groups of three, subtly bowed vertical bays separated by rounded stone columns, very tall street arcade with large round arches, cornice and dark mansard roof at top. Roof statues indicated by official Hines/property sources; individual sculptural details not visible from this ground view.",
+      "cameraView": "ground-level street photograph, visually inspected from downloaded 500px thumbnail",
+      "cameraHeightAGLM": null,
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/580_California_Street%2C_2016.jpg/500px-580_California_Street%2C_2016.jpg",
+      "title": "File:580 California Street, 2016.jpg"
+    },
+    "601-california-1": {
+      "title": "601 California Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/601-california-street/17641",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/3802_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "Deep offset corner reveals split the white horizontal spandrels above a cantilevered transfer floor.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "601-california-2": {
+      "title": "601 California Street",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/601-california-street/17641",
+      "artistHtml": "© Nathaniel Lindsey",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47528_500x650.jpg",
+      "license": "Reference only. Photographer rights retained. No image redistributed.",
+      "discoveryMode": "visualReview",
+      "cameraHeightAGLM": null,
+      "observation": "An elevated view shows rooftop dishes and equipment behind a slatted top frame. A dark, recessed vertical line forms a sharp corner shadow.",
+      "cameraView": "Exterior architectural photograph. Camera AGL not established."
+    },
+    "601-california-3": {
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:601_California%2C_SF.jpg",
+      "artistHtml": "nick fullerton",
+      "license": "CC BY 2.0",
+      "observation": "Street corner: very pronounced broad white-gray horizontal floor bands alternating with narrow dark green ribbon glazing, solid black corner vertical strip, flat overhanging roof. Lower podium steps out by several courses; shadowed cantilever/recess transition between tower and podium.",
+      "cameraView": "ground-level street photograph, visually inspected from downloaded 500px thumbnail",
+      "cameraHeightAGLM": null,
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/601_California%2C_SF.jpg/500px-601_California%2C_SF.jpg",
+      "title": "File:601 California, SF.jpg"
+    }
+  },
+  "landmarkViews": {
+    "transamerica-pyramid": [
+      "transamerica-pyramid-1",
+      "transamerica-pyramid-2",
+      "transamerica-pyramid-3",
+      "transamerica-pyramid-4",
+      "transamerica-pyramid-5",
+      "transamerica-pyramid-6",
+      "transamerica-pyramid-7",
+      "transamerica-pyramid-8",
+      "transamerica-pyramid-9"
+    ],
+    "555-california": [
+      "555-california-1",
+      "555-california-2"
+    ],
+    "345-california": [
+      "345-california-1",
+      "345-california-2"
+    ],
+    "one-embarcadero-center": [
+      "one-embarcadero-center-1",
+      "one-embarcadero-center-2"
+    ],
+    "650-california": [
+      "650-california-1",
+      "650-california-2"
+    ],
+    "505-montgomery": [
+      "505-montgomery-1",
+      "505-montgomery-2",
+      "505-montgomery-3"
+    ],
+    "embarcadero-center-west": [
+      "embarcadero-center-west-1",
+      "embarcadero-center-west-2"
+    ],
+    "456-montgomery": [
+      "456-montgomery-1",
+      "456-montgomery-2",
+      "456-montgomery-3"
+    ],
+    "hilton-financial-district": [
+      "hilton-financial-district-1",
+      "hilton-financial-district-2"
+    ],
+    "two-transamerica-plaza": [
+      "two-transamerica-plaza-1",
+      "two-transamerica-plaza-2"
+    ],
+    "425-california": [
+      "425-california-1",
+      "425-california-2",
+      "425-california-3"
+    ],
+    "580-california": [
+      "580-california-1",
+      "580-california-2",
+      "580-california-3"
+    ],
+    "601-california": [
+      "601-california-1",
+      "601-california-2",
+      "601-california-3"
+    ]
+  },
+  "overrides": {
+    "24222973": {
+      "reference": "transamerica-pyramid-1",
+      "facadeMaterial": "mat_facade_office_stone",
+      "archetype": "modern_curtain_tower",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 260,
+      "heightSource": "https://www.skyscrapercenter.com/building/transamerica-pyramid-center/772"
+    },
+    "288511106": {
+      "reference": "555-california-1",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "archetype": "modern_curtain_tower",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 237.4,
+      "heightSource": "https://www.skyscrapercenter.com/building/555-california-street/1027"
+    },
+    "588355355": {
+      "reference": "345-california-1",
+      "facadeMaterial": "mat_facade_office_stone",
+      "archetype": "modern_curtain_tower",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 211.8,
+      "heightSource": "https://www.skyscrapercenter.com/building/345-california-center/1420"
+    },
+    "32612608": {
+      "reference": "one-embarcadero-center-1",
+      "facadeMaterial": "mat_facade_office_stone",
+      "archetype": "modern_curtain_tower",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 173.4,
+      "heightSource": "https://www.skyscrapercenter.com/building/one-embarcadero-center/2595"
+    },
+    "260520160": {
+      "reference": "650-california-1",
+      "facadeMaterial": "mat_facade_office_stone",
+      "archetype": "modern_curtain_tower",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 142.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/650-california-street/12775"
+    },
+    "260925344": {
+      "reference": "505-montgomery-1",
+      "facadeMaterial": "mat_facade_office_stone",
+      "archetype": "modern_curtain_tower",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 129.5,
+      "heightSource": "https://www.skyscrapercenter.com/building/505-montgomery/20781"
+    },
+    "32947500": {
+      "reference": "embarcadero-center-west-1",
+      "facadeMaterial": "mat_facade_office_stone",
+      "archetype": "modern_curtain_tower",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 123.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/embarcadero-center-west/12803"
+    },
+    "151183779": {
+      "reference": "456-montgomery-1",
+      "facadeMaterial": "mat_facade_office_stone",
+      "archetype": "modern_curtain_tower",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 115.2,
+      "heightSource": "https://www.skyscrapercenter.com/building/456-montgomery-street/17630"
+    },
+    "260922316": {
+      "reference": "hilton-financial-district-1",
+      "facadeMaterial": "mat_facade_office_stone",
+      "archetype": "modern_curtain_tower",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 111.3,
+      "heightSource": "https://www.skyscrapercenter.com/building/san-francisco-hilton-hotel-financial-district/17634"
+    },
+    "32859283": {
+      "reference": "two-transamerica-plaza-1",
+      "facadeMaterial": "mat_facade_office_stone",
+      "archetype": "modern_curtain_tower",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 110.3,
+      "heightSource": "https://www.skyscrapercenter.com/building/two-transamerica-plaza/32343"
+    },
+    "260283289": {
+      "reference": "425-california-1",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "archetype": "modern_curtain_tower",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 109.4,
+      "heightSource": "https://www.skyscrapercenter.com/building/425-california-street/17636"
+    },
+    "148741786": {
+      "reference": "580-california-1",
+      "facadeMaterial": "mat_facade_office_stone",
+      "archetype": "modern_curtain_tower",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 107.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/580-california-street/17640"
+    },
+    "32859640": {
+      "reference": "601-california-1",
+      "facadeMaterial": "mat_facade_office_stone",
+      "archetype": "modern_curtain_tower",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 106.4,
+      "heightSource": "https://www.skyscrapercenter.com/building/601-california-street/17641"
+    }
+  },
+  "financialGlass": "mat_glass_curtain_charcoal",
+  "usage": "Evidence-only photographs. No photographic pixels distributed. Unverified camera heights remain null."
+}

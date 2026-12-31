@@ -1,0 +1,559 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "north-america/united-states/california/san-francisco/yerba-buena",
+  "scoutedAt": "2026-12-31T15:57:40Z",
+  "landmarks": [
+    {
+      "id": "four-seasons-706-mission",
+      "name": "四季私人公寓·教会街706",
+      "nameEn": "Four Seasons Private Residences at 706 Mission Street",
+      "lon": -122.40281625128117,
+      "lat": 37.78604172081541,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:706 Mission Street 2021 02.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:706_Mission_Street_2021_02.jpg",
+          "artistHtml": "Dead.rabbit",
+          "date": "2021-04-02",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/706_Mission_Street_2021_02.jpg/500px-706_Mission_Street_2021_02.jpg",
+          "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+          "observation": "Light pale stone vertical fins and narrow dark glass windows, tall offset glazed section, low base with dark diamond-pattern screen.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        },
+        {
+          "title": "File:706 Mission Street 2021 03.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:706_Mission_Street_2021_03.jpg",
+          "artistHtml": "Dead.rabbit",
+          "date": "2021-04-02",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/706_Mission_Street_2021_03.jpg/500px-706_Mission_Street_2021_03.jpg",
+          "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+          "observation": "Completed tower from a second street corner showing contrasting stone and blue glass vertical bays; low dark podium mesh.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.786042&lng=-122.402816&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.786042&mlon=-122.402816#map=18/37.786042/-122.402816",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.402816,
+            "camLat": 37.785273,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.403782,
+            "camLat": 37.786042,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.402816,
+            "camLat": 37.786811,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.40185,
+            "camLat": 37.786042,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "st-regis-museum-tower",
+      "name": "瑞吉博物馆大厦",
+      "nameEn": "St. Regis Museum Tower",
+      "lon": -122.40137639879461,
+      "lat": 37.786311509421026,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:The St. Regis San Francisco from Yerba Buena Gardens.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:The_St._Regis_San_Francisco_from_Yerba_Buena_Gardens.jpg",
+          "artistHtml": "Dead.rabbit",
+          "date": "2021-05-21",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/The_St._Regis_San_Francisco_from_Yerba_Buena_Gardens.jpg/500px-The_St._Regis_San_Francisco_from_Yerba_Buena_Gardens.jpg",
+          "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+          "observation": "Tall rectangular pale precast grid with teal blue corner glazing and top glass enclosure.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        },
+        {
+          "title": "File:The St. Regis San Francisco 2021.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:The_St._Regis_San_Francisco_2021.jpg",
+          "artistHtml": "Dead.rabbit",
+          "date": "2021-04-02",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/The_St._Regis_San_Francisco_2021.jpg/500px-The_St._Regis_San_Francisco_2021.jpg",
+          "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+          "observation": "Full completed tower, pale horizontal punched grid and glass top crown; historic lower neighbor is separate.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.786312&lng=-122.401376&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.786312&mlon=-122.401376#map=18/37.786312/-122.401376",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.401376,
+            "camLat": 37.785543,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.402343,
+            "camLat": 37.786312,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.401376,
+            "camLat": 37.78708,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.40041,
+            "camLat": 37.786312,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "marriott-marquis",
+      "name": "旧金山万豪侯爵酒店",
+      "nameEn": "San Francisco Marriott Marquis",
+      "lon": -122.4044492320635,
+      "lat": 37.78532695418697,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:San Francisco Marriott Marquis 2021.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_Marriott_Marquis_2021.jpg",
+          "artistHtml": "Dead.rabbit",
+          "date": "2021-04-02",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/San_Francisco_Marriott_Marquis_2021.jpg/500px-San_Francisco_Marriott_Marquis_2021.jpg",
+          "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+          "observation": "Pyramid of stepped beige wings and tall sculpted center, glazed half-rounded jukebox crown and vertical stone stripes.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        },
+        {
+          "title": "File:2017 Marriott Marquis San Francisco from Market Street top.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2017_Marriott_Marquis_San_Francisco_from_Market_Street_top.jpg",
+          "artistHtml": "Beyond My Ken",
+          "date": "2017-04-22",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2017_Marriott_Marquis_San_Francisco_from_Market_Street_top.jpg/500px-2017_Marriott_Marquis_San_Francisco_from_Market_Street_top.jpg",
+          "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+          "observation": "Upward view of the unmistakable curved gridded glass barrel crown and smaller rounded shoulder volumes.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.785327&lng=-122.404449&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.785327&mlon=-122.404449#map=18/37.785327/-122.404449",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.404449,
+            "camLat": 37.784558,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.405415,
+            "camLat": 37.785327,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.404449,
+            "camLat": 37.786096,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.403483,
+            "camLat": 37.785327,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "140-new-montgomery",
+      "name": "新蒙哥马利街140号·太平洋电话大楼",
+      "nameEn": "140 New Montgomery",
+      "lon": -122.40000986841852,
+      "lat": 37.786679303530114,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:140 New Montgomery from Salesforce Park.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:140_New_Montgomery_from_Salesforce_Park.jpg",
+          "artistHtml": "Dead.rabbit",
+          "date": "2021-04-04",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/140_New_Montgomery_from_Salesforce_Park.jpg/500px-140_New_Montgomery_from_Salesforce_Park.jpg",
+          "viewHeightEvidence": "Elevated rooftop-park viewpoint; precise camera altitude unavailable.",
+          "observation": "Elevated close view of pale Art Deco shaft, deep rows of narrow dark windows, top Gothic ornament, vertical setbacks and mast.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        },
+        {
+          "title": "File:140 New Montgomery 2021.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:140_New_Montgomery_2021.jpg",
+          "artistHtml": "Dead.rabbit",
+          "date": "2021-04-03",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/140_New_Montgomery_2021.jpg/500px-140_New_Montgomery_2021.jpg",
+          "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+          "observation": "Street view confirms carved pale terracotta, narrow windows and vertical piers, monumental entrance arch.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.786679&lng=-122.400010&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.786679&mlon=-122.400010#map=18/37.786679/-122.400010",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.40001,
+            "camLat": 37.78591,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.400976,
+            "camLat": 37.786679,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.40001,
+            "camLat": 37.787448,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.399044,
+            "camLat": 37.786679,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "415-natoma",
+      "name": "纳托马街415号办公楼",
+      "nameEn": "415 Natoma Street",
+      "lon": -122.40569479950483,
+      "lat": 37.78140499881234,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:415 Natoma Street Under Construction 02.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:415_Natoma_Street_Under_Construction_02.jpg",
+          "artistHtml": "Dead.rabbit",
+          "date": "2021-04-19",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/415_Natoma_Street_Under_Construction_02.jpg/500px-415_Natoma_Street_Under_Construction_02.jpg",
+          "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+          "observation": "Construction-stage vertical dark metal fins, reflective deep blue glass panels and projecting lower setback volumes. Roof not complete; official completed photos checked separately.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.781405&lng=-122.405695&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.781405&mlon=-122.405695#map=18/37.781405/-122.405695",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.405695,
+            "camLat": 37.780636,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.406661,
+            "camLat": 37.781405,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.405695,
+            "camLat": 37.782174,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.404729,
+            "camLat": 37.781405,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "the-paramount",
+      "name": "派拉蒙公寓大厦",
+      "nameEn": "The Paramount",
+      "lon": -122.40202308326015,
+      "lat": 37.78671840223003,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:The Paramount, San Francisco from Yerba Buena Gardens.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:The_Paramount%2C_San_Francisco_from_Yerba_Buena_Gardens.jpg",
+          "artistHtml": "Dead.rabbit",
+          "date": "2021-05-21",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/The_Paramount%2C_San_Francisco_from_Yerba_Buena_Gardens.jpg/500px-The_Paramount%2C_San_Francisco_from_Yerba_Buena_Gardens.jpg",
+          "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+          "observation": "Central elevated narrow rectangle, symmetric lower shoulders, regularly projecting white balcony-like horizontal bands and broad roof cornice.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        },
+        {
+          "title": "File:The Paramount, San Francisco 2021 corner.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:The_Paramount%2C_San_Francisco_2021_corner.jpg",
+          "artistHtml": "Dead.rabbit",
+          "date": "2021-04-02",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/The_Paramount%2C_San_Francisco_2021_corner.jpg/500px-The_Paramount%2C_San_Francisco_2021_corner.jpg",
+          "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+          "observation": "Street corner verifies protruding upper roof and terraced shoulder towers, strong horizontal façade bands.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.786718&lng=-122.402023&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.786718&mlon=-122.402023#map=18/37.786718/-122.402023",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.402023,
+            "camLat": 37.785949,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.402989,
+            "camLat": 37.786718,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.402023,
+            "camLat": 37.787487,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.401057,
+            "camLat": 37.786718,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "four-seasons-hotel",
+      "name": "旧金山四季酒店及公寓",
+      "nameEn": "Four Seasons Hotel & Residences",
+      "lon": -122.40429022925868,
+      "lat": 37.78621976687041,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Four Seasons Hotel San Francisco from Mission Street.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_San_Francisco_from_Mission_Street.jpg",
+          "artistHtml": "Dead.rabbit",
+          "date": "2021-04-02",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Four_Seasons_Hotel_San_Francisco_from_Mission_Street.jpg/500px-Four_Seasons_Hotel_San_Francisco_from_Mission_Street.jpg",
+          "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+          "observation": "Large blue-green glass/pale concrete matrix, projecting shallow glazed spine, flat stepped roof and low street frontage.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        },
+        {
+          "title": "File:Four Seasons Hotel San Francisco May 2021.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_San_Francisco_May_2021.jpg",
+          "artistHtml": "Dead.rabbit",
+          "date": "2021-05-02",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Four_Seasons_Hotel_San_Francisco_May_2021.jpg/500px-Four_Seasons_Hotel_San_Francisco_May_2021.jpg",
+          "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+          "observation": "Wider opposite view verifies asymmetrical slab and recessed panel zones.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.786220&lng=-122.404290&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.786220&mlon=-122.404290#map=18/37.786220/-122.404290",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.40429,
+            "camLat": 37.785451,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.405256,
+            "camLat": 37.78622,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.40429,
+            "camLat": 37.786989,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.403324,
+            "camLat": 37.78622,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "hyatt-regency-downtown-soma",
+      "name": "旧金山市中心索玛凯悦酒店",
+      "nameEn": "Hyatt Regency San Francisco Downtown SOMA",
+      "lon": -122.40309770089756,
+      "lat": 37.786561561199115,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:San Francisco skyscrapers seen from Yerba Buena gardens.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_skyscrapers_seen_from_Yerba_Buena_gardens.jpg",
+          "artistHtml": "Dllu",
+          "date": "2016-12-17",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/San_Francisco_skyscrapers_seen_from_Yerba_Buena_gardens.jpg/500px-San_Francisco_skyscrapers_seen_from_Yerba_Buena_gardens.jpg",
+          "viewHeightEvidence": "Garden-level broad view; camera AGL unknown.",
+          "observation": "Hyatt SOMA on left: broad rose-beige angled slab, narrow vertically stacked punched dark windows, raised square step in roof line. The Paramount and St Regis are separately visible.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        },
+        {
+          "title": "File:View over Yerba Buena Gardens.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:View_over_Yerba_Buena_Gardens.jpg",
+          "artistHtml": "Nino Verde",
+          "date": "2011-06-05",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/View_over_Yerba_Buena_Gardens.jpg/500px-View_over_Yerba_Buena_Gardens.jpg",
+          "viewHeightEvidence": "Elevated garden overlook; altitude not documented.",
+          "observation": "Hyatt SOMA/then Westin Market Street leftmost broad rose-beige slab and narrow punched grid, with separate rooftop structures.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.786562&lng=-122.403098&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.786562&mlon=-122.403098#map=18/37.786562/-122.403098",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.403098,
+            "camLat": 37.785793,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.404064,
+            "camLat": 37.786562,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.403098,
+            "camLat": 37.787331,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.402132,
+            "camLat": 37.786562,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "intercontinental-san-francisco",
+      "name": "旧金山洲际酒店",
+      "nameEn": "The InterContinental San Francisco",
+      "lon": -122.40477898257569,
+      "lat": 37.782075255586676,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:InterContinental San Francisco.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:InterContinental_San_Francisco.jpg",
+          "artistHtml": "Dead.rabbit",
+          "date": "2021-06-14",
+          "license": "CC BY-SA 4.0",
+          "discoveryMode": "visualReview",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/InterContinental_San_Francisco.jpg/500px-InterContinental_San_Francisco.jpg",
+          "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+          "observation": "Deep teal curved glass face and white narrow vertical structural bands, street-level podium setback, flat crown.",
+          "usage": "Factual architectural visual inspection only; no photographs copied into model."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.782075&lng=-122.404779&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.782075&mlon=-122.404779#map=18/37.782075/-122.404779",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.404779,
+            "camLat": 37.781306,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.405745,
+            "camLat": 37.782075,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.404779,
+            "camLat": 37.782844,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.403813,
+            "camLat": 37.782075,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

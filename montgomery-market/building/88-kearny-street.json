@@ -1,0 +1,918 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-88-kearny-street",
+  "slug": "88-kearny-street",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "adcode": "06075",
+  "name": "卡尼街88号",
+  "nameEn": "88 Kearny Street",
+  "category": "office",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40334734048876,
+    "lat": 37.788687759982736,
+    "baseAltM": 15.295,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      3492880
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "卡尼街88号",
+    "officialNameEn": "88 Kearny Street",
+    "tallBuildingRank": 76,
+    "architect": "Architect not independently confirmed",
+    "yearCompleted": 1986,
+    "architecturalHeightM": 110.6,
+    "modelMaximumY": 110.6,
+    "heightNote": "Published ranked architectural height and CTBUH reference. The source OSM height/levels may differ; 3DEP exterior returns include unclassified roof structures and are useful independent cross-checks, not an architectural definition.",
+    "floors": "Ranked data 22 stories; OSM tag unavailable. 1986 financial-district modern office block with rounded street corner, pale masonry/grid, horizontal bands on corner.",
+    "structuralSystem": "1986 financial-district modern office block with rounded street corner, pale masonry/grid, horizontal bands on corner.",
+    "realDimensions": "Mapped oriented footprint 34.26 × 39.36 m, area 1054.7 m²; published architectural height 110.6m.",
+    "keyFeaturesVerified": [
+      "Distinct cream masonry and horizontal dark green-blue ribbons on the rounded multistory street corner; two long gridded flanks, flattened parapet and set-back roof volume.",
+      "Exact independent OSM parent footprint",
+      "Geometric windows, recessed panes and architectural façade articulation",
+      "Photographed rounded corner and source outline retained; main mass height lower than verified 110.6m cap. Near-return roof percentile suggests approximately 97–101m main roof; upper narrow cap estimated."
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_stone_travertine_warm"
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/88-kearny-street/32347",
+      "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "https://www.openstreetmap.org/relation/3492880",
+      "https://www.88kearny.com/",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://commons.wikimedia.org/wiki/File:88_Kearny_Street.jpg"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:88 Kearny Street.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:88_Kearny_Street.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/88_Kearny_Street.jpg/250px-88_Kearny_Street.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+        "license": "CC BY-SA 4.0",
+        "date": "2021-05-21 19:21:07",
+        "observation": "Distinct cream masonry and horizontal dark green-blue ribbons on the rounded multistory street corner; two long gridded flanks, flattened parapet and set-back roof volume.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
+    ],
+    "nightLighting": {
+      "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "relation/3492880",
+      "pivotWGS84": [
+        -122.40334734048876,
+        37.788687759982736
+      ],
+      "baseAltM": 15.295,
+      "groundDatum": "NAVD88",
+      "centroidGroundM": 15.14,
+      "perimeterGroundM": {
+        "min": 14.069,
+        "max": 15.397
+      },
+      "bakedYawDeg": -10.247866,
+      "lowestLocalY": -3.726,
+      "method": "Median of 1m USGS bare-earth footprint-perimeter samples. Foundation side bottoms below sampled ground."
+    },
+    "heightEvidence": {
+      "sourceInventoryRank": 76,
+      "publishedArchitecturalHeightM": 110.6,
+      "osmRawHeight": "97",
+      "osmRawLevels": null,
+      "sourceReferences": [
+        "https://www.skyscrapercenter.com/building/88-kearny-street/32347"
+      ],
+      "lidar": {
+        "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+        "sourceArchiveSHA256": "5ca7ada1e0a1d464636d6ec633b654d7f533a3e912fb5c1438df6e0cc19d4305",
+        "class": 1,
+        "percentiles": [
+          50,
+          90,
+          95,
+          98,
+          99,
+          99.5,
+          100
+        ],
+        "nearHeightM": [
+          52.97,
+          96.02,
+          97.19,
+          98.74,
+          99.43,
+          100.64,
+          109.33
+        ],
+        "nearReturnCount": 843,
+        "footprintReturnCount": 855,
+        "referenceGroundNAVD88M": 15.17,
+        "referenceLonLat": [
+          -122.40337,
+          37.788688
+        ],
+        "note": "Near return samples within 23 m of verified reference; tall returns may be antennas or roof equipment. Lower quantiles include exterior side-wall returns."
+      }
+    },
+    "focusCameraAudit": {
+      "yaw": 45,
+      "pitch": 22,
+      "distance": 170,
+      "focusAltM": 77.23,
+      "blockers": 0
+    },
+    "modelMassTiers": [
+      {
+        "baseM": 0.18,
+        "topM": 8.2,
+        "floorCount": 2,
+        "areaM2": 1054.93,
+        "outlineLocalXZ": [
+          [
+            [
+              -16.8,
+              -13.99
+            ],
+            [
+              -16.59,
+              -11.0
+            ],
+            [
+              -15.71,
+              -9.25
+            ],
+            [
+              -14.22,
+              -7.79
+            ],
+            [
+              -14.24,
+              20.15
+            ],
+            [
+              9.64,
+              20.15
+            ],
+            [
+              9.93,
+              7.27
+            ],
+            [
+              16.73,
+              7.45
+            ],
+            [
+              17.45,
+              -17.1
+            ],
+            [
+              -6.52,
+              -17.8
+            ],
+            [
+              -6.99,
+              -18.26
+            ],
+            [
+              -9.35,
+              -19.21
+            ],
+            [
+              -12.05,
+              -19.12
+            ],
+            [
+              -14.19,
+              -18.14
+            ],
+            [
+              -16.01,
+              -16.17
+            ],
+            [
+              -16.8,
+              -13.99
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 8.2,
+        "topM": 100.6,
+        "floorCount": 18,
+        "areaM2": 1054.93,
+        "outlineLocalXZ": [
+          [
+            [
+              -16.8,
+              -13.96
+            ],
+            [
+              -16.59,
+              -11.03
+            ],
+            [
+              -16.58,
+              -11.0
+            ],
+            [
+              -16.57,
+              -10.97
+            ],
+            [
+              -15.72,
+              -9.27
+            ],
+            [
+              -15.71,
+              -9.25
+            ],
+            [
+              -15.7,
+              -9.23
+            ],
+            [
+              -15.38,
+              -8.93
+            ],
+            [
+              -14.48,
+              -8.04
+            ],
+            [
+              -14.22,
+              -7.79
+            ],
+            [
+              -14.23,
+              -7.43
+            ],
+            [
+              -14.24,
+              20.12
+            ],
+            [
+              -14.24,
+              20.15
+            ],
+            [
+              -14.21,
+              20.15
+            ],
+            [
+              -2.21,
+              20.15
+            ],
+            [
+              9.62,
+              20.15
+            ],
+            [
+              9.64,
+              20.15
+            ],
+            [
+              9.65,
+              20.13
+            ],
+            [
+              9.73,
+              16.21
+            ],
+            [
+              9.91,
+              8.12
+            ],
+            [
+              9.93,
+              7.27
+            ],
+            [
+              10.78,
+              7.29
+            ],
+            [
+              16.71,
+              7.45
+            ],
+            [
+              16.73,
+              7.45
+            ],
+            [
+              16.73,
+              7.42
+            ],
+            [
+              17.45,
+              -17.07
+            ],
+            [
+              17.45,
+              -17.1
+            ],
+            [
+              17.43,
+              -17.1
+            ],
+            [
+              -4.27,
+              -17.74
+            ],
+            [
+              -6.19,
+              -17.79
+            ],
+            [
+              -6.52,
+              -17.8
+            ],
+            [
+              -6.76,
+              -18.04
+            ],
+            [
+              -6.96,
+              -18.24
+            ],
+            [
+              -6.99,
+              -18.26
+            ],
+            [
+              -7.01,
+              -18.27
+            ],
+            [
+              -9.33,
+              -19.2
+            ],
+            [
+              -9.35,
+              -19.2
+            ],
+            [
+              -9.38,
+              -19.21
+            ],
+            [
+              -9.81,
+              -19.19
+            ],
+            [
+              -12.02,
+              -19.12
+            ],
+            [
+              -12.05,
+              -19.12
+            ],
+            [
+              -12.08,
+              -19.11
+            ],
+            [
+              -14.16,
+              -18.15
+            ],
+            [
+              -14.18,
+              -18.14
+            ],
+            [
+              -14.2,
+              -18.12
+            ],
+            [
+              -14.92,
+              -17.34
+            ],
+            [
+              -15.99,
+              -16.19
+            ],
+            [
+              -16.01,
+              -16.17
+            ],
+            [
+              -16.02,
+              -16.14
+            ],
+            [
+              -16.52,
+              -14.78
+            ],
+            [
+              -16.79,
+              -14.02
+            ],
+            [
+              -16.8,
+              -13.99
+            ],
+            [
+              -16.8,
+              -13.96
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 100.6,
+        "topM": 107.3,
+        "floorCount": 1,
+        "areaM2": 403.83,
+        "outlineLocalXZ": [
+          [
+            [
+              -9.61,
+              -9.5
+            ],
+            [
+              -9.48,
+              -7.57
+            ],
+            [
+              -9.48,
+              -7.55
+            ],
+            [
+              -9.48,
+              -7.53
+            ],
+            [
+              -8.98,
+              -6.41
+            ],
+            [
+              -8.98,
+              -6.39
+            ],
+            [
+              -8.97,
+              -6.38
+            ],
+            [
+              -8.79,
+              -6.18
+            ],
+            [
+              -8.26,
+              -5.59
+            ],
+            [
+              -8.11,
+              -5.43
+            ],
+            [
+              -8.11,
+              -5.19
+            ],
+            [
+              -8.12,
+              12.99
+            ],
+            [
+              -8.12,
+              13.01
+            ],
+            [
+              -8.11,
+              13.01
+            ],
+            [
+              -1.15,
+              13.01
+            ],
+            [
+              5.71,
+              13.01
+            ],
+            [
+              5.73,
+              13.01
+            ],
+            [
+              5.73,
+              12.99
+            ],
+            [
+              5.78,
+              10.41
+            ],
+            [
+              5.88,
+              5.07
+            ],
+            [
+              5.89,
+              4.51
+            ],
+            [
+              6.39,
+              4.52
+            ],
+            [
+              9.83,
+              4.63
+            ],
+            [
+              9.84,
+              4.63
+            ],
+            [
+              9.84,
+              4.61
+            ],
+            [
+              10.26,
+              -11.56
+            ],
+            [
+              10.26,
+              -11.57
+            ],
+            [
+              10.24,
+              -11.58
+            ],
+            [
+              -2.34,
+              -12.0
+            ],
+            [
+              -3.45,
+              -12.03
+            ],
+            [
+              -3.65,
+              -12.04
+            ],
+            [
+              -3.78,
+              -12.19
+            ],
+            [
+              -3.9,
+              -12.33
+            ],
+            [
+              -3.92,
+              -12.34
+            ],
+            [
+              -3.93,
+              -12.35
+            ],
+            [
+              -5.27,
+              -12.96
+            ],
+            [
+              -5.29,
+              -12.96
+            ],
+            [
+              -5.31,
+              -12.96
+            ],
+            [
+              -5.55,
+              -12.96
+            ],
+            [
+              -6.84,
+              -12.91
+            ],
+            [
+              -6.85,
+              -12.91
+            ],
+            [
+              -6.87,
+              -12.9
+            ],
+            [
+              -8.08,
+              -12.27
+            ],
+            [
+              -8.09,
+              -12.26
+            ],
+            [
+              -8.1,
+              -12.25
+            ],
+            [
+              -8.52,
+              -11.73
+            ],
+            [
+              -9.14,
+              -10.98
+            ],
+            [
+              -9.15,
+              -10.96
+            ],
+            [
+              -9.15,
+              -10.94
+            ],
+            [
+              -9.44,
+              -10.04
+            ],
+            [
+              -9.6,
+              -9.54
+            ],
+            [
+              -9.61,
+              -9.52
+            ],
+            [
+              -9.61,
+              -9.5
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 107.3,
+        "topM": 110.6,
+        "floorCount": 0,
+        "areaM2": 188.99,
+        "outlineLocalXZ": [
+          [
+            [
+              -6.13,
+              -6.84
+            ],
+            [
+              -6.05,
+              -5.44
+            ],
+            [
+              -6.05,
+              -5.43
+            ],
+            [
+              -6.05,
+              -5.42
+            ],
+            [
+              -5.72,
+              -4.61
+            ],
+            [
+              -5.72,
+              -4.6
+            ],
+            [
+              -5.71,
+              -4.59
+            ],
+            [
+              -5.6,
+              -4.44
+            ],
+            [
+              -5.26,
+              -4.02
+            ],
+            [
+              -5.16,
+              -3.9
+            ],
+            [
+              -5.16,
+              -3.73
+            ],
+            [
+              -5.17,
+              9.36
+            ],
+            [
+              -5.17,
+              9.37
+            ],
+            [
+              -5.16,
+              9.38
+            ],
+            [
+              -0.63,
+              9.38
+            ],
+            [
+              3.83,
+              9.38
+            ],
+            [
+              3.84,
+              9.37
+            ],
+            [
+              3.84,
+              9.36
+            ],
+            [
+              3.87,
+              7.5
+            ],
+            [
+              3.94,
+              3.66
+            ],
+            [
+              3.94,
+              3.25
+            ],
+            [
+              4.27,
+              3.26
+            ],
+            [
+              6.5,
+              3.34
+            ],
+            [
+              6.51,
+              3.34
+            ],
+            [
+              6.51,
+              3.33
+            ],
+            [
+              6.78,
+              -8.31
+            ],
+            [
+              6.78,
+              -8.33
+            ],
+            [
+              6.77,
+              -8.33
+            ],
+            [
+              -1.41,
+              -8.63
+            ],
+            [
+              -2.13,
+              -8.66
+            ],
+            [
+              -2.26,
+              -8.66
+            ],
+            [
+              -2.35,
+              -8.77
+            ],
+            [
+              -2.42,
+              -8.87
+            ],
+            [
+              -2.43,
+              -8.88
+            ],
+            [
+              -2.44,
+              -8.88
+            ],
+            [
+              -3.31,
+              -9.32
+            ],
+            [
+              -3.32,
+              -9.33
+            ],
+            [
+              -3.33,
+              -9.33
+            ],
+            [
+              -3.49,
+              -9.32
+            ],
+            [
+              -4.33,
+              -9.29
+            ],
+            [
+              -4.34,
+              -9.29
+            ],
+            [
+              -4.35,
+              -9.28
+            ],
+            [
+              -5.14,
+              -8.83
+            ],
+            [
+              -5.14,
+              -8.82
+            ],
+            [
+              -5.15,
+              -8.81
+            ],
+            [
+              -5.42,
+              -8.44
+            ],
+            [
+              -5.83,
+              -7.9
+            ],
+            [
+              -5.83,
+              -7.89
+            ],
+            [
+              -5.84,
+              -7.87
+            ],
+            [
+              -6.02,
+              -7.22
+            ],
+            [
+              -6.13,
+              -6.86
+            ],
+            [
+              -6.13,
+              -6.85
+            ],
+            [
+              -6.13,
+              -6.84
+            ]
+          ]
+        ]
+      }
+    ],
+    "sourceBuildingParts": [],
+    "modelAssumptions": [
+      "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
+      "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
+      "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
+      "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
+      "Photographed rounded corner and source outline retained; main mass height lower than verified 110.6m cap. Near-return roof percentile suggests approximately 97–101m main roof; upper narrow cap estimated."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/88-kearny-street.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/montgomery-market/landmarks/88-kearny-street.glb",
+    "sha256": "1628e9583fbcf7a033d73e669cd8be6946bd18406ee757ceb7db41817b559e19",
+    "bytes": 1448288,
+    "vertices": 37840,
+    "triangles": 19066,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

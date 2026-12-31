@@ -1,0 +1,865 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "scoutedAt": "2026-12-31T15:53:56Z",
+  "landmarks": [
+    {
+      "id": "575-market-street",
+      "name": "市场街575号（Market Center）",
+      "nameEn": "575 Market Street",
+      "lon": -122.4003788423307,
+      "lat": 37.78954527242663,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Market Center San Francisco 2021.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Market_Center_San_Francisco_2021.jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Market_Center_San_Francisco_2021.jpg/250px-Market_Center_San_Francisco_2021.jpg",
+          "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+          "license": "CC BY-SA 4.0",
+          "date": "2021-04-02 17:26:40",
+          "observation": "Light cream repetitive square recessed windows, exceptionally regular broad slab with narrow side, elongated uninterrupted mass and stepped small entrance podium.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.789545&lng=-122.400379&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.789545&mlon=-122.400379#map=18/37.789545/-122.400379",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.400379,
+            "camLat": 37.788776,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.401345,
+            "camLat": 37.789545,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.400379,
+            "camLat": 37.790314,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.399413,
+            "camLat": 37.789545,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "44-montgomery",
+      "name": "蒙哥马利街44号",
+      "nameEn": "44 Montgomery Street",
+      "lon": -122.40183270376026,
+      "lat": 37.78970160520611,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:44 Montgomery.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:44_Montgomery.jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/44_Montgomery.jpg/250px-44_Montgomery.jpg",
+          "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+          "license": "CC BY-SA 4.0",
+          "date": "2021-04-19 17:43:11",
+          "observation": "Slender broad-faced International-style tower, dense silver-white vertical mullions, dark blue narrow recessed window strips and a continuous horizontal roof rim. Large low podium follows actual source parts.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.789702&lng=-122.401833&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.789702&mlon=-122.401833#map=18/37.789702/-122.401833",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.401833,
+            "camLat": 37.788933,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.402799,
+            "camLat": 37.789702,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.401833,
+            "camLat": 37.790471,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.400866,
+            "camLat": 37.789702,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "one-sansome-street",
+      "name": "桑索姆街1号",
+      "nameEn": "One Sansome Street",
+      "lon": -122.4011425464332,
+      "lat": 37.79044905298138,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:One Sansome Street.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:One_Sansome_Street.jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/One_Sansome_Street.jpg/250px-One_Sansome_Street.jpg",
+          "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+          "license": "CC BY-SA 4.0",
+          "date": "2021-04-03 14:20:00",
+          "observation": "Pale green-blue window walls with repeated light horizontal floor spandrels, broad stone and curved entrance lower façade. Historic bank pavilion physically attached within the mapped larger podium.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.790449&lng=-122.401143&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.790449&mlon=-122.401143#map=18/37.790449/-122.401143",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.401143,
+            "camLat": 37.78968,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.402109,
+            "camLat": 37.790449,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.401143,
+            "camLat": 37.791218,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.400176,
+            "camLat": 37.790449,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "mckesson-plaza",
+      "name": "麦克森广场",
+      "nameEn": "McKesson Plaza",
+      "lon": -122.40265974117139,
+      "lat": 37.788781577077316,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:McKesson HQ.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:McKesson_HQ.jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/McKesson_HQ.jpg/250px-McKesson_HQ.jpg",
+          "artistHtml": "Eric Hunt",
+          "license": "CC BY 2.5",
+          "date": "2003-12-30",
+          "observation": "Brown-tan office tower with strong repetitive dark vertical recesses, continuous slender masonry piers, eight-sided chamfered plan and flat setback mechanical cap.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Elevated urban photograph shows upper roof/crown; precise location, camera height and AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.788782&lng=-122.402660&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.788782&mlon=-122.402660#map=18/37.788782/-122.402660",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.40266,
+            "camLat": 37.788013,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.403626,
+            "camLat": 37.788782,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.40266,
+            "camLat": 37.789551,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.401694,
+            "camLat": 37.788782,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "one-montgomery-tower",
+      "name": "蒙哥马利一号塔楼",
+      "nameEn": "One Montgomery Tower",
+      "lon": -122.40333696166377,
+      "lat": 37.789191696907615,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:One Montgomery Tower 2021.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:One_Montgomery_Tower_2021.jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/One_Montgomery_Tower_2021.jpg/250px-One_Montgomery_Tower_2021.jpg",
+          "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+          "license": "CC BY-SA 4.0",
+          "date": "2021-04-02 17:12:16",
+          "observation": "Warm reddish-tan cladding in large squared dark blue glazing grid; flat crown, chamfered corners and wide orthogonal mass above retail and parking base.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.789192&lng=-122.403337&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.789192&mlon=-122.403337#map=18/37.789192/-122.403337",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.403337,
+            "camLat": 37.788423,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.404303,
+            "camLat": 37.789192,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.403337,
+            "camLat": 37.789961,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.402371,
+            "camLat": 37.789192,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "333-bush-street",
+      "name": "布什街333号",
+      "nameEn": "333 Bush Street",
+      "lon": -122.40305471756058,
+      "lat": 37.790594930151165,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:333 Bush Street from California and Grant.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:333_Bush_Street_from_California_and_Grant.jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/333_Bush_Street_from_California_and_Grant.jpg/250px-333_Bush_Street_from_California_and_Grant.jpg",
+          "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+          "license": "CC BY-SA 4.0",
+          "date": "2021-04-11 19:04:36",
+          "observation": "Warm pale beige articulated stone grid with major center and side bays, distinct repeated stepbacks forming a sculpted tower crown. OSM contains dozens of individually height-tagged projections.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.790595&lng=-122.403055&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.790595&mlon=-122.403055#map=18/37.790595/-122.403055",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.403055,
+            "camLat": 37.789826,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.404021,
+            "camLat": 37.790595,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.403055,
+            "camLat": 37.791364,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.402088,
+            "camLat": 37.790595,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "russ-building",
+      "name": "拉斯大厦",
+      "nameEn": "Russ Building",
+      "lon": -122.40286242494768,
+      "lat": 37.79141915225075,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Russ Building San Francisco May 2014.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Russ_Building_San_Francisco_May_2014.jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Russ_Building_San_Francisco_May_2014.jpg/250px-Russ_Building_San_Francisco_May_2014.jpg",
+          "artistHtml": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Grizzlehizzle&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Grizzlehizzle (page does not exist)\">grizzlehizzle</a>",
+          "license": "CC BY-SA 3.0",
+          "date": "2014-05-14 15:19:57",
+          "observation": "Neo-Gothic tan tower, Gothic upper crown, deep lancet-like window bands and stepped U-shaped lower west wings; actual OSM tier polygons record 16, 22, 24, 27 and 32 storeys and highest crown.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Elevated urban photograph shows upper roof/crown; precise location, camera height and AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.791419&lng=-122.402862&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.791419&mlon=-122.402862#map=18/37.791419/-122.402862",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.402862,
+            "camLat": 37.79065,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.403829,
+            "camLat": 37.791419,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.402862,
+            "camLat": 37.792188,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.401896,
+            "camLat": 37.791419,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "595-market-street",
+      "name": "市场街595号",
+      "nameEn": "595 Market Street",
+      "lon": -122.40079162938233,
+      "lat": 37.789229154677265,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:595 Market Street 2021.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:595_Market_Street_2021.jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/595_Market_Street_2021.jpg/250px-595_Market_Street_2021.jpg",
+          "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+          "license": "CC BY-SA 4.0",
+          "date": "2021-04-03 14:23:54",
+          "observation": "Strong white horizontal bands alternating nearly continuous dark ribbon glazing; wide square slab with glass entrance base and horizontal top cap.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.789229&lng=-122.400792&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.789229&mlon=-122.400792#map=18/37.789229/-122.400792",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.400792,
+            "camLat": 37.78846,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.401758,
+            "camLat": 37.789229,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.400792,
+            "camLat": 37.789998,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.399825,
+            "camLat": 37.789229,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "101-montgomery",
+      "name": "蒙哥马利街101号",
+      "nameEn": "101 Montgomery",
+      "lon": -122.40249046549494,
+      "lat": 37.79036477888792,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:101 Montgomery Street.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:101_Montgomery_Street.jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/101_Montgomery_Street.jpg/250px-101_Montgomery_Street.jpg",
+          "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+          "license": "CC BY-SA 4.0",
+          "date": "2021-05-02 11:30:38",
+          "observation": "Long narrow footplate, lightly sculpted silver-beige masonry grid, dark recessed rectangular bays with deep shadow at head, strongly vertical rows above adjoining older lower part.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.790365&lng=-122.402490&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.790365&mlon=-122.402490#map=18/37.790365/-122.402490",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.40249,
+            "camLat": 37.789596,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.403457,
+            "camLat": 37.790365,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.40249,
+            "camLat": 37.791134,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.401524,
+            "camLat": 37.790365,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "33-new-montgomery",
+      "name": "新蒙哥马利街33号",
+      "nameEn": "33 New Montgomery",
+      "lon": -122.40147263125063,
+      "lat": 37.78864668354355,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.788647&lng=-122.401473&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.788647&mlon=-122.401473#map=18/37.788647/-122.401473",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.401473,
+            "camLat": 37.787878,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.402439,
+            "camLat": 37.788647,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.401473,
+            "camLat": 37.789416,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.400506,
+            "camLat": 37.788647,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "shell-building",
+      "name": "壳牌大厦",
+      "nameEn": "Shell Building",
+      "lon": -122.39998015105797,
+      "lat": 37.79157150307181,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Shell Building, San Francisco 2023-07-18.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shell_Building,_San_Francisco_2023-07-18.jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Shell_Building%2C_San_Francisco_2023-07-18.jpg/250px-Shell_Building%2C_San_Francisco_2023-07-18.jpg",
+          "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:The_wub\" title=\"User:The wub\">The wub</a>",
+          "license": "CC BY-SA 4.0",
+          "date": "2023-07-18 17:58:13",
+          "observation": "Tall restrained Art Deco vertical fins and narrow recessed slots, shoulder setbacks and faceted tapering upper crown. Lower ten-storey portion is mapped separately in OSM.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.791572&lng=-122.399980&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.791572&mlon=-122.399980#map=18/37.791572/-122.399980",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.39998,
+            "camLat": 37.790803,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.400946,
+            "camLat": 37.791572,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.39998,
+            "camLat": 37.79234,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.399014,
+            "camLat": 37.791572,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "88-kearny-street",
+      "name": "卡尼街88号",
+      "nameEn": "88 Kearny Street",
+      "lon": -122.40334734048876,
+      "lat": 37.788687759982736,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:88 Kearny Street.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:88_Kearny_Street.jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/88_Kearny_Street.jpg/250px-88_Kearny_Street.jpg",
+          "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+          "license": "CC BY-SA 4.0",
+          "date": "2021-05-21 19:21:07",
+          "observation": "Distinct cream masonry and horizontal dark green-blue ribbons on the rounded multistory street corner; two long gridded flanks, flattened parapet and set-back roof volume.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.788688&lng=-122.403347&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.788688&mlon=-122.403347#map=18/37.788688/-122.403347",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.403347,
+            "camLat": 37.787919,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.404314,
+            "camLat": 37.788688,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.403347,
+            "camLat": 37.789457,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.402381,
+            "camLat": 37.788688,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "180-montgomery-street",
+      "name": "蒙哥马利街180号",
+      "nameEn": "180 Montgomery Street",
+      "lon": -122.40201552219531,
+      "lat": 37.790747742102006,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:180 Montgomery St, San Francisco (full height).jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:180_Montgomery_St,_San_Francisco_(full_height).jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/180_Montgomery_St%2C_San_Francisco_%28full_height%29.jpg/250px-180_Montgomery_St%2C_San_Francisco_%28full_height%29.jpg",
+          "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dreamyshade\" title=\"User:Dreamyshade\">Dreamyshade</a>",
+          "license": "CC BY-SA 4.0",
+          "date": "2017-09-16 14:40:47",
+          "observation": "Deep dark horizontal window recesses with broad gray-brown alternating slab bands and intermittent vertical chunky support piers. Rectangular slab, short podium and simple raised cap.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.790748&lng=-122.402016&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.790748&mlon=-122.402016#map=18/37.790748/-122.402016",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.402016,
+            "camLat": 37.789979,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.402982,
+            "camLat": 37.790748,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.402016,
+            "camLat": 37.791517,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.401049,
+            "camLat": 37.790748,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "100-montgomery-street",
+      "name": "蒙哥马利街100号",
+      "nameEn": "100 Montgomery Street",
+      "lon": -122.40187009749164,
+      "lat": 37.790343341661504,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:100 Montgomery Street.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:100_Montgomery_Street.jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/100_Montgomery_Street.jpg/250px-100_Montgomery_Street.jpg",
+          "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+          "license": "CC BY-SA 4.0",
+          "date": "2021-05-21 19:12:17",
+          "observation": "Slender champagne metal vertical fins alternate with integral stone and reflective pale gold-blue strips; thin roof rim, darker ground-floor recessed glass plate.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.790343&lng=-122.401870&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.790343&mlon=-122.401870#map=18/37.790343/-122.401870",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.40187,
+            "camLat": 37.789574,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.402836,
+            "camLat": 37.790343,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.40187,
+            "camLat": 37.791112,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.400904,
+            "camLat": 37.790343,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "71-stevenson-street",
+      "name": "史蒂文森街71号（Stevenson Place）",
+      "nameEn": "71 Stevenson Street",
+      "lon": -122.39973460962547,
+      "lat": 37.78934362012119,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.789344&lng=-122.399735&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.789344&mlon=-122.399735#map=18/37.789344/-122.399735",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.399735,
+            "camLat": 37.788575,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.400701,
+            "camLat": 37.789344,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.399735,
+            "camLat": 37.790113,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.398768,
+            "camLat": 37.789344,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "kpmg-building",
+      "name": "毕马威大厦",
+      "nameEn": "KPMG Building",
+      "lon": -122.40033358157602,
+      "lat": 37.788814571024794,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:KPMG Building from the street level.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:KPMG_Building_from_the_street_level.jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/KPMG_Building_from_the_street_level.jpg/250px-KPMG_Building_from_the_street_level.jpg",
+          "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+          "license": "CC BY-SA 4.0",
+          "date": "2022-01-22 13:08:11",
+          "observation": "Distinct green-blue rectangular windows in stone grid, broad lower façade and a much narrower taller center wing with repeated vertical fins and asymmetric setbacks; chamfered high crown.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.788815&lng=-122.400334&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.788815&mlon=-122.400334#map=18/37.788815/-122.400334",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.400334,
+            "camLat": 37.788046,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.4013,
+            "camLat": 37.788815,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.400334,
+            "camLat": 37.789584,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.399367,
+            "camLat": 37.788815,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "225-bush-street",
+      "name": "布什街225号",
+      "nameEn": "225 Bush Street",
+      "lon": -122.40130938805632,
+      "lat": 37.79083710122505,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "File:Eastern side of 225 Bush Street.jpg",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Eastern_side_of_225_Bush_Street.jpg",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Eastern_side_of_225_Bush_Street.jpg/250px-Eastern_side_of_225_Bush_Street.jpg",
+          "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Minesweeper\" title=\"User:Minesweeper\">Minesweeper</a>",
+          "license": "CC BY-SA 3.0",
+          "date": "2013-12-05 16:33:16",
+          "observation": "1920s broad masonry office tower, square punched windows and ornate projecting cornice with an upper classical colonnaded attic; actual broad source footprint.",
+          "usage": "Visual reference only; no pixels embedded in GLB.",
+          "discoveryMode": "visualReview",
+          "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.790837&lng=-122.401309&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.790837&mlon=-122.401309#map=18/37.790837/-122.401309",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.401309,
+            "camLat": 37.790068,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.402276,
+            "camLat": 37.790837,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.401309,
+            "camLat": 37.791606,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.400343,
+            "camLat": 37.790837,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-the-cloisters",
+  "slug": "the-cloisters",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/russian-hill",
+  "adcode": "06075",
+  "name": "格林街899号公寓",
+  "nameEn": "The Cloisters, 899 Green Street",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.41356371995187,
+    "lat": 37.79877728371841,
+    "baseAltM": 72.909,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      257026413
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "格林街899号公寓",
+    "officialNameEn": "The Cloisters, 899 Green Street",
+    "architect": "Original architect unverified",
+    "architecturalHeightM": 16.0,
+    "heightNote": "The published five stories and OSM height of 16 m are consistent with the dominant 88–89 m NAVD88 roof cluster above the median perimeter. Lower exposed courses on the east reflect the street grade.",
+    "floors": 5,
+    "structuralSystem": "Low-rise apartment house with tall street-level arches, framed bay, projecting cornice and external steel escape stairs. Concealed structural framing is unverified.",
+    "keyFeaturesVerified": [
+      "The cream façade steps down the hill. The photograph shows small divided lights grouped in threes, a deeply bracketed cornice, an arched stone door with pinnacles and two adjacent arch openings. Steel fire escapes are attached to both visible façades.",
+      "Immediately west of the shared tower podium, the pale block presents a flat roof with individual vents, a raised service enclosure and divided window groups on its uphill wall."
+    ],
+    "materialIds": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural",
+      "glass_shadow_reveal",
+      "dark_anodized",
+      "pale_enamel",
+      "occupied_suites",
+      "entrance_lighting",
+      "mat_foliage_canopy_lush"
+    ],
+    "referenceSources": [
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://www.openstreetmap.org/way/257026413",
+      "https://www.ballast.com/media-articles/RD_Russian_Hill.pdf#page=1",
+      "https://www.sanfranciscocondomarket.com/building/royal-towers",
+      "https://www.compass.com/homedetails/899-Green-St-San-Francisco-CA-94133/1PZLIQ_pid/"
+    ],
+    "photoReferences": [
+      {
+        "source": "https://www.ballast.com/media-articles/RD_Russian_Hill.pdf#page=1",
+        "descriptionUrl": "https://www.ballast.com/media-articles/RD_Russian_Hill.pdf#page=1",
+        "author": "Compass, Getty / The Real Deal, reproduced by Ballast Investments",
+        "artistHtml": "Compass, Getty / The Real Deal, reproduced by Ballast Investments",
+        "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+        "viewpoint": "Elevated oblique toward the corner of Green and Taylor",
+        "observation": "The cream façade steps down the hill. The photograph shows small divided lights grouped in threes, a deeply bracketed cornice, an arched stone door with pinnacles and two adjacent arch openings. Steel fire escapes are attached to both visible façades.",
+        "date": "2022-10-25 (article publication, exposure date unknown)",
+        "cameraHeightAGLM": null,
+        "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+      },
+      {
+        "source": "https://www.sanfranciscocondomarket.com/building/royal-towers",
+        "descriptionUrl": "https://www.sanfranciscocondomarket.com/building/royal-towers",
+        "author": "Condo Market SF building gallery",
+        "artistHtml": "Condo Market SF building gallery",
+        "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+        "viewpoint": "High view toward Royal Towers",
+        "observation": "Immediately west of the shared tower podium, the pale block presents a flat roof with individual vents, a raised service enclosure and divided window groups on its uphill wall.",
+        "date": null,
+        "cameraHeightAGLM": null,
+        "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+      }
+    ],
+    "lidarEvidence": {
+      "sampleLocation": [
+        -122.41356371995187,
+        37.79877728371841
+      ],
+      "groundM": 72.872,
+      "points": 813,
+      "zNAVD88P90P95P99P995MaxM": [
+        89.674,
+        91.57,
+        97.946,
+        150.131,
+        150.92
+      ],
+      "method": "USGS 3DEP B23 Class 1 returns in footprint within 23 m of the reference point. Returns can include antennas, plant and vegetation. Absolute elevations differ from architectural height."
+    },
+    "nightLighting": {
+      "signature": "Warm small groups of window lights and light at the arched door. Exact historic fixture positions are inferred.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/257026413",
+      "pivotWGS84": [
+        -122.41356371995187,
+        37.79877728371841
+      ],
+      "baseAltM": 72.909,
+      "groundDatum": "NAVD88",
+      "perimeterGroundM": {
+        "min": 63.538,
+        "max": 78.213
+      },
+      "method": "Median USGS 1 m terrain height at perimeter. Foundation follows the ground at every mapped vertex with a skirt extending at least 2.6 m below grade."
+    },
+    "modelAssumptions": [
+      "Facade module spacing, rooftop plant, lighting and entrance landscaping are estimates from the cited views. Rear openings are inferred where hidden.",
+      "Original geometry. Source images remain at their respective publishers."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/the-cloisters.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/russian-hill/landmarks/the-cloisters.glb",
+    "sha256": "c6d779c587bad1dc93e023d9781129d79bc60ff81336094a2869532dac2ad1c2",
+    "bytes": 2928732,
+    "vertices": 76484,
+    "triangles": 38748,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural",
+      "glass_shadow_reveal",
+      "dark_anodized",
+      "pale_enamel",
+      "occupied_suites",
+      "entrance_lighting",
+      "mat_foliage_canopy_lush"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors",
+    "generator": "pipeline/build_sf_russian_hill.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

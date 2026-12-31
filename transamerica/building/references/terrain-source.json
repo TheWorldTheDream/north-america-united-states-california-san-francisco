@@ -1,0 +1,15 @@
+{
+  "nativeBlockSha256": {
+    "USGS_1M_10_x55y419_CA_SanFrancisco_B23-2048-6144.npy": "f7b1d9379b73259964cf0cba662e9108bed8b0aa762c1ccec7b415bb1436bfd0",
+    "USGS_1M_10_x55y419_CA_SanFrancisco_B23-2048-6656.npy": "cd4cbbb99728ec706e95153f2fe74e6d4d87aea4cc62877023d6ee50fab839a4",
+    "USGS_1M_10_x55y419_CA_SanFrancisco_B23-2560-6144.npy": "3a5ecce241fcf53304539c7037ba154f72d9587e280d120470288f02ca7a22b3",
+    "USGS_1M_10_x55y419_CA_SanFrancisco_B23-2560-6656.npy": "6f95b4ea65e73543736caaf9dad2ba5f7f6bee63cd0448ffd82f9e457b3a9269",
+    "ESA_WorldCover_10m_2021_v200_N36W123_Map.npy": "31762d7a08043ba5c2c24cb82cf7a8ed7233d7a8e88e9105bf2902c5df00d877"
+  },
+  "outputs": {
+    "dem.json": "6b013539ba631737f0cac80cc317221b7e96ddb424317e122ec6deb8d9b92425",
+    "ground.json": "7330782619f9bc6edfbfb4dca3104b09fd49567e3634d356fbb105b82906f4d8",
+    "landcover.json": "3c937f3f30102ea69aa4d25631305afc431c1dd3f6419e083048741633f6ca91"
+  },
+  "piersSha256": "b3049ad7a1062091e169bd352424d59721a26b8b6229942aef26d11b0c6a96e1"
+}

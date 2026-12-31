@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-505-montgomery",
+  "slug": "505-montgomery",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/transamerica",
+  "adcode": "06075",
+  "name": "蒙哥马利街505号",
+  "nameEn": "505 Montgomery Street",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40335963928729,
+    "lat": 37.79397427759507,
+    "baseAltM": 6.514,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      260925344
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "505 Montgomery Street",
+    "architect": "Skidmore, Owings & Merrill",
+    "architecturalHeightM": 129.5,
+    "floors": 24,
+    "structuralSystem": "Barre granite-clad steel frame with a dark glazed slanted crown and a stepped spire.",
+    "keyFeaturesVerified": [
+      "The upper zone tapers back in dark glazed planes crossed by silver fins. The narrow central tower supports an antenna-like beacon.",
+      "Gleaming granite vertical bands divide tall dark windows. A separate horizontal band above the lobby features circular ornaments."
+    ],
+    "modelAssumptions": [
+      "Published CVU architectural height and floors supersede generic OSM labels. Point-cloud elevations are cross-checks only, not surveyed roof datums.",
+      "Panel spacing, individual interior lights, site furniture and landscaping are representative exterior reconstructions. No image pixels are embedded."
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/505-montgomery/20781",
+      "https://www.openstreetmap.org/way/260925344",
+      "https://www.clarkpacific.com/project/505-montgomery/",
+      "https://www.openstreetmap.org/way/1279459283",
+      "https://www.openstreetmap.org/way/1279459284",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    ],
+    "nightLighting": {
+      "signature": "Interpreted office and lobby light, selective warm room occupancy and restrained architectural edge highlights. Exact circuitry not verified.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural"
+      ]
+    },
+    "photoReferences": [
+      {
+        "title": "505 Montgomery Street",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/505-montgomery/20781",
+        "artistHtml": "© Terri Meyer Boake",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/10553_500x650.jpg",
+        "license": "Reference only. Photographer rights retained. No image redistributed.",
+        "discoveryMode": "visualReview",
+        "cameraHeightAGLM": null,
+        "observation": "The upper zone tapers back in dark glazed planes crossed by silver fins. The narrow central tower supports an antenna-like beacon.",
+        "cameraView": "Exterior architectural photograph. Camera AGL not established."
+      },
+      {
+        "title": "505 Montgomery Street",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/505-montgomery/20781",
+        "artistHtml": "© Terri Meyer Boake",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/15355_500x650.jpg",
+        "license": "Reference only. Photographer rights retained. No image redistributed.",
+        "discoveryMode": "visualReview",
+        "cameraHeightAGLM": null,
+        "observation": "Gleaming granite vertical bands divide tall dark windows. A separate horizontal band above the lobby features circular ornaments.",
+        "cameraView": "Exterior architectural photograph. Camera AGL not established."
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:505_Montgomery_Street.jpg",
+        "artistHtml": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "observation": "From southeast looking NW: bright cool-gray stone grid with deeply dark rectangular windows, projecting vertical piers, shallow setbacks into serrated crown shoulders and taller peaked glazed center. Large lower-level glazed bays framed in heavy stone; round mechanical grille in the podium band.",
+        "cameraView": "ground-level street photograph, visually inspected from downloaded 500px thumbnail",
+        "cameraHeightAGLM": null,
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/505_Montgomery_Street.jpg/500px-505_Montgomery_Street.jpg",
+        "title": "File:505 Montgomery Street.jpg"
+      }
+    ],
+    "surveyCheck": {
+      "count": 1127,
+      "navd88BaseM": 6.514,
+      "heightPercentiles": [
+        46.96,
+        92.75,
+        98.03,
+        102.26,
+        107.99,
+        117.8,
+        127.37
+      ],
+      "sourceTagHeightM": "134 m",
+      "tagLevels": "24",
+      "method": "USGS 3DEP CA San Francisco B23. Vertical NAVD88, Class 1 unclassified LiDAR returns within the full OSM outline minus local DEM at centroid. Percentiles 50/90/95/98/99/99.5/100. Can include plant and adjacent objects."
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/505-montgomery.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/transamerica/landmarks/505-montgomery.glb",
+    "sha256": "83b91c9dc7ef17c63dee4c424942f8785f01ce8e2a2aa4185ccfcf47963ad5cd",
+    "bytes": 1898876,
+    "vertices": 49297,
+    "triangles": 25301,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "mat_led_accent_secondary",
+      "mat_stone_granite_plaza",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_transamerica.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

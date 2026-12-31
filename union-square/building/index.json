@@ -1,0 +1,307 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "north-america/united-states/california/san-francisco/union-square",
+  "adcode": "06075",
+  "name": "美国旧金山市（联合广场 · 剧院街）",
+  "nameEn": "San Francisco — Union Square & Theatre District",
+  "updatedAt": "2026-12-31T16:12:25Z",
+  "summary": {
+    "heroLandmarksCount": 13,
+    "batchBuildingsCount": 227
+  },
+  "landmarks": [
+    {
+      "buildingId": "06075-beacon-grand",
+      "slug": "beacon-grand",
+      "tier": "LoD3-Hero",
+      "name": "Beacon Grand 历史酒店",
+      "nameEn": "Beacon Grand Hotel (Sir Francis Drake)",
+      "lon": -122.4082693881801,
+      "lat": 37.788979419615664,
+      "heightM": 96.0,
+      "triangles": 87743,
+      "bytes": 6705608,
+      "sha256": "bd8c7f1b1dd413b369b6d3c2d6b7b30be8f2aaf8f5131ea97bfd4e71a0b50891",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/beacon-grand.json",
+      "glbFile": "landmarks/beacon-grand.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-flood-building",
+      "slug": "flood-building",
+      "tier": "LoD3-Hero",
+      "name": "弗拉德大楼",
+      "nameEn": "Flood Building",
+      "lon": -122.40742945018532,
+      "lat": 37.78511784212063,
+      "heightM": 49.0,
+      "triangles": 96115,
+      "bytes": 7270520,
+      "sha256": "91176a8b5a484d975cc726e134cf620a45a289d20d815fb9cd1ed5832be51290",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/flood-building.json",
+      "glbFile": "landmarks/flood-building.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-curran-theatre",
+      "slug": "curran-theatre",
+      "tier": "LoD3-Hero",
+      "name": "柯伦剧院",
+      "nameEn": "Curran Theatre",
+      "lon": -122.41059680798159,
+      "lat": 37.78678049467992,
+      "heightM": 21.0,
+      "triangles": 16978,
+      "bytes": 972380,
+      "sha256": "1123391703792fb609fdb7c56f55a7f8d4d7598d2298688624635b192ab0236f",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/curran-theatre.json",
+      "glbFile": "landmarks/curran-theatre.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-toni-rembe-theater",
+      "slug": "toni-rembe-theater",
+      "tier": "LoD3-Hero",
+      "name": "托尼·伦比剧院（盖瑞剧院）",
+      "nameEn": "Toni Rembe Theater (Geary Theater)",
+      "lon": -122.41023162911618,
+      "lat": 37.78681843079103,
+      "heightM": 23.0,
+      "triangles": 14983,
+      "bytes": 874964,
+      "sha256": "7291d52c7b73eb1abd6964f81d5519a5dc36bddc523d141a5343e265d0b84835",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/toni-rembe-theater.json",
+      "glbFile": "landmarks/toni-rembe-theater.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-apple-union-square",
+      "slug": "apple-union-square",
+      "tier": "LoD3-Hero",
+      "name": "苹果联合广场店",
+      "nameEn": "Apple Union Square",
+      "lon": -122.40716318204278,
+      "lat": 37.788672749190916,
+      "heightM": 15.0,
+      "triangles": 15455,
+      "bytes": 1194052,
+      "sha256": "77676f4ffe239cf377fc40c74fcb51d4dbbe3bda935c711d22b6fcac145ac50c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/apple-union-square.json",
+      "glbFile": "landmarks/apple-union-square.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-hilton-union-square-tower-i",
+      "slug": "hilton-union-square-tower-i",
+      "tier": "LoD3-Hero",
+      "name": "联合广场希尔顿一期塔楼",
+      "nameEn": "Hilton San Francisco Union Square",
+      "lon": -122.41042096118122,
+      "lat": 37.78565612060592,
+      "heightM": 150.3,
+      "triangles": 40578,
+      "bytes": 3024212,
+      "sha256": "369802b3395bb976dd5dec5c47d6512a8861771c0b3109ab6e3470cca8c0ba3f",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hilton-union-square-tower-i.json",
+      "glbFile": "landmarks/hilton-union-square-tower-i.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-westin-st-francis-tower",
+      "slug": "westin-st-francis-tower",
+      "tier": "LoD3-Hero",
+      "name": "圣弗朗西斯威斯汀酒店塔楼",
+      "nameEn": "Westin-St. Francis Hotel Tower",
+      "lon": -122.40894715939109,
+      "lat": 37.78776196634477,
+      "heightM": 121.9,
+      "triangles": 51044,
+      "bytes": 3790552,
+      "sha256": "39e226b168cd6c6cbac47164d86d0eea36e80a920f3f8ca5d1fd506294304c18",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/westin-st-francis-tower.json",
+      "glbFile": "landmarks/westin-st-francis-tower.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-grand-hyatt-san-francisco",
+      "slug": "grand-hyatt-san-francisco",
+      "tier": "LoD3-Hero",
+      "name": "旧金山君悦酒店",
+      "nameEn": "Grand Hyatt San Francisco",
+      "lon": -122.40724035735397,
+      "lat": 37.78912414338734,
+      "heightM": 108.2,
+      "triangles": 32616,
+      "bytes": 2467040,
+      "sha256": "3a5bcc62910c8f53553d4871398e5fab509e66893c8e950ca2b55bbb466e934a",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/grand-hyatt-san-francisco.json",
+      "glbFile": "landmarks/grand-hyatt-san-francisco.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-450-sutter-street",
+      "slug": "450-sutter-street",
+      "tier": "LoD3-Hero",
+      "name": "萨特街450号医疗大楼",
+      "nameEn": "450 Sutter Street",
+      "lon": -122.40787519624762,
+      "lat": 37.78963757286261,
+      "heightM": 106.7,
+      "triangles": 46712,
+      "bytes": 3483772,
+      "sha256": "ca64fb3cf68f87452d55ce73e22b805b7ff3194baeea3559d1cd5cb91af5ea27",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/450-sutter-street.json",
+      "glbFile": "landmarks/450-sutter-street.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-parc-55-san-francisco",
+      "slug": "parc-55-san-francisco",
+      "tier": "LoD3-Hero",
+      "name": "旧金山帕克55酒店",
+      "nameEn": "Parc 55 San Francisco",
+      "lon": -122.40897483870252,
+      "lat": 37.78489787012013,
+      "heightM": 106.7,
+      "triangles": 65262,
+      "bytes": 4882028,
+      "sha256": "cf4f66a60189f86367c1fb594da48fca188ab374fb7690d915a8f414787cc669",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/parc-55-san-francisco.json",
+      "glbFile": "landmarks/parc-55-san-francisco.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-hilton-union-square-tower-ii",
+      "slug": "hilton-union-square-tower-ii",
+      "tier": "LoD3-Hero",
+      "name": "联合广场希尔顿二期塔楼",
+      "nameEn": "Hilton San Francisco Union Square Tower II",
+      "lon": -122.4108817187137,
+      "lat": 37.7858407377584,
+      "heightM": 106.0,
+      "triangles": 27670,
+      "bytes": 2048948,
+      "sha256": "7cc8556a19fb90a62b27f4ee1ac8944691df3bafb33ad35832a3d5de9d28c11a",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hilton-union-square-tower-ii.json",
+      "glbFile": "landmarks/hilton-union-square-tower-ii.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-marriott-union-square",
+      "slug": "marriott-union-square",
+      "tier": "LoD3-Hero",
+      "name": "旧金山联合广场万豪酒店",
+      "nameEn": "San Francisco Marriott Union Square",
+      "lon": -122.40831476192855,
+      "lat": 37.789462647973764,
+      "heightM": 100.3,
+      "triangles": 41004,
+      "bytes": 3109752,
+      "sha256": "b2e0954af293f71e6dfe94f904bcd85ded15082030e6d12e022ffadaa24fbd95",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/marriott-union-square.json",
+      "glbFile": "landmarks/marriott-union-square.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-union-square-plaza",
+      "slug": "union-square-plaza",
+      "tier": "LoD3-Hero",
+      "name": "联合广场和德威纪念柱",
+      "nameEn": "Union Square and Dewey Monument",
+      "lon": -122.407526,
+      "lat": 37.787943,
+      "heightM": 28.74,
+      "triangles": 27482,
+      "bytes": 1887504,
+      "sha256": "a41fa382fd210179a1923c424dd31ab6720390bbad2f5284e9140fa72b656c8c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/union-square-plaza.json",
+      "glbFile": "landmarks/union-square-plaza.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "06075-osm-dsm-urban-buildings",
+      "buildingsCount": 227,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

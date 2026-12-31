@@ -1,0 +1,1085 @@
+{
+  "usage": "Direct observations from the credited open photographs and design documentation. Reference imagery is excluded from all assets.",
+  "photos": {
+    "hill-residential": {
+      "title": "File:Russian Hill from Nob Hill, San Francisco, California, US.jpg",
+      "artistHtml": "Clyde Charles Brown",
+      "author": "Clyde Charles Brown",
+      "date": "2024-12-06",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Russian_Hill_from_Nob_Hill,_San_Francisco,_California,_US.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Russian_Hill_from_Nob_Hill,_San_Francisco,_California,_US.jpg",
+      "viewpoint": "From the street looking north, toward Royal Towers",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "No measured camera height above the street.",
+      "observation": "Neighbourhood reference. Narrow pale painted houses step down the steep slope. Trim surrounds individual lights and projects beyond the low-slope roofs. Their tones include muted tan, slate, pale ochre and cream."
+    },
+    "hill-bays": {
+      "title": "File:San Francisco street.jpg",
+      "artistHtml": "Alex Sirac",
+      "author": "Alex Sirac",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_street.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_street.jpg",
+      "viewpoint": "Looking downhill toward the waterfront",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "No measured camera height above the street.",
+      "observation": "A nearby streetscape shows painted wood surrounds and a mix of flat and projecting upper-storey windows above an exposed lower level. Individual house identification is unconfirmed."
+    },
+    "royal": {
+      "title": "File:View of the San Francisco Bay from the Russian Hill-Vallejo Street Crest District.jpg",
+      "artistHtml": "Ronnie Macdonald",
+      "author": "Ronnie Macdonald",
+      "date": "2009-09-18",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_the_San_Francisco_Bay_from_the_Russian_Hill-Vallejo_Street_Crest_District.jpg",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_San_Francisco_Bay_from_the_Russian_Hill-Vallejo_Street_Crest_District.jpg",
+      "viewpoint": "Oblique from higher terrain west of the tower",
+      "cameraHeightAGLM": null,
+      "heightEvidence": "The image description identifies the subject. The listed geotag is far from the named viewpoint. Flight and camera height are unconfirmed.",
+      "observation": "Alternating pale structural columns and dark mullioned window walls define two offset wings. Narrow projecting window ledges, blue-grey infill strips and tall white service walls interrupt the glazing."
+    }
+  },
+  "landmarkViews": {
+    "royal-towers": [
+      "royal"
+    ],
+    "the-cloisters": []
+  },
+  "externalReferencePhotos": {
+    "royal-towers": [
+      {
+        "source": "https://www.sanfranciscocondomarket.com/building/royal-towers",
+        "descriptionUrl": "https://www.sanfranciscocondomarket.com/building/royal-towers",
+        "author": "Condo Market SF building gallery",
+        "artistHtml": "Condo Market SF building gallery",
+        "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+        "viewpoint": "Elevated oblique from the southwest",
+        "observation": "The roof is set back behind the glazed elevations, with the white vertical fins continuing to parapet height. The main lobby has a flat entrance canopy and an adjacent long vaulted translucent roof.",
+        "date": null,
+        "cameraHeightAGLM": null,
+        "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+      }
+    ],
+    "the-cloisters": [
+      {
+        "source": "https://www.ballast.com/media-articles/RD_Russian_Hill.pdf#page=1",
+        "descriptionUrl": "https://www.ballast.com/media-articles/RD_Russian_Hill.pdf#page=1",
+        "author": "Compass, Getty / The Real Deal, reproduced by Ballast Investments",
+        "artistHtml": "Compass, Getty / The Real Deal, reproduced by Ballast Investments",
+        "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+        "viewpoint": "Elevated oblique toward the corner of Green and Taylor",
+        "observation": "The cream façade steps down the hill. The photograph shows small divided lights grouped in threes, a deeply bracketed cornice, an arched stone door with pinnacles and two adjacent arch openings. Steel fire escapes are attached to both visible façades.",
+        "date": "2022-10-25 (article publication, exposure date unknown)",
+        "cameraHeightAGLM": null,
+        "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+      },
+      {
+        "source": "https://www.sanfranciscocondomarket.com/building/royal-towers",
+        "descriptionUrl": "https://www.sanfranciscocondomarket.com/building/royal-towers",
+        "author": "Condo Market SF building gallery",
+        "artistHtml": "Condo Market SF building gallery",
+        "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+        "viewpoint": "High view toward Royal Towers",
+        "observation": "Immediately west of the shared tower podium, the pale block presents a flat roof with individual vents, a raised service enclosure and divided window groups on its uphill wall.",
+        "date": null,
+        "cameraHeightAGLM": null,
+        "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+      }
+    ]
+  },
+  "overrides": {
+    "257026409": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.66,
+        0.72,
+        0.7
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 351,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257026412": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.61,
+        0.66,
+        0.67
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 81,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257026415": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.61,
+        0.66,
+        0.67
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 81,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257026420": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.66,
+        0.72,
+        0.7
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 351,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257026422": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.66,
+        0.72,
+        0.7
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 351,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257026425": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257027394": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257027395": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.66,
+        0.72,
+        0.7
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 351,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257027396": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257027397": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.61,
+        0.66,
+        0.67
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 81,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257027400": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257027401": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "19212872": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257029183": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257029189": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257029194": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257029639": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257029640": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257029641": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257030480": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257030481": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.61,
+        0.66,
+        0.67
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 81,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257030482": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257030483": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257030484": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.61,
+        0.66,
+        0.67
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 81,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257031712": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "940055305": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.66,
+        0.72,
+        0.7
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 351,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": false,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "940057621": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.66,
+        0.72,
+        0.7
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 351,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "940057622": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "940057623": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "940057624": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "1392270799": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.72,
+        0.64,
+        0.51
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "1392406731": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "1392406732": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "1392406733": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "1392406739": {
+      "reference": "hill-residential",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "roofColor": [
+        0.42,
+        0.41,
+        0.39
+      ],
+      "facadeColor": [
+        0.79,
+        0.76,
+        0.68
+      ],
+      "trimColor": [
+        0.86,
+        0.84,
+        0.78
+      ],
+      "frontHeadingDeg": 171,
+      "windowSpacingM": 2.94,
+      "bayCount": 0,
+      "frontDoor": true,
+      "confidence": "Paint, exposed foundations and window framing follow the two neighbourhood views. Exact rear colours and openings are estimates. No unevidenced projecting bay was added."
+    },
+    "257026417": {
+      "reference": "royal",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "stepped_parapet",
+      "heightM": 100.6,
+      "heightSource": "See building/royal-towers.json for the height evidence."
+    }
+  }
+}

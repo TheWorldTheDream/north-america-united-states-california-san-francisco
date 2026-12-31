@@ -1,0 +1,1216 @@
+{
+  "slug": "lombard-street",
+  "bounds": [
+    -122.41975,
+    37.8012,
+    -122.418,
+    37.8032
+  ],
+  "sourceArchive": "raw-sources/san-francisco/lombard-street/osm/lombard-street.zip",
+  "sha256": "bd1810f7013c2e0c6459025c33dd2b01b380ed73355d2b159097268fcf4bdcfd",
+  "counts": {
+    "building": 67,
+    "road": 19,
+    "water": 1,
+    "channel": 0
+  },
+  "origins": {
+    "osm": 66,
+    "gers": 1
+  },
+  "command": "python pipeline/prepare_san_francisco_extensions.py --slug lombard-street",
+  "parentArchive": "raw-sources/san-francisco/metro/osm/metro.zip",
+  "parentSha256": "d28bd83d996136e8eac8001e87fe49c5314129a6dd27325379355b601bf7bdb2",
+  "parentCommand": "python pipeline/prepare_san_francisco_osm.py --fetch --metro",
+  "environment": "osmium 4.4.0, pyarrow 27.0.0, shapely 2.2.0, numpy 2.6.0",
+  "retention": "Use cached source bytes in raw-sources/san-francisco/planning. BBBike and DataSF URLs roll. A changed response requires restoring the matching snapshot or a fresh audit.",
+  "selection": [
+    "WGS84 centroid in [west,east) and [south,north). Keep complete polygons, including tiny and ancillary candidates, without truncating the denominator.",
+    "Use current OSM buildings. Keep distinct components, consolidating identical exterior rings. Ignore part-only, roof-only, underground and explicitly negated records.",
+    "Prefer the direct PBF over Overture's older OSM feed. Add other above-ground Overture footprints, then historic municipal polygons in pilot windows, only when overlap stays below 20% of the smaller footprint against every preceding source.",
+    "The candidate denominator includes uncertain historic records, podiums, floating or temporary structures and bridge parts. Only independently identified physical buildings can earn landmark credit.",
+    "Polygonize the right side of directed OSM coastlines. Include inland waters and subtract piers. Clip surface road centerlines to boundaries and ferry lines to water.",
+    "Exact subset of the frozen metro archive. No municipal additions outside the four initial pilots.",
+    "Use the same full polygons, stable IDs and centroid coordinates as the parent. Clip vector lines and water only."
+  ],
+  "supplementalHeights": {
+    "count": 12,
+    "sha256": "aaa06010498c1ae3496e1a6e04cf729560bfe6ff63e334f9c884dfb487170ffd",
+    "method": "Retain the parent height reference where no explicit OSM height is present."
+  },
+  "sources": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    }
+  ],
+  "minimumDistinctLandmarks": 4,
+  "distinctSourceObjects": 67,
+  "geometryHash": "SHA-256 of WGS84 WKB, little endian, before mesh cleaning",
+  "candidates": [
+    {
+      "uid": "way/262548808",
+      "centroid": [
+        -122.41848340631748,
+        37.802384650345196
+      ],
+      "approximateAreaM2": 175.54,
+      "geometrySha256": "a73d0a1221186b1123e0766263f0958ce84ebc1224b88894fe2ab38cda5f6b3d",
+      "tags": {
+        "addr:housenumber": "1016;1018",
+        "addr:street": "Lombard Street",
+        "building": "apartments"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262548809",
+      "centroid": [
+        -122.41834308355482,
+        37.80238987648104
+      ],
+      "approximateAreaM2": 217.54,
+      "geometrySha256": "bd340c19648689c46c19d5811c718d906be28c5ea8daa9d780bfbbce7585110e",
+      "tags": {
+        "addr:housenumber": "1010",
+        "addr:street": "Lombard Street",
+        "building": "house",
+        "height": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262548810",
+      "centroid": [
+        -122.41858277058252,
+        37.80235810768074
+      ],
+      "approximateAreaM2": 225.33,
+      "geometrySha256": "930e6f8923db64eeae832875e1afa1d187b89f82efe73fd6bfab19400fbca857",
+      "tags": {
+        "addr:housenumber": "1028;1030",
+        "addr:street": "Lombard Street",
+        "building": "apartments",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262548811",
+      "centroid": [
+        -122.41869936329766,
+        37.80230913754968
+      ],
+      "approximateAreaM2": 178.25,
+      "geometrySha256": "c907b283bcb8ac376cd6b8a8f0363f9c2e8d80506b6cad96fefedbb3f5bf4fdd",
+      "tags": {
+        "addr:housenumber": "1040",
+        "addr:street": "Lombard Street",
+        "building": "apartments",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262548812",
+      "centroid": [
+        -122.4182908219407,
+        37.80259953874536
+      ],
+      "approximateAreaM2": 28.29,
+      "geometrySha256": "75553aa0e9e4bb7951942a205290303af73fe7e5fc5b3f91ad5fa51ec0ab0c50",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262548813",
+      "centroid": [
+        -122.4183630945987,
+        37.80268125038653
+      ],
+      "approximateAreaM2": 175.2,
+      "geometrySha256": "1137e76c5bf0a1b5e81c2af407deb3552a1e03d518fce2a9517add8832252ca5",
+      "tags": {
+        "addr:housenumber": "2335",
+        "addr:street": "Leavenworth Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262548814",
+      "centroid": [
+        -122.41881744495211,
+        37.80230056756335
+      ],
+      "approximateAreaM2": 164.98,
+      "geometrySha256": "63fdea617e3fe1119a7f1aa984786c3de026ce95494123571d85a99acc76bc78",
+      "tags": {
+        "addr:housenumber": "4",
+        "addr:street": "Montclair Terrace",
+        "building": "apartments",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262548815",
+      "centroid": [
+        -122.41822506254701,
+        37.80248966801299
+      ],
+      "approximateAreaM2": 180.73,
+      "geometrySha256": "227583dced2fe88e42c13ee3291654618531366efb6701dcf2eb82e25b65881e",
+      "tags": {
+        "building": "apartments",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550696",
+      "centroid": [
+        -122.41864035646147,
+        37.80289776823567
+      ],
+      "approximateAreaM2": 238.88,
+      "geometrySha256": "13a934d6930f009fe6f5a59ac2736f7f1a7f41d192627f6f97cadd714d35c6fa",
+      "tags": {
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550697",
+      "centroid": [
+        -122.41917839419622,
+        37.802634423375956
+      ],
+      "approximateAreaM2": 171.41,
+      "geometrySha256": "371902028dd91329a7615e4ba1cf733ea7b02ac2bca46fd62bd5bb519056719a",
+      "tags": {
+        "addr:housenumber": "45",
+        "addr:street": "Montclair Terrace",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550698",
+      "centroid": [
+        -122.4194973696382,
+        37.80249287437274
+      ],
+      "approximateAreaM2": 234.25,
+      "geometrySha256": "3ebd5350eadafa930c4aca0fed446692c3d1ca408739dbedce4628176b67ac43",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550699",
+      "centroid": [
+        -122.4194203198413,
+        37.802209616149234
+      ],
+      "approximateAreaM2": 410.05,
+      "geometrySha256": "c5bf9abf22c6558d6dfbbef63eb646e149f949862e2e8cf8a571e3791ad2f3dc",
+      "tags": {
+        "addr:housenumber": "2310",
+        "addr:street": "Hyde Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550700",
+      "centroid": [
+        -122.4191839813362,
+        37.80286868538292
+      ],
+      "approximateAreaM2": 182.47,
+      "geometrySha256": "e3e51db0996e0bee7ff2ff91f8cc62750a2cd5c31e765a89b737d7583e53872b",
+      "tags": {
+        "addr:housenumber": "65",
+        "addr:street": "Montclair Terrace",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550701",
+      "centroid": [
+        -122.41956604753047,
+        37.80277446312457
+      ],
+      "approximateAreaM2": 300.28,
+      "geometrySha256": "0eb0927ff4528f18be6c7553ae9887d6ce27482ff37fd42df1b51a5ee843410f",
+      "tags": {
+        "addr:housenumber": "2390",
+        "addr:street": "Hyde Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550702",
+      "centroid": [
+        -122.41908475823995,
+        37.80226413138265
+      ],
+      "approximateAreaM2": 214.68,
+      "geometrySha256": "a77f1d0449525ad2b9cef0261d5f470890b8951c565f3d74eec31153fd1eb419",
+      "tags": {
+        "building": "apartments"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550703",
+      "centroid": [
+        -122.4194716467677,
+        37.80236781483971
+      ],
+      "approximateAreaM2": 190.89,
+      "geometrySha256": "8ba01ddcf44a38daa10211cfea39fddf202521343f73550e4874b1bb460dbda8",
+      "tags": {
+        "addr:housenumber": "2320;2322",
+        "addr:street": "Hyde Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550704",
+      "centroid": [
+        -122.41885975863089,
+        37.802900444783475
+      ],
+      "approximateAreaM2": 259.84,
+      "geometrySha256": "7172013fdb0146173f37ac1db6dfb02f5354f764c600eacc03bf774fc84a9ffc",
+      "tags": {
+        "addr:housenumber": "66",
+        "addr:street": "Montclair Terrace",
+        "building": "yes",
+        "height": "5"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550705",
+      "centroid": [
+        -122.41837879063755,
+        37.80282916661951
+      ],
+      "approximateAreaM2": 117.96,
+      "geometrySha256": "c43bcf454f1613c2989eac77c10e2012812c2ed0f886e64d326f5987f6bacb55",
+      "tags": {
+        "addr:housenumber": "2347",
+        "addr:street": "Leavenworth Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550706",
+      "centroid": [
+        -122.41883606991317,
+        37.802805068959835
+      ],
+      "approximateAreaM2": 156.69,
+      "geometrySha256": "0df5f760a390fb28d5a88fd75001afa4bc635c9fb9afcf648edef4c9159976dc",
+      "tags": {
+        "addr:housenumber": "50",
+        "addr:street": "Montclair Terrace",
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550707",
+      "centroid": [
+        -122.41913374086839,
+        37.80240718656654
+      ],
+      "approximateAreaM2": 120.71,
+      "geometrySha256": "56c9d44b9e6a970acbace3d7a7165389af6a4adadd6acc277d5f9ffb3f396171",
+      "tags": {
+        "addr:housenumber": "25",
+        "addr:street": "Montclair Terrace",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550708",
+      "centroid": [
+        -122.41881220064785,
+        37.802713258575245
+      ],
+      "approximateAreaM2": 141.44,
+      "geometrySha256": "dc00998036347e1df9cd5d1e9630c5c16786bc62cb74f1a4dda8b3d3a40d43bd",
+      "tags": {
+        "addr:housenumber": "44",
+        "addr:street": "Montclair Terrace",
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550709",
+      "centroid": [
+        -122.41880233632723,
+        37.80262210423925
+      ],
+      "approximateAreaM2": 150.28,
+      "geometrySha256": "5489b24afe26677e6128fb9bdc50e14621c46cf5837d1e36b189731547359a84",
+      "tags": {
+        "addr:housenumber": "40",
+        "addr:street": "Montclair Terrace",
+        "building": "yes",
+        "height": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550710",
+      "centroid": [
+        -122.41832736202562,
+        37.80275971165001
+      ],
+      "approximateAreaM2": 167.85,
+      "geometrySha256": "48e86ac9c6ea5c472a4d5de4a987915082270ab0166760b3f4150160562d9067",
+      "tags": {
+        "addr:housenumber": "2341",
+        "addr:street": "Leavenworth Street",
+        "building": "yes",
+        "height": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550711",
+      "centroid": [
+        -122.41952283093555,
+        37.80261747172226
+      ],
+      "approximateAreaM2": 223.12,
+      "geometrySha256": "75caa348227c43710e68c3e3b133b70b23ba18f224165e6cc7a9cabf86b78a2a",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262550712",
+      "centroid": [
+        -122.4184078448908,
+        37.80294618703494
+      ],
+      "approximateAreaM2": 474.4,
+      "geometrySha256": "e11c6a425aafa52e75c76914e487f441834fddf0ee0fa5a13be361983e37794a",
+      "tags": {
+        "addr:housenumber": "2355",
+        "addr:street": "Leavenworth Street",
+        "building": "yes",
+        "height": "24"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552504",
+      "centroid": [
+        -122.41818992640064,
+        37.801425960660225
+      ],
+      "approximateAreaM2": 89.14,
+      "geometrySha256": "b168ac548e51acf811c02dcf7b9333b17305706613d9293e5a769da2434096e6",
+      "tags": {
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552505",
+      "centroid": [
+        -122.41831427183635,
+        37.80157642967948
+      ],
+      "approximateAreaM2": 145.6,
+      "geometrySha256": "5db77d107c4b08ba875cb669d5481a8564db305cceb01c97228005029f0faa8e",
+      "tags": {
+        "addr:housenumber": "11",
+        "addr:street": "Lurmont Terrace",
+        "building": "yes",
+        "height": "7"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552506",
+      "centroid": [
+        -122.41939550322958,
+        37.801873526962744
+      ],
+      "approximateAreaM2": 240.36,
+      "geometrySha256": "af3b3cc7aea32d5a5bf54cbb134b68a400d9d91036ed1decd6f84b7e18174471",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552507",
+      "centroid": [
+        -122.41815811444013,
+        37.80133942525075
+      ],
+      "approximateAreaM2": 20.72,
+      "geometrySha256": "705ae80f097c89281e75feb21dc72bf71049009a233272b5af6052082e534997",
+      "tags": {
+        "building": "yes",
+        "height": "4"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552508",
+      "centroid": [
+        -122.41842107930056,
+        37.80139593985839
+      ],
+      "approximateAreaM2": 191.62,
+      "geometrySha256": "c643a66161ab400f4bc79d3a5f9418ca44e27d3e9db53516e7ca407c30b3c0fb",
+      "tags": {
+        "addr:housenumber": "1132;1134",
+        "addr:street": "Greenwich Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552510",
+      "centroid": [
+        -122.41918968753357,
+        37.80186256971727
+      ],
+      "approximateAreaM2": 380.58,
+      "geometrySha256": "b7eb5142b74eeb90ff6fd123e2a66aad12b8980d9dcf50b424333451d140b978",
+      "tags": {
+        "addr:housenumber": "1079",
+        "addr:street": "Lombard Street",
+        "building": "apartments",
+        "building:levels": "2"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552512",
+      "centroid": [
+        -122.41829404942655,
+        37.801381968026995
+      ],
+      "approximateAreaM2": 187.82,
+      "geometrySha256": "37763f979d6d6435ee148fa98ee51ef7798a8e41e188ba0f06d619777dd9f590",
+      "tags": {
+        "addr:housenumber": "1120;1122;1124;1126;1128",
+        "addr:street": "Greenwich Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552515",
+      "centroid": [
+        -122.41901695612236,
+        37.80132290080443
+      ],
+      "approximateAreaM2": 223.17,
+      "geometrySha256": "59baf9ada1186b229ae8837e9ba71b62dea4f488288f2a2b004c513ce4007b0a",
+      "tags": {
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552517",
+      "centroid": [
+        -122.41918915861733,
+        37.80126215174795
+      ],
+      "approximateAreaM2": 155.55,
+      "geometrySha256": "bdd9b63939db1544966d065ff2eb0821d7b1fc0a9a03720514629325717cffca",
+      "tags": {
+        "addr:housenumber": "1182;1184;1186;1188",
+        "addr:street": "Greenwich Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552519",
+      "centroid": [
+        -122.41882917920246,
+        37.80192527123878
+      ],
+      "approximateAreaM2": 217.26,
+      "geometrySha256": "daf9999bbeaeafc2ee137ef97fc68204602e5931817cc3dc9eb43c57c08d4b5c",
+      "tags": {
+        "addr:housenumber": "1055;1057",
+        "addr:street": "Lombard Street",
+        "building": "apartments",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552522",
+      "centroid": [
+        -122.41930270508743,
+        37.80125271390871
+      ],
+      "approximateAreaM2": 168.04,
+      "geometrySha256": "9cccd1052ca3dcf0723c2b48e7bea54960d8f17e4a6aec02498a3480623e9cd0",
+      "tags": {
+        "addr:housenumber": "2200;2202;2204;2206;2208;2210",
+        "addr:street": "Hyde Street",
+        "building": "yes",
+        "height": "15"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552524",
+      "centroid": [
+        -122.41928485137859,
+        37.80141334041692
+      ],
+      "approximateAreaM2": 302.76,
+      "geometrySha256": "3e4918ed5d5578f637e600a85fa37ee19a4d0f63707a4ee2076afd063cb99638",
+      "tags": {
+        "addr:housenumber": "2222",
+        "addr:street": "Hyde Street",
+        "building": "yes",
+        "height": "31"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552527",
+      "centroid": [
+        -122.41873975833926,
+        37.801412867165396
+      ],
+      "approximateAreaM2": 221.09,
+      "geometrySha256": "af936f2075c69cd89fde9ab399373f431bf9fedef92f65eb804831dd0e8c5039",
+      "tags": {
+        "addr:housenumber": "1160",
+        "addr:street": "Greenwich Street",
+        "building": "yes",
+        "height": "16"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552529",
+      "centroid": [
+        -122.41935849703366,
+        37.80175290151732
+      ],
+      "approximateAreaM2": 168.34,
+      "geometrySha256": "5a6519386efaaf70e7e690748cf326ebf8a35d3779ed430933fd71d1230def89",
+      "tags": {
+        "addr:housenumber": "2250",
+        "addr:street": "Hyde Street",
+        "building": "yes",
+        "height": "27"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552531",
+      "centroid": [
+        -122.41802621470434,
+        37.8015664221993
+      ],
+      "approximateAreaM2": 85.57,
+      "geometrySha256": "5673f22312645ce5c007e118ec9bc6c271a55ad85137b59a65c12b2c8e978de7",
+      "tags": {
+        "addr:housenumber": "2215",
+        "addr:street": "Leavenworth Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552532",
+      "centroid": [
+        -122.41893047047704,
+        37.801961569993225
+      ],
+      "approximateAreaM2": 45.68,
+      "geometrySha256": "57110af7b4ec3f21478c3cb60bcc96669726a879afd2c084637baafda5ee3e69",
+      "tags": {
+        "building": "apartments"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552534",
+      "centroid": [
+        -122.41863331564544,
+        37.801404906527964
+      ],
+      "approximateAreaM2": 246.71,
+      "geometrySha256": "006cbdd5f1b0494fc6979656c8fb36390ecc8c78c8ac679f1435546944e09093",
+      "tags": {
+        "addr:housenumber": "1150;1152;1154;1156",
+        "addr:street": "Greenwich Street",
+        "building": "yes",
+        "height": "16"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552536",
+      "centroid": [
+        -122.41810062793505,
+        37.80162706629088
+      ],
+      "approximateAreaM2": 170.64,
+      "geometrySha256": "3580cc182cf58465c72aa40cc303fd59a9edbb32fbfd118d6524e64bbc6b3e0b",
+      "tags": {
+        "addr:housenumber": "2223;2225;2227",
+        "addr:street": "Leavenworth Street",
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552538",
+      "centroid": [
+        -122.41888355990048,
+        37.80169639268722
+      ],
+      "approximateAreaM2": 128.59,
+      "geometrySha256": "0dffb8c7adc52dea924f31bb421eb2c73db611cf533e5d05eb80c7ec06974895",
+      "tags": {
+        "addr:housenumber": "1071",
+        "addr:street": "Lombard Street",
+        "building": "yes",
+        "height": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552539",
+      "centroid": [
+        -122.41859566034462,
+        37.801979584506626
+      ],
+      "approximateAreaM2": 131.08,
+      "geometrySha256": "16bd00053eff8e7a94a16aa4fb0d65505142dee7e82d9190bc45e1158ca40aba",
+      "tags": {
+        "addr:housenumber": "1033;1035;1037",
+        "addr:street": "Lombard Street",
+        "building": "apartments",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552541",
+      "centroid": [
+        -122.41812106743248,
+        37.80203003209775
+      ],
+      "approximateAreaM2": 133.22,
+      "geometrySha256": "3d28b0333d5c73c4cb6f5fa0ea8ccedeed1480d3b2ab7c91ed416bb523b4484f",
+      "tags": {
+        "building": "apartments",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552543",
+      "centroid": [
+        -122.41901242402223,
+        37.801894290350226
+      ],
+      "approximateAreaM2": 93.0,
+      "geometrySha256": "e5694298060efd2117554869417509c350a1114de1dde15e352eb51860985e52",
+      "tags": {
+        "building": "garage"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552545",
+      "centroid": [
+        -122.41930618308179,
+        37.801528527543326
+      ],
+      "approximateAreaM2": 129.4,
+      "geometrySha256": "b6fc10d636425fddcc3004f60f404cd31ab4de3689df2784cca9882bec69fd2f",
+      "tags": {
+        "addr:housenumber": "2238",
+        "addr:street": "Hyde Street",
+        "building": "yes",
+        "height": "55"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552547",
+      "centroid": [
+        -122.41852452407704,
+        37.8014049791133
+      ],
+      "approximateAreaM2": 263.95,
+      "geometrySha256": "0131aab6046266be4a5fbc7d7584ff2ddba69a2500f63c4ad1d000952dd26987",
+      "tags": {
+        "addr:housenumber": "1140;1142;1144;1146",
+        "addr:street": "Greenwich Street",
+        "building": "yes",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552549",
+      "centroid": [
+        -122.41898660096669,
+        37.8017490127894
+      ],
+      "approximateAreaM2": 152.08,
+      "geometrySha256": "ad68e490d67d3384c7cfbb7029bfb3db2ff1e73a07aaccd0d04bd42596846e57",
+      "tags": {
+        "addr:housenumber": "1073",
+        "addr:street": "Lombard Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552551",
+      "centroid": [
+        -122.41924538458996,
+        37.801647060675464
+      ],
+      "approximateAreaM2": 515.37,
+      "geometrySha256": "177e4035858f05cab85379dab7b3315f22d2b1010b2fec00a0e1eccbbc8450f3",
+      "tags": {
+        "building": "yes",
+        "height": "35"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552553",
+      "centroid": [
+        -122.41844834222701,
+        37.80197514460667
+      ],
+      "approximateAreaM2": 270.43,
+      "geometrySha256": "b66ff0bbdfbdbe52693e30f61d683a1212bcf692b8948f7d563905a83bb44c01",
+      "tags": {
+        "addr:housenumber": "1025",
+        "addr:street": "Lombard Street",
+        "building": "apartments",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552555",
+      "centroid": [
+        -122.41883978449793,
+        37.80137609775043
+      ],
+      "approximateAreaM2": 259.95,
+      "geometrySha256": "74e7b882037fccc4b4517066d35d6168bec997dc326f805e46f8a33a89174721",
+      "tags": {
+        "addr:housenumber": "1168",
+        "addr:street": "Greenwich Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552557",
+      "centroid": [
+        -122.41829467780846,
+        37.80202460593105
+      ],
+      "approximateAreaM2": 162.57,
+      "geometrySha256": "9c02fe2c1247e8854a63ecba2e6d803b6c6add6e7de6c4a1817f103ce25625e8",
+      "tags": {
+        "building": "apartments",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552559",
+      "centroid": [
+        -122.41800704282463,
+        37.80142936195414
+      ],
+      "approximateAreaM2": 171.83,
+      "geometrySha256": "8a3f60b41e20c474cbb24d053c615eb46519d15913a22f5062468fdaa9ceee06",
+      "tags": {
+        "addr:housenumber": "2201;2211",
+        "addr:street": "Leavenworth Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552561",
+      "centroid": [
+        -122.41870141421745,
+        37.80194569669271
+      ],
+      "approximateAreaM2": 174.29,
+      "geometrySha256": "25e39702e5b62964468d421f045afea3411a110957f6ceb06577b56826181fb5",
+      "tags": {
+        "addr:housenumber": "1047;1049",
+        "addr:street": "Lombard Street",
+        "building": "apartments",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262552563",
+      "centroid": [
+        -122.41892681006007,
+        37.801352354198244
+      ],
+      "approximateAreaM2": 169.73,
+      "geometrySha256": "c9a630e3848b0ce94e6abebb811e076aa6e241ec49ee2629dd8383fb3853d4a9",
+      "tags": {
+        "addr:housenumber": "1172;1174;1176",
+        "addr:street": "Greenwich Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262554586",
+      "centroid": [
+        -122.41810351180882,
+        37.80175684090189
+      ],
+      "approximateAreaM2": 159.22,
+      "geometrySha256": "3c35a2f01b315c7cb9634819429916cf1af138a6d0afc1dc6f77f3baee314db9",
+      "tags": {
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262554587",
+      "centroid": [
+        -122.41814747540086,
+        37.80191553226708
+      ],
+      "approximateAreaM2": 175.91,
+      "geometrySha256": "bda891c7fc1ed7af5d9ee31ed342fad1f1c012e680a459418e174c0d87d774ac",
+      "tags": {
+        "addr:housenumber": "2239;2241;2243",
+        "addr:street": "Leavenworth Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262554588",
+      "centroid": [
+        -122.41836706712385,
+        37.80173241694326
+      ],
+      "approximateAreaM2": 92.74,
+      "geometrySha256": "fc6ee7de9fe4cc443122dabc51d34b86cdd34b865cf09bac9558856bfb9cba43",
+      "tags": {
+        "building": "yes",
+        "height": "5"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262554589",
+      "centroid": [
+        -122.41865658144991,
+        37.8017005311796
+      ],
+      "approximateAreaM2": 113.51,
+      "geometrySha256": "aac05d0a3b639b28918cd7cf682dc80df2b9260822e511ac1553a8290f69a2b0",
+      "tags": {
+        "addr:housenumber": "44",
+        "addr:street": "Lurmont Terrace",
+        "building": "yes",
+        "height": "7"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/262554590",
+      "centroid": [
+        -122.41813615586666,
+        37.80183965130879
+      ],
+      "approximateAreaM2": 205.45,
+      "geometrySha256": "c996e7a6a775e84e680c1fedc79cd7c7760ca311944b498386f058a43d348270",
+      "tags": {
+        "addr:housenumber": "2233;2235;2237",
+        "addr:street": "Leavenworth Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288480613",
+      "centroid": [
+        -122.41954760066568,
+        37.80319015193313
+      ],
+      "approximateAreaM2": 243.1,
+      "geometrySha256": "ba8432432ce260cc187f581d0a9c77aee1a83f906d7a8c85a4b1414169fce43e",
+      "tags": {
+        "addr:housenumber": "990",
+        "addr:street": "Chestnut Street",
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/940055284",
+      "centroid": [
+        -122.41923260320284,
+        37.80249685916582
+      ],
+      "approximateAreaM2": 117.42,
+      "geometrySha256": "4bcffd12ed9bf53af6a72bcc29ced320badb0740bfeeec97e30772312a22591f",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/940055285",
+      "centroid": [
+        -122.41886885,
+        37.802402150000006
+      ],
+      "approximateAreaM2": 44.28,
+      "geometrySha256": "5996380f894e7164b7d829cc7770d7b3f7306e59da51651e71f329cb68de14ba",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1263520405",
+      "centroid": [
+        -122.41903612764864,
+        37.80156800565931
+      ],
+      "approximateAreaM2": 79.8,
+      "geometrySha256": "95fb9cf58f562d2cada2c91f46adf475805dc4796e39ae6e6d7a86ac4ccfd16a",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "gers/f754933e-74f6-4afb-a100-f324483e26b3",
+      "centroid": [
+        -122.41898865000002,
+        37.80317265
+      ],
+      "approximateAreaM2": 26.7,
+      "geometrySha256": "41bc150146460d6ce78b23f757d7aaf86137639fc76e55a2127f7c734c87d5e8",
+      "tags": {
+        "names": null,
+        "height": 4.246888160705566,
+        "sources": [
+          {
+            "property": "",
+            "dataset": "Microsoft ML Buildings",
+            "license": "ODbL-1.0",
+            "record_id": null,
+            "update_time": null,
+            "confidence": 0.9521999955177307,
+            "between": null,
+            "provider": "microsoft",
+            "resource": "ml_buildings",
+            "version": "2026-12-04"
+          }
+        ],
+        "class": null,
+        "subtype": null,
+        "num_floors": null,
+        "is_underground": false,
+        "building": "yes"
+      },
+      "review": []
+    }
+  ]
+}

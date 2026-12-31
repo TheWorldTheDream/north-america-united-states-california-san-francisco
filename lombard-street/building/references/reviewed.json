@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "theworld.photo-review/v1",
+  "regionId": "north-america/united-states/california/san-francisco/lombard-street",
+  "note": "All named files visually inspected; no photographic texture embedded. Actual low-altitude estimate is explicitly uncertain.",
+  "landmarkViews": {
+    "1040-lombard": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+        "author": "DroneEddie",
+        "license": "CC BY-SA 4.0",
+        "date": "2016-05-29 19:01:39",
+        "viewpoint": "lowAltitudeDrone",
+        "cameraLonLat": [
+          -122.419005,
+          37.802232
+        ],
+        "heightAboveGroundM": 59.2,
+        "altitudeEvidence": "DJI FC350 EXIF海拔131.635m；USGS 1m DTM摄影点73.409m NAVD88；NOAA当地MSL到NAVD88换算+0.969m，名义AGL约59.2m。非直接测量，EXIF及垂直基准未校准。",
+        "observation": "地理配准识别该栋完整轮廓、屋面色彩、道路相邻关系与实际建筑体量。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2026-12-31",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射影像未提供本次摄影飞行高度。",
+        "observation": "地理配准识别该栋完整轮廓、屋面色彩、道路相邻关系与实际建筑体量。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_%28CA%2C_USA%29%2C_Lombard_Street_--_2022_--_3077.jpg",
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "date": "Taken on 1 July 2022, 14:27",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "公开照片未记录经校准的摄影离地高度。",
+        "observation": "从九曲花街近景看到深色钢框架玻璃房、斜向撑杆、紫红三角梅和浅色实体墙。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Crooked_section_of_Lombard_Street_%28San_Francisco%29-July_2022_%286%29.jpg",
+        "author": "Benoît Prieur",
+        "license": "CC0",
+        "date": "2022-07-20 15:50:56",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "公开照片未记录经校准的摄影离地高度。",
+        "observation": "沿街看见玻璃房外框与相邻住宅，验证相对位置。"
+      }
+    ],
+    "1033-1037-lombard": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+        "author": "DroneEddie",
+        "license": "CC BY-SA 4.0",
+        "date": "2016-05-29 19:01:39",
+        "viewpoint": "lowAltitudeDrone",
+        "cameraLonLat": [
+          -122.419005,
+          37.802232
+        ],
+        "heightAboveGroundM": 59.2,
+        "altitudeEvidence": "DJI FC350 EXIF海拔131.635m；USGS 1m DTM摄影点73.409m NAVD88；NOAA当地MSL到NAVD88换算+0.969m，名义AGL约59.2m。非直接测量，EXIF及垂直基准未校准。",
+        "observation": "地理配准识别该栋完整轮廓、屋面色彩、道路相邻关系与实际建筑体量。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2026-12-31",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射影像未提供本次摄影飞行高度。",
+        "observation": "地理配准识别该栋完整轮廓、屋面色彩、道路相邻关系与实际建筑体量。"
+      }
+    ],
+    "1025-lombard": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+        "author": "DroneEddie",
+        "license": "CC BY-SA 4.0",
+        "date": "2016-05-29 19:01:39",
+        "viewpoint": "lowAltitudeDrone",
+        "cameraLonLat": [
+          -122.419005,
+          37.802232
+        ],
+        "heightAboveGroundM": 59.2,
+        "altitudeEvidence": "DJI FC350 EXIF海拔131.635m；USGS 1m DTM摄影点73.409m NAVD88；NOAA当地MSL到NAVD88换算+0.969m，名义AGL约59.2m。非直接测量，EXIF及垂直基准未校准。",
+        "observation": "地理配准识别该栋完整轮廓、屋面色彩、道路相邻关系与实际建筑体量。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2026-12-31",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射影像未提供本次摄影飞行高度。",
+        "observation": "地理配准识别该栋完整轮廓、屋面色彩、道路相邻关系与实际建筑体量。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Lombard_Street%2C_San_Francisco%2C_2022_7.jpg",
+        "author": "dconvertini",
+        "license": "CC BY-SA 2.0",
+        "date": "Taken on 8 May 2022",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "公开照片未记录经校准的摄影离地高度。",
+        "observation": "从Leavenworth路口看街南侧一列现代住宅的浅色体量与层层玻璃阳台，明确连续街景。"
+      }
+    ],
+    "1001-1011-lombard": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+        "author": "DroneEddie",
+        "license": "CC BY-SA 4.0",
+        "date": "2016-05-29 19:01:39",
+        "viewpoint": "lowAltitudeDrone",
+        "cameraLonLat": [
+          -122.419005,
+          37.802232
+        ],
+        "heightAboveGroundM": 59.2,
+        "altitudeEvidence": "DJI FC350 EXIF海拔131.635m；USGS 1m DTM摄影点73.409m NAVD88；NOAA当地MSL到NAVD88换算+0.969m，名义AGL约59.2m。非直接测量，EXIF及垂直基准未校准。",
+        "observation": "地理配准识别该栋完整轮廓、屋面色彩、道路相邻关系与实际建筑体量。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2026-12-31",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射影像未提供本次摄影飞行高度。",
+        "observation": "地理配准识别该栋完整轮廓、屋面色彩、道路相邻关系与实际建筑体量。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:No_cars_on_Crooked_Lombard_Street%2C_SF.jpg",
+        "author": "Jana Taylor",
+        "license": "CC BY-SA 3.0",
+        "date": "Taken on 3 June 2015",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "公开照片未记录经校准的摄影离地高度。",
+        "observation": "从Leavenworth路口向西核实交叉口左侧淡绿色现代住宅、车库门与叠层露台。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Lombard_Street%2C_San_Francisco%2C_2022_7.jpg",
+        "author": "dconvertini",
+        "license": "CC BY-SA 2.0",
+        "date": "Taken on 8 May 2022",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "公开照片未记录经校准的摄影离地高度。",
+        "observation": "同一建筑临街悬挑层和金属栏杆、灰绿色外墙及白色窗框。"
+      }
+    ],
+    "lombard-crooked-street": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+        "author": "DroneEddie",
+        "license": "CC BY-SA 4.0",
+        "date": "2016-05-29 19:01:39",
+        "viewpoint": "lowAltitudeDrone",
+        "cameraLonLat": [
+          -122.419005,
+          37.802232
+        ],
+        "heightAboveGroundM": 59.2,
+        "altitudeEvidence": "DJI FC350 EXIF海拔131.635m；USGS 1m DTM摄影点73.409m NAVD88；NOAA当地MSL到NAVD88换算+0.969m，名义AGL约59.2m。非直接测量，EXIF及垂直基准未校准。",
+        "observation": "低空俯拍清楚辨认八个急弯、红砖车道、分隔花坛、民宅庭院及街道坡向。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2026-12-31",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射影像未提供本次摄影飞行高度。",
+        "observation": "低空俯拍清楚辨认八个急弯、红砖车道、分隔花坛、民宅庭院及街道坡向。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Crooked_section_of_Lombard_Street_%28San_Francisco%29-July_2022_%283%29.JPG",
+        "author": "Benoît Prieur",
+        "license": "CC0",
+        "date": "2022-07-20 15:48:41",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "公开照片未记录经校准的摄影离地高度。",
+        "observation": "红砖路及浅混凝土弧形花坛挡墙，白粉花团和常绿植被。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Crooked_section_of_Lombard_Street_%28San_Francisco%29-July_2022_%285%29.JPG",
+        "author": "Benoît Prieur",
+        "license": "CC0",
+        "date": "2022-07-20 15:50:47",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "公开照片未记录经校准的摄影离地高度。",
+        "observation": "实际砖缝、转弯形态与花坛曲线轮廓。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_%28CA%2C_USA%29%2C_Lombard_Street_--_2022_--_3079.jpg",
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "date": "Taken on 1 July 2022, 14:30",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "公开照片未记录经校准的摄影离地高度。",
+        "observation": "实拍狭窄登山阶梯、扶手及两侧植被。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Lombard_Street%2C_San_Francisco%2C_2022_8.jpg",
+        "author": "dconvertini",
+        "license": "CC BY-SA 2.0",
+        "date": "Taken on 8 May 2022",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "公开照片未记录经校准的摄影离地高度。",
+        "observation": "细看绣球花、修剪常绿花坛、道路坡度。"
+      }
+    ]
+  }
+}

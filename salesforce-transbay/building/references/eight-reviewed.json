@@ -1,0 +1,204 @@
+{
+  "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
+  "references": [
+    {
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/millennium-tower/1801",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47387_500x650.jpg",
+      "observation": "圆角切面之外的多折角玻璃体量、细银色水平和垂直幕墙构件、斜向晶体冠部。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Terri Meyer Boake / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/millennium-tower/1801",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/28198_500x650.jpg",
+      "observation": "圆角切面之外的多折角玻璃体量、细银色水平和垂直幕墙构件、斜向晶体冠部。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "The wub",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Salesforce_and_Millennium_towers%2C_San_Francisco_2023-07-18.jpg",
+      "observation": "圆角切面之外的多折角玻璃体量、细银色水平和垂直幕墙构件、斜向晶体冠部。",
+      "cameraView": "2023-07-18 park view 37.790288,-122.395859; camera AGL unknown.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Lester Ali / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/park-tower-at-transbay/20058",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/78617_500x650.jpg",
+      "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/park-tower-at-transbay/20058",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/76823_500x650.jpg",
+      "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Park_Tower_at_Transbay_from_ground.jpg",
+      "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
+      "cameraView": "April 2021 ground perspective 37.790439,-122.395156 heading130.34°; actual AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/jpmorgan-chase-building/12797",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/19494_500x650.jpg",
+      "observation": "墨灰玻璃幕墙、深色水平框与连续竖向细肋，整齐平顶和沿街基座。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Terri Meyer Boake / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/jpmorgan-chase-building/12797",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/36270_500x650.jpg",
+      "observation": "墨灰玻璃幕墙、深色水平框与连续竖向细肋，整齐平顶和沿街基座。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:JPMorgan_Chase_Building_from_Salesforce_Park.jpg",
+      "observation": "墨灰玻璃幕墙、深色水平框与连续竖向细肋，整齐平顶和沿街基座。",
+      "cameraView": "2021-04-04 roof park 37.787900,-122.398383 heading286°; actual AGL not measured.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Tim Griffith / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/535-mission-street/18048",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/49247_500x650.jpg",
+      "observation": "通高蓝灰玻璃、细窄金属接缝、折面转角与斜向屋顶收口。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Tim Griffith / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/535-mission-street/18048",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/11376_500x650.jpg",
+      "observation": "通高蓝灰玻璃、细窄金属接缝、折面转角与斜向屋顶收口。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:535_Mission_Street_from_Salesforce_Park.jpg",
+      "observation": "通高蓝灰玻璃、细窄金属接缝、折面转角与斜向屋顶收口。",
+      "cameraView": "2021-04-04 roof park 37.788431,-122.398025 heading267.83°; AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/222-second-street/17459",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79102_500x650.jpg",
+      "observation": "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Tishman Speyer / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/222-second-street/17459",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/39502_500x650.jpg",
+      "observation": "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Mx. Granger",
+      "license": "CC0 1.0",
+      "url": "https://commons.wikimedia.org/wiki/File:222_Second_Street_from_Salesforce_Tower.jpg",
+      "observation": "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。",
+      "cameraView": "2025-08-04 tower-level camera 37.789661,-122.396894, file camera heading81°; exact floor/AGL unknown.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/199-fremont-street/17633",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47535_500x650.jpg",
+      "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/199-fremont-street/17633",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47536_500x650.jpg",
+      "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:199_Fremont_Street.jpg",
+      "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
+      "cameraView": "2021-05-09 37.789647,-122.394906 heading352.77° ground perspective, AGL unknown.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Terri Meyer Boake / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/101-second-street/16102",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/36164_500x650.jpg",
+      "observation": "真实错层塔楼、浅暖色石材侧翼、绿色玻璃外立面和四层通高玻璃公共中庭。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/101-second-street/16102",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/6798_500x650.jpg",
+      "observation": "真实错层塔楼、浅暖色石材侧翼、绿色玻璃外立面和四层通高玻璃公共中庭。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:101_Second_Street_from_Salesforce_Park.jpg",
+      "observation": "真实错层塔楼、浅暖色石材侧翼、绿色玻璃外立面和四层通高玻璃公共中庭。",
+      "cameraView": "2021-04-04 park 37.787978,-122.398322 heading225.34°; actual AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Terri Meyer Boake / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/bechtel-building/18829",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/31639_500x650.jpg",
+      "observation": "青铜色真实竖向金属窗框、深灰棕玻璃、连续平顶及规则长方形塔身。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "author": "Tim Kelley, Kelley & VerPlanck / City and County of San Francisco",
+      "license": "Reference-only public municipal record; photograph rights retained",
+      "url": "https://sfplanninggis.org/docs/DPRForms/3710018.pdf",
+      "observation": "2007 primary-record photograph shows the original continuous bronze metal mullions and bronze glass with repetitive facade bays.",
+      "cameraView": "2007-09-18 westward ground perspective, actual AGL unrecorded.",
+      "cameraHeightAGLM": null
+    }
+  ]
+}

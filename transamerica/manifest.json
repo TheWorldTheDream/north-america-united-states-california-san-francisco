@@ -1,0 +1,205 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-8a87d1a91900",
+  "id": "north-america/united-states/california/san-francisco/transamerica",
+  "adcode": "06075",
+  "name": "旧金山 · 泛美金字塔与北金融区",
+  "nameEn": "San Francisco · Transamerica and the Northern Financial District",
+  "description": "从街角桁架到玻璃塔冠，沿蒙哥马利街和加利福尼亚街穿行北金融区。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "NAVD88 orthometric"
+  },
+  "origin": {
+    "lon": -122.4025,
+    "lat": 37.79415,
+    "altM": 0.0
+  },
+  "bounds": [
+    -122.4055,
+    37.792,
+    -122.3995,
+    37.7963
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "从北面俯瞰泛美金字塔与金融区",
+      "lon": -122.39865,
+      "lat": 37.79925,
+      "altM": 325,
+      "headingDeg": 216,
+      "pitchDeg": -15.6,
+      "distanceM": 618
+    },
+    "drone": {
+      "name": "沿金字塔东翼飞行",
+      "lon": -122.40224,
+      "lat": 37.79624,
+      "altM": 128,
+      "endLon": -122.40224,
+      "endLat": 37.79492,
+      "endAltM": 128,
+      "headingDeg": 180.0,
+      "pitchDeg": 0
+    },
+    "drive": {
+      "name": "蒙哥马利街",
+      "lon": -122.40288,
+      "lat": 37.79332,
+      "altM": 6.118,
+      "endLon": -122.402618,
+      "endLat": 37.79201,
+      "endAltM": 7.871,
+      "headingDeg": 171.01895717987216,
+      "pitchDeg": 10
+    },
+    "walk": {
+      "name": "泛美中心西侧入口",
+      "lon": -122.403186,
+      "lat": 37.794946,
+      "altM": 5.712,
+      "endLon": -122.403239,
+      "endLat": 37.795249,
+      "endAltM": 5.677,
+      "headingDeg": 352.13036184230333,
+      "pitchDeg": 22
+    }
+  },
+  "stats": {
+    "buildingsCount": 205,
+    "buildingsMidCount": 192,
+    "landmarkCutouts": 13,
+    "landmarksCount": 13,
+    "landmarkBuildingsCount": 13,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 130,
+      "dsm": 0,
+      "typology": 0,
+      "reference": 75
+    },
+    "buildingArchetypes": {
+      "modern_curtain_tower": 50,
+      "residential_balcony_tower": 15,
+      "academic_campus": 120,
+      "financial_gold_tower": 5,
+      "tech_headquarters": 1,
+      "jiangnan_heritage": 1
+    },
+    "maxBuildingHeightM": 260.0,
+    "elevationRangeM": [
+      2.999,
+      31.229
+    ],
+    "bytes": {
+      "terrainLow": 279236,
+      "terrainMid": 1328112,
+      "water": 0,
+      "roads": 120096,
+      "buildingsLow": 394264,
+      "buildingsMid": 1067704
+    },
+    "triangles": {
+      "terrainLow": 7120,
+      "terrainMid": 36592,
+      "water": 0,
+      "roads": 1180,
+      "buildingsLow": 4253,
+      "buildingsMid": 14212
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "USGS 3DEP California San Francisco B23 LiDAR",
+      "license": "Public Domain",
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "notes": "Class 1 point distributions within OSM polygons. USGS 3DEP 2023 acquisition. NAVD88 metres."
+    },
+    {
+      "name": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Original parametric reconstruction. Reference photographs were inspected for architectural facts only."
+    }
+  ],
+  "waterLevelM": 0.969,
+  "minimumBuildingAreaM2": 0.1,
+  "cbdBoxes": [
+    [
+      -122.4055,
+      37.792,
+      -122.3995,
+      37.7963
+    ]
+  ],
+  "scenicBoxes": [],
+  "lighting": {
+    "glassGain": 0.135,
+    "facadeGain": 0.62,
+    "roadGain": 0.22
+  }
+}

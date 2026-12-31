@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-500-folsom",
+  "slug": "500-folsom",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
+  "adcode": "06075",
+  "name": "福尔瑟姆街500号",
+  "nameEn": "500 Folsom",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39507675190491,
+    "lat": 37.78724306503217,
+    "baseAltM": 13.249,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      438098525
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "500 Folsom (Transbay Block 9)",
+    "architect": "Fougeron Architecture.",
+    "architecturalHeightM": 132.6,
+    "floors": 42,
+    "structuralSystem": "42-storey residential tower and nine-storey podium, sculpted as vertically stacked maisonettes with shade fins.",
+    "keyFeaturesVerified": [
+      "Four stacked tower segments separated by slim horizontal setbacks and bands; deep narrow exposed metal shading fins.",
+      "Narrow recesses on each group of floors form inset balconies, with red terracotta accent surfaces.",
+      "Lower podium has brick red, dark gray and glass volumes and has a separate mapped parent outline."
+    ],
+    "modelAssumptions": [
+      "Geometry follows real OSM polygon and separately mapped tower part where available, with reconstructed approximate floor-level contours; specific photographs were downloaded and visually reviewed. Glazing refractive/reflective appearance, individual reveal depth, frame width, roof screen offset and balcony count are simulated from visual evidence, not fabrication drawings.",
+      "USGS CA_SanFrancisco_1_B23 local classified point-cloud relative-height quantiles (P20, P50, P75, P90, P95, P99, P99.9): [4.8, 46.9, 91.8, 128.0, 132.6, 138.1, 144.4] m; local roof returns can include neighboring facade returns. NAVD88 bare-earth sampled origin ground 13.249 m. Source shape, profile and sampled height statistics in building/references/south-tower-geometry.json.",
+      "Night lighting is a restrained individual-window interior illumination simulation and standard project scene modes, with no claimed exact dynamic facade choreography; no exact nighttime operating pattern verified.",
+      "No reference image pixels included; geometry and materials are original. Reference-only photo citation respects the listed source license."
+    ],
+    "referenceSources": [
+      "https://www.fougeron.com/500-folsom",
+      "https://www.skyscrapercenter.com/building/500-folsom/16460",
+      "https://www.skyscrapercenter.com/building/500-folsom/16460",
+      "https://www.openstreetmap.org/way/438098525",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://www.openstreetmap.org/way/693629259"
+    ],
+    "photoReferences": [
+      {
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:500_Folsom.jpg",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/500_Folsom.jpg",
+        "date": "2021-03-09 15:36:30",
+        "observation": "Street view shows side loggias, pale thin fins across glazed facade, visible maisonette groups and red brick-toned podium.",
+        "cameraView": "Photo date 2021-03-09 15:36:30; coordinates -122.394494, 37.787231. Actual AGL unavailable.",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Mx. Granger",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:500_Folsom_from_Salesforce_Tower.jpg",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/500_Folsom_from_Salesforce_Tower.jpg",
+        "date": "2025-08-04 12:40:36",
+        "observation": "Elevated 2025 Salesforce Tower photograph shows the flat roof deck inside the perimeter screen and grouped four tower masses; camera height above grade is unknown.",
+        "cameraView": "Photo date 2025-08-04 12:40:36; coordinates -122.396739, 37.789767. Actual AGL unavailable.",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:500_Folsom_04.jpg",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/500_Folsom_04.jpg",
+        "date": "2021-04-24 11:51:23",
+        "observation": "Side street photograph confirms strong vertical slats, horizontal dividing bands and reddish vertical recesses.",
+        "cameraView": "Photo date 2021-04-24 11:51:23; coordinates -122.395456, 37.786431. Actual AGL unavailable.",
+        "cameraHeightAGLM": null
+      }
+    ],
+    "nightLighting": {
+      "signature": "Scenario-based selective window occupancy glow, warm entrance lighting. Actual lighting program unknown.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/500-folsom.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/salesforce-transbay/landmarks/500-folsom.glb",
+    "sha256": "c76084573f6e7678910fa37596ccb7dc27973f0fb635c9e645939c9bfc4e74e9",
+    "bytes": 3847516,
+    "vertices": 100935,
+    "triangles": 50433,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "dark_shadowed_sill",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural",
+      "mat_stone_granite_plaza"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_transbay_south_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

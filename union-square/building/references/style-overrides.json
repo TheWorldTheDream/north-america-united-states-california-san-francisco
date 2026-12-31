@@ -1,0 +1,1430 @@
+{
+  "usage": "Complete 227 source footprints; preserve actual downtown scale and predominantly flat roof silhouettes from public NAIP aerial, OSM tags and independently reviewed photographs. Canonical material categories approximate unseen facades.",
+  "overrides": {
+    "151184977": {
+      "heightM": 16.0,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/151184977",
+      "gersId": "gers/f0d16375-724a-4241-aa30-308dc14bfcc4",
+      "osmRecord": "w151184977@2",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "937963044": {
+      "heightM": 15.1,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/937963044",
+      "gersId": "gers/ea7fd9de-19e3-4e3e-9e5c-1255d030f32c",
+      "osmRecord": "w937963044@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "32863429": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate",
+      "heightM": 96.0,
+      "heightSource": "Individually photo-audited landmark architectural height; see building dossier"
+    },
+    "32863494": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate",
+      "heightM": 108.2,
+      "heightSource": "Individually photo-audited landmark architectural height; see building dossier"
+    },
+    "32863589": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "32863633": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "1547963": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate",
+      "heightM": 49.0,
+      "heightSource": "Individually photo-audited landmark architectural height; see building dossier"
+    },
+    "32946751": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "32946758": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "32946761": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "32946763": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "32946764": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "32946774": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate",
+      "heightM": 100.3,
+      "heightSource": "Individually photo-audited landmark architectural height; see building dossier"
+    },
+    "32946780": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "32946790": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "32946882": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "33571523": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "33617520": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35024337": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35024340": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35024349": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35024361": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35024363": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35024369": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35024370": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35024371": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35024376": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35024377": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35024380": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35024381": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35024383": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35024385": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35024386": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35024388": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35024390": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35024391": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35024394": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35024395": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35024397": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35174693": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35174694": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35174695": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35174696": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35174697": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35174698": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35174751": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35536720": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35536771": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35536860": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35536960": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35536963": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35536969": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "35537015": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "35537021": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "48995277": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "48995278": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "48995279": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "48995281": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "48995282": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "48995283": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "48995284": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "48995285": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "48995286": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "50832129": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "71504436": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "71504438": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate",
+      "heightM": 23.0,
+      "heightSource": "Individually photo-audited landmark architectural height; see building dossier"
+    },
+    "71504441": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "71504442": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "71504443": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "71504445": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "71504452": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate",
+      "heightM": 21.0,
+      "heightSource": "Individually photo-audited landmark architectural height; see building dossier"
+    },
+    "71504453": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "71504455": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "71504456": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "71504459": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "79375208": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "79375211": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "79375215": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "79375219": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "79375227": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "79375230": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "79375233": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "79375236": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "79375238": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "79375240": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "79375245": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "79375256": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "115921776": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "115921779": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "128478751": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "135174114": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620194": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620195": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620196": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620197": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "135620200": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620201": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620203": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "135620207": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620209": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620216": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620217": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620219": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620221": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "135620223": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "135620225": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "135620226": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620229": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620232": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620233": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "135620235": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "135620236": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "147689070": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "147689072": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "147689074": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "147689077": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "147689078": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "147689079": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "147689080": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "147689081": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "148758716": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "148758717": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "148758718": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "148758719": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "148758720": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "151184973": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "151184974": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "151184975": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "151184976": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "151184978": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "154965834": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "225599508": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "256037015": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "256049899": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256049908": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "256049911": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256499436": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256499440": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "256733816": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256733817": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256733818": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "256733819": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256733820": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256733821": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "256733822": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "256733823": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256733824": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "256733825": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256733826": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256733827": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256733828": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256733829": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256733830": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256733831": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "256733832": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "256733833": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256733834": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256917335": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "256917340": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "259928411": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "259990933": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "259990935": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "260126015": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "260126024": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "260126025": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "260126026": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "260126027": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "3490650": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "260162805": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "260162808": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "260162815": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "260162817": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "260162821": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "260162823": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "260162827": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "260162828": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "260162831": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "260162834": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "260162835": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "274592034": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "274592035": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "274592036": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "288512967": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate",
+      "heightM": 106.7,
+      "heightSource": "Individually photo-audited landmark architectural height; see building dossier"
+    },
+    "332223480": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate",
+      "heightM": 15.0,
+      "heightSource": "Individually photo-audited landmark architectural height; see building dossier"
+    },
+    "332229773": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "332229903": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "332232592": {
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "332238072": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "332374374": {
+      "archetype": "academic_campus",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "332375283": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "332375981": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "332376863": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "332378158": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_charcoal",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate",
+      "heightM": 121.9,
+      "heightSource": "Individually photo-audited landmark architectural height; see building dossier"
+    },
+    "332499923": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "332500661": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "4669301": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "337652876": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "474354572": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "474354575": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "585642018": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "616479968": {
+      "includeAboveGround": true,
+      "heightM": 4.0,
+      "heightSource": "OSM one level and aerial station entrance pavilion",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "700791868": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate",
+      "heightM": 106.0,
+      "heightSource": "Individually photo-audited landmark architectural height; see building dossier"
+    },
+    "779012330": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "929589610": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "937963043": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "937963046": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "939463770": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "939466401": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "939466402": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "939467973": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "939467974": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "939467975": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "941560577": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "941560578": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "941560579": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "941560580": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "941563171": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "941563175": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "941564337": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "1186086081": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate",
+      "heightM": 106.7,
+      "heightSource": "Individually photo-audited landmark architectural height; see building dossier"
+    },
+    "1186086082": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "1259119308": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "1260649177": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "1261920374": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "1261984858": {
+      "archetype": "office_mixed_use",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual roof and footprint; generic local masonry approximation"
+    },
+    "1261984860": {
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_retail_podium",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    },
+    "1261984861": {
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image; actual adjacent historic and commercial street architecture, open-photo review; unmapped facade palette approximate"
+    }
+  }
+}

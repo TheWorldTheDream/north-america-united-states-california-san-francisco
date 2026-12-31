@@ -1,0 +1,594 @@
+{
+  "vector": {
+    "slug": "yerba-buena",
+    "bounds": [
+      -122.4065,
+      37.7807,
+      -122.3995,
+      37.7875
+    ],
+    "sourceArchive": "raw-sources/san-francisco/yerba-buena/osm/yerba-buena.zip",
+    "sha256": "28fd34f9dbd1b7d210fd1e64acd0dd69c05c625aa6c4c00f5582105ea08aa171",
+    "counts": {
+      "building": 172,
+      "road": 207,
+      "water": 3,
+      "channel": 0
+    },
+    "origins": {
+      "osm": 170,
+      "gers": 2
+    },
+    "command": "python pipeline/prepare_san_francisco_extensions.py --slug yerba-buena",
+    "parentArchive": "raw-sources/san-francisco/metro/osm/metro.zip",
+    "parentSha256": "d28bd83d996136e8eac8001e87fe49c5314129a6dd27325379355b601bf7bdb2",
+    "parentCommand": "python pipeline/prepare_san_francisco_osm.py --fetch --metro",
+    "environment": "osmium 4.4.0, pyarrow 27.0.0, shapely 2.2.0, numpy 2.6.0",
+    "retention": "Use cached source bytes in raw-sources/san-francisco/planning. BBBike and DataSF URLs roll. A changed response requires restoring the matching snapshot or a fresh audit.",
+    "selection": [
+      "WGS84 centroid in [west,east) and [south,north). Keep complete polygons, including tiny and ancillary candidates, without truncating the denominator.",
+      "Use current OSM buildings. Keep distinct components, consolidating identical exterior rings. Ignore part-only, roof-only, underground and explicitly negated records.",
+      "Prefer the direct PBF over Overture's older OSM feed. Add other above-ground Overture footprints, then historic municipal polygons in pilot windows, only when overlap stays below 20% of the smaller footprint against every preceding source.",
+      "The candidate denominator includes uncertain historic records, podiums, floating or temporary structures and bridge parts. Only independently identified physical buildings can earn landmark credit.",
+      "Polygonize the right side of directed OSM coastlines. Include inland waters and subtract piers. Clip surface road centerlines to boundaries and ferry lines to water.",
+      "Exact subset of the frozen metro archive. No municipal additions outside the four initial pilots.",
+      "Use the same full polygons, stable IDs and centroid coordinates as the parent. Clip vector lines and water only."
+    ],
+    "supplementalHeights": {
+      "count": 25,
+      "sha256": "04f3b4596e59cca011bae7aa85b343c7056f5d8744f67c62523bd4cad2664b49",
+      "method": "Retain the parent height reference where no explicit OSM height is present."
+    },
+    "sources": [
+      {
+        "name": "© OpenStreetMap contributors via BBBike",
+        "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+        "license": "ODbL-1.0",
+        "attribution": "https://www.openstreetmap.org/copyright",
+        "timestamp": "2026-12-26T00:00:00Z",
+        "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+      },
+      {
+        "name": "Overture Maps Foundation Buildings",
+        "release": "2026-12-16.0",
+        "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+        "license": "ODbL-1.0",
+        "attribution": "https://docs.overturemaps.org/attribution/",
+        "groups": [
+          {
+            "part": 32,
+            "rowGroup": 168,
+            "byteRangeInclusive": [
+              450549672,
+              454210848
+            ],
+            "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+          },
+          {
+            "part": 32,
+            "rowGroup": 169,
+            "byteRangeInclusive": [
+              454210963,
+              457271414
+            ],
+            "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+          },
+          {
+            "part": 32,
+            "rowGroup": 171,
+            "byteRangeInclusive": [
+              459774910,
+              464591049
+            ],
+            "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+          },
+          {
+            "part": 33,
+            "rowGroup": 1,
+            "byteRangeInclusive": [
+              2823955,
+              7852655
+            ],
+            "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+          },
+          {
+            "part": 33,
+            "rowGroup": 3,
+            "byteRangeInclusive": [
+              10687806,
+              13618157
+            ],
+            "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+          },
+          {
+            "part": 33,
+            "rowGroup": 4,
+            "byteRangeInclusive": [
+              13618269,
+              17772757
+            ],
+            "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+          },
+          {
+            "part": 33,
+            "rowGroup": 5,
+            "byteRangeInclusive": [
+              17772869,
+              22226074
+            ],
+            "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+          },
+          {
+            "part": 33,
+            "rowGroup": 6,
+            "byteRangeInclusive": [
+              22226186,
+              24241536
+            ],
+            "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+          },
+          {
+            "part": 33,
+            "rowGroup": 7,
+            "byteRangeInclusive": [
+              24241648,
+              26713319
+            ],
+            "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+          },
+          {
+            "part": 33,
+            "rowGroup": 9,
+            "byteRangeInclusive": [
+              29365658,
+              31922605
+            ],
+            "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+          },
+          {
+            "part": 33,
+            "rowGroup": 12,
+            "byteRangeInclusive": [
+              38834989,
+              41957112
+            ],
+            "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+          }
+        ],
+        "providers": [
+          {
+            "name": "Microsoft ML Buildings",
+            "version": "2026-12-04",
+            "license": "ODbL-1.0",
+            "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+          },
+          {
+            "name": "Esri Community Maps",
+            "version": "2026-09-29",
+            "license": "CC-BY-4.0",
+            "coverage": "Only in city context",
+            "url": "https://docs.overturemaps.org/attribution/"
+          }
+        ]
+      }
+    ]
+  },
+  "raster": {
+    "nativeBlockSha256": {
+      "USGS_1M_10_x55y419_CA_SanFrancisco_B23-2048-7168.npy": "210d3e41b0bd0c1a0af64f6682f079177edb1f5eede3fe23340e399f6b4b98fd",
+      "USGS_1M_10_x55y419_CA_SanFrancisco_B23-2048-7680.npy": "c37451d751684ee4767833ed050498afd22f145d3b33dcf3f266ebad2232ebde",
+      "USGS_1M_10_x55y419_CA_SanFrancisco_B23-2048-8192.npy": "065095fd43b0cfc7c34a2535e26cc4ad97702fee392bbf922eaf74f1d092b0df",
+      "USGS_1M_10_x55y419_CA_SanFrancisco_B23-2560-7168.npy": "2ccc6a90eefbfb44bf07c950a03e18fee168b9b4306094a25b0cf550e13a3529",
+      "USGS_1M_10_x55y419_CA_SanFrancisco_B23-2560-7680.npy": "eaa100d3e883612998e6e0cc8af49d01a9c3622ab2b7b7ae35bc581b70368268",
+      "USGS_1M_10_x55y419_CA_SanFrancisco_B23-2560-8192.npy": "8fa115fbfe509b0adaf1a2a8e1e5b91897bcb88b1f64f0d679371052ed39d5d3",
+      "ESA_WorldCover_10m_2021_v200_N36W123_Map.npy": "31762d7a08043ba5c2c24cb82cf7a8ed7233d7a8e88e9105bf2902c5df00d877"
+    },
+    "outputs": {
+      "dem.json": "39d5dbda5f645f9563a6d47849a549d232ac543e4847f0f4ae376b3ca504b835",
+      "ground.json": "cc93241956f4c3df98d263f90cfda2db8c316432da63f1528547bcc19003c556",
+      "landcover.json": "6b7fcf9d9ca2bad1ef1832116985fcb43d6ac019791775785e8c6aa6fafc7d99"
+    },
+    "piersSha256": "b3049ad7a1062091e169bd352424d59721a26b8b6229942aef26d11b0c6a96e1"
+  },
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Independent geometry and photo observation; no photos reused."
+    }
+  ],
+  "sourceArchiveHash": "28fd34f9dbd1b7d210fd1e64acd0dd69c05c625aa6c4c00f5582105ea08aa171",
+  "tallBuildingInventory": {
+    "slug": "yerba-buena",
+    "bounds": [
+      -122.4065,
+      37.7807,
+      -122.3995,
+      37.7875
+    ],
+    "count": 172,
+    "minimum": 9,
+    "tallCount": 9,
+    "sha256": "28fd34f9dbd1b7d210fd1e64acd0dd69c05c625aa6c4c00f5582105ea08aa171",
+    "buildings": [
+      {
+        "name": "Four Seasons Private Residences at 706 Mission Street",
+        "rank": 23,
+        "heightM": 155.5,
+        "uid": "way/693632325",
+        "ref": [
+          -122.4027877,
+          37.786059
+        ],
+        "parts": [],
+        "sourceIds": [
+          "way/693632325"
+        ],
+        "osmHeight": "160",
+        "levels": "43",
+        "osmUrl": "https://www.openstreetmap.org/way/693632325",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/706-mission/15255"
+        ],
+        "referenceFloors": 43
+      },
+      {
+        "name": "St. Regis Museum Tower",
+        "rank": 30,
+        "heightM": 147.5,
+        "uid": "way/436648188",
+        "ref": [
+          -122.40133,
+          37.786359
+        ],
+        "parts": [
+          "way/436648187"
+        ],
+        "sourceIds": [
+          "way/436648188"
+        ],
+        "osmHeight": null,
+        "levels": "3",
+        "osmUrl": "https://www.openstreetmap.org/way/436648188",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/st-regis-san-francisco/9930"
+        ],
+        "referenceFloors": 42
+      },
+      {
+        "name": "San Francisco Marriott Marquis",
+        "rank": 38,
+        "heightM": 132.9,
+        "uid": "relation/6483285",
+        "ref": [
+          -122.404299,
+          37.785381
+        ],
+        "parts": [
+          "way/436648569"
+        ],
+        "sourceIds": [
+          "relation/6483285"
+        ],
+        "osmHeight": "133",
+        "levels": null,
+        "osmUrl": "https://www.openstreetmap.org/relation/6483285",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/san-francisco-marriott/12790"
+        ],
+        "referenceFloors": 39
+      },
+      {
+        "name": "140 New Montgomery",
+        "rank": 39,
+        "heightM": 132.7,
+        "uid": "way/80296766",
+        "ref": [
+          -122.400012,
+          37.786735
+        ],
+        "parts": [
+          "way/684195506"
+        ],
+        "sourceIds": [
+          "way/80296766"
+        ],
+        "osmHeight": null,
+        "levels": "26",
+        "osmUrl": "https://www.openstreetmap.org/way/80296766",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/140-new-montgomery-street/12796"
+        ],
+        "referenceFloors": 26
+      },
+      {
+        "name": "415 Natoma Street",
+        "rank": 42,
+        "heightM": 132.6,
+        "uid": "way/1122226053",
+        "ref": [
+          -122.40587,
+          37.7814
+        ],
+        "parts": [],
+        "sourceIds": [
+          "way/1122226053"
+        ],
+        "osmHeight": null,
+        "levels": "25",
+        "osmUrl": "https://www.openstreetmap.org/way/1122226053",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/415-natoma-street/18747"
+        ],
+        "referenceFloors": 25
+      },
+      {
+        "name": "The Paramount",
+        "rank": 49,
+        "heightM": 127.4,
+        "uid": "way/160673823",
+        "ref": [
+          -122.401956,
+          37.786728
+        ],
+        "parts": [
+          "way/436648859"
+        ],
+        "sourceIds": [
+          "way/160673823"
+        ],
+        "osmHeight": "127",
+        "levels": "40",
+        "osmUrl": "https://www.openstreetmap.org/way/160673823",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/the-paramount/12798"
+        ],
+        "referenceFloors": 40
+      },
+      {
+        "name": "Four Seasons Hotel & Residences",
+        "rank": 63,
+        "heightM": 121.3,
+        "uid": "way/149332498",
+        "ref": [
+          -122.404495,
+          37.78632
+        ],
+        "parts": [
+          "way/435591307"
+        ],
+        "sourceIds": [
+          "way/149332498"
+        ],
+        "osmHeight": "29",
+        "levels": null,
+        "osmUrl": "https://www.openstreetmap.org/way/149332498",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/four-seasons-hotel-residences/15324"
+        ],
+        "referenceFloors": 40
+      },
+      {
+        "name": "Hyatt Regency San Francisco Downtown SOMA",
+        "rank": 71,
+        "heightM": 114.0,
+        "uid": "way/118480404",
+        "ref": [
+          -122.4031,
+          37.786598
+        ],
+        "parts": [
+          "way/436648856"
+        ],
+        "sourceIds": [
+          "way/118480404"
+        ],
+        "osmHeight": null,
+        "levels": "36",
+        "osmUrl": "https://www.openstreetmap.org/way/118480404",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/the-westin-san-francisco-market-street/17631"
+        ],
+        "referenceFloors": 34
+      },
+      {
+        "name": "The InterContinental San Francisco",
+        "rank": 92,
+        "heightM": 103.6,
+        "uid": "way/256029743",
+        "ref": [
+          -122.40484,
+          37.781872
+        ],
+        "parts": [
+          "way/940199783"
+        ],
+        "sourceIds": [
+          "way/256029743"
+        ],
+        "osmHeight": "103.63",
+        "levels": "32",
+        "osmUrl": "https://www.openstreetmap.org/way/256029743",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/the-intercontinental-san-francisco/17149"
+        ],
+        "referenceFloors": 31
+      }
+    ]
+  },
+  "towerPartsSha256": "dd8a97655f9f719de4c012bdddddd4425277f2131cad730074a44f15b98074fe",
+  "coverage": "172 incoming source footprint outlines, 171 actual aboveground meshes after excluding one negative-layer parking footprint; 9 independent >=100m buildings, 5.23% of all source outlines and 5.26% of aboveground meshes. Part IDs retained as tower envelopes.",
+  "excludedAboveGround": [
+    {
+      "uid": "way/256029752",
+      "reason": "OSM amenity parking, layer=-1. No independent above-ground structure confirmed. Adjacent named buildings retained; source candidate denominator stays 172.",
+      "source": "https://www.openstreetmap.org/way/256029752"
+    }
+  ],
+  "reviewedHeightCorrection": {
+    "heightM": 24.1,
+    "heightSource": "USGS 3DEP CA_SanFrancisco_1_B23. Median ground-relative return after five-metre inward offset to avoid the adjoining Paramount tower.",
+    "sourceIds": [
+      "way/436648857"
+    ],
+    "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+  }
+}

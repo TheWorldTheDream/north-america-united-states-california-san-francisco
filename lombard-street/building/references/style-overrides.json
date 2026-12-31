@@ -1,0 +1,2353 @@
+{
+  "usage": "Complete actual footprint inventory; photo-backed residential profile. Roof colors are independently derived scalar color estimates. No image textures. Unseen facades are typological approximations.",
+  "overrides": {
+    "262548808": {
+      "heightM": 9.31,
+      "heightSource": "USGS 3DEP B23 Class 1 within footprint P80 minus sampled DTM, roof candidate; trees may influence result",
+      "uid": "way/262548808",
+      "gersId": "gers/ccaa6957-f38f-4636-a4bc-e26265f946ac",
+      "osmRecord": "w262548808@4",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "Microsoft ML Buildings",
+        "license": "ODbL-1.0",
+        "record_id": null,
+        "update_time": null,
+        "confidence": 0.9771000146865845,
+        "between": null,
+        "provider": "microsoft",
+        "resource": "ml_buildings",
+        "version": "2026-12-04"
+      },
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.545,
+        0.588,
+        0.632
+      ],
+      "facadeColor": [
+        0.85,
+        0.84,
+        0.77
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262548812": {
+      "heightM": 7.43,
+      "heightSource": "USGS 3DEP B23 Class 1 within footprint P80 minus sampled DTM, roof candidate; trees may influence result",
+      "uid": "way/262548812",
+      "gersId": "gers/79328846-8461-4fc1-948e-9b754291056e",
+      "osmRecord": "w262548812@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.182,
+        0.244,
+        0.321
+      ],
+      "facadeColor": [
+        0.47,
+        0.36,
+        0.26
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 2,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550698": {
+      "heightM": 11.16,
+      "heightSource": "USGS 3DEP B23 Class 1 within footprint P80 minus sampled DTM, roof candidate; trees may influence result",
+      "uid": "way/262550698",
+      "gersId": "gers/70e0f9f6-42bc-4596-bcd1-9bb62c6b5381",
+      "osmRecord": "w262550698@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "gable",
+      "roofRiseM": 1.65,
+      "roofColor": [
+        0.37,
+        0.291,
+        0.311
+      ],
+      "facadeColor": [
+        0.47,
+        0.36,
+        0.26
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550702": {
+      "heightM": 12.78,
+      "heightSource": "USGS 3DEP B23 Class 1 within footprint P80 minus sampled DTM, roof candidate; trees may influence result",
+      "uid": "way/262550702",
+      "gersId": "gers/02a6f87c-cf1d-466f-8c55-0a7a16fe8234",
+      "osmRecord": "w262550702@3",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.375,
+        0.422,
+        0.472
+      ],
+      "facadeColor": [
+        0.76,
+        0.7,
+        0.6
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550711": {
+      "heightM": 12.12,
+      "heightSource": "USGS 3DEP B23 Class 1 within footprint P80 minus sampled DTM, roof candidate; trees may influence result",
+      "uid": "way/262550711",
+      "gersId": "gers/3cca797e-009b-4a38-b8c6-4c513b4cd0ee",
+      "osmRecord": "w262550711@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.639,
+        0.552,
+        0.498
+      ],
+      "facadeColor": [
+        0.67,
+        0.68,
+        0.63
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552506": {
+      "heightM": 14.53,
+      "heightSource": "USGS 3DEP B23 Class 1 within footprint P80 minus sampled DTM, roof candidate; trees may influence result",
+      "uid": "way/262552506",
+      "gersId": "gers/126397f2-b207-42d1-b7a2-120a9c48701b",
+      "osmRecord": "w262552506@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.392,
+        0.416,
+        0.434
+      ],
+      "facadeColor": [
+        0.83,
+        0.83,
+        0.76
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 5,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552508": {
+      "heightM": 15.47,
+      "heightSource": "USGS 3DEP B23 Class 1 within footprint P80 minus sampled DTM, roof candidate; trees may influence result",
+      "uid": "way/262552508",
+      "gersId": "gers/5c737e33-f1e7-400f-a1d2-d0c16fd1cd49",
+      "osmRecord": "w262552508@3",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.301,
+        0.337,
+        0.392
+      ],
+      "facadeColor": [
+        0.74,
+        0.74,
+        0.66
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 5,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552532": {
+      "heightM": 14.03,
+      "heightSource": "USGS 3DEP B23 Class 1 within footprint P80 minus sampled DTM, roof candidate; trees may influence result",
+      "uid": "way/262552532",
+      "gersId": "gers/f756337b-5f9b-4261-ad4e-df062297a55d",
+      "osmRecord": "w262552532@3",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.337,
+        0.375,
+        0.428
+      ],
+      "facadeColor": [
+        0.76,
+        0.7,
+        0.6
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552543": {
+      "heightM": 9.8,
+      "heightSource": "USGS 3DEP B23 Class 1 within footprint P80 minus sampled DTM, roof candidate; trees may influence result",
+      "uid": "way/262552543",
+      "gersId": "gers/a47aa65b-2d53-4c6d-bf77-e97b27af049f",
+      "osmRecord": "w262552543@4",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.364,
+        0.392,
+        0.41
+      ],
+      "facadeColor": [
+        0.67,
+        0.68,
+        0.63
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "940055284": {
+      "heightM": 19.02,
+      "heightSource": "USGS 3DEP B23 Class 1 within footprint P80 minus sampled DTM, roof candidate; trees may influence result",
+      "uid": "way/940055284",
+      "gersId": "gers/8e10fb04-a7aa-468e-95ec-6963ef979160",
+      "osmRecord": "w940055284@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "Microsoft ML Buildings",
+        "license": "ODbL-1.0",
+        "record_id": null,
+        "update_time": null,
+        "confidence": 0.9553999900817871,
+        "between": null,
+        "provider": "microsoft",
+        "resource": "ml_buildings",
+        "version": "2026-12-04"
+      },
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.392,
+        0.375,
+        0.359
+      ],
+      "facadeColor": [
+        0.52,
+        0.43,
+        0.3
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 6,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "940055285": {
+      "heightM": 14.69,
+      "heightSource": "USGS 3DEP B23 Class 1 within footprint P80 minus sampled DTM, roof candidate; trees may influence result",
+      "uid": "way/940055285",
+      "gersId": "gers/5aa511cb-84ac-4511-b16f-a8ddfca6fab7",
+      "osmRecord": "w940055285@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.348,
+        0.381,
+        0.404
+      ],
+      "facadeColor": [
+        0.74,
+        0.74,
+        0.66
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 5,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "1263520405": {
+      "heightM": 6.39,
+      "heightSource": "USGS 3DEP B23 Class 1 within footprint P80 minus sampled DTM, roof candidate; trees may influence result",
+      "uid": "way/1263520405",
+      "gersId": "gers/c6ebedc1-c0c8-4a8f-9452-46f6892a0905",
+      "osmRecord": "w1263520405@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "Microsoft ML Buildings",
+        "license": "ODbL-1.0",
+        "record_id": null,
+        "update_time": null,
+        "confidence": 0.9821000099182129,
+        "between": null,
+        "provider": "microsoft",
+        "resource": "ml_buildings",
+        "version": "2026-12-04"
+      },
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.201,
+        0.226,
+        0.286
+      ],
+      "facadeColor": [
+        0.67,
+        0.68,
+        0.63
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 2,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262548809": {
+      "heightM": 8.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.588,
+        0.58,
+        0.602
+      ],
+      "facadeColor": [
+        0.61,
+        0.59,
+        0.53
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262548810": {
+      "heightM": 9.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.364,
+        0.337,
+        0.398
+      ],
+      "facadeColor": [
+        0.69,
+        0.66,
+        0.57
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262548811": {
+      "heightM": 12.34,
+      "heightSource": "Architectural source plus 2023 USGS 3DEP roof-candidate P80 minus DTM",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.34,
+        0.32,
+        0.26
+      ],
+      "facadeColor": [
+        0.6,
+        0.49,
+        0.31
+      ],
+      "trimColor": [
+        0.15,
+        0.18,
+        0.18
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262548813": {
+      "heightM": 10.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.392,
+        0.416,
+        0.434
+      ],
+      "facadeColor": [
+        0.67,
+        0.68,
+        0.63
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 90,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262548814": {
+      "heightM": 12.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.566,
+        0.602,
+        0.639
+      ],
+      "facadeColor": [
+        0.65,
+        0.57,
+        0.44
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262548815": {
+      "heightM": 11.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.694,
+        0.734,
+        0.775
+      ],
+      "facadeColor": [
+        0.67,
+        0.68,
+        0.63
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550696": {
+      "heightM": 11.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.453,
+        0.485,
+        0.531
+      ],
+      "facadeColor": [
+        0.52,
+        0.43,
+        0.3
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550697": {
+      "heightM": 10.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.205,
+        0.253,
+        0.316
+      ],
+      "facadeColor": [
+        0.52,
+        0.43,
+        0.3
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550699": {
+      "heightM": 14.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.75,
+        0.767,
+        0.792
+      ],
+      "facadeColor": [
+        0.83,
+        0.8,
+        0.73
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 270,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550700": {
+      "heightM": 12.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.392,
+        0.428,
+        0.472
+      ],
+      "facadeColor": [
+        0.47,
+        0.36,
+        0.26
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550701": {
+      "heightM": 12.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.353,
+        0.281,
+        0.316
+      ],
+      "facadeColor": [
+        0.82,
+        0.79,
+        0.69
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 270,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550703": {
+      "heightM": 13.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "gable",
+      "roofRiseM": 1.65,
+      "roofColor": [
+        0.381,
+        0.404,
+        0.434
+      ],
+      "facadeColor": [
+        0.52,
+        0.43,
+        0.3
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 270,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550704": {
+      "heightM": 5.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.381,
+        0.342,
+        0.381
+      ],
+      "facadeColor": [
+        0.76,
+        0.7,
+        0.6
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 2,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550705": {
+      "heightM": 14.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.61,
+        0.647,
+        0.686
+      ],
+      "facadeColor": [
+        0.52,
+        0.43,
+        0.3
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 90,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550706": {
+      "heightM": 9.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.599,
+        0.632,
+        0.686
+      ],
+      "facadeColor": [
+        0.67,
+        0.68,
+        0.63
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550707": {
+      "heightM": 12.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.416,
+        0.465,
+        0.531
+      ],
+      "facadeColor": [
+        0.76,
+        0.7,
+        0.6
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550708": {
+      "heightM": 9.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.359,
+        0.398,
+        0.453
+      ],
+      "facadeColor": [
+        0.76,
+        0.7,
+        0.6
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550709": {
+      "heightM": 8.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.595,
+        0.531,
+        0.511
+      ],
+      "facadeColor": [
+        0.52,
+        0.43,
+        0.3
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550710": {
+      "heightM": 8.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.44,
+        0.44,
+        0.472
+      ],
+      "facadeColor": [
+        0.76,
+        0.7,
+        0.6
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 90,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262550712": {
+      "heightM": 24.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.531,
+        0.552,
+        0.588
+      ],
+      "facadeColor": [
+        0.76,
+        0.7,
+        0.6
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 90,
+      "storeys": 6,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552504": {
+      "heightM": 9.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.348,
+        0.342,
+        0.387
+      ],
+      "facadeColor": [
+        0.74,
+        0.74,
+        0.66
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552505": {
+      "heightM": 7.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.209,
+        0.257,
+        0.286
+      ],
+      "facadeColor": [
+        0.74,
+        0.74,
+        0.66
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 2,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552507": {
+      "heightM": 4.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.264,
+        0.434,
+        0.58
+      ],
+      "facadeColor": [
+        0.74,
+        0.74,
+        0.66
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 1,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552510": {
+      "heightM": 10.24,
+      "heightSource": "USGS 3DEP B23 Class 1 within footprint P80 minus sampled DTM, roof candidate; trees may influence result",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.381,
+        0.434,
+        0.465
+      ],
+      "facadeColor": [
+        0.77,
+        0.76,
+        0.72
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552512": {
+      "heightM": 14.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.37,
+        0.416,
+        0.465
+      ],
+      "facadeColor": [
+        0.82,
+        0.79,
+        0.69
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552515": {
+      "heightM": 11.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.459,
+        0.498,
+        0.552
+      ],
+      "facadeColor": [
+        0.76,
+        0.7,
+        0.6
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552517": {
+      "heightM": 14.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.573,
+        0.602,
+        0.639
+      ],
+      "facadeColor": [
+        0.47,
+        0.36,
+        0.26
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552519": {
+      "heightM": 11.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.472,
+        0.498,
+        0.531
+      ],
+      "facadeColor": [
+        0.66,
+        0.22,
+        0.075
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 3,
+      "bayCount": 1,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552522": {
+      "heightM": 15.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.545,
+        0.566,
+        0.61
+      ],
+      "facadeColor": [
+        0.82,
+        0.79,
+        0.69
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 270,
+      "storeys": 5,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552524": {
+      "heightM": 31.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.498,
+        0.525,
+        0.588
+      ],
+      "facadeColor": [
+        0.82,
+        0.79,
+        0.69
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 270,
+      "storeys": 6,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552527": {
+      "heightM": 16.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.525,
+        0.573,
+        0.639
+      ],
+      "facadeColor": [
+        0.76,
+        0.7,
+        0.6
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 5,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552529": {
+      "heightM": 27.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.193,
+        0.239,
+        0.301
+      ],
+      "facadeColor": [
+        0.67,
+        0.68,
+        0.63
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 270,
+      "storeys": 6,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552531": {
+      "heightM": 10.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.472,
+        0.44,
+        0.416
+      ],
+      "facadeColor": [
+        0.52,
+        0.43,
+        0.3
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 90,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552534": {
+      "heightM": 16.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.434,
+        0.465,
+        0.511
+      ],
+      "facadeColor": [
+        0.47,
+        0.36,
+        0.26
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 5,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552536": {
+      "heightM": 11.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.332,
+        0.37,
+        0.416
+      ],
+      "facadeColor": [
+        0.47,
+        0.36,
+        0.26
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 90,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552538": {
+      "heightM": 8.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.504,
+        0.531,
+        0.573
+      ],
+      "facadeColor": [
+        0.76,
+        0.7,
+        0.6
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552539": {
+      "heightM": 10.81,
+      "heightSource": "Architectural source plus 2023 USGS 3DEP roof-candidate P80 minus DTM",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.38,
+        0.27,
+        0.19
+      ],
+      "facadeColor": [
+        0.62,
+        0.4,
+        0.22
+      ],
+      "trimColor": [
+        0.85,
+        0.77,
+        0.63
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552541": {
+      "heightM": 12.43,
+      "heightSource": "Architectural source plus 2023 USGS 3DEP roof-candidate P80 minus DTM",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.63,
+        0.66,
+        0.63
+      ],
+      "facadeColor": [
+        0.27,
+        0.4,
+        0.28
+      ],
+      "trimColor": [
+        0.86,
+        0.87,
+        0.78
+      ],
+      "frontHeadingDeg": 90,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552545": {
+      "heightM": 55.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.434,
+        0.491,
+        0.545
+      ],
+      "facadeColor": [
+        0.82,
+        0.79,
+        0.69
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 270,
+      "storeys": 6,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552547": {
+      "heightM": 17.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.44,
+        0.478,
+        0.538
+      ],
+      "facadeColor": [
+        0.74,
+        0.74,
+        0.66
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 5,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552549": {
+      "heightM": 13.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.239,
+        0.267,
+        0.332
+      ],
+      "facadeColor": [
+        0.47,
+        0.36,
+        0.26
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552551": {
+      "heightM": 35.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.142,
+        0.201,
+        0.276
+      ],
+      "facadeColor": [
+        0.82,
+        0.79,
+        0.69
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 6,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552553": {
+      "heightM": 13.02,
+      "heightSource": "Architectural source plus 2023 USGS 3DEP roof-candidate P80 minus DTM",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.33,
+        0.35,
+        0.35
+      ],
+      "facadeColor": [
+        0.68,
+        0.66,
+        0.57
+      ],
+      "trimColor": [
+        0.86,
+        0.85,
+        0.76
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552555": {
+      "heightM": 14.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.434,
+        0.44,
+        0.459
+      ],
+      "facadeColor": [
+        0.67,
+        0.68,
+        0.63
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552557": {
+      "heightM": 12.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.701,
+        0.734,
+        0.8
+      ],
+      "facadeColor": [
+        0.82,
+        0.79,
+        0.69
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552559": {
+      "heightM": 10.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.364,
+        0.381,
+        0.428
+      ],
+      "facadeColor": [
+        0.76,
+        0.7,
+        0.6
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 90,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552561": {
+      "heightM": 10.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.359,
+        0.398,
+        0.447
+      ],
+      "facadeColor": [
+        0.7,
+        0.7,
+        0.62
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 3,
+      "bayCount": 1,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262552563": {
+      "heightM": 14.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.392,
+        0.41,
+        0.434
+      ],
+      "facadeColor": [
+        0.76,
+        0.7,
+        0.6
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262554586": {
+      "heightM": 9.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.37,
+        0.404,
+        0.428
+      ],
+      "facadeColor": [
+        0.52,
+        0.43,
+        0.3
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262554587": {
+      "heightM": 12.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.342,
+        0.375,
+        0.422
+      ],
+      "facadeColor": [
+        0.74,
+        0.74,
+        0.66
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 90,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262554588": {
+      "heightM": 5.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.588,
+        0.632,
+        0.701
+      ],
+      "facadeColor": [
+        0.76,
+        0.7,
+        0.6
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 2,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262554589": {
+      "heightM": 7.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.239,
+        0.286,
+        0.353
+      ],
+      "facadeColor": [
+        0.47,
+        0.36,
+        0.26
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 0,
+      "storeys": 2,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "262554590": {
+      "heightM": 13.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.342,
+        0.41,
+        0.465
+      ],
+      "facadeColor": [
+        0.74,
+        0.74,
+        0.66
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 90,
+      "storeys": 4,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "288480613": {
+      "heightM": 11.0,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.538,
+        0.559,
+        0.61
+      ],
+      "facadeColor": [
+        0.47,
+        0.36,
+        0.26
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 3,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    },
+    "f754933e-74f6-4afb-a100-f324483e26b3": {
+      "heightM": 4.246888160705566,
+      "heightSource": "Explicit current OpenStreetMap building height",
+      "profile": "sf-victorian",
+      "detail": "mid",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_warm",
+      "reference": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image; https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "roofShape": "flat",
+      "roofRiseM": 0,
+      "roofColor": [
+        0.35,
+        0.34,
+        0.31
+      ],
+      "facadeColor": [
+        0.76,
+        0.7,
+        0.6
+      ],
+      "trimColor": [
+        0.84,
+        0.83,
+        0.75
+      ],
+      "frontHeadingDeg": 180,
+      "storeys": 1,
+      "bayCount": 0,
+      "bayStartStorey": 1,
+      "windowSpacingM": 2.75,
+      "confidence": "roof color derived from current public NAIP pixels and checked against 2016 drone image; facade tones approximate unless visible in reviewed street photographs; bay projections only where observed in adjacent image"
+    }
+  }
+}

@@ -1,0 +1,1287 @@
+{
+  "slug": "market-van-ness",
+  "bounds": [
+    -122.4202,
+    37.773,
+    -122.4164,
+    37.778
+  ],
+  "sourceArchive": "raw-sources/san-francisco/market-van-ness/osm/market-van-ness.zip",
+  "sha256": "f8ad2d35e4ebff7b29fc9fec0310b885a2801810b8a35bc19a3cf8978cf24b36",
+  "counts": {
+    "building": 70,
+    "road": 115,
+    "water": 0,
+    "channel": 0
+  },
+  "origins": {
+    "osm": 69,
+    "gers": 1
+  },
+  "command": "python pipeline/prepare_san_francisco_extensions.py --slug market-van-ness",
+  "parentArchive": "raw-sources/san-francisco/metro/osm/metro.zip",
+  "parentSha256": "d28bd83d996136e8eac8001e87fe49c5314129a6dd27325379355b601bf7bdb2",
+  "parentCommand": "python pipeline/prepare_san_francisco_osm.py --fetch --metro",
+  "environment": "osmium 4.4.0, pyarrow 27.0.0, shapely 2.2.0, numpy 2.6.0",
+  "retention": "Use cached source bytes in raw-sources/san-francisco/planning. BBBike and DataSF URLs roll. A changed response requires restoring the matching snapshot or a fresh audit.",
+  "selection": [
+    "WGS84 centroid in [west,east) and [south,north). Keep complete polygons, including tiny and ancillary candidates, without truncating the denominator.",
+    "Use current OSM buildings. Keep distinct components, consolidating identical exterior rings. Ignore part-only, roof-only, underground and explicitly negated records.",
+    "Prefer the direct PBF over Overture's older OSM feed. Add other above-ground Overture footprints, then historic municipal polygons in pilot windows, only when overlap stays below 20% of the smaller footprint against every preceding source.",
+    "The candidate denominator includes uncertain historic records, podiums, floating or temporary structures and bridge parts. Only independently identified physical buildings can earn landmark credit.",
+    "Polygonize the right side of directed OSM coastlines. Include inland waters and subtract piers. Clip surface road centerlines to boundaries and ferry lines to water.",
+    "Exact subset of the frozen metro archive. No municipal additions outside the four initial pilots.",
+    "Use the same full polygons, stable IDs and centroid coordinates as the parent. Clip vector lines and water only."
+  ],
+  "supplementalHeights": {
+    "count": 13,
+    "sha256": "055dc9024823508f8dc2496545c7b6e6b799b53a357b33567d0a4eb2c4263b6a",
+    "method": "Retain the parent height reference where no explicit OSM height is present."
+  },
+  "sources": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    }
+  ],
+  "minimumDistinctLandmarks": 4,
+  "distinctSourceObjects": 70,
+  "geometryHash": "SHA-256 of WGS84 WKB, little endian, before mesh cleaning",
+  "candidates": [
+    {
+      "uid": "way/32945894",
+      "centroid": [
+        -122.41858819275168,
+        37.774863958442
+      ],
+      "approximateAreaM2": 5728.92,
+      "geometrySha256": "5b1abf77e77e929cde9b794ecf80400d60f39f3fdc40d466d87b8bc87e94b588",
+      "tags": {
+        "addr:housenumber": "1;11",
+        "addr:street": "South Van Ness Avenue",
+        "building": "office",
+        "building:levels": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32945902",
+      "centroid": [
+        -122.41801024081116,
+        37.77445229732701
+      ],
+      "approximateAreaM2": 4334.37,
+      "geometrySha256": "39cf98e9116d241d373b2f8942275159230c37700f007e80cea577a17ef1c442",
+      "tags": {
+        "addr:housenumber": "49",
+        "addr:street": "South Van Ness Avenue",
+        "building": "office",
+        "building:levels": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/33790323",
+      "centroid": [
+        -122.41767642052123,
+        37.77711522197267
+      ],
+      "approximateAreaM2": 1703.78,
+      "geometrySha256": "d626371376704a2c9ee01d8b3328e9845a67b722e4f67a7d90059c7f2f137c40",
+      "tags": {
+        "addr:housenumber": "1390",
+        "addr:street": "Market Street",
+        "building": "apartments",
+        "building:levels": "29",
+        "height": "126 m",
+        "name": "Fox Plaza"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35111927",
+      "centroid": [
+        -122.41859081112862,
+        37.776174589165635
+      ],
+      "approximateAreaM2": 798.04,
+      "geometrySha256": "3528d392cc414994b83a647c494292af0bb54766f228e975b165411f061be59c",
+      "tags": {
+        "building": "office",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35111929",
+      "centroid": [
+        -122.41823839652805,
+        37.77632982371094
+      ],
+      "approximateAreaM2": 803.84,
+      "geometrySha256": "5be0f9c614cfb693a3d40d35f9629dc354a0e2bb12f19582aaebaf0888744907",
+      "tags": {
+        "building": "hotel",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35111933",
+      "centroid": [
+        -122.41845010144222,
+        37.77623762284384
+      ],
+      "approximateAreaM2": 351.54,
+      "geometrySha256": "0a76222480562266ee40481a1a6ad5f41df25ecbd427f7b492f4bf474ad252de",
+      "tags": {
+        "addr:housenumber": "1438;1440;1442;1444",
+        "addr:street": "Market Street",
+        "building": "office",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35111960",
+      "centroid": [
+        -122.41642174751028,
+        37.77673985176696
+      ],
+      "approximateAreaM2": 7408.5,
+      "geometrySha256": "5142e7ad0075956fea3d0f4c5595e28ede69f2478fdaa6abd76dada8fb881910",
+      "tags": {
+        "addr:housenumber": "1355",
+        "addr:street": "Market Street",
+        "building": "office",
+        "building:levels": "11",
+        "height": "45",
+        "name": "Market Square"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35174716",
+      "centroid": [
+        -122.41657288346678,
+        37.77430145110619
+      ],
+      "approximateAreaM2": 1990.59,
+      "geometrySha256": "3556d958d5eefb7d061ee688a30fd6f49a198184e99f9c40f40c7dc5df8f1990",
+      "tags": {
+        "addr:housenumber": "1475",
+        "addr:street": "Mission Street",
+        "building": "yes",
+        "height": "46 m",
+        "name": "SOMA Self Storage"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35174721",
+      "centroid": [
+        -122.41987832025048,
+        37.7756385013703
+      ],
+      "approximateAreaM2": 1907.94,
+      "geometrySha256": "d85c78177862050d2ea63132cd897a6dba211ceddaf1bc47ab31bd4551c7f5d0",
+      "tags": {
+        "addr:housenumber": "25",
+        "addr:street": "Van Ness Avenue",
+        "amenity": "arts_centre",
+        "building": "yes",
+        "height": "37",
+        "name": "New Conservatory Theatre Center"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35174722",
+      "centroid": [
+        -122.41919811140671,
+        37.77672459550743
+      ],
+      "approximateAreaM2": 1359.33,
+      "geometrySha256": "d12ff4750f4bf1153cef24af559ab97b92030fc112b2ef8a70ce6c7a823acf60",
+      "tags": {
+        "addr:housenumber": "100",
+        "addr:street": "Van Ness Avenue",
+        "building": "apartments",
+        "building:levels": "29",
+        "height": "122"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35176282",
+      "centroid": [
+        -122.41887957127783,
+        37.77767158099818
+      ],
+      "approximateAreaM2": 1829.84,
+      "geometrySha256": "e99eed6e801b12b562222e7bb64901024f85fde332f309e2b37ffad064c87466",
+      "tags": {
+        "addr:housenumber": "150",
+        "addr:street": "Hayes Street",
+        "building": "office",
+        "building:levels": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35176284",
+      "centroid": [
+        -122.41823022043324,
+        37.77713756950994
+      ],
+      "approximateAreaM2": 347.5,
+      "geometrySha256": "5d3da7b72846120fb4c02e19702653094bead2a7ab82b1f750d7db00e078335f",
+      "tags": {
+        "addr:housenumber": "55",
+        "addr:street": "Polk Street",
+        "building": "apartments",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/103538672",
+      "centroid": [
+        -122.41752254344404,
+        37.77523820303294
+      ],
+      "approximateAreaM2": 11348.2,
+      "geometrySha256": "43ca2e303f08d73adb5e340d812088009922afb90204157155258f0537e877c7",
+      "tags": {
+        "addr:housenumber": "1455",
+        "addr:street": "Market Street",
+        "building": "office",
+        "building:levels": "6",
+        "height": "34",
+        "name": "1455 Market St."
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148545702",
+      "centroid": [
+        -122.41878914356896,
+        37.77677263907104
+      ],
+      "approximateAreaM2": 715.73,
+      "geometrySha256": "73543d96b0da01173203f52e7d2dbc7fc8b5c8b72e0c1481dddc01761ed5dee1",
+      "tags": {
+        "addr:housenumber": "50",
+        "addr:street": "Fell Street",
+        "building": "school",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/172111600",
+      "centroid": [
+        -122.41986482763285,
+        37.776068206936245
+      ],
+      "approximateAreaM2": 1281.21,
+      "geometrySha256": "ff52f6882e15435b355f3f762184b8fda118b297f81bc9ef00562b7038837540",
+      "tags": {
+        "addr:housenumber": "41;77",
+        "addr:street": "Van Ness Avenue",
+        "building": "yes",
+        "height": "27"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/172111606",
+      "centroid": [
+        -122.41954926001623,
+        37.77524806523763
+      ],
+      "approximateAreaM2": 105.9,
+      "geometrySha256": "97d045f5ec05a0fffb65e6cfda82e79a84e60c85265852c7c0500ddf89761356",
+      "tags": {
+        "addr:housenumber": "1500",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/172111612",
+      "centroid": [
+        -122.41997677308672,
+        37.77505977267816
+      ],
+      "approximateAreaM2": 894.37,
+      "geometrySha256": "75538c205b4828197c3ef4d27e4294a61f7a6813d951ab368fc4e76b23e4a037",
+      "tags": {
+        "addr:housenumber": "1540",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/172111613",
+      "centroid": [
+        -122.42012509319989,
+        37.77603499767156
+      ],
+      "approximateAreaM2": 461.26,
+      "geometrySha256": "44368df5ab4738100b702bddb2bbb94bd51142ceb6e128aca95ce1cfd969b5fa",
+      "tags": {
+        "addr:housenumber": "131",
+        "addr:street": "Fell Street",
+        "building": "yes",
+        "height": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/172111614",
+      "centroid": [
+        -122.42019099570123,
+        37.774964238630744
+      ],
+      "approximateAreaM2": 1173.15,
+      "geometrySha256": "eb7bb6b32558d64978a0b9984a1f38bbed23c5171782c29eb78466dc4d984b8f",
+      "tags": {
+        "addr:housenumber": "55",
+        "addr:street": "Oak Street",
+        "building": "apartments",
+        "name": "The Oak"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255951609",
+      "centroid": [
+        -122.41744868776848,
+        37.77329955366179
+      ],
+      "approximateAreaM2": 189.91,
+      "geometrySha256": "8555d2e09825d8df01ebba983c22364ec97e51d8068f805fa3b16e1da0e1b00f",
+      "tags": {
+        "addr:housenumber": "21",
+        "addr:street": "Lafayette Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255951610",
+      "centroid": [
+        -122.41773680580468,
+        37.77349167195472
+      ],
+      "approximateAreaM2": 567.98,
+      "geometrySha256": "46294cc27b742ff9dca985d89dcdc18dcb971f5c59c4525848593d8225f62393",
+      "tags": {
+        "addr:housenumber": "1543",
+        "addr:street": "Mission Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255951613",
+      "centroid": [
+        -122.4173629477076,
+        37.773664318400606
+      ],
+      "approximateAreaM2": 1156.34,
+      "geometrySha256": "ef1e51fdc7a6b17403d4acc187da14d5590d2c46af02723db6aa98496e3e191f",
+      "tags": {
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255951614",
+      "centroid": [
+        -122.41704802824891,
+        37.773709147587695
+      ],
+      "approximateAreaM2": 139.42,
+      "geometrySha256": "c1a35b5e7f5e0ad27cb6f2e7cb8290c73e33c6de6b73f8074ec99bb5f665af1e",
+      "tags": {
+        "addr:housenumber": "1016;1018;1020",
+        "addr:street": "Minna Street",
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255951615",
+      "centroid": [
+        -122.41759042992761,
+        37.773393718063346
+      ],
+      "approximateAreaM2": 150.09,
+      "geometrySha256": "8310c0ec4016b3e1523035a004839ae529f5934e4b99296cbfc6b244989b4ee6",
+      "tags": {
+        "addr:housenumber": "9",
+        "addr:street": "Lafayette Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255951617",
+      "centroid": [
+        -122.41694545841905,
+        37.77385143521427
+      ],
+      "approximateAreaM2": 655.85,
+      "geometrySha256": "0af325d00c996ee6039ffdbfa175f65f0650c249baca8d8d139baae516e29e3a",
+      "tags": {
+        "addr:housenumber": "120",
+        "addr:street": "11th Street",
+        "building": "yes",
+        "height": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255951620",
+      "centroid": [
+        -122.41734947058737,
+        37.77345767888718
+      ],
+      "approximateAreaM2": 141.75,
+      "geometrySha256": "ebc05e1c3b87fc4662b2f0b00a53f08ab737fd9d7a5b3789627a3184bdbbd801",
+      "tags": {
+        "addr:housenumber": "1042",
+        "addr:street": "Minna Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255951621",
+      "centroid": [
+        -122.41750318503992,
+        37.773368681911016
+      ],
+      "approximateAreaM2": 192.56,
+      "geometrySha256": "2b47a8496048a975e5267f37df15387606342a02005845b68a857e6aa9dcd780",
+      "tags": {
+        "addr:housenumber": "15",
+        "addr:street": "Lafayette Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255951622",
+      "centroid": [
+        -122.41720030996261,
+        37.773881252440134
+      ],
+      "approximateAreaM2": 1048.16,
+      "geometrySha256": "7e7119642933887ef54b915cf8e5d1d0fdad5ecfeea67b65ff2c6c1023c78275",
+      "tags": {
+        "addr:housenumber": "1501",
+        "addr:street": "Mission Street",
+        "building": "yes",
+        "name": "Firestone"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255955495",
+      "centroid": [
+        -122.41795707601743,
+        37.77328713543868
+      ],
+      "approximateAreaM2": 303.4,
+      "geometrySha256": "ff2897f2de5c25a14bee489417fdce2454b98ba0c063e232b1423ec5be33ee3f",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255955496",
+      "centroid": [
+        -122.41778479999999,
+        37.7731543
+      ],
+      "approximateAreaM2": 277.34,
+      "geometrySha256": "49ed84bd8a0c8aa2756e16e02d950181943238078b9ccbe97799cc250b1bc955",
+      "tags": {
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255955498",
+      "centroid": [
+        -122.41802012427007,
+        37.773208891231214
+      ],
+      "approximateAreaM2": 121.39,
+      "geometrySha256": "50a7c32922c82fc621e3476376fbf8ee231b827eed7496f7d7ea50e8f612c18c",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255955499",
+      "centroid": [
+        -122.41809684418652,
+        37.77305329633826
+      ],
+      "approximateAreaM2": 915.47,
+      "geometrySha256": "d25a4eef043673977fa73fa0a79207a04bf6fb5a41265004ab938d97cd8d5036",
+      "tags": {
+        "addr:housenumber": "1563",
+        "addr:street": "Mission Street",
+        "building": "yes",
+        "height": "19"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255958555",
+      "centroid": [
+        -122.4201698329162,
+        37.77679255263204
+      ],
+      "approximateAreaM2": 3406.55,
+      "geometrySha256": "1a998fc1bfe19b2135cb390d460782bc6634941b0e21f95695681e40b6efcc68",
+      "tags": {
+        "building": "government",
+        "building:levels": "3",
+        "name": "San Francisco Unified School District Administration"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255958559",
+      "centroid": [
+        -122.41963500802778,
+        37.77328271313411
+      ],
+      "approximateAreaM2": 700.36,
+      "geometrySha256": "a4b41829974591c5266e945fb77d42648335e417430745137fecb171b3729858",
+      "tags": {
+        "building": "yes",
+        "height": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255958570",
+      "centroid": [
+        -122.41945128216749,
+        37.77343177432583
+      ],
+      "approximateAreaM2": 705.09,
+      "geometrySha256": "b49683a29d2bbf48324c3f4a3207bcb6152ddf44f48f788e671646e2b56612d1",
+      "tags": {
+        "addr:housenumber": "68",
+        "addr:street": "12th Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255958582",
+      "centroid": [
+        -122.41950745166656,
+        37.774265993170765
+      ],
+      "approximateAreaM2": 4536.58,
+      "geometrySha256": "0168d73f8b7611eb3d305a44cba815e8829e8c1782e725747c44ede8c7fb261f",
+      "tags": {
+        "addr:housenumber": "10",
+        "addr:street": "South Van Ness Avenue",
+        "building": "commercial"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/3437225",
+      "centroid": [
+        -122.42003925729325,
+        37.773943364585485
+      ],
+      "approximateAreaM2": 720.31,
+      "geometrySha256": "1952e9a484de2430f23c323c27a8d55effb9365940323e8d567c121090835cdb",
+      "tags": {
+        "building": "hotel",
+        "name": "Civic Center Hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500556",
+      "centroid": [
+        -122.41665212085731,
+        37.77330671114769
+      ],
+      "approximateAreaM2": 164.55,
+      "geometrySha256": "8c401b86775923ff6897cad4c8d0dbd176e0147c0b792b4766835d42bbef20c0",
+      "tags": {
+        "addr:housenumber": "1022",
+        "addr:street": "Natoma Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500557",
+      "centroid": [
+        -122.41678997225625,
+        37.77312353285934
+      ],
+      "approximateAreaM2": 138.24,
+      "geometrySha256": "d3e9df68c94db1d9779efd17d53b39b36542cc6208a950328506783404998f60",
+      "tags": {
+        "addr:housenumber": "1040",
+        "addr:street": "Natoma Street",
+        "building": "yes",
+        "height": "7"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500558",
+      "centroid": [
+        -122.4165625800583,
+        37.77333546192061
+      ],
+      "approximateAreaM2": 127.23,
+      "geometrySha256": "40b43ac2f67207f6c94e8032e0d7fe2a5e695d775eef43be6bfebf0df87277b7",
+      "tags": {
+        "addr:housenumber": "1016;1018;1020",
+        "addr:street": "Natoma Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500559",
+      "centroid": [
+        -122.4171435996071,
+        37.77326227487333
+      ],
+      "approximateAreaM2": 180.81,
+      "geometrySha256": "e57e6bc46694f658f93584ac4ad0fd475c8b61e4dabdebfd028658c6afaa02e5",
+      "tags": {
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500561",
+      "centroid": [
+        -122.4165214957349,
+        37.773524462935114
+      ],
+      "approximateAreaM2": 208.59,
+      "geometrySha256": "0b52a4fc7f2414bffb96aeaadfa72805982589a533898e5a5c46331efb3e127d",
+      "tags": {
+        "addr:housenumber": "146",
+        "addr:street": "11th Street",
+        "building": "yes",
+        "height": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500562",
+      "centroid": [
+        -122.41642281195712,
+        37.77344771906749
+      ],
+      "approximateAreaM2": 458.79,
+      "geometrySha256": "4b124dc28812bc7b1e1286a57c1840cd0745e3477eea22c4e4a49449e1beb74f",
+      "tags": {
+        "addr:housenumber": "158",
+        "addr:street": "11th Street",
+        "building": "yes",
+        "height": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500564",
+      "centroid": [
+        -122.41667872371151,
+        37.77323021117513
+      ],
+      "approximateAreaM2": 133.85,
+      "geometrySha256": "c95924996b09b53a0d8e6b7fc7b441b5ad5c8dce6b9532ae53f13d645213e56c",
+      "tags": {
+        "addr:housenumber": "1028",
+        "addr:street": "Natoma Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500565",
+      "centroid": [
+        -122.41668041381783,
+        37.773600963999435
+      ],
+      "approximateAreaM2": 854.56,
+      "geometrySha256": "9f7a69d237d91fb29dddb5e12a3547ba17af4e29df5120d8613fa17344e497b6",
+      "tags": {
+        "addr:housenumber": "140",
+        "addr:street": "11th Street",
+        "building": "yes",
+        "height": "6",
+        "name": "Tony's Collision Center"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500567",
+      "centroid": [
+        -122.41699270102171,
+        37.773333413109455
+      ],
+      "approximateAreaM2": 407.46,
+      "geometrySha256": "2eb7c3eabe1448e5f79c73303f6cf563ae7ff05b31dc2d42bc1a8edd7595ae0f",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500571",
+      "centroid": [
+        -122.4167309245395,
+        37.77317158634271
+      ],
+      "approximateAreaM2": 118.31,
+      "geometrySha256": "2d0e689000b5f3e44700866344c67ece8abebfbe04a8b6aa883179586e00859d",
+      "tags": {
+        "addr:housenumber": "1034;1036",
+        "addr:street": "Natoma Street",
+        "building": "yes",
+        "height": "7"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500572",
+      "centroid": [
+        -122.41690496101899,
+        37.773011491721
+      ],
+      "approximateAreaM2": 402.52,
+      "geometrySha256": "e882b49f607ebb4b9f3cc92c69666a08597100d502551b6db4fce24321f82b73",
+      "tags": {
+        "addr:housenumber": "63",
+        "addr:street": "Lafayette Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500573",
+      "centroid": [
+        -122.4168884672082,
+        37.77343960794384
+      ],
+      "approximateAreaM2": 306.01,
+      "geometrySha256": "f26862cbf04a1ef47d5658fb06c1de87566c98f36adcb6e09979f33d41943077",
+      "tags": {
+        "addr:housenumber": "1025",
+        "addr:street": "Minna Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500574",
+      "centroid": [
+        -122.41710996018726,
+        37.773118879972486
+      ],
+      "approximateAreaM2": 129.83,
+      "geometrySha256": "c7d3d85de50059ddaa8e9966baffee1e804b1f12abcad812b8adf766b56cb2b5",
+      "tags": {
+        "addr:housenumber": "47;49",
+        "addr:street": "Lafayette Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500577",
+      "centroid": [
+        -122.41702007809694,
+        37.77308630356354
+      ],
+      "approximateAreaM2": 256.37,
+      "geometrySha256": "27a9a85c0245c44a63f926556e4eb70887a347d412906b9e3fbca4225701bc4c",
+      "tags": {
+        "addr:housenumber": "55",
+        "addr:street": "Lafayette Street",
+        "building": "yes",
+        "height": "4"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260500580",
+      "centroid": [
+        -122.41724682932153,
+        37.77315515117177
+      ],
+      "approximateAreaM2": 169.15,
+      "geometrySha256": "d711a5ed0c241131c64c926b40124200e535eda9dd81149f7c317b195d51fb9b",
+      "tags": {
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260501603",
+      "centroid": [
+        -122.41651174917959,
+        37.77300516502692
+      ],
+      "approximateAreaM2": 112.02,
+      "geometrySha256": "cdb68565f121f033d787a4d04bc0530ccf89dd27b034f03240f719716de13ac6",
+      "tags": {
+        "addr:housenumber": "1035",
+        "addr:street": "Natoma Street",
+        "building": "yes",
+        "height": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/284932384",
+      "centroid": [
+        -122.41650800922199,
+        37.77528519849803
+      ],
+      "approximateAreaM2": 2329.77,
+      "geometrySha256": "54f9b782d01768c9982703d5ea5821878f907720edf4494bb1df2d22aad6c12a",
+      "tags": {
+        "addr:housenumber": "1400",
+        "addr:street": "Mission Street",
+        "building": "residential",
+        "building:levels": "15",
+        "height": "46",
+        "name": "1400 Mission"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/285840933",
+      "centroid": [
+        -122.41749541344889,
+        37.77603324740919
+      ],
+      "approximateAreaM2": 1790.52,
+      "geometrySha256": "fe7d3be23cf07e0fa1cf5741da692b7de0ac5dbde6265931b429178307f77407",
+      "tags": {
+        "building": "apartments",
+        "building:levels": "37",
+        "height": "106 m",
+        "name": "NEMA North Tower"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/285840934",
+      "centroid": [
+        -122.4169311804867,
+        37.77571278165807
+      ],
+      "approximateAreaM2": 1634.15,
+      "geometrySha256": "ac1c0e9ebd8ee3f3c8e3e2539a7b46d5edc9793992d6686635d501a1f7c9f7ee",
+      "tags": {
+        "building": "apartments",
+        "building:levels": "24",
+        "height": "73 m",
+        "name": "NEMA South Tower"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/693627612",
+      "centroid": [
+        -122.41824887611817,
+        37.77393114394896
+      ],
+      "approximateAreaM2": 4173.46,
+      "geometrySha256": "b9253b89a63ed3cb01d4a158f679902bcae141fa5f3b78c8f5e826efcb8564dd",
+      "tags": {
+        "building": "apartments",
+        "building:levels": "39",
+        "height": "121",
+        "name": "1550 Mission"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939462517",
+      "centroid": [
+        -122.4193424144426,
+        37.773019664010604
+      ],
+      "approximateAreaM2": 3364.7,
+      "geometrySha256": "38af1a3d77926087653720e17bb7dec3c6bf159398e614aa0c9d4310b1fae7d5",
+      "tags": {
+        "addr:housenumber": "30",
+        "addr:street": "Otis Street",
+        "building": "residential",
+        "building:levels": "10",
+        "name": "Chorus"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939462518",
+      "centroid": [
+        -122.41977196289304,
+        37.77367755148747
+      ],
+      "approximateAreaM2": 338.47,
+      "geometrySha256": "638a99142ab40acc824216a4b9e70df1b5dc84a9c2f05624bc5421375824dbb7",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939462519",
+      "centroid": [
+        -122.41964413883679,
+        37.7735794743191
+      ],
+      "approximateAreaM2": 373.98,
+      "geometrySha256": "a162558b5598f262a2eb3f688b7b434f05d8cb3e8e50a6f7568924159877c378",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/940206079",
+      "centroid": [
+        -122.41888218082377,
+        37.77714731257245
+      ],
+      "approximateAreaM2": 3739.38,
+      "geometrySha256": "e94897a4d48f8a50cf7c79c16f4126c680ea71ec9fbeac1af16c713c7e896009",
+      "tags": {
+        "building": "apartments",
+        "building:levels": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/940206083",
+      "centroid": [
+        -122.41826733055206,
+        37.77700418303668
+      ],
+      "approximateAreaM2": 298.46,
+      "geometrySha256": "4c893e243d8cc27faee33e0c2e3adee676b0bb7f26c5d592e2aca6027cccf159",
+      "tags": {
+        "addr:housenumber": "39-45",
+        "addr:street": "Polk Street",
+        "building": "office"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/940206084",
+      "centroid": [
+        -122.41834198389442,
+        37.77678525337216
+      ],
+      "approximateAreaM2": 1886.39,
+      "geometrySha256": "0b866bba8322b20c2ba0d3aeb6d8276bf639334a36f08d4c2f53fd9fe477f5d5",
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:street": "Polk Street",
+        "building": "yes",
+        "building:levels": "20",
+        "name": "Argenta"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/940206560",
+      "centroid": [
+        -122.41935562764071,
+        37.777611856663945
+      ],
+      "approximateAreaM2": 1255.52,
+      "geometrySha256": "02062ba0b674a1960ff3b1410b1d5ea2d24f0018ceb2143b1c49beae22814a17",
+      "tags": {
+        "building": "college",
+        "building:levels": "12",
+        "name": "The Bowes Center"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/940206561",
+      "centroid": [
+        -122.41841874999999,
+        37.777727549999994
+      ],
+      "approximateAreaM2": 1128.51,
+      "geometrySha256": "ebbe66e57d379d10415b4b11be22fa53806a552aa8bace2042360e2adf8bf488",
+      "tags": {
+        "addr:housenumber": "101",
+        "addr:street": "Polk Street",
+        "building": "apartments",
+        "building:levels": "13",
+        "name": "The Civic"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1288526233",
+      "centroid": [
+        -122.41722458667303,
+        37.77731780224585
+      ],
+      "approximateAreaM2": 2417.87,
+      "geometrySha256": "83de229e9a0bb2dcf41fd49a9e47b43efd0763a9f554cd947a92f3d28d64ef50",
+      "tags": {
+        "building": "commercial",
+        "building:levels": "2"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1395085601",
+      "centroid": [
+        -122.41992106845059,
+        37.77306925312638
+      ],
+      "approximateAreaM2": 641.46,
+      "geometrySha256": "16465b5bed062c3e3498a555adadb6f18953a45fc086a4115b0ceb7e77abe4c6",
+      "tags": {
+        "building": "yes",
+        "building:levels": "6",
+        "name": "Jazzie Collins Apartments"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1395085602",
+      "centroid": [
+        -122.4199445046714,
+        37.77344593157601
+      ],
+      "approximateAreaM2": 831.57,
+      "geometrySha256": "9d16c64fd4bc2a717746a8b601bdc589c4ba2822e8745f452e679067bd972af6",
+      "tags": {
+        "building": "yes",
+        "building:levels": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1547771521",
+      "centroid": [
+        -122.41932902098134,
+        37.77795086592085
+      ],
+      "approximateAreaM2": 743.36,
+      "geometrySha256": "1ae981c279c8390c7029d1f9905747e32982ce616b8e03d04531db60fbe0d4eb",
+      "tags": {
+        "addr:housenumber": "240",
+        "addr:street": "Van Ness Avenue",
+        "building": "yes",
+        "name": "The Kelsey Civic Center"
+      },
+      "review": []
+    },
+    {
+      "uid": "gers/24aa12a2-e633-41bf-8c9f-befc9716e1d5",
+      "centroid": [
+        -122.41643324991742,
+        37.7730618966613
+      ],
+      "approximateAreaM2": 16.06,
+      "geometrySha256": "5ac7571ad81e6deabab106b44e31af2570b6bc730ee0afcbead5e8022649bf58",
+      "tags": {
+        "names": null,
+        "height": 6.9930315017700195,
+        "sources": [
+          {
+            "property": "",
+            "dataset": "Microsoft ML Buildings",
+            "license": "ODbL-1.0",
+            "record_id": null,
+            "update_time": null,
+            "confidence": 1.0,
+            "between": null,
+            "provider": "microsoft",
+            "resource": "ml_buildings",
+            "version": "2026-12-04"
+          }
+        ],
+        "class": null,
+        "subtype": null,
+        "num_floors": null,
+        "is_underground": false,
+        "building": "yes"
+      },
+      "review": [
+        "Small footprint retained"
+      ]
+    }
+  ]
+}

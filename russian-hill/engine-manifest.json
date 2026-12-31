@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "north-america/united-states/california/san-francisco/russian-hill",
+  "name": "旧金山市 · 俄国山格林街",
+  "nameEn": "San Francisco · Russian Hill at Green Street",
+  "wgs84Origin": {
+    "lon": -122.41305,
+    "lat": 37.7987,
+    "altM": 0.0
+  },
+  "bounds": [
+    -122.4137,
+    37.798,
+    -122.4124,
+    37.7994
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "royal-towers",
+      "name": "皇家公寓大厦",
+      "nameEn": "Royal Towers Apartments",
+      "file": "landmarks/royal-towers.glb",
+      "wgs84": {
+        "lon": -122.41307750772157,
+        "lat": 37.798678558255666,
+        "baseAltM": 63.784
+      },
+      "threejs": {
+        "positionM": [
+          -2.423,
+          63.784,
+          2.38
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          2.423,
+          63.784,
+          2.38
+        ],
+        "worldEnuPositionM": [
+          -2.423,
+          63.784,
+          -2.38
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -237.99,
+          -242.27,
+          6378.4
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "the-cloisters",
+      "name": "格林街899号公寓",
+      "nameEn": "The Cloisters, 899 Green Street",
+      "file": "landmarks/the-cloisters.glb",
+      "wgs84": {
+        "lon": -122.41356371995187,
+        "lat": 37.79877728371841,
+        "baseAltM": 72.909
+      },
+      "threejs": {
+        "positionM": [
+          -45.244,
+          72.909,
+          -8.578
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          45.244,
+          72.909,
+          -8.578
+        ],
+        "worldEnuPositionM": [
+          -45.244,
+          72.909,
+          8.578
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          857.79,
+          -4524.44,
+          7290.9
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

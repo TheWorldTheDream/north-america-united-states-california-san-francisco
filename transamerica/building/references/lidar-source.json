@@ -1,0 +1,166 @@
+{
+  "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+  "license": "USGS public domain",
+  "bounds": [
+    -122.407,
+    37.79,
+    -122.399,
+    37.7998
+  ],
+  "levels": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "manifestSha256": "85c7c5879cef7ef65155776c41c583acd1c6d3bb450041732dbf00877c6a5c29",
+  "hierarchySha256": "205862c82516034a2d469e68d3e7cf6eb700a68926a55e743fc940f58294d9f9",
+  "sourceNodes": {
+    "2-2-2-1.laz": {
+      "sha256": "339008b168890717e7ffa4de21c1d7c220f9a6369f2913b423bab963c92e4ed3",
+      "points": 1928,
+      "classes": [
+        1,
+        2,
+        7,
+        18
+      ]
+    },
+    "2-2-2-2.laz": {
+      "sha256": "a925f35c625858df4378c151cb37a5851c2c53424512f3f7d9dfd65372dbb282",
+      "points": 26,
+      "classes": [
+        1,
+        18
+      ]
+    },
+    "3-4-5-3.laz": {
+      "sha256": "c1348769357a7fc8539a060955416f1eba21bec26adf1ed84358aa6009da987b",
+      "points": 9828,
+      "classes": [
+        1,
+        2,
+        7,
+        18
+      ]
+    },
+    "3-4-5-4.laz": {
+      "sha256": "14734ec5d0063dd488ce807ea027b5e9c5bb8def83ae45d966df7044d22458f1",
+      "points": 108,
+      "classes": [
+        1,
+        18
+      ]
+    },
+    "4-9-10-7.laz": {
+      "sha256": "9cd712df44c4b7a6b3cf1f81ccc89e5362f58edee47c08d4be4cc76767d70526",
+      "points": 33315,
+      "classes": [
+        1,
+        2,
+        7,
+        17,
+        18
+      ]
+    },
+    "4-9-10-8.laz": {
+      "sha256": "3e74e87f206202acd6a5ffed5b652f93fbf4805a2cebc96b7a84ea996c86d36c",
+      "points": 1499,
+      "classes": [
+        1,
+        18
+      ]
+    },
+    "4-9-11-7.laz": {
+      "sha256": "a377b08f23f6cded3a92df152244e4bb8cf1b31086bfb85508bb769ee89ccc35",
+      "points": 12888,
+      "classes": [
+        1,
+        2,
+        7,
+        18
+      ]
+    },
+    "5-18-20-15.laz": {
+      "sha256": "ebd146b34983d212dd7addbf946274e8cd592774fa6551ee9689c45403b11ecd",
+      "points": 4732,
+      "classes": [
+        1,
+        2,
+        7,
+        18
+      ]
+    },
+    "5-18-21-15.laz": {
+      "sha256": "985396108e82620ec786c02291c819812c82134f59f1b60a047a383f748b3874",
+      "points": 40721,
+      "classes": [
+        1,
+        2,
+        7,
+        17,
+        18
+      ]
+    },
+    "5-18-21-16.laz": {
+      "sha256": "393ecc5880c0600cd573308176a66582ddfda4f98581d13f8d8fb75c64d90813",
+      "points": 1173,
+      "classes": [
+        1,
+        18
+      ]
+    },
+    "5-18-22-15.laz": {
+      "sha256": "3395c30d142148f5e9d3fb7ae1bf6fb622b89f2fdb4b96f0085b9ff377248073",
+      "points": 25026,
+      "classes": [
+        1,
+        2,
+        7,
+        18
+      ]
+    },
+    "5-19-20-15.laz": {
+      "sha256": "040b46ff341e15004f297fc0627d4bccf9feff4a97349ea5e69e91f803926ca6",
+      "points": 16481,
+      "classes": [
+        1,
+        2,
+        7,
+        18
+      ]
+    },
+    "5-19-21-15.laz": {
+      "sha256": "73a44e655b2cf3f9ea252bd40b4de14803f086cd9102dc5bf5a6f6bcf366cac3",
+      "points": 82639,
+      "classes": [
+        1,
+        2,
+        7,
+        17,
+        18
+      ]
+    },
+    "5-19-21-16.laz": {
+      "sha256": "1a481ee7aee4767a45b94540353880752db91edc66973334c8b233d29d6c3d2b",
+      "points": 32576,
+      "classes": [
+        1,
+        18
+      ]
+    },
+    "5-19-22-15.laz": {
+      "sha256": "5fb6cfc13e7fa57be7b87a33b2ac43826eaebb660e34547ab8d1b216b177a554",
+      "points": 33705,
+      "classes": [
+        1,
+        2,
+        7,
+        17,
+        18
+      ]
+    }
+  },
+  "outputSha256": "8702b98d42c3ce815036da2b4c9b9832fcd5d9d0ed22d3b92e90561b088ce5ea",
+  "geometry": "WGS84 longitude x, latitude y, NAVD88 metres z, LAS classification c. Sparse USGS 3DEP B23 returns. Exclude noise classes 7 and 18. Class 1 returns alone cannot establish building height."
+}

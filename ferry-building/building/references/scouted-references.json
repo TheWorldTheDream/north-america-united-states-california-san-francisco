@@ -574,6 +574,326 @@
           "cameraHeightAGLM": null
         }
       ]
+    },
+    {
+      "id": "spear-tower",
+      "name": "斯皮尔塔楼",
+      "nameEn": "Spear Tower",
+      "lon": -122.39452907274122,
+      "lat": 37.79328680809012,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "Spear Tower – verified exterior photograph",
+          "artistHtml": "Pi.1415926535",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+          "thumbUrl": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+          "discoveryMode": "visualReview",
+          "observation": "August 2021 Bay Bridge elevated photo distinguishes the two independent white-grid towers, their relative heights and shoreward context.",
+          "cameraView": "Bridge-level camera 37.792044,-122.384560, bearing 292.5°, actual AGL unknown.",
+          "cameraHeightAGLM": null
+        }
+      ],
+      "professionalPhotoReferences": [
+        {
+          "title": "Spear Tower – verified exterior photograph",
+          "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/spear-tower/2625",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/17400_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Bayward street view identifies the taller white-grid shaft and shorter neighboring tower.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        },
+        {
+          "title": "Spear Tower – verified exterior photograph",
+          "artistHtml": "Dan Safarik / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/spear-tower/2625",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/46249_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Both flat crowns and the shared low commercial podium are visible.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        }
+      ],
+      "streetViewScout": {
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.79328680809012&mlon=-122.39452907274122",
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.79328680809012&lng=-122.39452907274122&z=17",
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "steuart-tower",
+      "name": "斯图尔特塔楼",
+      "nameEn": "Steuart Tower",
+      "lon": -122.39384254707242,
+      "lat": 37.79335449295646,
+      "wikimediaCommonsPhotos": [
+        {
+          "title": "Steuart Tower – verified exterior photograph",
+          "artistHtml": "Pi.1415926535",
+          "license": "CC BY-SA 4.0",
+          "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+          "thumbUrl": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+          "discoveryMode": "visualReview",
+          "observation": "August 2021 Bay Bridge elevated photo distinguishes the two independent white-grid towers, their relative heights and shoreward context.",
+          "cameraView": "Bridge-level camera 37.792044,-122.384560, bearing 292.5°, actual AGL unknown.",
+          "cameraHeightAGLM": null
+        }
+      ],
+      "professionalPhotoReferences": [
+        {
+          "title": "Steuart Tower – verified exterior photograph",
+          "artistHtml": "Dan Safarik / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/steuart-tower/16109",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/46249_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Both independent towers stand over the same complex.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        },
+        {
+          "title": "Steuart Tower – verified exterior photograph",
+          "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/steuart-tower/16109",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79118_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Shorter foreground shaft has dark glazing set in pale square frames.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        }
+      ],
+      "streetViewScout": {
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.79335449295646&mlon=-122.39384254707242",
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.79335449295646&lng=-122.39384254707242&z=17",
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "50-california-street",
+      "name": "加利福尼亚街50号",
+      "nameEn": "50 California Street",
+      "lon": -122.39744083292832,
+      "lat": 37.794075269406704,
+      "wikimediaCommonsPhotos": [],
+      "professionalPhotoReferences": [
+        {
+          "title": "50 California Street – verified exterior photograph",
+          "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/50-california-street/9929",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/31055_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Waterfront view shows uniformly spaced narrow silver vertical strips and light flat roof edge.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        },
+        {
+          "title": "50 California Street – verified exterior photograph",
+          "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/50-california-street/9929",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47404_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Closer oblique view identifies deep vertical fins, corner strips and the broad topmost white band.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        }
+      ],
+      "streetViewScout": {
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.794075269406704&mlon=-122.39744083292832",
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.794075269406704&lng=-122.39744083292832&z=17",
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "100-pine-center",
+      "name": "派恩街100号中心",
+      "nameEn": "100 Pine Center",
+      "lon": -122.39900173893153,
+      "lat": 37.79261366619402,
+      "wikimediaCommonsPhotos": [],
+      "professionalPhotoReferences": [
+        {
+          "title": "100 Pine Center – verified exterior photograph",
+          "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/100-pine-center/12689",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/12113_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Cream ribbon spandrels and long black glass runs dominate, with fine vertical framing.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        },
+        {
+          "title": "100 Pine Center – verified exterior photograph",
+          "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/100-pine-center/12689",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79018_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Opposing view confirms low annex and flat tower top.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        }
+      ],
+      "streetViewScout": {
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.79261366619402&mlon=-122.39900173893153",
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.79261366619402&lng=-122.39900173893153&z=17",
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "one-california",
+      "name": "加利福尼亚街1号",
+      "nameEn": "One California",
+      "lon": -122.39718031835142,
+      "lat": 37.79323297131113,
+      "wikimediaCommonsPhotos": [],
+      "professionalPhotoReferences": [
+        {
+          "title": "One California – verified exterior photograph",
+          "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/one-california/12783",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47412_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Street view exposes long pale full-height ribs and dark glazing.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        },
+        {
+          "title": "One California – verified exterior photograph",
+          "artistHtml": "Terri Meyer Boake / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/one-california/12783",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/9100_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Oblique view confirms the strong continuous verticals and pale top cornice.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        }
+      ],
+      "streetViewScout": {
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.79323297131113&mlon=-122.39718031835142",
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.79323297131113&lng=-122.39718031835142&z=17",
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "one-maritime-plaza",
+      "name": "海事广场一号塔",
+      "nameEn": "One Maritime Plaza",
+      "lon": -122.39924939403522,
+      "lat": 37.795618110243936,
+      "wikimediaCommonsPhotos": [],
+      "professionalPhotoReferences": [
+        {
+          "title": "One Maritime Plaza – verified exterior photograph",
+          "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/one-maritime-plaza/12805",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/8331_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Actual street-level external diagonal beams and inset dark glass are visible.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        },
+        {
+          "title": "One Maritime Plaza – verified exterior photograph",
+          "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/one-maritime-plaza/12805",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/1226_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Higher viewpoint clearly shows the louvered top band, four-sided exterior cross-bracing and roof.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        }
+      ],
+      "streetViewScout": {
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.795618110243936&mlon=-122.39924939403522",
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.795618110243936&lng=-122.39924939403522&z=17",
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "388-market-street",
+      "name": "市场街388号",
+      "nameEn": "388 Market Street",
+      "lon": -122.39814119932214,
+      "lat": 37.7922529238608,
+      "wikimediaCommonsPhotos": [],
+      "professionalPhotoReferences": [
+        {
+          "title": "388 Market Street – verified exterior photograph",
+          "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/388-market-street/14158",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/6893_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Narrow rounded facade tip is visible against street; red granite frame.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        },
+        {
+          "title": "388 Market Street – verified exterior photograph",
+          "artistHtml": "Terri Meyer Boake / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/388-market-street/14158",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/20922_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Rounded upper crown, inset dark residential balcony openings and red granite panel rhythm are unmistakable.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        }
+      ],
+      "streetViewScout": {
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.7922529238608&mlon=-122.39814119932214",
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.7922529238608&lng=-122.39814119932214&z=17",
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "150-california-street",
+      "name": "加利福尼亚街150号",
+      "nameEn": "150 California Street",
+      "lon": -122.39841089060491,
+      "lat": 37.7936278278037,
+      "wikimediaCommonsPhotos": [],
+      "professionalPhotoReferences": [
+        {
+          "title": "150 California Street – verified exterior photograph",
+          "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/150-california-street/17647",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/8773_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Pale stone window grid, blue vertical feature and fine projected crown frame.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        },
+        {
+          "title": "150 California Street – verified exterior photograph",
+          "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+          "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+          "descriptionUrl": "https://www.skyscrapercenter.com/building/150-california-street/17647",
+          "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47534_500x650.jpg",
+          "discoveryMode": "professionalVisualReview",
+          "observation": "Side view clearly shows the terrace setbacks and tall blue-glass corner strips.",
+          "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+          "cameraHeightAGLM": null
+        }
+      ],
+      "streetViewScout": {
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.7936278278037&mlon=-122.39841089060491",
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.7936278278037&lng=-122.39841089060491&z=17",
+        "mapillaryApiImages": []
+      }
     }
   ]
 }

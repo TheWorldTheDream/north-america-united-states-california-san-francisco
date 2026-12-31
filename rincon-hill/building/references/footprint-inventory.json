@@ -1,0 +1,793 @@
+{
+  "slug": "rincon-hill",
+  "bounds": [
+    -122.392,
+    37.785,
+    -122.389,
+    37.791
+  ],
+  "sourceArchive": "raw-sources/san-francisco/rincon-hill/osm/rincon-hill.zip",
+  "sha256": "64a814cd44c8b2b12f9cd4bb0dc2c59e356c8242e06c6f2e465aba04dc553e76",
+  "counts": {
+    "building": 38,
+    "road": 84,
+    "water": 1,
+    "channel": 0
+  },
+  "origins": {
+    "osm": 37,
+    "gers": 1
+  },
+  "command": "python pipeline/prepare_san_francisco_extensions.py --slug rincon-hill",
+  "parentArchive": "raw-sources/san-francisco/metro/osm/metro.zip",
+  "parentSha256": "d28bd83d996136e8eac8001e87fe49c5314129a6dd27325379355b601bf7bdb2",
+  "parentCommand": "python pipeline/prepare_san_francisco_osm.py --fetch --metro",
+  "environment": "osmium 4.4.0, pyarrow 27.0.0, shapely 2.2.0, numpy 2.6.0",
+  "retention": "Use cached source bytes in raw-sources/san-francisco/planning. BBBike and DataSF URLs roll. A changed response requires restoring the matching snapshot or a fresh audit.",
+  "selection": [
+    "WGS84 centroid in [west,east) and [south,north). Keep complete polygons, including tiny and ancillary candidates, without truncating the denominator.",
+    "Use current OSM buildings. Keep distinct components, consolidating identical exterior rings. Ignore part-only, roof-only, underground and explicitly negated records.",
+    "Prefer the direct PBF over Overture's older OSM feed. Add other above-ground Overture footprints, then historic municipal polygons in pilot windows, only when overlap stays below 20% of the smaller footprint against every preceding source.",
+    "The candidate denominator includes uncertain historic records, podiums, floating or temporary structures and bridge parts. Only independently identified physical buildings can earn landmark credit.",
+    "Polygonize the right side of directed OSM coastlines. Include inland waters and subtract piers. Clip surface road centerlines to boundaries and ferry lines to water.",
+    "Exact subset of the frozen metro archive. No municipal additions outside the four initial pilots.",
+    "Use the same full polygons, stable IDs and centroid coordinates as the parent. Clip vector lines and water only."
+  ],
+  "supplementalHeights": {
+    "count": 4,
+    "sha256": "5f917a84d369879bc7c4c5b017fa2fe6748bebf6a56d78aa8766f66e50dfbb36",
+    "method": "Retain the parent height reference where no explicit OSM height is present."
+  },
+  "sources": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    }
+  ],
+  "minimumDistinctLandmarks": 2,
+  "distinctSourceObjects": 38,
+  "geometryHash": "SHA-256 of WGS84 WKB, little endian, before mesh cleaning",
+  "candidates": [
+    {
+      "uid": "way/37058283",
+      "centroid": [
+        -122.38955798829134,
+        37.78573465133082
+      ],
+      "approximateAreaM2": 2366.17,
+      "geometrySha256": "465567786f5feb7945cef6f09681201c7bc6711c63315026befbcdfe46818ec7",
+      "tags": {
+        "addr:housenumber": "500",
+        "addr:street": "Beale Street",
+        "building": "apartments",
+        "height": "13",
+        "name": "500 Beale"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/37058284",
+      "centroid": [
+        -122.38962531310946,
+        37.78542232231324
+      ],
+      "approximateAreaM2": 913.69,
+      "geometrySha256": "d66f25a2819eee7e434bd0bd1e5212bf17ab0e526051510b1dcf052314ed78b6",
+      "tags": {
+        "addr:housenumber": "4",
+        "addr:street": "Bayside Village Place",
+        "building": "apartments",
+        "height": "12",
+        "name": "4 Bayside Village"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/93817368",
+      "centroid": [
+        -122.39099902097547,
+        37.79077968283187
+      ],
+      "approximateAreaM2": 6370.57,
+      "geometrySha256": "446f1e6b3dfe89ee7080f0ebf8c46bdf01b8ef751dda849873b0848fb24b5ce6",
+      "tags": {
+        "addr:housenumber": "2",
+        "addr:street": "Folsom Street",
+        "building": "office",
+        "building:levels": "15",
+        "height": "91"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/105027010",
+      "centroid": [
+        -122.38909311261554,
+        37.78624836693778
+      ],
+      "approximateAreaM2": 2072.36,
+      "geometrySha256": "dd43f81e4bd99eaef22e84c2ab650bc4f351088d3ab4f7d5e209b977229f25b8",
+      "tags": {
+        "addr:housenumber": "501",
+        "addr:street": "Beale Street",
+        "building": "apartments",
+        "height": "75 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/2280956",
+      "centroid": [
+        -122.38929587409623,
+        37.7894241226043
+      ],
+      "approximateAreaM2": 3293.29,
+      "geometrySha256": "fcefea6b35887f5f60770dedb2c6e453469cfe01c568a91632f5bf8f8d0a9b8f",
+      "tags": {
+        "addr:housenumber": "2",
+        "addr:street": "Harrison Street",
+        "building": "office",
+        "height": "56",
+        "name": "Hills Brothers Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/188401113",
+      "centroid": [
+        -122.38935999313175,
+        37.79082067662335
+      ],
+      "approximateAreaM2": 613.58,
+      "geometrySha256": "6151c62dfdd1bf0a98a5f64925faef2923b6cb6173d5366d16d9b6df6b99751f",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/188401115",
+      "centroid": [
+        -122.3890264943752,
+        37.790469590396164
+      ],
+      "approximateAreaM2": 553.58,
+      "geometrySha256": "21cc3bae2f121328f346c0a576b917d82db16f77689aed05c7f040cb30cc3417",
+      "tags": {
+        "building": "retail",
+        "height": "6",
+        "layer": "1"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/191861045",
+      "centroid": [
+        -122.39105524074299,
+        37.789682211564035
+      ],
+      "approximateAreaM2": 1254.02,
+      "geometrySha256": "b4c2e5de9cb68b88cc771e6e4c1c48f88d2f8966d799fd37a1405f6d40686e79",
+      "tags": {
+        "addr:housenumber": "318",
+        "addr:street": "Spear Street",
+        "building": "yes",
+        "building:levels": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192307107",
+      "centroid": [
+        -122.39013668594596,
+        37.78899165567791
+      ],
+      "approximateAreaM2": 3211.61,
+      "geometrySha256": "9baa3570a80331852b39b164b562c95cc8de161af03b4886ec9827f0f26964e1",
+      "tags": {
+        "addr:housenumber": "360",
+        "addr:street": "Spear Street",
+        "building": "data_center",
+        "height": "34 m",
+        "name": "360 Spear Street Data Center"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192328858",
+      "centroid": [
+        -122.39115426888314,
+        37.78811576538191
+      ],
+      "approximateAreaM2": 5952.2,
+      "geometrySha256": "717c4d9dce6f7e096af75fa117489323e5ed7358ec96f96230792252a16499ce",
+      "tags": {
+        "addr:housenumber": "375",
+        "addr:street": "Beale Street",
+        "building": "yes",
+        "building:levels": "7",
+        "height": "43 m",
+        "name": "The Bay Area Metro Center"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260318797",
+      "centroid": [
+        -122.38997114954842,
+        37.78736773711939
+      ],
+      "approximateAreaM2": 369.16,
+      "geometrySha256": "19e4f2246c9299e864ed5ecce81808b2693995e30f20eca8b4098fbf55cdc2f5",
+      "tags": {
+        "building": "yes",
+        "height": "5",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260318798",
+      "centroid": [
+        -122.39016285000001,
+        37.78710785
+      ],
+      "approximateAreaM2": 61.72,
+      "geometrySha256": "c2388f9d857dd5250280d777d74f199cf907b4edbe6002e2a29f767970ac4b31",
+      "tags": {
+        "building": "yes",
+        "height": "3",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260318799",
+      "centroid": [
+        -122.3903040266371,
+        37.78714480322943
+      ],
+      "approximateAreaM2": 205.09,
+      "geometrySha256": "a0843a25bed9ef8c60c1122bcc8cdfb949af0646e58ab880f0195a3e512e0808",
+      "tags": {
+        "building": "yes",
+        "height": "4",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260320986",
+      "centroid": [
+        -122.3896892633568,
+        37.78803003654379
+      ],
+      "approximateAreaM2": 2385.24,
+      "geometrySha256": "3e933a3719fad7fc2685595063ca00a2c96ea9b98af6e08aee10778eb7f25348",
+      "tags": {
+        "addr:housenumber": "401;403",
+        "addr:street": "Main Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/12734194",
+      "centroid": [
+        -122.39011337498853,
+        37.790051145815355
+      ],
+      "approximateAreaM2": 6641.97,
+      "geometrySha256": "777ffa0bc6a4594ce0885e09e7bf59723f144d6750506f0655417a515994a405",
+      "tags": {
+        "addr:housenumber": "345",
+        "addr:street": "Spear Street",
+        "building": "yes",
+        "building:levels": "5"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/3493239",
+      "centroid": [
+        -122.38941128383338,
+        37.788382635953965
+      ],
+      "approximateAreaM2": 1727.96,
+      "geometrySha256": "238e86a3595a59ef62d01ccd639216459debf4e093764569f76566ed3523cb7f",
+      "tags": {
+        "building": "yes",
+        "height": "16 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288645692",
+      "centroid": [
+        -122.39191844380103,
+        37.78764350813843
+      ],
+      "approximateAreaM2": 2758.1,
+      "geometrySha256": "6563dd2f533f59bde1b514276bd462f73d86fda61ef5d602b4a5c000d1a7189d",
+      "tags": {
+        "addr:housenumber": "388",
+        "addr:street": "Beale Street",
+        "building": "yes",
+        "building:levels": "20",
+        "height": "75",
+        "name": "388 Beale"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288714170",
+      "centroid": [
+        -122.3901732609214,
+        37.7852898096754
+      ],
+      "approximateAreaM2": 1970.03,
+      "geometrySha256": "dde7d631d2ac86c711c658554fec1e609771d887c22e6898a62ce0f08a8512c0",
+      "tags": {
+        "addr:housenumber": "3",
+        "addr:street": "Bayside Village Place",
+        "building": "apartments",
+        "height": "13",
+        "name": "3 Bayside Village"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/421816058",
+      "centroid": [
+        -122.39100647705698,
+        37.78911720846425
+      ],
+      "approximateAreaM2": 1232.81,
+      "geometrySha256": "1320c3202ce811871e36b38ef1016d1c6a634b62e8a981620ffb0cf08c4de6e0",
+      "tags": {
+        "addr:housenumber": "333",
+        "addr:street": "Main Street",
+        "building": "yes",
+        "building:levels": "8",
+        "height": "35"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/421816061",
+      "centroid": [
+        -122.39064874917001,
+        37.78942271464738
+      ],
+      "approximateAreaM2": 1092.65,
+      "geometrySha256": "29d88fcffb9d2ec17a8d3860fb88f9b7dc09eac2b945a7c7877c932e2bb644be",
+      "tags": {
+        "addr:housenumber": "338",
+        "addr:street": "Spear Street",
+        "building": "apartments",
+        "building:levels": "41",
+        "height": "132 m",
+        "name": "The Infinity II"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/421816062",
+      "centroid": [
+        -122.39139078839405,
+        37.78938425322266
+      ],
+      "approximateAreaM2": 1092.51,
+      "geometrySha256": "99c9a3cd16154a7f63e4a5b784bf2e5b1d59d53e072c5ac678578b3f2a0617e9",
+      "tags": {
+        "addr:housenumber": "301",
+        "addr:street": "Main Street",
+        "building": "apartments",
+        "building:levels": "37",
+        "height": "117 m",
+        "name": "The Infinity I"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/460085343",
+      "centroid": [
+        -122.39046904931595,
+        37.78873103595255
+      ],
+      "approximateAreaM2": 3649.6,
+      "geometrySha256": "5d73fc03a811a17be6f4e413b31bb4b448c1f24c1b153d3667383a2b67bc3d73",
+      "tags": {
+        "addr:housenumber": "365",
+        "addr:street": "Main Street",
+        "building": "data_center",
+        "height": "34 m",
+        "name": "365 Main Street Data Center"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/693630796",
+      "centroid": [
+        -122.39154555695497,
+        37.79010546123003
+      ],
+      "approximateAreaM2": 1880.18,
+      "geometrySha256": "d84c875ecaebf2276e54f0afb8861db185c6213650c85d3cb2e4d4a35eb0caa0",
+      "tags": {
+        "addr:housenumber": "120",
+        "addr:street": "Folsom Street",
+        "building": "yes",
+        "building:levels": "39",
+        "building:part": "yes",
+        "height": "129"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939499092",
+      "centroid": [
+        -122.39172313467458,
+        37.789967260283575
+      ],
+      "approximateAreaM2": 3970.47,
+      "geometrySha256": "d66bf9a1ed8afa2a30017cc27c4d90ca9935df7295652bf7f560b90b9ef24a0d",
+      "tags": {
+        "building": "apartments",
+        "building:levels": "39",
+        "height": "129",
+        "name": "MIRA"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/944898355",
+      "centroid": [
+        -122.39007470995871,
+        37.78753030421348
+      ],
+      "approximateAreaM2": 907.93,
+      "geometrySha256": "631735a6c0c9df6fdcf69cd25fa67572cc680f2e1d88bccaca0f306fd7453b40",
+      "tags": {
+        "building": "yes",
+        "building:levels": "3",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/944898356",
+      "centroid": [
+        -122.39037705319427,
+        37.78729590743401
+      ],
+      "approximateAreaM2": 656.89,
+      "geometrySha256": "7235daba18b4fcad4f7b53e6b9d8c63a864384c228df18112e6ba5ada57eeeb3",
+      "tags": {
+        "building": "yes",
+        "building:levels": "1",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/944898357",
+      "centroid": [
+        -122.38916181402969,
+        37.786958884980145
+      ],
+      "approximateAreaM2": 275.48,
+      "geometrySha256": "8e44673329acacf5ebb228be4fa1d3e0ee3108670eddee48f248a4126ba53c09",
+      "tags": {
+        "building": "yes",
+        "name": "Bay Bridge Pump Station"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1186664676",
+      "centroid": [
+        -122.39148601178738,
+        37.78702575907397
+      ],
+      "approximateAreaM2": 96.81,
+      "geometrySha256": "4495484de214e71b4dcb79197ee4ab57b1aaf3a4f180da5379aea207560dea9d",
+      "tags": {
+        "building": "yes",
+        "building:levels": "1"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1328554757",
+      "centroid": [
+        -122.39185476878679,
+        37.78869141547969
+      ],
+      "approximateAreaM2": 6261.66,
+      "geometrySha256": "4d5e5395e6910f1c24dfdc3e13873dcb8cf020e58a858bc6582e3897ba65c0b0",
+      "tags": {
+        "building": "residential"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/19306631",
+      "centroid": [
+        -122.39124258796194,
+        37.78638574796177
+      ],
+      "approximateAreaM2": 3391.36,
+      "geometrySha256": "0536f30a24426a31bd5e3d671765af6d44618ec811b3f5a4af5f019ce98c1ffb",
+      "tags": {
+        "addr:housenumber": "333",
+        "addr:street": "Harrison Street",
+        "building": "apartments",
+        "building:levels": "7",
+        "height": "21",
+        "name": "Rincon Green",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1474571838",
+      "centroid": [
+        -122.39048954525788,
+        37.787594665265225
+      ],
+      "approximateAreaM2": 3402.22,
+      "geometrySha256": "f02ac2b579749f2074fd7080a5a6ca4433d266e4db9ca77aa0a27d2ea0408850",
+      "tags": {
+        "addr:housenumber": "201",
+        "addr:street": "Harrison Street",
+        "building": "yes",
+        "name": "BayCrest Towers"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1474572306",
+      "centroid": [
+        -122.39092706388824,
+        37.78693060746858
+      ],
+      "approximateAreaM2": 2260.54,
+      "geometrySha256": "356179672c37fb5139e436ed0d51a6e9ac06b673b4e6879788cd68d965948ac2",
+      "tags": {
+        "addr:housenumber": "400",
+        "addr:street": "Beale Street",
+        "building": "yes",
+        "height": "85"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1487180546",
+      "centroid": [
+        -122.38998550932199,
+        37.78726033186119
+      ],
+      "approximateAreaM2": 39.88,
+      "geometrySha256": "b34c960a03ada7aca8d35a4ddf19e84bab37263e39af75646aed76bf8e49aa88",
+      "tags": {
+        "building": "yes",
+        "height": "3",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1527556446",
+      "centroid": [
+        -122.38927180000002,
+        37.78673815
+      ],
+      "approximateAreaM2": 98.04,
+      "geometrySha256": "ff078f09fe904573ee37b550f3008937543bc24a13195b2460f0bdf2cb32f3c6",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1527556447",
+      "centroid": [
+        -122.38955940000001,
+        37.78651065
+      ],
+      "approximateAreaM2": 170.7,
+      "geometrySha256": "9ee115d863e0e442d18f8130cc580903b8a56df388b83e4a901672afaedc0291",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1527556448",
+      "centroid": [
+        -122.38972215568806,
+        37.78650243459829
+      ],
+      "approximateAreaM2": 65.83,
+      "geometrySha256": "f9aa19cb4edcb05d22f4df7d8b982fb5f91baacfba9b6ffbb90e748dcc8fca95",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1527556449",
+      "centroid": [
+        -122.38985600868449,
+        37.78661253829837
+      ],
+      "approximateAreaM2": 136.41,
+      "geometrySha256": "d9b2cde0197aa8c5d9322512a9c18f9bcb86be212ffb285dcdabd919259030df",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "gers/22d62ea4-a8ad-4484-a1d8-57cb46180127",
+      "centroid": [
+        -122.39000826665325,
+        37.787066000028304
+      ],
+      "approximateAreaM2": 50.17,
+      "geometrySha256": "4348426cc0efdd664fe75c239caf28aa57a0765fc0cb659f67db736d8f18dcd3",
+      "tags": {
+        "names": null,
+        "height": 5.543743133544922,
+        "sources": [
+          {
+            "property": "",
+            "dataset": "Microsoft ML Buildings",
+            "license": "ODbL-1.0",
+            "record_id": null,
+            "update_time": null,
+            "confidence": 0.9092000126838684,
+            "between": null,
+            "provider": "microsoft",
+            "resource": "ml_buildings",
+            "version": "2026-12-04"
+          }
+        ],
+        "class": null,
+        "subtype": null,
+        "num_floors": null,
+        "is_underground": false,
+        "building": "yes"
+      },
+      "review": []
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-575-market-street",
+  "slug": "575-market-street",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "adcode": "06075",
+  "name": "市场街575号（Market Center）",
+  "nameEn": "575 Market Street",
+  "category": "office",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.4003788423307,
+    "lat": 37.78954527242663,
+    "baseAltM": 8.422,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      32963382
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "市场街575号（Market Center）",
+    "officialNameEn": "575 Market Street",
+    "tallBuildingRank": 12,
+    "architect": "Hertzka & Knowles",
+    "yearCompleted": 1975,
+    "architecturalHeightM": 174.7,
+    "modelMaximumY": 174.7,
+    "heightNote": "Published ranked architectural height and CTBUH reference. The source OSM height/levels may differ; 3DEP exterior returns include unclassified roof structures and are useful independent cross-checks, not an architectural definition.",
+    "floors": "Ranked data 40 stories; OSM tag 40. 40-storey concrete and steel office tower; municipal survey identifies smoked glass and white spandrels, eight major bays and a 573ft architectural height.",
+    "structuralSystem": "40-storey concrete and steel office tower; municipal survey identifies smoked glass and white spandrels, eight major bays and a 573ft architectural height.",
+    "realDimensions": "Mapped oriented footprint 29.21 × 45.68 m, area 1322.9 m²; published architectural height 174.7m.",
+    "keyFeaturesVerified": [
+      "Light cream repetitive square recessed windows, exceptionally regular broad slab with narrow side, elongated uninterrupted mass and stepped small entrance podium.",
+      "Exact independent OSM parent footprint",
+      "Geometric windows, recessed panes and architectural façade articulation"
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_stone_travertine_warm"
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/575-market-street/2552",
+      "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "https://www.openstreetmap.org/way/32963382",
+      "https://sfplanning.s3.amazonaws.com/archives/CDG/docs/transit_center/Survey_A_and_B_forms.pdf#page=28",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://commons.wikimedia.org/wiki/File:Market_Center_San_Francisco_2021.jpg"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:Market Center San Francisco 2021.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Market_Center_San_Francisco_2021.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Market_Center_San_Francisco_2021.jpg/250px-Market_Center_San_Francisco_2021.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+        "license": "CC BY-SA 4.0",
+        "date": "2021-04-02 17:26:40",
+        "observation": "Light cream repetitive square recessed windows, exceptionally regular broad slab with narrow side, elongated uninterrupted mass and stepped small entrance podium.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
+    ],
+    "nightLighting": {
+      "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/32963382",
+      "pivotWGS84": [
+        -122.4003788423307,
+        37.78954527242663
+      ],
+      "baseAltM": 8.422,
+      "groundDatum": "NAVD88",
+      "centroidGroundM": 8.138,
+      "perimeterGroundM": {
+        "min": 7.828,
+        "max": 8.629
+      },
+      "bakedYawDeg": -44.779412,
+      "lowestLocalY": -3.094,
+      "method": "Median of 1m USGS bare-earth footprint-perimeter samples. Foundation side bottoms below sampled ground."
+    },
+    "heightEvidence": {
+      "sourceInventoryRank": 12,
+      "publishedArchitecturalHeightM": 174.7,
+      "osmRawHeight": "175",
+      "osmRawLevels": "40",
+      "sourceReferences": [
+        "https://www.skyscrapercenter.com/building/575-market-street/2552"
+      ],
+      "lidar": {
+        "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+        "sourceArchiveSHA256": "5ca7ada1e0a1d464636d6ec633b654d7f533a3e912fb5c1438df6e0cc19d4305",
+        "class": 1,
+        "percentiles": [
+          50,
+          90,
+          95,
+          98,
+          99,
+          99.5,
+          100
+        ],
+        "nearHeightM": [
+          62.6,
+          168.57,
+          174.61,
+          175.75,
+          176.24,
+          176.43,
+          178.45
+        ],
+        "nearReturnCount": 1208,
+        "footprintReturnCount": 1320,
+        "referenceGroundNAVD88M": 8.16,
+        "referenceLonLat": [
+          -122.40038,
+          37.78957
+        ],
+        "note": "Near return samples within 23 m of verified reference; tall returns may be antennas or roof equipment. Lower quantiles include exterior side-wall returns."
+      }
+    },
+    "focusCameraAudit": {
+      "yaw": 80,
+      "pitch": 22,
+      "distance": 270.78,
+      "focusAltM": 106.25,
+      "blockers": 0
+    },
+    "modelMassTiers": [
+      {
+        "baseM": 0.18,
+        "topM": 8.4,
+        "floorCount": 2,
+        "areaM2": 1322.89,
+        "outlineLocalXZ": [
+          [
+            [
+              -14.68,
+              -21.64
+            ],
+            [
+              -14.68,
+              22.6
+            ],
+            [
+              14.53,
+              22.7
+            ],
+            [
+              14.53,
+              -22.9
+            ],
+            [
+              -8.01,
+              -22.98
+            ],
+            [
+              -8.01,
+              -21.62
+            ],
+            [
+              -14.68,
+              -21.64
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 8.4,
+        "topM": 171.9,
+        "floorCount": 37,
+        "areaM2": 1270.37,
+        "outlineLocalXZ": [
+          [
+            [
+              -14.1,
+              -21.43
+            ],
+            [
+              -14.09,
+              22.38
+            ],
+            [
+              14.24,
+              22.47
+            ],
+            [
+              14.24,
+              -22.67
+            ],
+            [
+              -7.63,
+              -22.75
+            ],
+            [
+              -7.63,
+              -21.4
+            ],
+            [
+              -14.1,
+              -21.43
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 171.9,
+        "topM": 174.7,
+        "floorCount": 0,
+        "areaM2": 1098.74,
+        "outlineLocalXZ": [
+          [
+            [
+              -13.1,
+              -19.94
+            ],
+            [
+              -13.1,
+              20.8
+            ],
+            [
+              13.25,
+              20.89
+            ],
+            [
+              13.25,
+              -21.1
+            ],
+            [
+              -7.09,
+              -21.17
+            ],
+            [
+              -7.09,
+              -19.92
+            ],
+            [
+              -13.1,
+              -19.94
+            ]
+          ]
+        ]
+      }
+    ],
+    "sourceBuildingParts": [],
+    "modelAssumptions": [
+      "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
+      "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
+      "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
+      "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/575-market-street.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/montgomery-market/landmarks/575-market-street.glb",
+    "sha256": "8ef39f707a4f5e0b49305b40a7f6a3709d1d7f2332a29cfec12bbdc87b95836d",
+    "bytes": 1878804,
+    "vertices": 49212,
+    "triangles": 24620,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

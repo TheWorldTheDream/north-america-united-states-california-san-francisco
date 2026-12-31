@@ -1,0 +1,189 @@
+{
+  "usage": "Exterior observations only. No image or texture copied from reference photography.",
+  "photos": {
+    "naip": {
+      "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.3927,37.7862,-122.3899,37.7907&bboxSR=4326&imageSR=4326&size=820,1667&format=jpg&adjustAspectRatio=false&f=image",
+      "author": "USDA NAIP / USGS The National Map",
+      "license": "US Government public domain",
+      "date": "Retrieved 2026-12-31",
+      "observation": "正射影像可见米拉的矩形屋面和西侧低翼、两座四瓣塔顶及圆形内屏、两座屋面方向相互垂直的弧形塔楼，以及桥景公寓沿坡收分的屋顶。",
+      "viewpoint": "orthorectifiedAerial",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+    },
+    "mira-crown": {
+      "source": "https://commons.wikimedia.org/wiki/File:Top_of_MIRA_(2023)-L1003548.jpg",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "date": "2023-07-11",
+      "observation": "折面凸窗从楼层间交替转向，白色金属压边一直延伸到圆角机房屏。",
+      "viewpoint": "streetUpward",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+    },
+    "mira-folds": {
+      "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/92010_500x650.jpg",
+      "author": "Tom Harris",
+      "license": "Copyright retained. Visual reference only.",
+      "date": "Undated, inspected 2026-12-31",
+      "observation": "近景可见三角悬挑板底、凹入阳台、玻璃栏板及蓝色玻璃之间白色竖向窗框。",
+      "viewpoint": "street",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+    },
+    "mira-bays": {
+      "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/92003_500x650.jpg",
+      "author": "Jason O’Rear",
+      "license": "Copyright retained. Visual reference only.",
+      "date": "Undated, inspected 2026-12-31",
+      "observation": "正面整塔可见连续斜向凸窗和内凹阳台，顶部机房退入弧形围屏。",
+      "viewpoint": "street",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+    },
+    "infinity-pair": {
+      "source": "https://commons.wikimedia.org/wiki/File:Infinity_Towers_San_Francisco.jpg",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "date": "2022-01-22",
+      "observation": "两座绿蓝色四瓣塔楼围绕较低的玻璃公寓翼楼，转角有连续的银色阳台板。",
+      "viewpoint": "street",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+    },
+    "infinity-high": {
+      "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/38631_500x650.jpg",
+      "author": "Joern Blohm / Heller Manus Architects",
+      "license": "Copyright retained. Visual reference only.",
+      "date": "Undated, inspected 2026-12-31",
+      "observation": "从高处可见两座塔楼高差、浅色圆形设备屏、竖向浅色板边和深绿色连续带窗。",
+      "viewpoint": "elevatedOblique",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+    },
+    "infinity-i": {
+      "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79141_500x650.jpg",
+      "author": "Nathaniel Lindsey",
+      "license": "Copyright retained. Visual reference only.",
+      "date": "Undated, inspected 2026-12-31",
+      "observation": "较矮塔楼中央凹槽在上部形成一串弧形阳台，侧面转角小阳台连续向下。",
+      "viewpoint": "street",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+    },
+    "infinity-ii": {
+      "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/30898_500x650.jpg",
+      "author": "Nathaniel Lindsey",
+      "license": "Copyright retained. Visual reference only.",
+      "date": "Undated, inspected 2026-12-31",
+      "observation": "高塔街角的竖直玻璃接缝、暗色层间带和两条外露转角阳台柱列。",
+      "viewpoint": "street",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+    },
+    "lumina-south": {
+      "source": "https://commons.wikimedia.org/wiki/File:LUMINA_Tower_1,_San_Francisco,_South_View,_2015.jpg",
+      "author": "Minesweeper",
+      "license": "CC BY-SA 4.0",
+      "date": "2015-08-23",
+      "observation": "高塔浅蓝玻璃随外墙转弯，外挑阳台位于竖向接缝，低翼的白色框架环绕阳台。",
+      "viewpoint": "streetUpward",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+    },
+    "lumina-north": {
+      "source": "https://commons.wikimedia.org/wiki/File:LUMINA,_San_Francisco,_North_View,_2015.jpg",
+      "author": "Minesweeper",
+      "license": "CC BY-SA 4.0",
+      "date": "2015-08-14",
+      "observation": "两塔对向布置，竖直金属窗框细密，玻璃屏墙在屋面处一端上扬。",
+      "viewpoint": "streetUpward",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+    },
+    "lumina-i": {
+      "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/68672_500x650.jpg",
+      "author": "Daniel Safarik",
+      "license": "Copyright retained. Visual reference only.",
+      "date": "Undated, inspected 2026-12-31",
+      "observation": "高塔上部竖向玻璃翼端高出主屋面，玻璃幕墙分段退台。",
+      "viewpoint": "street",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+    },
+    "lumina-ii": {
+      "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79081_500x650.jpg",
+      "author": "Nathaniel Lindsey",
+      "license": "Copyright retained. Visual reference only.",
+      "date": "Undated, inspected 2026-12-31",
+      "observation": "东塔临街的一排弧形阳台和玻璃带从地面一直延伸到弧形冠部之下。",
+      "viewpoint": "street",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+    },
+    "bridgeview": {
+      "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/16166_500x650.jpg",
+      "author": "Trulia",
+      "license": "Copyright retained. Visual reference only.",
+      "date": "Undated, inspected 2026-12-31",
+      "observation": "浅褐色墙垛围住窄窗组，浅色金属条分隔角部整面玻璃，切角阳台配玻璃栏板，旁侧低翼逐段跌落。",
+      "viewpoint": "street",
+      "heightAboveGroundM": null,
+      "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+    }
+  },
+  "landmarkViews": {
+    "mira": [
+      "mira-crown"
+    ],
+    "infinity-ii": [
+      "infinity-pair"
+    ],
+    "infinity-i": [
+      "infinity-pair"
+    ],
+    "lumina-i": [
+      "lumina-south",
+      "lumina-north"
+    ],
+    "lumina-ii": [
+      "lumina-north"
+    ],
+    "bridgeview": []
+  },
+  "landmarks": {
+    "mira": [
+      "mira-crown",
+      "mira-folds",
+      "mira-bays",
+      "naip"
+    ],
+    "infinity-ii": [
+      "infinity-pair",
+      "infinity-ii",
+      "infinity-high",
+      "naip"
+    ],
+    "infinity-i": [
+      "infinity-pair",
+      "infinity-i",
+      "infinity-high",
+      "naip"
+    ],
+    "lumina-i": [
+      "lumina-south",
+      "lumina-north",
+      "lumina-i",
+      "naip"
+    ],
+    "lumina-ii": [
+      "lumina-north",
+      "lumina-ii",
+      "naip"
+    ],
+    "bridgeview": [
+      "bridgeview",
+      "naip"
+    ]
+  }
+}

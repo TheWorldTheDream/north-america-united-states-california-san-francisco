@@ -1,0 +1,1860 @@
+{
+  "schemaVersion": "theworld.building-style-overrides/v1",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "generatedAt": "2026-12-31T15:53:56Z",
+  "summary": {
+    "totalOverrides": 195,
+    "byArchetype": {
+      "modern_curtain_tower": 172,
+      "commercial_mall": 23
+    }
+  },
+  "overrides": {
+    "32946577": {
+      "osmId": "32946577",
+      "name": "555 Market Street",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 94.8,
+      "heightSource": "CVU / The Skyscraper Center, architectural height",
+      "sourceIds": [
+        "way/32946577"
+      ],
+      "source": "https://www.skyscrapercenter.com/building/555-market-street/32341"
+    },
+    "32946628": {
+      "osmId": "32946628",
+      "name": "Hobart Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "32946665": {
+      "osmId": "32946665",
+      "name": "First National Bank of Northern California",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "32946671": {
+      "osmId": "32946671",
+      "name": "McKesson Plaza",
+      "reference": "mckesson-plaza-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 161.2,
+      "heightSource": "https://www.skyscrapercenter.com/building/mckesson-plaza/3256; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "32946675": {
+      "osmId": "32946675",
+      "name": "DeYoung Building",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "32963344": {
+      "osmId": "32963344",
+      "name": "One Sansome Street",
+      "reference": "one-sansome-street-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 168.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/one-sansome-street/2915; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "32963370": {
+      "osmId": "32963370",
+      "name": "44 Montgomery Street",
+      "reference": "44-montgomery-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 172.3,
+      "heightSource": "https://www.skyscrapercenter.com/building/44-montgomery/2624; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "32963382": {
+      "osmId": "32963382",
+      "name": "Chevron Tower",
+      "reference": "575-market-street-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 174.7,
+      "heightSource": "https://www.skyscrapercenter.com/building/575-market-street/2552; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "79377168": {
+      "osmId": "79377168",
+      "name": "Palace Garage",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 24.0,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/79377168",
+      "gersId": "gers/eef84686-7ae9-45bf-a00b-101df15c9a26",
+      "osmRecord": "w79377168@7",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "79377189": {
+      "osmId": "79377189",
+      "name": "",
+      "reference": "kpmg-building-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 100.6,
+      "heightSource": "https://www.skyscrapercenter.com/building/55-second-street/13995; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "79377213": {
+      "osmId": "79377213",
+      "name": "Sharon Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "79377223": {
+      "osmId": "79377223",
+      "name": "33 New Montgomery",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "reference": "33-new-montgomery",
+      "heightM": 116.5,
+      "heightSource": "https://www.skyscrapercenter.com/building/33-new-montgomery/26570; verified actual building architectural height in SF tower inventory."
+    },
+    "93817360": {
+      "osmId": "93817360",
+      "name": "svb",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "93817367": {
+      "osmId": "93817367",
+      "name": "Crown-Zellerbach Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "129142347": {
+      "osmId": "129142347",
+      "name": "Russ Building",
+      "reference": "russ-building-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 132.6,
+      "heightSource": "https://www.skyscrapercenter.com/building/russ-building/12795; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "132125157": {
+      "osmId": "132125157",
+      "name": "Alexander Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "132125158": {
+      "osmId": "132125158",
+      "name": "Flatiron Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "132125159": {
+      "osmId": "132125159",
+      "name": "101 Montgomery",
+      "reference": "101-montgomery-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 123.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/101-montgomery-street/12813; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "132125160": {
+      "osmId": "132125160",
+      "name": "Galleria Park Hotel",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "132125163": {
+      "osmId": "132125163",
+      "name": "",
+      "reference": "180-montgomery-street-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 109.8,
+      "heightSource": "https://www.skyscrapercenter.com/building/180-montgomery-street/39286; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "132125164": {
+      "osmId": "132125164",
+      "name": "Crocker Galleria",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "132125166": {
+      "osmId": "132125166",
+      "name": "100 Montgomery",
+      "reference": "100-montgomery-street-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 108.5,
+      "heightSource": "https://www.skyscrapercenter.com/building/100-montgomery-street/17638; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "132125167": {
+      "osmId": "132125167",
+      "name": "333 Bush",
+      "reference": "333-bush-street-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 150.9,
+      "heightSource": "https://www.skyscrapercenter.com/building/333-bush-street/3923; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "135174116": {
+      "osmId": "135174116",
+      "name": "Hotel Triton",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "147633860": {
+      "osmId": "147633860",
+      "name": "Hawthorn",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "147689076": {
+      "osmId": "147689076",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148716020": {
+      "osmId": "148716020",
+      "name": "One Montgomery Tower",
+      "reference": "one-montgomery-tower-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 152.4,
+      "heightSource": "https://www.skyscrapercenter.com/building/telesis-tower/3847; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148741774": {
+      "osmId": "148741774",
+      "name": "Cafe Tiramisu",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148741775": {
+      "osmId": "148741775",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 11.7,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/148741775",
+      "gersId": "gers/144549c8-bded-4425-b4a6-e17c790ea4bf",
+      "osmRecord": "w148741775@4",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "148741776": {
+      "osmId": "148741776",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148741782": {
+      "osmId": "148741782",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148741783": {
+      "osmId": "148741783",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149335991": {
+      "osmId": "149335991",
+      "name": "I. Magnin & Co. Building",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149840694": {
+      "osmId": "149840694",
+      "name": "Stevenson Place",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "reference": "71-stevenson-street",
+      "heightM": 103.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645; verified actual building architectural height in SF tower inventory."
+    },
+    "151185875": {
+      "osmId": "151185875",
+      "name": "San Francisco Curb Exchange Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151185876": {
+      "osmId": "151185876",
+      "name": "350 Bush St.",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151195286": {
+      "osmId": "151195286",
+      "name": "Hallidie Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "255716896": {
+      "osmId": "255716896",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "255716897": {
+      "osmId": "255716897",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "255716898": {
+      "osmId": "255716898",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "256066230": {
+      "osmId": "256066230",
+      "name": "San Francisco Pacific Exchange Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "256066232": {
+      "osmId": "256066232",
+      "name": "Mills Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "256066233": {
+      "osmId": "256066233",
+      "name": "115 Sansome Street",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "256066241": {
+      "osmId": "256066241",
+      "name": "Stock Exchange Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "256066242": {
+      "osmId": "256066242",
+      "name": "250 Montgomery",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "256076599": {
+      "osmId": "256076599",
+      "name": "AT&T",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "256076607": {
+      "osmId": "256076607",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "256076609": {
+      "osmId": "256076609",
+      "name": "Academy of Art University - School of Fine Art Sculpture",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "256917327": {
+      "osmId": "256917327",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260279401": {
+      "osmId": "260279401",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "podiumMaterial": "mat_facade_retail_podium",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260279404": {
+      "osmId": "260279404",
+      "name": "Orchard Garden Hotel",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260280326": {
+      "osmId": "260280326",
+      "name": "W&J Sloane Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260282389": {
+      "osmId": "260282389",
+      "name": "Adam Grant Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260282390": {
+      "osmId": "260282390",
+      "name": "Shell Building",
+      "reference": "shell-building-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 115.2,
+      "heightSource": "https://www.skyscrapercenter.com/building/shell-building/16088; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260282396": {
+      "osmId": "260282396",
+      "name": "",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "3492808": {
+      "osmId": "3492808",
+      "name": "Mills Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "3492880": {
+      "osmId": "3492880",
+      "name": "",
+      "reference": "88-kearny-street-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 110.6,
+      "heightSource": "https://www.skyscrapercenter.com/building/88-kearny-street/32347; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "3492933": {
+      "osmId": "3492933",
+      "name": "Palace Hotel",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "3493148": {
+      "osmId": "3493148",
+      "name": "Academy of Art University - Academy Resource Center",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 17.479509353637695,
+      "heightSource": "Overture Maps 2026-12-16.0 / Microsoft ML Buildings",
+      "uid": "relation/3493148",
+      "gersId": "gers/276272f6-e8e7-4e97-b611-568fe350b0d8",
+      "osmRecord": "r3493148@3",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "Microsoft ML Buildings",
+        "license": "ODbL-1.0",
+        "record_id": null,
+        "update_time": null,
+        "confidence": 0.9488000273704529,
+        "between": null,
+        "provider": "microsoft",
+        "resource": "ml_buildings",
+        "version": "2026-12-04"
+      }
+    },
+    "332372778": {
+      "osmId": "332372778",
+      "name": "Le Central",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "333812662": {
+      "osmId": "333812662",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "333814179": {
+      "osmId": "333814179",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "333814487": {
+      "osmId": "333814487",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "333814736": {
+      "osmId": "333814736",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "333823795": {
+      "osmId": "333823795",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "333827281": {
+      "osmId": "333827281",
+      "name": "The White House Building",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "474341709": {
+      "osmId": "474341709",
+      "name": "Hotel Des Arts",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "939466407": {
+      "osmId": "939466407",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "941649434": {
+      "osmId": "941649434",
+      "name": "Bank of America Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "941649701": {
+      "osmId": "941649701",
+      "name": "",
+      "reference": "595-market-street-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 125.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/595-market-street/12811; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "942664247": {
+      "osmId": "942664247",
+      "name": "Hunter-Dulin Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "942665601": {
+      "osmId": "942665601",
+      "name": "225 Bush Street",
+      "reference": "225-bush-street-1",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "heightM": 100.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/225-bush-street/20780; verified actual building architectural height in SF tower inventory.",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "15336268": {
+      "osmId": "15336268",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "1309156123": {
+      "osmId": "1309156123",
+      "name": "Exchange Block Building",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "1432655283": {
+      "osmId": "1432655283",
+      "name": "",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "1588844266": {
+      "osmId": "1588844266",
+      "name": "Precintl Ltd",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofMaterial": "mat_concrete_architectural",
+      "roofShape": "flat",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "32946667": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "79377153": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "79377158": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "79377175": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "79377177": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "79377180": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "79377188": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "79377193": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "79377203": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "79377209": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "79377219": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "79377224": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "80296711": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "104627922": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "132125162": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "135174110": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "135174111": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "147633859": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 12.0,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/147633859",
+      "gersId": "gers/cdaa90ce-2901-4331-9e6b-e88084ab6f2a",
+      "osmRecord": "w147633859@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "147633861": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "147633862": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "147633863": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "147689069": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "147689073": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "147689075": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 11.641654968261719,
+      "heightSource": "Overture Maps 2026-12-16.0 / Microsoft ML Buildings",
+      "uid": "way/147689075",
+      "gersId": "gers/378de36b-bac7-428a-85c4-2de34a7a9424",
+      "osmRecord": "w147689075@3",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "Microsoft ML Buildings",
+        "license": "ODbL-1.0",
+        "record_id": null,
+        "update_time": null,
+        "confidence": 1.0,
+        "between": null,
+        "provider": "microsoft",
+        "resource": "ml_buildings",
+        "version": "2026-12-04"
+      }
+    },
+    "148285580": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148285582": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148285584": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148285587": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148285590": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148712640": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148712642": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148712643": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148712645": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148712646": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148712647": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148712649": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148741771": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148741772": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148741773": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148741777": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148741778": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148741779": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148741780": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148741781": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148741784": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "148741785": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "2013691": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149335979": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149335982": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149335987": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149335990": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149757915": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149757916": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149757917": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149757918": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149757919": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149757920": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149757921": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149757922": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149757923": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149757924": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149758043": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149840693": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 27.0,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/149840693",
+      "gersId": "gers/79f53be9-c90d-491a-8761-39991a1a19d0",
+      "osmRecord": "w149840693@2",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "149840695": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149840696": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149840697": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "149840698": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151183777": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151185873": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151195270": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151195272": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151195273": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 35.1,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/151195273",
+      "gersId": "gers/15c65702-fe09-4ab0-a9c4-f36a183f09da",
+      "osmRecord": "w151195273@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "151195275": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151195276": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151195278": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151195280": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151195282": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151195285": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151683977": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151683978": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151683979": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151683980": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "151683981": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "172250599": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "172250600": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "172250614": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "256037010": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "256066239": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "256076601": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 17.0,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/256076601",
+      "gersId": "gers/f1010449-1438-430f-963d-44e780651326",
+      "osmRecord": "w256076601@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "260279402": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260279403": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260279405": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260280327": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260280328": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260280329": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260280330": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260280331": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260280332": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260280333": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260280334": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260280335": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260280336": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260282391": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260282393": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260282397": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260282398": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260282401": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "260318172": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "332520725": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "467941178": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 16.0,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/467941178",
+      "gersId": "gers/b5b8e481-72e9-489e-b73c-fdd8c7f46511",
+      "osmRecord": "w467941178@2",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "474354577": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "939443823": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 95.9,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/939443823",
+      "gersId": "gers/dcbea1f8-4115-4701-9917-208a1ea0d551",
+      "osmRecord": "w939443823@2",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "939492030": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 13.8,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/939492030",
+      "gersId": "gers/19e2c76e-75d2-4330-bf4f-51dd1a14460e",
+      "osmRecord": "w939492030@2",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "941650783": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "942665598": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    },
+    "1010864204": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 30.2,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/1010864204",
+      "gersId": "gers/b9b65077-2f05-4bdf-8292-ece9fd1c7998",
+      "osmRecord": "w1010864204@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "1020428779": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 9.3,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/1020428779",
+      "gersId": "gers/2aa2ea66-3275-4c72-914d-154fbe156e47",
+      "osmRecord": "w1020428779@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "1020483120": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations.",
+      "heightM": 51.6,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/1020483120",
+      "gersId": "gers/173ec5cd-147f-4505-b784-05f61e45deb0",
+      "osmRecord": "w1020483120@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      }
+    },
+    "1091966780": {
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "rationale": "Source building function and actual dense Financial District stone/glass architectural context; individual non-hero buildings remain massing approximations."
+    }
+  }
+}

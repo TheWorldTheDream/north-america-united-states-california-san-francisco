@@ -1,0 +1,3254 @@
+{
+  "slug": "montgomery-market",
+  "bounds": [
+    -122.4055,
+    37.7875,
+    -122.3995,
+    37.792
+  ],
+  "sourceArchive": "raw-sources/san-francisco/montgomery-market/osm/montgomery-market.zip",
+  "sha256": "19f0b798ca12f2fc564ca9da11ce2cc0b80fae441339b613125da892dead18cf",
+  "counts": {
+    "building": 195,
+    "road": 143,
+    "water": 0,
+    "channel": 0
+  },
+  "origins": {
+    "osm": 195
+  },
+  "command": "python pipeline/prepare_san_francisco_extensions.py --slug montgomery-market",
+  "parentArchive": "raw-sources/san-francisco/metro/osm/metro.zip",
+  "parentSha256": "d28bd83d996136e8eac8001e87fe49c5314129a6dd27325379355b601bf7bdb2",
+  "parentCommand": "python pipeline/prepare_san_francisco_osm.py --fetch --metro",
+  "environment": "osmium 4.4.0, pyarrow 27.0.0, shapely 2.2.0, numpy 2.6.0",
+  "retention": "Use cached source bytes in raw-sources/san-francisco/planning. BBBike and DataSF URLs roll. A changed response requires restoring the matching snapshot or a fresh audit.",
+  "selection": [
+    "WGS84 centroid in [west,east) and [south,north). Keep complete polygons, including tiny and ancillary candidates, without truncating the denominator.",
+    "Use current OSM buildings. Keep distinct components, consolidating identical exterior rings. Ignore part-only, roof-only, underground and explicitly negated records.",
+    "Prefer the direct PBF over Overture's older OSM feed. Add other above-ground Overture footprints, then historic municipal polygons in pilot windows, only when overlap stays below 20% of the smaller footprint against every preceding source.",
+    "The candidate denominator includes uncertain historic records, podiums, floating or temporary structures and bridge parts. Only independently identified physical buildings can earn landmark credit.",
+    "Polygonize the right side of directed OSM coastlines. Include inland waters and subtract piers. Clip surface road centerlines to boundaries and ferry lines to water.",
+    "Exact subset of the frozen metro archive. No municipal additions outside the four initial pilots.",
+    "Use the same full polygons, stable IDs and centroid coordinates as the parent. Clip vector lines and water only."
+  ],
+  "supplementalHeights": {
+    "count": 14,
+    "sha256": "495ea72b1272581421eb71f27da07fc49b4c5d2e584fc227cdcd7ba2944f9a4f",
+    "method": "Retain the parent height reference where no explicit OSM height is present."
+  },
+  "sources": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    }
+  ],
+  "minimumDistinctLandmarks": 10,
+  "distinctSourceObjects": 195,
+  "geometryHash": "SHA-256 of WGS84 WKB, little endian, before mesh cleaning",
+  "candidates": [
+    {
+      "uid": "way/32946577",
+      "centroid": [
+        -122.39992558986917,
+        37.790003287566115
+      ],
+      "approximateAreaM2": 1131.94,
+      "geometrySha256": "5d9da44a9521cc62d9128f134b69659f096aa9a8a44fd0503c7f8491f2fc9acf",
+      "tags": {
+        "addr:housenumber": "555",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "height": "104 m",
+        "name": "555 Market Street"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946628",
+      "centroid": [
+        -122.40163376449723,
+        37.7894984783986
+      ],
+      "approximateAreaM2": 680.0,
+      "geometrySha256": "d85438d108b772ea04708874bbeef521584fb168b6a975d628622224a133457a",
+      "tags": {
+        "addr:housenumber": "582",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "building:levels": "21",
+        "height": "86",
+        "name": "Hobart Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946665",
+      "centroid": [
+        -122.40303906834876,
+        37.788752123746114
+      ],
+      "approximateAreaM2": 665.56,
+      "geometrySha256": "a01bb182d74527e55bedff39b786b39963a99d409e7a006574738dd1bb14c5ba",
+      "tags": {
+        "amenity": "bank",
+        "building": "yes",
+        "height": "43",
+        "name": "First National Bank of Northern California"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946667",
+      "centroid": [
+        -122.40296320560837,
+        37.78847578786166
+      ],
+      "approximateAreaM2": 1104.27,
+      "geometrySha256": "7d0616e6cb50297cb42ee92fb23e253ad58262542ba15746aba6db29cdd3815a",
+      "tags": {
+        "addr:housenumber": "650",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "height": "22"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946671",
+      "centroid": [
+        -122.40265974117139,
+        37.788781577077316
+      ],
+      "approximateAreaM2": 1135.12,
+      "geometrySha256": "c2a4c73b4e424ee6edaa8a57483daafb002c8dc8bbf69817d8f2b46e31512fe9",
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:street": "Post Street",
+        "building": "office",
+        "building:levels": "38",
+        "height": "161",
+        "name": "McKesson Plaza"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946675",
+      "centroid": [
+        -122.40323447126279,
+        37.78825924948401
+      ],
+      "approximateAreaM2": 1115.0,
+      "geometrySha256": "d63274d4ceadc98986344c590003ba398dc9adb67c76c7ee74aa33b8ec438ee4",
+      "tags": {
+        "addr:housenumber": "690",
+        "addr:street": "Market Street",
+        "building": "commercial",
+        "height": "66",
+        "name": "DeYoung Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32963344",
+      "centroid": [
+        -122.4011425464332,
+        37.79044905298138
+      ],
+      "approximateAreaM2": 2624.45,
+      "geometrySha256": "ecd46d63e78673fbd789c817bf72fb79dd8b61a30b9992fd117c973f9311678e",
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:street": "Sansome Street",
+        "building": "yes",
+        "height": "171",
+        "name": "One Sansome Street"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32963370",
+      "centroid": [
+        -122.40183270376026,
+        37.78970160520611
+      ],
+      "approximateAreaM2": 2442.31,
+      "geometrySha256": "b83dd26baf05995685930de31bda91d91da6ea7021a32408e06576019b7d074a",
+      "tags": {
+        "addr:housenumber": "44",
+        "addr:street": "Montgomery Street",
+        "building": "office",
+        "building:levels": "43",
+        "height": "172",
+        "name": "44 Montgomery Street"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32963382",
+      "centroid": [
+        -122.4003788423307,
+        37.78954527242663
+      ],
+      "approximateAreaM2": 1323.78,
+      "geometrySha256": "87fae854af10b49a2f47e61ccfae49bd9afe6867c6c5893367d70b5e2c989f44",
+      "tags": {
+        "addr:housenumber": "575",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "building:levels": "40",
+        "height": "175",
+        "name": "Chevron Tower"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377153",
+      "centroid": [
+        -122.40062283716665,
+        37.788396644659606
+      ],
+      "approximateAreaM2": 269.32,
+      "geometrySha256": "10e1093d6ff0ef092beb1c4e1b986194fde219c2be2e503c1ee6439c63fd604e",
+      "tags": {
+        "addr:housenumber": "58",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "21"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377158",
+      "centroid": [
+        -122.40012459577792,
+        37.78805406761597
+      ],
+      "approximateAreaM2": 133.89,
+      "geometrySha256": "036cfffc32ba54b7d5e422a85b915f740ef4c74bb08fec00be0ab6ccba78585d",
+      "tags": {
+        "addr:housenumber": "90",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377168",
+      "centroid": [
+        -122.40109463188728,
+        37.788360865123295
+      ],
+      "approximateAreaM2": 845.51,
+      "geometrySha256": "21914d27f6ebe982aebbde16af51db7ea3509e987c11b46e5e6632bd121faa41",
+      "tags": {
+        "addr:housenumber": "111;125;127",
+        "addr:street": "Stevenson Street",
+        "amenity": "parking",
+        "building": "yes",
+        "name": "Palace Garage"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377175",
+      "centroid": [
+        -122.40131494840243,
+        37.78894205404229
+      ],
+      "approximateAreaM2": 437.97,
+      "geometrySha256": "2b2417c60bc7657d6d5656f3d785d679792e5b073dbc3b58c94094d0a0605409",
+      "tags": {
+        "addr:housenumber": "605",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "height": "54"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377177",
+      "centroid": [
+        -122.40039313964684,
+        37.78819023817915
+      ],
+      "approximateAreaM2": 117.76,
+      "geometrySha256": "2ab17a5226eb70be9b5c99939c0499ab5e5ac83f872d1311ed849aa293efe8bf",
+      "tags": {
+        "addr:housenumber": "78",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377180",
+      "centroid": [
+        -122.3998523346244,
+        37.787505903727855
+      ],
+      "approximateAreaM2": 687.82,
+      "geometrySha256": "5795244cdbb1a70d02c13a110a829560e283d5eb67a661bdd5f22f76174b71a9",
+      "tags": {
+        "addr:housenumber": "611;615",
+        "addr:street": "Mission Street",
+        "building": "yes",
+        "height": "26"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377188",
+      "centroid": [
+        -122.4002085895563,
+        37.78798713201074
+      ],
+      "approximateAreaM2": 242.66,
+      "geometrySha256": "940598eb92a85ba9e168c806b624207206d2840e69faff96904232422126e258",
+      "tags": {
+        "addr:housenumber": "602;604;606",
+        "addr:street": "Mission Street",
+        "building": "yes",
+        "building:levels": "11",
+        "height": "41"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377189",
+      "centroid": [
+        -122.40033358157602,
+        37.788814571024794
+      ],
+      "approximateAreaM2": 1833.15,
+      "geometrySha256": "60b3bc2028022b7f55b9f39fd4ead1b0d989408bcc39dd75470ebdb04237c64e",
+      "tags": {
+        "addr:housenumber": "55",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "building:levels": "26",
+        "height": "100"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377193",
+      "centroid": [
+        -122.39977611993002,
+        37.78768059896223
+      ],
+      "approximateAreaM2": 700.98,
+      "geometrySha256": "6df499fd43df10d11ae7d156a863120bf39cab618eec92f0f50da46d374374bc",
+      "tags": {
+        "addr:housenumber": "118",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "24"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377203",
+      "centroid": [
+        -122.40080724014356,
+        37.788489432587234
+      ],
+      "approximateAreaM2": 211.15,
+      "geometrySha256": "0d0d617cd0c4c27c660c71de240f349fe7024515cb70995a0122c5787fbfc72c",
+      "tags": {
+        "addr:housenumber": "50",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377209",
+      "centroid": [
+        -122.4009701993377,
+        37.788595676141476
+      ],
+      "approximateAreaM2": 243.59,
+      "geometrySha256": "1d001ed1d983f3e68ce88ea63659eb9f21b3303a0dc0611bf24a39d18717bbaf",
+      "tags": {
+        "building": "yes",
+        "height": "25"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377213",
+      "centroid": [
+        -122.40098623191108,
+        37.78820836547315
+      ],
+      "approximateAreaM2": 1157.82,
+      "geometrySha256": "f3844fa20e0928ea59f599c18777b58a40a559da95e8bb202717bd52427e7a48",
+      "tags": {
+        "addr:housenumber": "55",
+        "addr:street": "New Montgomery Street",
+        "building": "yes",
+        "building:levels": "7",
+        "height": "33",
+        "name": "Sharon Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377219",
+      "centroid": [
+        -122.40088050119284,
+        37.78854884395349
+      ],
+      "approximateAreaM2": 276.3,
+      "geometrySha256": "f8fa9170f5787416f40469fa1eae2e8c27c164466096f05620c6f7fc8957f0d5",
+      "tags": {
+        "addr:housenumber": "44",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377223",
+      "centroid": [
+        -122.40147263125063,
+        37.78864668354355
+      ],
+      "approximateAreaM2": 1297.98,
+      "geometrySha256": "9ea5770584b8d84d845722035207c20407e0b255bd94ed21f62fc00d5dad91ab",
+      "tags": {
+        "addr:housenumber": "33",
+        "addr:street": "New Montgomery Street",
+        "building": "yes",
+        "building:levels": "20",
+        "height": "80",
+        "name": "33 New Montgomery"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377224",
+      "centroid": [
+        -122.40045963545835,
+        37.78823369243133
+      ],
+      "approximateAreaM2": 175.36,
+      "geometrySha256": "99591120a8ebc4675772ce37787b2651f10e573a2d4a407ea561326619f36566",
+      "tags": {
+        "addr:housenumber": "70",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296711",
+      "centroid": [
+        -122.39958018430934,
+        37.787526143493906
+      ],
+      "approximateAreaM2": 408.77,
+      "geometrySha256": "d3cf4b06fdbb127dd2a9b36b9cbffcc646b177815757929862b813cd366a6626",
+      "tags": {
+        "addr:housenumber": "124",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/93817360",
+      "centroid": [
+        -122.40032290887792,
+        37.79059843901086
+      ],
+      "approximateAreaM2": 403.24,
+      "geometrySha256": "46299b89fa5fccc80ed5362d86dbb36b2cf81b925d16caea5e7ebfadce789c41",
+      "tags": {
+        "addr:housenumber": "532",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "height": "6",
+        "name": "svb"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/93817367",
+      "centroid": [
+        -122.40006166581426,
+        37.79097579144427
+      ],
+      "approximateAreaM2": 1751.96,
+      "geometrySha256": "9fc5743b66169ef6b73a096712ac5038a573e3618b740ed6741087a8d7cece46",
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "99 m",
+        "name": "Crown-Zellerbach Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/104627922",
+      "centroid": [
+        -122.40461840868049,
+        37.79192996459044
+      ],
+      "approximateAreaM2": 1268.17,
+      "geometrySha256": "c8273b19f61d1b24313091222c6ff742c21e58db424900751e747f54c8b81427",
+      "tags": {
+        "addr:housenumber": "500",
+        "addr:street": "Pine Street",
+        "building": "yes",
+        "building:levels": "5",
+        "name": "St. Mary's Square"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/129142347",
+      "centroid": [
+        -122.40286242494768,
+        37.79141915225075
+      ],
+      "approximateAreaM2": 3506.62,
+      "geometrySha256": "f38a0b5cc3546af541452939a9f4641e3df456d63ce59cccf597e358f535ad4d",
+      "tags": {
+        "building": "yes",
+        "building:levels": "32",
+        "height": "132.6",
+        "name": "Russ Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/132125157",
+      "centroid": [
+        -122.40256734251145,
+        37.79075137761712
+      ],
+      "approximateAreaM2": 382.42,
+      "geometrySha256": "5791407ce45ec41c034885e32522e1e2a0e860c1e382368fa7119f8585d501bc",
+      "tags": {
+        "addr:housenumber": "149;151;155",
+        "addr:street": "Montgomery Street",
+        "building": "yes",
+        "height": "60",
+        "name": "Alexander Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/132125158",
+      "centroid": [
+        -122.40079899828231,
+        37.790051565163594
+      ],
+      "approximateAreaM2": 294.51,
+      "geometrySha256": "cb942fedd545aeaa577465a1ef5239296d72e84500acd6c07ab87bd94aaada67",
+      "tags": {
+        "addr:housenumber": "544",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "height": "38",
+        "name": "Flatiron Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/132125159",
+      "centroid": [
+        -122.40249046549494,
+        37.79036477888792
+      ],
+      "approximateAreaM2": 1096.55,
+      "geometrySha256": "fa902c6242183f09cd5455026c6e99ed48c1d282058c2a8b586fdb964b032d6d",
+      "tags": {
+        "addr:housenumber": "101;145",
+        "addr:street": "Montgomery Street",
+        "building": "yes",
+        "building:levels": "28",
+        "height": "123",
+        "name": "101 Montgomery"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/132125160",
+      "centroid": [
+        -122.40351470778742,
+        37.78960639153866
+      ],
+      "approximateAreaM2": 1142.92,
+      "geometrySha256": "41e8772fa47342da5eff99a6b2472bb97211f13b8039e08706fb36da6a0636f9",
+      "tags": {
+        "addr:housenumber": "191",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "32",
+        "name": "Galleria Park Hotel",
+        "start_date": "1911-12",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/132125162",
+      "centroid": [
+        -122.402477315506,
+        37.78935996889363
+      ],
+      "approximateAreaM2": 2413.65,
+      "geometrySha256": "e6b0fe47eb5527ae236c8e269c74927a45686c8fe70c228046c0bac9f71773be",
+      "tags": {
+        "building": "yes",
+        "height": "15"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/132125163",
+      "centroid": [
+        -122.40201552219531,
+        37.790747742102006
+      ],
+      "approximateAreaM2": 1517.56,
+      "geometrySha256": "86ca372efc274618884bd7513059798ca989d1c65e7e4b3e4a1331b63ba1cad3",
+      "tags": {
+        "building": "yes",
+        "height": "104"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/132125164",
+      "centroid": [
+        -122.40300887989143,
+        37.789510206648984
+      ],
+      "approximateAreaM2": 2806.79,
+      "geometrySha256": "a938076fbbb38f2dfbfc5faee2cfd4f4b0dfe82db0578aae90fa09a3253e89e5",
+      "tags": {
+        "building": "yes",
+        "height": "15",
+        "layer": "1",
+        "name": "Crocker Galleria"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/132125166",
+      "centroid": [
+        -122.40187009749164,
+        37.790343341661504
+      ],
+      "approximateAreaM2": 1752.15,
+      "geometrySha256": "28951cab8cfca5dd05be87db811015ee5e6db87884f7028915ee05ab753e46e4",
+      "tags": {
+        "building": "yes",
+        "building:levels": "25",
+        "height": "108",
+        "name": "100 Montgomery"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/132125167",
+      "centroid": [
+        -122.40305471756058,
+        37.790594930151165
+      ],
+      "approximateAreaM2": 1964.02,
+      "geometrySha256": "7d0c5385b5a9ca24f7beee77c566b0cbd598b4f624135512b78c46ef170c4147",
+      "tags": {
+        "addr:housenumber": "333",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "building:levels": "43",
+        "height": "151",
+        "name": "333 Bush"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135174110",
+      "centroid": [
+        -122.40495141131326,
+        37.79035453025847
+      ],
+      "approximateAreaM2": 314.72,
+      "geometrySha256": "00429c42e5f0a02b33a99b8de28ad8b1695d5b8c905f1b9395da42dd9b64e89e",
+      "tags": {
+        "addr:housenumber": "447",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "19"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135174111",
+      "centroid": [
+        -122.4051431787918,
+        37.79035301841267
+      ],
+      "approximateAreaM2": 502.28,
+      "geometrySha256": "5fc18f8b96da0cbb5a22cdcf05c279b5b307982f7e6874520350e60538525737",
+      "tags": {
+        "addr:housenumber": "461;463",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135174116",
+      "centroid": [
+        -122.4053439036636,
+        37.79034048048392
+      ],
+      "approximateAreaM2": 723.87,
+      "geometrySha256": "2630bf146b7f0acf245dc4335eb8789ef69eeb29a38ce856e35b3d51b01a69dd",
+      "tags": {
+        "addr:housenumber": "342",
+        "addr:street": "Grant Avenue",
+        "building": "yes",
+        "building:colour": "white",
+        "building:levels": "8",
+        "building:material": "brick",
+        "height": "27",
+        "name": "Hotel Triton",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147633859",
+      "centroid": [
+        -122.40437162527216,
+        37.78822584437692
+      ],
+      "approximateAreaM2": 100.9,
+      "geometrySha256": "dc92ceb8f143944078de9829fdb055e5d398a899ce63dc6e11e584a65031a51e",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147633860",
+      "centroid": [
+        -122.40430337198316,
+        37.78810766428264
+      ],
+      "approximateAreaM2": 364.9,
+      "geometrySha256": "ed7c5281702b6411e6e592a9b65d832aa34c3e8dff33b9f958159fc4ddb650b7",
+      "tags": {
+        "addr:housenumber": "46",
+        "addr:street": "Grant Avenue",
+        "amenity": "nightclub",
+        "building": "yes",
+        "height": "13",
+        "name": "Hawthorn"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147633861",
+      "centroid": [
+        -122.40373674824966,
+        37.78811892386245
+      ],
+      "approximateAreaM2": 276.27,
+      "geometrySha256": "ff0360ff4496d6b388008b3c29d46290d3a342c99ee92ad60849c991b35e9d60",
+      "tags": {
+        "building": "yes",
+        "height": "32"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147633862",
+      "centroid": [
+        -122.4038640470504,
+        37.78828282722095
+      ],
+      "approximateAreaM2": 571.7,
+      "geometrySha256": "980bc11a0d9ad689e4eafb3fda116961ae0a910cc6f35e0a597509d9b0d76a7d",
+      "tags": {
+        "building": "yes",
+        "height": "26"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147633863",
+      "centroid": [
+        -122.40414568478961,
+        37.788155459200155
+      ],
+      "approximateAreaM2": 683.79,
+      "geometrySha256": "9a6fbb5748518c034e4f72de609050aea954c9959467e61cfc875fb7bf7b7074",
+      "tags": {
+        "building": "yes",
+        "height": "31"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147689069",
+      "centroid": [
+        -122.40448800510302,
+        37.78811636694506
+      ],
+      "approximateAreaM2": 429.26,
+      "geometrySha256": "8aebe483ecdb3b1c430aaf5de8c5932fbffc2c841426105b510816f3583b0eb8",
+      "tags": {
+        "building": "yes",
+        "height": "23"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147689073",
+      "centroid": [
+        -122.40440655958302,
+        37.78804176527954
+      ],
+      "approximateAreaM2": 121.72,
+      "geometrySha256": "c94d90f2db3ed3c2b01b28042c36d6cd7607bc0a9ff01c0eedddc53b25b88438",
+      "tags": {
+        "addr:housenumber": "54",
+        "addr:street": "Geary Street",
+        "building": "yes",
+        "height": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147689075",
+      "centroid": [
+        -122.40457033542017,
+        37.78818473993387
+      ],
+      "approximateAreaM2": 92.7,
+      "geometrySha256": "eb6f798048629b87db59163a7e4abe944631416e94d1fd7cd6033815389581c4",
+      "tags": {
+        "addr:housenumber": "69",
+        "addr:street": "Maiden Lane",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147689076",
+      "centroid": [
+        -122.40478548714292,
+        37.788073416928405
+      ],
+      "approximateAreaM2": 1366.77,
+      "geometrySha256": "66f7e0aa96ce25a90c0f814d8d352fe784d5cd5b4c5b0c84ba7a051299a528d0",
+      "tags": {
+        "building": "commercial",
+        "height": "30"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148285580",
+      "centroid": [
+        -122.40119406902724,
+        37.7887707242668
+      ],
+      "approximateAreaM2": 346.28,
+      "geometrySha256": "8fff391cf6efba5abe0098f5219be6dd928a10243fabbc00880c2ccb2d713410",
+      "tags": {
+        "addr:housenumber": "28",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "27"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148285582",
+      "centroid": [
+        -122.40103500000001,
+        37.78875845
+      ],
+      "approximateAreaM2": 77.98,
+      "geometrySha256": "46c26f40f4c27d4df7b40be86ee4535633461a4c0100904e1c6f6e13edc7ffe4",
+      "tags": {
+        "addr:housenumber": "30",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148285584",
+      "centroid": [
+        -122.40070956350891,
+        37.78847099020756
+      ],
+      "approximateAreaM2": 120.05,
+      "geometrySha256": "82b226eed9993a626e49a53ee8cab93e7f2189661e01d1043f0a95d4a72a4a42",
+      "tags": {
+        "addr:housenumber": "52",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148285587",
+      "centroid": [
+        -122.40142140035337,
+        37.788874764983234
+      ],
+      "approximateAreaM2": 232.02,
+      "geometrySha256": "c7e75682f3fd1c91f65b5d51ea604526fd5e53bacbaa3edd478dc77a305f9551",
+      "tags": {
+        "addr:housenumber": "607",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "height": "54"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148285590",
+      "centroid": [
+        -122.4003052590249,
+        37.788122214348654
+      ],
+      "approximateAreaM2": 281.35,
+      "geometrySha256": "1ce63256a67a07ad1949024be9df2f665b81869e5b99f901f8bebf7097f3f0e8",
+      "tags": {
+        "addr:housenumber": "82;84;86;88",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148712640",
+      "centroid": [
+        -122.40121155211062,
+        37.789871951915856
+      ],
+      "approximateAreaM2": 698.85,
+      "geometrySha256": "6290715397d0771cde140bca9c60cd8658e3423c7d9011ee4df3412b014fcde2",
+      "tags": {
+        "building": "yes",
+        "height": "32"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148712642",
+      "centroid": [
+        -122.40092879060602,
+        37.78999488343868
+      ],
+      "approximateAreaM2": 165.45,
+      "geometrySha256": "6372862524d3106d7434c1a9ecfb7ba3b44e959fdd6736463a875fcf28a8b0a1",
+      "tags": {
+        "building": "yes",
+        "height": "15"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148712643",
+      "centroid": [
+        -122.40099584119213,
+        37.78996778976551
+      ],
+      "approximateAreaM2": 162.78,
+      "geometrySha256": "ca800c0542cf994f8ffca94291fb02f1ad1b01893544edb767e38cf14a34b822",
+      "tags": {
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148712645",
+      "centroid": [
+        -122.4014726195512,
+        37.789616401474845
+      ],
+      "approximateAreaM2": 386.29,
+      "geometrySha256": "c22103af50cc7e720fbeb55338005a0c855b8513c88979a7e4d8ff498c4905ad",
+      "tags": {
+        "addr:housenumber": "576;578;580",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "height": "25"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148712646",
+      "centroid": [
+        -122.40134618435813,
+        37.789680269771885
+      ],
+      "approximateAreaM2": 304.77,
+      "geometrySha256": "e8044740c8c2185d4739fe32043131f9c16ba585e605db99359631721547de2e",
+      "tags": {
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148712647",
+      "centroid": [
+        -122.40106954969487,
+        37.78993561764802
+      ],
+      "approximateAreaM2": 264.81,
+      "geometrySha256": "182524a817dd1db1aec484734658101b7a8875c26714b9c341056ce0ebe60836",
+      "tags": {
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148712649",
+      "centroid": [
+        -122.40139386023931,
+        37.789935379375834
+      ],
+      "approximateAreaM2": 298.35,
+      "geometrySha256": "02298459c0ce5183e57b2b9417622d4d42a2fd85cafc2656524801ff9aaa2da2",
+      "tags": {
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148716020",
+      "centroid": [
+        -122.40333696166377,
+        37.789191696907615
+      ],
+      "approximateAreaM2": 2057.38,
+      "geometrySha256": "03f3076516980724546fddac4dbd428cfb475649f32b14350444ddfcce2e78e7",
+      "tags": {
+        "addr:housenumber": "120",
+        "addr:street": "Kearny Street",
+        "building": "office",
+        "building:levels": "38",
+        "height": "152",
+        "name": "One Montgomery Tower"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741771",
+      "centroid": [
+        -122.40394979999999,
+        37.7913004
+      ],
+      "approximateAreaM2": 102.2,
+      "geometrySha256": "91cb19b11f7eedbd67b1e528092795b4d68808e07021c50222ad5d61b0a6b677",
+      "tags": {
+        "addr:housenumber": "334;336",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741772",
+      "centroid": [
+        -122.40401747933704,
+        37.791620151737064
+      ],
+      "approximateAreaM2": 110.37,
+      "geometrySha256": "11e3673741ba8b6949c8b149830eb3b240ab251532f911339503114f549977e4",
+      "tags": {
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741773",
+      "centroid": [
+        -122.4040060507522,
+        37.791565918893696
+      ],
+      "approximateAreaM2": 106.48,
+      "geometrySha256": "fa1c959f208148d39f7905447b7d7ac37588f5ac851732385d4a09f9518615fd",
+      "tags": {
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741774",
+      "centroid": [
+        -122.40362405456334,
+        37.79121523751269
+      ],
+      "approximateAreaM2": 110.0,
+      "geometrySha256": "750b33fde1d1ed33e76d4b99298b9d1c3c2c20501379fec9bff8bdac4b50cf3e",
+      "tags": {
+        "addr:housenumber": "28",
+        "addr:street": "Belden Place",
+        "amenity": "restaurant",
+        "building": "retail",
+        "height": "8",
+        "name": "Cafe Tiramisu"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741775",
+      "centroid": [
+        -122.40368248866059,
+        37.791487084557396
+      ],
+      "approximateAreaM2": 108.09,
+      "geometrySha256": "61797852476ef783c2aade932d7ebcfbfd6246b5ac333ecad093760c61ac3c4c",
+      "tags": {
+        "building": "retail"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741776",
+      "centroid": [
+        -122.40361242445988,
+        37.791160354549675
+      ],
+      "approximateAreaM2": 115.82,
+      "geometrySha256": "ce5660e9078b33788fc16a97701f919bb2c39552735fbc0eb604cc8a541ed66e",
+      "tags": {
+        "addr:housenumber": "22",
+        "addr:street": "Belden Place",
+        "building": "retail",
+        "height": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741777",
+      "centroid": [
+        -122.4037728282217,
+        37.791583613630266
+      ],
+      "approximateAreaM2": 101.63,
+      "geometrySha256": "9684c7e168441afa1918ba6d48612d9ef928b4ebd94c54394b9d032e38993148",
+      "tags": {
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741778",
+      "centroid": [
+        -122.40358743350986,
+        37.79103445956112
+      ],
+      "approximateAreaM2": 410.72,
+      "geometrySha256": "0d9f7cd0735b5686e1eab654233824689125902fd95601d8b07d7c090fc79186",
+      "tags": {
+        "addr:housenumber": "364",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741779",
+      "centroid": [
+        -122.40396033717442,
+        37.79135032839797
+      ],
+      "approximateAreaM2": 97.5,
+      "geometrySha256": "460cada5c708dfac741487ae6ea84856691ff31bcf580b440d6d65d4f646363d",
+      "tags": {
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741780",
+      "centroid": [
+        -122.40389067103109,
+        37.790999362587904
+      ],
+      "approximateAreaM2": 390.14,
+      "geometrySha256": "dd4eb332d9b2bed9b99a1edd00daa774fa04a99eab8a9857afaf4d97be9a6612",
+      "tags": {
+        "building": "yes",
+        "height": "27"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741781",
+      "centroid": [
+        -122.4039264887647,
+        37.791190124661625
+      ],
+      "approximateAreaM2": 338.79,
+      "geometrySha256": "ce82e1865ab25ac97b682c40a9072990942021eaa5f15a348a58a6bc6ccf6e42",
+      "tags": {
+        "addr:housenumber": "318;320;322",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741782",
+      "centroid": [
+        -122.40367109158002,
+        37.79143387160548
+      ],
+      "approximateAreaM2": 107.25,
+      "geometrySha256": "00e6352de20bc4eac7cf87ba9e21401eacad7d9444e57928735cda4b817a3c88",
+      "tags": {
+        "building": "retail",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741783",
+      "centroid": [
+        -122.40363583371226,
+        37.79132716465487
+      ],
+      "approximateAreaM2": 296.21,
+      "geometrySha256": "9d54259a330693e38a66eb152b8e60164579a096d186405d2c0b42a1741bc83a",
+      "tags": {
+        "building": "retail",
+        "height": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741784",
+      "centroid": [
+        -122.40397150793835,
+        37.79140277249556
+      ],
+      "approximateAreaM2": 112.28,
+      "geometrySha256": "3626e766b6a3cd1c429155b44fd0032a7335784b887a749f33203262b93cc180",
+      "tags": {
+        "addr:housenumber": "342;344",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "building:levels": "4",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148741785",
+      "centroid": [
+        -122.40398888530959,
+        37.79148507790542
+      ],
+      "approximateAreaM2": 216.94,
+      "geometrySha256": "d77ce113ea33857205573b2c97a30a1fe4cd6a2a4fbb77b9a95e99251ebe8a1a",
+      "tags": {
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/2013691",
+      "centroid": [
+        -122.40275813714199,
+        37.787651218544816
+      ],
+      "approximateAreaM2": 1761.65,
+      "geometrySha256": "71b8505a0b4dda91ebb2c37fdb126590e4731e939b738856723e5ac0e4f05c40",
+      "tags": {
+        "building": "yes",
+        "height": "36"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149335979",
+      "centroid": [
+        -122.4039717119929,
+        37.787671902124224
+      ],
+      "approximateAreaM2": 428.82,
+      "geometrySha256": "3e4aa06a3f566cd3d15f09c4d9c69ff510c7b0539ec1cd3654b7d7bf94dad66a",
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "47",
+        "start_date": "2009"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149335982",
+      "centroid": [
+        -122.40415266439801,
+        37.787725319725354
+      ],
+      "approximateAreaM2": 191.84,
+      "geometrySha256": "fbbc21991e98d3484f4222ebc4e5641cc1b928c76e9e4b6bfdf7abac93f8f245",
+      "tags": {
+        "building": "yes",
+        "height": "42"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149335987",
+      "centroid": [
+        -122.40381232649486,
+        37.787747555689315
+      ],
+      "approximateAreaM2": 433.61,
+      "geometrySha256": "94b095ca15d22305a95c6a068c9282ad82094f9cb8b345eadc90f1cbfd042254",
+      "tags": {
+        "addr:housenumber": "700",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "height": "47",
+        "start_date": "1902"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149335990",
+      "centroid": [
+        -122.40408130431264,
+        37.78755195077911
+      ],
+      "approximateAreaM2": 367.49,
+      "geometrySha256": "677330a959adced6aca7d23d549fcd85087c46064339ade761c45dc0c46d7f75",
+      "tags": {
+        "addr:housenumber": "720",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "height": "42"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149335991",
+      "centroid": [
+        -122.40472739044472,
+        37.78752787429222
+      ],
+      "approximateAreaM2": 1290.02,
+      "geometrySha256": "bbd81d5f4b7a33dc1271ad1059fe78447d57e9bcd2e658fcd9284d8170dd405e",
+      "tags": {
+        "building": "commercial",
+        "building:levels": "8",
+        "height": "43",
+        "name": "I. Magnin & Co. Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149757915",
+      "centroid": [
+        -122.40496141532114,
+        37.78842667209608
+      ],
+      "approximateAreaM2": 209.99,
+      "geometrySha256": "50d78f5bfc976396613018d35a1db17c3e89da3dce255ee3477c97e59adbfaad",
+      "tags": {
+        "addr:housenumber": "164;166",
+        "addr:street": "Grant Avenue",
+        "building": "yes",
+        "height": "16"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149757916",
+      "centroid": [
+        -122.40457252455329,
+        37.78852974373998
+      ],
+      "approximateAreaM2": 676.43,
+      "geometrySha256": "efcbab88301be2fea42614599a7de79912d91a6e072579e00bc11b8aca1f98d6",
+      "tags": {
+        "building": "yes",
+        "height": "25"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149757917",
+      "centroid": [
+        -122.40429814999999,
+        37.788565600000005
+      ],
+      "approximateAreaM2": 1137.92,
+      "geometrySha256": "ba07e17086b41ab57d9730d7ca6fa3cd6f9639c9510a8b1814ec9891ed53482e",
+      "tags": {
+        "building": "yes",
+        "height": "28"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149757918",
+      "centroid": [
+        -122.40384252757946,
+        37.78859517855325
+      ],
+      "approximateAreaM2": 113.73,
+      "geometrySha256": "6df4d1861d7b334916d486c76106fc6d0aa504bffffbe799e503b7f7ceae17ca",
+      "tags": {
+        "addr:housenumber": "49",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "34"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149757919",
+      "centroid": [
+        -122.40498939999999,
+        37.788561099999995
+      ],
+      "approximateAreaM2": 329.47,
+      "geometrySha256": "045b62e822207f17b724f1ef8335749b3c4fd73dcb85c423da9825b4de1dfc2d",
+      "tags": {
+        "building": "yes",
+        "height": "28"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149757920",
+      "centroid": [
+        -122.40408312308404,
+        37.78862510776413
+      ],
+      "approximateAreaM2": 289.82,
+      "geometrySha256": "d658a129918285042d66abce9d44797d360bcb42279948d596a6d2d8deddf534",
+      "tags": {
+        "building": "yes",
+        "height": "28"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149757921",
+      "centroid": [
+        -122.4054274954803,
+        37.788422329735
+      ],
+      "approximateAreaM2": 735.27,
+      "geometrySha256": "5a6685b7cffce0b775b9165522f532ac3555c6130b0a37967c6f9fb2773974c7",
+      "tags": {
+        "addr:housenumber": "195;199",
+        "addr:street": "Grant Avenue",
+        "building": "yes",
+        "height": "57"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149757922",
+      "centroid": [
+        -122.40478413163468,
+        37.788502130462504
+      ],
+      "approximateAreaM2": 572.5,
+      "geometrySha256": "7955cb31d3f740dd8c80f71c838699cbdbe1cbe99d0ee0cc8414659b1e583644",
+      "tags": {
+        "building": "yes",
+        "height": "39"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149757923",
+      "centroid": [
+        -122.40390702314522,
+        37.788509083630665
+      ],
+      "approximateAreaM2": 365.16,
+      "geometrySha256": "0d285bcaf12586a44f1a6c4c4e6b5484cd79fc214ce855b8f580a8bacdb9d4c6",
+      "tags": {
+        "addr:housenumber": "45;47",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "34"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149757924",
+      "centroid": [
+        -122.40390077724075,
+        37.78870425869384
+      ],
+      "approximateAreaM2": 397.91,
+      "geometrySha256": "5ea3b224010623c33fdf8f10e5dba54432b90c8f80a6256b452a2e97aadcb0fc",
+      "tags": {
+        "addr:housenumber": "101",
+        "addr:street": "Post Street",
+        "building": "yes",
+        "height": "16"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149758043",
+      "centroid": [
+        -122.40494407374386,
+        37.788343578953196
+      ],
+      "approximateAreaM2": 123.5,
+      "geometrySha256": "c1894f27fd9d9d36f99e9f1383d6cdf1900976cf6e7d94094b737e288198247e",
+      "tags": {
+        "addr:housenumber": "140",
+        "addr:street": "Grant Avenue",
+        "building": "yes",
+        "height": "15"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149840693",
+      "centroid": [
+        -122.39959108660615,
+        37.789545151566514
+      ],
+      "approximateAreaM2": 233.62,
+      "geometrySha256": "b9cbe2480ee67df5bc54520fb6f7cd13de2149c6de779b4fe06c73f2faedc31e",
+      "tags": {
+        "addr:housenumber": "55",
+        "addr:street": "Stevenson Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149840694",
+      "centroid": [
+        -122.39973460962547,
+        37.78934362012119
+      ],
+      "approximateAreaM2": 1636.4,
+      "geometrySha256": "dfded79ebe42a8c537e392060d8d320bc3cc3bbe0cddb33806935db89e9e25c6",
+      "tags": {
+        "building": "yes",
+        "height": "103",
+        "layer": "1",
+        "name": "Stevenson Place"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149840695",
+      "centroid": [
+        -122.40003176426988,
+        37.789211696505134
+      ],
+      "approximateAreaM2": 318.56,
+      "geometrySha256": "5e15749d3facf7dddb832d27722938fd3cdde9da772b414c1e30cf571e52f11b",
+      "tags": {
+        "addr:housenumber": "79",
+        "addr:street": "Stevenson Street",
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149840696",
+      "centroid": [
+        -122.4001663965347,
+        37.78910557309263
+      ],
+      "approximateAreaM2": 498.78,
+      "geometrySha256": "eb6e93b48c4d7ea403f04d47df0ccf3c0f799a5847a883564ef943cb9286de41",
+      "tags": {
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149840697",
+      "centroid": [
+        -122.39975939257315,
+        37.78985438850302
+      ],
+      "approximateAreaM2": 999.39,
+      "geometrySha256": "05298f1a402defb06131c4a121fd463a094dc3e6a70c79b482c1b9913fe9861d",
+      "tags": {
+        "building": "yes",
+        "building:levels": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149840698",
+      "centroid": [
+        -122.3999490187226,
+        37.78899570815841
+      ],
+      "approximateAreaM2": 259.74,
+      "geometrySha256": "0a944512624ed8f9bc97504b37224f914fcfe14368f8fa8ff3858d18b2a37026",
+      "tags": {
+        "addr:housenumber": "96",
+        "addr:street": "Jessie Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151183777",
+      "centroid": [
+        -122.40365112460887,
+        37.787800123305686
+      ],
+      "approximateAreaM2": 92.41,
+      "geometrySha256": "7d6c181b78c09e98c2407901041cc8c0251d5c19a730f3d3bd9967f5cfe80ee5",
+      "tags": {
+        "addr:street": "Market Street",
+        "building": "yes",
+        "height": "47",
+        "start_date": "1964"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151185873",
+      "centroid": [
+        -122.40367088048605,
+        37.791600747672334
+      ],
+      "approximateAreaM2": 193.91,
+      "geometrySha256": "ef64dbfd8fe03e5d02fbdaea05b96602bcf30ce00eb0e9d37d748e43076ff2e4",
+      "tags": {
+        "addr:housenumber": "471;473;475",
+        "addr:street": "Pine Street",
+        "building": "yes",
+        "height": "19"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151185875",
+      "centroid": [
+        -122.40333665777095,
+        37.79100981143122
+      ],
+      "approximateAreaM2": 212.78,
+      "geometrySha256": "a365a06add96c49c2df995bc1a8a0e0d7eedce8eb0f092792329bab63bcd9248",
+      "tags": {
+        "addr:housenumber": "350",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "16",
+        "name": "San Francisco Curb Exchange Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151185876",
+      "centroid": [
+        -122.4033117583409,
+        37.791352355717905
+      ],
+      "approximateAreaM2": 3082.71,
+      "geometrySha256": "d9636133b5e95ce76eb6f4d39b60a2800f4a322f14ad668356eb4beba6e00e57",
+      "tags": {
+        "addr:housenumber": "350",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "building:levels": "19",
+        "name": "350 Bush St."
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151195270",
+      "centroid": [
+        -122.40362464933413,
+        37.79049966524381
+      ],
+      "approximateAreaM2": 933.79,
+      "geometrySha256": "137f6e07caea801aec0e2468f38fb5f398ab37540e4dd0863db8c24f98e6f8f2",
+      "tags": {
+        "building": "yes",
+        "height": "21"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151195272",
+      "centroid": [
+        -122.40379828788686,
+        37.790396478461645
+      ],
+      "approximateAreaM2": 143.28,
+      "geometrySha256": "8505e57d940f2b11b7093f3db24888ddb3742dd4a6224a253547d60643de5a25",
+      "tags": {
+        "addr:housenumber": "240;244",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "36"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151195273",
+      "centroid": [
+        -122.40282502911491,
+        37.79015421591763
+      ],
+      "approximateAreaM2": 157.0,
+      "geometrySha256": "2973f50547f7add4cd07cdc6b58abef1fd450a8850c892376e0e5da0af3066b5",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151195275",
+      "centroid": [
+        -122.4037851,
+        37.79059845
+      ],
+      "approximateAreaM2": 150.72,
+      "geometrySha256": "50229a461e31ef8bcf4ed9880159cc2e42dcd86bb507117faaebca3a57bfbdd6",
+      "tags": {
+        "addr:housenumber": "260",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151195276",
+      "centroid": [
+        -122.40337869728171,
+        37.790050889048594
+      ],
+      "approximateAreaM2": 584.61,
+      "geometrySha256": "bc312d950b8049fab8c9ad26eb129af3451609a085c82fb9c3abec1d347bfa64",
+      "tags": {
+        "addr:housenumber": "154;160;168;170;176",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "26"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151195278",
+      "centroid": [
+        -122.40379756535316,
+        37.79066312343555
+      ],
+      "approximateAreaM2": 162.63,
+      "geometrySha256": "551af3f02196fe71532c239667560b54a2e8848e4a32fdd7e61fdee420bb8391",
+      "tags": {
+        "building": "yes",
+        "height": "30"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151195280",
+      "centroid": [
+        -122.40366861114734,
+        37.79001367235196
+      ],
+      "approximateAreaM2": 425.08,
+      "geometrySha256": "84f9ebb2b78face39d08ce5e0511e01e851a3ac74f3549c7681e075d8cbf0e85",
+      "tags": {
+        "addr:housenumber": "200;220",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "19"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151195282",
+      "centroid": [
+        -122.40273521415766,
+        37.790213473813516
+      ],
+      "approximateAreaM2": 519.97,
+      "geometrySha256": "8a751f8d35f5f6427c0d13ff38fed9a226fd14ce073437843e416c9b3ea5d715",
+      "tags": {
+        "addr:housenumber": "108;110",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "39"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151195285",
+      "centroid": [
+        -122.40354822243586,
+        37.79019766365021
+      ],
+      "approximateAreaM2": 884.88,
+      "geometrySha256": "7cc681c0f25e21cb361f3f6d69f433889e02f04a16e7e215b5a9a6e19668240c",
+      "tags": {
+        "addr:housenumber": "222",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "building:levels": "10",
+        "height": "42"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151195286",
+      "centroid": [
+        -122.40306057202162,
+        37.790214654605556
+      ],
+      "approximateAreaM2": 1491.88,
+      "geometrySha256": "7b0de793c759b63a1df76fd7e3418bcc2114f535eb150929403d4cba903e2857",
+      "tags": {
+        "addr:housenumber": "130-150",
+        "addr:street": "Sutter Street",
+        "building": "office",
+        "height": "30",
+        "name": "Hallidie Building",
+        "tourism": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151683977",
+      "centroid": [
+        -122.4043813,
+        37.791331299999996
+      ],
+      "approximateAreaM2": 338.56,
+      "geometrySha256": "8fb0d86804291d18ce834197fbc40cf210960a3e364968700b0eda798865ae48",
+      "tags": {
+        "building": "yes",
+        "height": "30"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151683978",
+      "centroid": [
+        -122.40434782755538,
+        37.79116185551575
+      ],
+      "approximateAreaM2": 138.48,
+      "geometrySha256": "4f473bc36beb6b9a9ede4b3258024d221b23d32413509eb805fea9e68776fd87",
+      "tags": {
+        "addr:housenumber": "325;327;329",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151683979",
+      "centroid": [
+        -122.40441915,
+        37.791523
+      ],
+      "approximateAreaM2": 201.16,
+      "geometrySha256": "09e9df8a1460f2941ba47653aceae0faf81daedcc089e50ef5d9cdad193ac6e6",
+      "tags": {
+        "addr:housenumber": "353;355;357;359",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151683980",
+      "centroid": [
+        -122.40434576687551,
+        37.79107561559212
+      ],
+      "approximateAreaM2": 119.89,
+      "geometrySha256": "5807e0cb473537faaeeaa28c7b3ea8210095a70eacad81389ff85e4b53f99e09",
+      "tags": {
+        "addr:housenumber": "321;323",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151683981",
+      "centroid": [
+        -122.40433249703501,
+        37.79100831020272
+      ],
+      "approximateAreaM2": 109.26,
+      "geometrySha256": "0b2dae98757e494f5ddc237b61ad49cc2f545ae9afc8c01ededec790a1bea9f7",
+      "tags": {
+        "addr:housenumber": "315;319",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/172250599",
+      "centroid": [
+        -122.40496973286466,
+        37.788935027180536
+      ],
+      "approximateAreaM2": 779.3,
+      "geometrySha256": "106c581d27b47ba186492d13363fabdeb32906be87d039a19b5b9c1e6ad0ddb4",
+      "tags": {
+        "building": "yes",
+        "height": "22"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/172250600",
+      "centroid": [
+        -122.40504764702612,
+        37.789136557641434
+      ],
+      "approximateAreaM2": 455.66,
+      "geometrySha256": "787d8cf2cf7b72fe49c0149c63fab19b9ea166660e22350301c5a81f6e722ba1",
+      "tags": {
+        "addr:housenumber": "220;222;224;228;288",
+        "addr:street": "Grant Avenue",
+        "building": "yes",
+        "height": "25"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/172250614",
+      "centroid": [
+        -122.40464071641156,
+        37.78907496432436
+      ],
+      "approximateAreaM2": 1368.26,
+      "geometrySha256": "19cb524fcb1729be59bd685fd5926be554a7d1d33b5eabb8433aa2f43f1cc48e",
+      "tags": {
+        "addr:housenumber": "150",
+        "addr:street": "Post Street",
+        "building": "yes",
+        "height": "32"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255716896",
+      "centroid": [
+        -122.4040703,
+        37.7892348
+      ],
+      "approximateAreaM2": 637.9,
+      "geometrySha256": "222964131b69129af9a5f9da68518edcc4da2c9b6539beeebf4729c0baf17523",
+      "tags": {
+        "addr:housenumber": "123;125;127;133",
+        "addr:street": "Kearny Street",
+        "building": "commercial",
+        "height": "22"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255716897",
+      "centroid": [
+        -122.40403279899945,
+        37.78905348131329
+      ],
+      "approximateAreaM2": 711.74,
+      "geometrySha256": "b0372b9ff27069bd5a9275636cfa031e1d5fa236914a4156964cb8d613fb99d9",
+      "tags": {
+        "addr:housenumber": "100",
+        "addr:street": "Kearny Street",
+        "building": "commercial",
+        "height": "19"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/255716898",
+      "centroid": [
+        -122.40432466502683,
+        37.78910507470171
+      ],
+      "approximateAreaM2": 664.09,
+      "geometrySha256": "c394a0ab07452ef2c16439db49147373be9850718249fcd4ff1f62d848a37afd",
+      "tags": {
+        "addr:housenumber": "126",
+        "addr:street": "Post Street",
+        "building": "commercial",
+        "height": "28"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256037010",
+      "centroid": [
+        -122.40528078027627,
+        37.78753227093516
+      ],
+      "approximateAreaM2": 193.31,
+      "geometrySha256": "0e3625839443032d04e6f20b57e1093871f6bba2229d6800eb9b6c8afc14df88",
+      "tags": {
+        "addr:housenumber": "59",
+        "addr:street": "Grant Avenue",
+        "building": "yes",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256066230",
+      "centroid": [
+        -122.40130048887906,
+        37.79182837652883
+      ],
+      "approximateAreaM2": 1022.36,
+      "geometrySha256": "dfc9ec90ab58545086a1934663ce7f57a5690b643ba472c39d688123f72718c0",
+      "tags": {
+        "addr:housenumber": "301",
+        "addr:street": "Pine Street",
+        "building": "yes",
+        "height": "16",
+        "name": "San Francisco Pacific Exchange Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256066232",
+      "centroid": [
+        -122.40130266437828,
+        37.791421395325074
+      ],
+      "approximateAreaM2": 591.34,
+      "geometrySha256": "6940480ed9cd957c8dad7fdf4f89b62cf0faefca2833f09cd770999e5daea5a1",
+      "tags": {
+        "addr:housenumber": "220",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "building:levels": "22",
+        "height": "92",
+        "name": "Mills Tower"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256066233",
+      "centroid": [
+        -122.40106540191329,
+        37.7914532324144
+      ],
+      "approximateAreaM2": 892.0,
+      "geometrySha256": "fb290ab087565d70910683ae037ec0d4112b58fad786eb1cf76aaba4fa3317fb",
+      "tags": {
+        "building": "yes",
+        "building:levels": "14",
+        "height": "53",
+        "name": "115 Sansome Street"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256066239",
+      "centroid": [
+        -122.40171187886203,
+        37.7917725674344
+      ],
+      "approximateAreaM2": 472.11,
+      "geometrySha256": "b80cb5596d73c833f7273a5fcca731099c56ed5b187b3582a381ae2ccca9dea3",
+      "tags": {
+        "addr:housenumber": "333",
+        "addr:street": "Pine Street",
+        "building": "yes",
+        "height": "22"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256066241",
+      "centroid": [
+        -122.40126271711044,
+        37.79167011821041
+      ],
+      "approximateAreaM2": 495.22,
+      "geometrySha256": "aa7299c09b6db1d8084cbb1bf6c8d7afc328a56d4493c88b7441aa5982707de1",
+      "tags": {
+        "addr:housenumber": "155",
+        "addr:street": "Sansome Street",
+        "building": "yes",
+        "building:levels": "11",
+        "height": "55",
+        "name": "Stock Exchange Tower"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256066242",
+      "centroid": [
+        -122.40229499360504,
+        37.79170093249091
+      ],
+      "approximateAreaM2": 802.34,
+      "geometrySha256": "ee05652efcec10860979baefeec67ddcbe6e68f3fb3041691c95814d4b9693ca",
+      "tags": {
+        "building": "yes",
+        "building:levels": "16",
+        "height": "68",
+        "name": "250 Montgomery"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256076599",
+      "centroid": [
+        -122.40486355568592,
+        37.791002268783885
+      ],
+      "approximateAreaM2": 2326.59,
+      "geometrySha256": "f6ca7d6249f6c532bb49e0e2d76b414d6e55874e66ebb9601911378be7204064",
+      "tags": {
+        "addr:housenumber": "430",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "32",
+        "name": "AT&T"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256076601",
+      "centroid": [
+        -122.4045495,
+        37.790883
+      ],
+      "approximateAreaM2": 135.49,
+      "geometrySha256": "7db7299698acc0c9b02a6637d7614f4511cc0aa288ea168eb021f4cae42dc3a9",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256076607",
+      "centroid": [
+        -122.40502040017657,
+        37.79137938426457
+      ],
+      "approximateAreaM2": 1616.39,
+      "geometrySha256": "f13ce646411819afeb7227a11ac8b49bb4fd4ed9c60e982b6df4cde89ea35422",
+      "tags": {
+        "addr:housenumber": "555",
+        "addr:street": "Pine Street",
+        "building": "yes",
+        "building:levels": "16",
+        "height": "90"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256076609",
+      "centroid": [
+        -122.4045506699867,
+        37.791135250143455
+      ],
+      "approximateAreaM2": 821.91,
+      "geometrySha256": "7746a0e2a788d426a9386c72502d222dbe8b917e57ba570a38eb3899a176f6ac",
+      "tags": {
+        "addr:housenumber": "410",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "15",
+        "name": "Academy of Art University - School of Fine Art Sculpture"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256917327",
+      "centroid": [
+        -122.4054828091477,
+        37.7879852908602
+      ],
+      "approximateAreaM2": 1291.23,
+      "geometrySha256": "b3e6ea1a6e18b13a5316440076ec3807851c95b4e82a31364f37d9708a87c607",
+      "tags": {
+        "building": "commercial",
+        "height": "25"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260279401",
+      "centroid": [
+        -122.40543899618379,
+        37.7907956888169
+      ],
+      "approximateAreaM2": 477.34,
+      "geometrySha256": "c48568bcbbb1f912ed1ca0eab5640e5b915504b46123255b11fe731dfbebfe1b",
+      "tags": {
+        "addr:housenumber": "400;406;408;410;412;414",
+        "addr:street": "Grant Avenue",
+        "building": "retail",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260279402",
+      "centroid": [
+        -122.40544666186751,
+        37.79102587973276
+      ],
+      "approximateAreaM2": 238.75,
+      "geometrySha256": "2a53b52eacda10d26532d026582bc4fec1b3406bb9d23c5557fbda0c9c075c90",
+      "tags": {
+        "addr:housenumber": "430",
+        "addr:street": "Grant Avenue",
+        "building": "yes",
+        "height": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260279403",
+      "centroid": [
+        -122.40512768723391,
+        37.790878866629335
+      ],
+      "approximateAreaM2": 277.59,
+      "geometrySha256": "82c2d0f6b7d7f510a3c678c83b8e6d93524e0cb3d4cd06a7317469ff71f4fedb",
+      "tags": {
+        "addr:housenumber": "460",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260279404",
+      "centroid": [
+        -122.40525083078329,
+        37.79087290870042
+      ],
+      "approximateAreaM2": 475.6,
+      "geometrySha256": "d417b95d41569af466ae13bd402c83d1833bc8b0a89e40901b4fdf9721a8c060",
+      "tags": {
+        "addr:housenumber": "466",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "31",
+        "name": "Orchard Garden Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260279405",
+      "centroid": [
+        -122.4054479647059,
+        37.79094292151117
+      ],
+      "approximateAreaM2": 197.01,
+      "geometrySha256": "2ac639588242a1377c5f3ef898bb367c86c89d76c08da9b61e6bf4e52b85ce9f",
+      "tags": {
+        "addr:housenumber": "420",
+        "addr:street": "Grant Avenue",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260280326",
+      "centroid": [
+        -122.40451190689714,
+        37.790031886142955
+      ],
+      "approximateAreaM2": 1409.92,
+      "geometrySha256": "0f46786720b7e7cb6b164337d6950cb3bf56a9258ab476bb026eaef50f763369",
+      "tags": {
+        "addr:housenumber": "222",
+        "addr:street": "Sutter Street",
+        "building": "office",
+        "building:levels": "8",
+        "height": "42",
+        "name": "W&J Sloane Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260280327",
+      "centroid": [
+        -122.40450663869298,
+        37.79044790203557
+      ],
+      "approximateAreaM2": 656.81,
+      "geometrySha256": "fb16fb44eca9b58133ad9091c24466f82f0b3b73a0a6b086dbb79831e2e843a1",
+      "tags": {
+        "building": "yes",
+        "height": "21"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260280328",
+      "centroid": [
+        -122.40413864992611,
+        37.790032419128956
+      ],
+      "approximateAreaM2": 126.71,
+      "geometrySha256": "7ef9af6b515ac1561de4fc913f9aab984f8836c390ffe9011aaddacf0d76fdbc",
+      "tags": {
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260280329",
+      "centroid": [
+        -122.40419717209875,
+        37.79032039646108
+      ],
+      "approximateAreaM2": 202.57,
+      "geometrySha256": "7365a3474633745d042094fa786ebe9b1bb791b5622634a60772661f96495ac8",
+      "tags": {
+        "addr:housenumber": "237;239;241",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260280330",
+      "centroid": [
+        -122.40412449151933,
+        37.78994749056113
+      ],
+      "approximateAreaM2": 239.15,
+      "geometrySha256": "3958e286c80bcf894c4b9fefae57a6993876a7e0d2e9f7a650bdd4dce1fc7135",
+      "tags": {
+        "building": "yes",
+        "height": "26"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260280331",
+      "centroid": [
+        -122.40415142477477,
+        37.79009737968269
+      ],
+      "approximateAreaM2": 149.66,
+      "geometrySha256": "e5ba55cb239fce201c0762ee351c56c4b1eb1277e6755db9a8d6f5a1ab905560",
+      "tags": {
+        "addr:housenumber": "215;217",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260280332",
+      "centroid": [
+        -122.4042177804715,
+        37.790417897955194
+      ],
+      "approximateAreaM2": 206.58,
+      "geometrySha256": "f75b7799fce50da9f538fc256cebd50ee65b174558e18800a0a71d1700a2a417",
+      "tags": {
+        "addr:housenumber": "243;245",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260280333",
+      "centroid": [
+        -122.40417110507816,
+        37.79016909619795
+      ],
+      "approximateAreaM2": 156.59,
+      "geometrySha256": "1829d39f8555b4539af20875360d1cc13b846f23730de2d054a22c89f11d00e9",
+      "tags": {
+        "addr:housenumber": "219;225",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "20"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260280334",
+      "centroid": [
+        -122.40424734162809,
+        37.79055742804463
+      ],
+      "approximateAreaM2": 399.82,
+      "geometrySha256": "d1fe0446fbdb95fa92d63574ac2e8fbe42b05b3971a7adb764a1494d7b63f609",
+      "tags": {
+        "building": "yes",
+        "height": "34"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260280335",
+      "centroid": [
+        -122.40417910679841,
+        37.790239507524916
+      ],
+      "approximateAreaM2": 137.98,
+      "geometrySha256": "8af8f2ec4e1795455877c487a84fd05bf79a1cb11fa64659cdba498317d596af",
+      "tags": {
+        "addr:housenumber": "227;229;231",
+        "addr:street": "Kearny Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260280336",
+      "centroid": [
+        -122.40466574452903,
+        37.790402814110415
+      ],
+      "approximateAreaM2": 328.65,
+      "geometrySha256": "c8f4b5f4fd8edd156fc5566dbcb5302c383dbe98443ce4860f8fa048d1f18ffd",
+      "tags": {
+        "addr:housenumber": "429;431",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260282389",
+      "centroid": [
+        -122.40048843288825,
+        37.79149807771649
+      ],
+      "approximateAreaM2": 1458.51,
+      "geometrySha256": "4ea055aee71dfdfaf30effa3701cf8da4e4de812f4992914734a27b766df601c",
+      "tags": {
+        "addr:housenumber": "100",
+        "addr:street": "Sansome Street",
+        "building": "yes",
+        "building:levels": "14",
+        "height": "58",
+        "name": "Adam Grant Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260282390",
+      "centroid": [
+        -122.39998015105797,
+        37.79157150307181
+      ],
+      "approximateAreaM2": 1548.95,
+      "geometrySha256": "dded6c474181049b9e51a8d5abb3b24d3053a337179ea7f6c1ffe66556ecc116",
+      "tags": {
+        "addr:housenumber": "100",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "building:levels": "28",
+        "height": "115.22",
+        "name": "Shell Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260282391",
+      "centroid": [
+        -122.39998654160189,
+        37.79182670289402
+      ],
+      "approximateAreaM2": 429.84,
+      "geometrySha256": "f711d185d8d38a174e0c00308f48b11029b5bad4ea8dad15bea42826a4714e8d",
+      "tags": {
+        "addr:housenumber": "65;75",
+        "addr:street": "Battery Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260282393",
+      "centroid": [
+        -122.40001069342291,
+        37.79195199472409
+      ],
+      "approximateAreaM2": 410.93,
+      "geometrySha256": "86151829d070243a0d3b2fe29407f0ce41f2ada0d0d836b7627f546cf8b685ea",
+      "tags": {
+        "addr:housenumber": "77",
+        "addr:street": "Battery Street",
+        "building": "yes",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260282396",
+      "centroid": [
+        -122.40030231302298,
+        37.791911291471216
+      ],
+      "approximateAreaM2": 915.31,
+      "geometrySha256": "be46729cf610e2561ab44dea62335624abff079ef477757535200723c2d597f3",
+      "tags": {
+        "addr:housenumber": "235",
+        "addr:street": "Pine Street",
+        "building": "yes",
+        "height": "95"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260282397",
+      "centroid": [
+        -122.40059126334687,
+        37.79174201380215
+      ],
+      "approximateAreaM2": 358.66,
+      "geometrySha256": "392328123e2786b5e1d6be31ea61c94fc72d821ff5685d83bbdc0ec100e888ef",
+      "tags": {
+        "addr:housenumber": "140;142",
+        "addr:street": "Sansome Street",
+        "building": "yes",
+        "height": "28"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260282398",
+      "centroid": [
+        -122.40020643248067,
+        37.791540801248004
+      ],
+      "approximateAreaM2": 138.39,
+      "geometrySha256": "14f31fe2937a6f281843cd7cb3096c34bff5501059a6d6f3dbe8bcdbd222b047",
+      "tags": {
+        "addr:housenumber": "130",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "building:levels": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260282401",
+      "centroid": [
+        -122.40061253169674,
+        37.79193252196763
+      ],
+      "approximateAreaM2": 886.33,
+      "geometrySha256": "452d4aa9585eb458ab7a2f8c38e4fa886e8ca18f87f2cff5a45e70010bc101ef",
+      "tags": {
+        "addr:housenumber": "160;180",
+        "addr:street": "Sansome Street",
+        "building": "yes",
+        "height": "75"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/3492808",
+      "centroid": [
+        -122.40188296883139,
+        37.79135998694395
+      ],
+      "approximateAreaM2": 3158.57,
+      "geometrySha256": "425a5225b3c636cc29a4639e4126ca05a972854d464330d5424d55567dcb0f3a",
+      "tags": {
+        "building": "yes",
+        "building:levels": "10",
+        "height": "47",
+        "name": "Mills Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/3492880",
+      "centroid": [
+        -122.40334734048876,
+        37.788687759982736
+      ],
+      "approximateAreaM2": 1055.41,
+      "geometrySha256": "8194feb57dc8fe65b9582b29545964946db160162e3be41e052e66acdf43dfa7",
+      "tags": {
+        "building": "office",
+        "height": "97"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/3492933",
+      "centroid": [
+        -122.40192984503686,
+        37.78795784603555
+      ],
+      "approximateAreaM2": 7656.55,
+      "geometrySha256": "43cd7c53100ca03f58f0ed95d71a703a8c6a006d9001362d3f85f0eade567be1",
+      "tags": {
+        "addr:housenumber": "2",
+        "addr:street": "New Montgomery Street",
+        "building": "commercial",
+        "building:levels": "7",
+        "height": "37",
+        "name": "Palace Hotel",
+        "start_date": "1875",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260318172",
+      "centroid": [
+        -122.40055493235319,
+        37.789401377240424
+      ],
+      "approximateAreaM2": 666.27,
+      "geometrySha256": "8181c724c07237c74877ebceb1a346d206bec1287e9a9e68c03e3d912bf9bc87",
+      "tags": {
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/3493148",
+      "centroid": [
+        -122.40056406128122,
+        37.78790570536639
+      ],
+      "approximateAreaM2": 1795.72,
+      "geometrySha256": "973638e8cf3f42f5813f417f4083fce7a566412a6cc8dc0ba397b3fe7ea049b5",
+      "tags": {
+        "addr:housenumber": "79",
+        "addr:street": "New Montgomery Street",
+        "building": "yes",
+        "name": "Academy of Art University - Academy Resource Center"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/332372778",
+      "centroid": [
+        -122.40504277173754,
+        37.79046558242112
+      ],
+      "approximateAreaM2": 231.63,
+      "geometrySha256": "61d5056d3b50dfeed56707a279c3fa17a7c61823845bedb95d98fbfda66ff26c",
+      "tags": {
+        "addr:housenumber": "453",
+        "addr:street": "Bush Street",
+        "amenity": "restaurant",
+        "building": "yes",
+        "height": "5",
+        "name": "Le Central"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/332520725",
+      "centroid": [
+        -122.40529465000002,
+        37.78760455
+      ],
+      "approximateAreaM2": 194.55,
+      "geometrySha256": "e104ae19136cbc84ad5cbd7bc7e960858ca0eef0d4bc0b51f715e64ec8d78a8a",
+      "tags": {
+        "addr:housenumber": "101;103;107;109;111",
+        "addr:street": "Geary Street",
+        "building": "yes",
+        "height": "19"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/333812662",
+      "centroid": [
+        -122.40521550150446,
+        37.78993422889085
+      ],
+      "approximateAreaM2": 986.87,
+      "geometrySha256": "57397fa5fcf7db9bfdabcf52068890b998f6701f3d0fda172482226b70dba2e3",
+      "tags": {
+        "building": "commercial",
+        "building:levels": "6",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/333814179",
+      "centroid": [
+        -122.40502863704961,
+        37.789858300408156
+      ],
+      "approximateAreaM2": 160.92,
+      "geometrySha256": "71106e57c79a7bbbfd3b04962df02138736e8f150e2fc7920fed3f40bbbfbd4f",
+      "tags": {
+        "addr:housenumber": "266;270;280",
+        "addr:street": "Sutter Street",
+        "building": "commercial",
+        "building:levels": "5",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/333814487",
+      "centroid": [
+        -122.40492364612201,
+        37.7898779497876
+      ],
+      "approximateAreaM2": 180.12,
+      "geometrySha256": "d8a73da61c83a15d8400d34315715bbbbcf4729229dc548a670b29a949156d18",
+      "tags": {
+        "addr:housenumber": "256;262",
+        "addr:street": "Sutter Street",
+        "building": "commercial",
+        "building:levels": "7",
+        "height": "29"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/333814736",
+      "centroid": [
+        -122.40484634465162,
+        37.78999440261169
+      ],
+      "approximateAreaM2": 831.85,
+      "geometrySha256": "7ee92d0233d22a7ce989a5a4093578b3b3773fa5e5bdbeae4304f7db10e90eac",
+      "tags": {
+        "addr:housenumber": "246;248;250",
+        "addr:street": "Sutter Street",
+        "building": "commercial",
+        "building:levels": "7",
+        "height": "25"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/333823795",
+      "centroid": [
+        -122.40407992759471,
+        37.78963960515734
+      ],
+      "approximateAreaM2": 353.1,
+      "geometrySha256": "23504a0c80060423e380533b76bb7e8aa93e203b0e9ae6a0ce43f552e4714933",
+      "tags": {
+        "addr:housenumber": "153",
+        "addr:street": "Kearny Street",
+        "building": "commercial",
+        "building:levels": "7",
+        "height": "39"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/333827281",
+      "centroid": [
+        -122.40478611558895,
+        37.78943551115585
+      ],
+      "approximateAreaM2": 3574.49,
+      "geometrySha256": "d7dcdbb0db4cabcf92bcd66d8880a54d414f4816e3d094f54bc9ea3bfbc4bb8d",
+      "tags": {
+        "building": "commercial",
+        "height": "32",
+        "name": "The White House Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/467941178",
+      "centroid": [
+        -122.40464072602337,
+        37.79146233659278
+      ],
+      "approximateAreaM2": 235.6,
+      "geometrySha256": "4a1d958e0a8c7da20fe5054fb0b6cf02e9b79b97b57afee5a27632d74d771f49",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/474341709",
+      "centroid": [
+        -122.40483244746731,
+        37.79040637939924
+      ],
+      "approximateAreaM2": 455.87,
+      "geometrySha256": "b67ab0c4ec2b8bf6a686263e95664701ce648400445cfaf20d88ab22cb444231",
+      "tags": {
+        "addr:housenumber": "447",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "55",
+        "name": "Hotel Des Arts",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/474354577",
+      "centroid": [
+        -122.40429422238583,
+        37.79090814155847
+      ],
+      "approximateAreaM2": 188.06,
+      "geometrySha256": "86beabe77546c604ec8d1ee9a4f8423c3ab083f37d16226efbb01f035a541ba3",
+      "tags": {
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939443823",
+      "centroid": [
+        -122.40333102237335,
+        37.78845695842206
+      ],
+      "approximateAreaM2": 248.16,
+      "geometrySha256": "f07be87a182183ff5ed4e1d8d2878faefcb498683069c0f3f72a16d04f484500",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939466407",
+      "centroid": [
+        -122.40528185,
+        37.787901399999996
+      ],
+      "approximateAreaM2": 224.35,
+      "geometrySha256": "b75ef8ac5b764d9836c434c12a2e6a525cb28dbd9b5b9b043a361423965ec924",
+      "tags": {
+        "building": "commercial",
+        "building:levels": "4"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939492030",
+      "centroid": [
+        -122.40392810911659,
+        37.788114171895536
+      ],
+      "approximateAreaM2": 396.29,
+      "geometrySha256": "956d5152b46f9eab7937fa00ec3e1e9d91816be278039c8f56ec3df05940d277",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/941649434",
+      "centroid": [
+        -122.40168145,
+        37.78864515
+      ],
+      "approximateAreaM2": 524.18,
+      "geometrySha256": "1036c1608719bfdc789106e6c478f7a962a5b673dbb603f0447ecd1497a160b8",
+      "tags": {
+        "building": "yes",
+        "building:levels": "14",
+        "name": "Bank of America Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/941649701",
+      "centroid": [
+        -122.40079162938233,
+        37.789229154677265
+      ],
+      "approximateAreaM2": 1715.72,
+      "geometrySha256": "110b8b9c56c47d57721be3f666fd39d6328bc88be7227cdb55d838eff4f80b57",
+      "tags": {
+        "addr:housenumber": "595",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "building:levels": "28",
+        "height": "125"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/941650783",
+      "centroid": [
+        -122.39960120136327,
+        37.790350903978954
+      ],
+      "approximateAreaM2": 2.67,
+      "geometrySha256": "27b1b156682b26c52a97e98559e552914f974bc254fd10cd7d27f0db12b355c3",
+      "tags": {
+        "building": "yes",
+        "building:material": "metal"
+      },
+      "review": [
+        "Small footprint retained"
+      ]
+    },
+    {
+      "uid": "way/942664247",
+      "centroid": [
+        -122.40254968972687,
+        37.78972579891523
+      ],
+      "approximateAreaM2": 1652.13,
+      "geometrySha256": "e25bae77d64bf065ae8e3ef611b42628e85f09f86a22a190b303ebcba30a4bba",
+      "tags": {
+        "building": "yes",
+        "height": "94",
+        "name": "Hunter-Dulin Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/942665598",
+      "centroid": [
+        -122.40204842465849,
+        37.79052547860891
+      ],
+      "approximateAreaM2": 292.59,
+      "geometrySha256": "014f872ec78d1614d3c73e2faa74e29024fcb85aec3b84c46a6ebca640f9c077",
+      "tags": {
+        "addr:housenumber": "130",
+        "addr:street": "Montgomery Street",
+        "building": "yes",
+        "building:levels": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/942665601",
+      "centroid": [
+        -122.40130938805632,
+        37.79083710122505
+      ],
+      "approximateAreaM2": 3636.13,
+      "geometrySha256": "ced8c8d7742a4c716254a17e21e2b851f05b41f2d49d940374fb9404859ff382",
+      "tags": {
+        "building": "yes",
+        "building:levels": "22",
+        "height": "100",
+        "name": "225 Bush Street"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1010864204",
+      "centroid": [
+        -122.40026205146862,
+        37.7890202077902
+      ],
+      "approximateAreaM2": 99.76,
+      "geometrySha256": "d98d9054c597a1faacbbd0774cf9324d62d6edb1b5c7dc25faee51d0512daf3e",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1020428779",
+      "centroid": [
+        -122.40511947500757,
+        37.7917173717898
+      ],
+      "approximateAreaM2": 53.49,
+      "geometrySha256": "6ccb79c2204ff842587d7bd361bee326f7f055c6b5e20be380499de624072dfe",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1020483120",
+      "centroid": [
+        -122.40447590921771,
+        37.7902564901808
+      ],
+      "approximateAreaM2": 98.54,
+      "geometrySha256": "21d904ebf723e470a10470bbcdd871daf6b596ac3dcfdc9d1cae3fad57573cb0",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1091966780",
+      "centroid": [
+        -122.40332503060294,
+        37.79046438028334
+      ],
+      "approximateAreaM2": 182.33,
+      "geometrySha256": "034f6ffe5f6fcd8fc73f48e134c186f13bf4568152ba3f1c06a40f2880c105a5",
+      "tags": {
+        "building": "yes",
+        "building:levels": "1"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/15336268",
+      "centroid": [
+        -122.39987727213129,
+        37.78844094587106
+      ],
+      "approximateAreaM2": 1582.27,
+      "geometrySha256": "8ebb6fcbef500383bce5cf904373d2c4b49469e58936e0badd98923095a20332",
+      "tags": {
+        "addr:housenumber": "85",
+        "addr:street": "2nd Street",
+        "building": "commercial",
+        "building:levels": "8",
+        "height": "38"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1309156123",
+      "centroid": [
+        -122.4020053787447,
+        37.79174391665779
+      ],
+      "approximateAreaM2": 824.83,
+      "geometrySha256": "c025ffc3f668c9b785181ab3ff3325cd229dafa24de02b1cd7b253205514f365",
+      "tags": {
+        "addr:housenumber": "369",
+        "addr:street": "Pine Street",
+        "building": "yes",
+        "building:levels": "8",
+        "height": "31",
+        "name": "Exchange Block Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1432655283",
+      "centroid": [
+        -122.40414403862253,
+        37.78947362997154
+      ],
+      "approximateAreaM2": 1096.09,
+      "geometrySha256": "24d3d1e972581862555f966a11320cfef454ff6ee4550f52306d9149cd612c7e",
+      "tags": {
+        "addr:housenumber": "141",
+        "addr:street": "Kearny Street",
+        "building": "commercial",
+        "height": "27"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1588844266",
+      "centroid": [
+        -122.40276939999998,
+        37.78788543333334
+      ],
+      "approximateAreaM2": 2.73,
+      "geometrySha256": "565e487a798d929d82bc67d3a47e2a6fcbf11d1b7cd8ed9088078520560d8214",
+      "tags": {
+        "addr:street": "Market Street",
+        "building": "yes",
+        "name": "Precintl Ltd"
+      },
+      "review": [
+        "Small footprint retained"
+      ]
+    }
+  ]
+}

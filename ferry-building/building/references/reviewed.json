@@ -187,6 +187,204 @@
       "observation": "店面细高深色柱、白色分格及装饰石材带，入口凹进街边橱窗框。",
       "cameraView": "近地门厅视角，AGL未知。",
       "cameraHeightAGLM": null
+    },
+    "spear-tower-verified-1": {
+      "title": "Spear Tower – verified exterior photograph",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/spear-tower/2625",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/17400_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Bayward street view identifies the taller white-grid shaft and shorter neighboring tower.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "spear-tower-verified-2": {
+      "title": "Spear Tower – verified exterior photograph",
+      "artistHtml": "Dan Safarik / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/spear-tower/2625",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/46249_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Both flat crowns and the shared low commercial podium are visible.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "spear-tower-verified-3": {
+      "title": "Spear Tower – verified exterior photograph",
+      "artistHtml": "Pi.1415926535",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+      "thumbUrl": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+      "discoveryMode": "visualReview",
+      "observation": "August 2021 Bay Bridge elevated photo distinguishes the two independent white-grid towers, their relative heights and shoreward context.",
+      "cameraView": "Bridge-level camera 37.792044,-122.384560, bearing 292.5°, actual AGL unknown.",
+      "cameraHeightAGLM": null
+    },
+    "steuart-tower-verified-1": {
+      "title": "Steuart Tower – verified exterior photograph",
+      "artistHtml": "Dan Safarik / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/steuart-tower/16109",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/46249_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Both independent towers stand over the same complex.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "steuart-tower-verified-2": {
+      "title": "Steuart Tower – verified exterior photograph",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/steuart-tower/16109",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79118_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Shorter foreground shaft has dark glazing set in pale square frames.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "steuart-tower-verified-3": {
+      "title": "Steuart Tower – verified exterior photograph",
+      "artistHtml": "Pi.1415926535",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+      "thumbUrl": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
+      "discoveryMode": "visualReview",
+      "observation": "August 2021 Bay Bridge elevated photo distinguishes the two independent white-grid towers, their relative heights and shoreward context.",
+      "cameraView": "Bridge-level camera 37.792044,-122.384560, bearing 292.5°, actual AGL unknown.",
+      "cameraHeightAGLM": null
+    },
+    "50-california-street-verified-1": {
+      "title": "50 California Street – verified exterior photograph",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/50-california-street/9929",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/31055_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Waterfront view shows uniformly spaced narrow silver vertical strips and light flat roof edge.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "50-california-street-verified-2": {
+      "title": "50 California Street – verified exterior photograph",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/50-california-street/9929",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47404_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Closer oblique view identifies deep vertical fins, corner strips and the broad topmost white band.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "100-pine-center-verified-1": {
+      "title": "100 Pine Center – verified exterior photograph",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/100-pine-center/12689",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/12113_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Cream ribbon spandrels and long black glass runs dominate, with fine vertical framing.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "100-pine-center-verified-2": {
+      "title": "100 Pine Center – verified exterior photograph",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/100-pine-center/12689",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79018_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Opposing view confirms low annex and flat tower top.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "one-california-verified-1": {
+      "title": "One California – verified exterior photograph",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/one-california/12783",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47412_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Street view exposes long pale full-height ribs and dark glazing.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "one-california-verified-2": {
+      "title": "One California – verified exterior photograph",
+      "artistHtml": "Terri Meyer Boake / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/one-california/12783",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/9100_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Oblique view confirms the strong continuous verticals and pale top cornice.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "one-maritime-plaza-verified-1": {
+      "title": "One Maritime Plaza – verified exterior photograph",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/one-maritime-plaza/12805",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/8331_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Actual street-level external diagonal beams and inset dark glass are visible.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "one-maritime-plaza-verified-2": {
+      "title": "One Maritime Plaza – verified exterior photograph",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/one-maritime-plaza/12805",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/1226_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Higher viewpoint clearly shows the louvered top band, four-sided exterior cross-bracing and roof.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "388-market-street-verified-1": {
+      "title": "388 Market Street – verified exterior photograph",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/388-market-street/14158",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/6893_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Narrow rounded facade tip is visible against street; red granite frame.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "388-market-street-verified-2": {
+      "title": "388 Market Street – verified exterior photograph",
+      "artistHtml": "Terri Meyer Boake / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/388-market-street/14158",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/20922_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Rounded upper crown, inset dark residential balcony openings and red granite panel rhythm are unmistakable.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "150-california-street-verified-1": {
+      "title": "150 California Street – verified exterior photograph",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/150-california-street/17647",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/8773_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Pale stone window grid, blue vertical feature and fine projected crown frame.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
+    },
+    "150-california-street-verified-2": {
+      "title": "150 California Street – verified exterior photograph",
+      "artistHtml": "Nathaniel Lindsey / Council on Vertical Urbanism",
+      "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+      "descriptionUrl": "https://www.skyscrapercenter.com/building/150-california-street/17647",
+      "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47534_500x650.jpg",
+      "discoveryMode": "professionalVisualReview",
+      "observation": "Side view clearly shows the terrace setbacks and tall blue-glass corner strips.",
+      "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+      "cameraHeightAGLM": null
     }
   },
   "landmarkViews": {
@@ -226,6 +424,40 @@
     "audiffred-building": [
       "audiffred",
       "audiffred-entry"
+    ],
+    "spear-tower": [
+      "spear-tower-verified-1",
+      "spear-tower-verified-2",
+      "spear-tower-verified-3"
+    ],
+    "steuart-tower": [
+      "steuart-tower-verified-1",
+      "steuart-tower-verified-2",
+      "steuart-tower-verified-3"
+    ],
+    "50-california-street": [
+      "50-california-street-verified-1",
+      "50-california-street-verified-2"
+    ],
+    "100-pine-center": [
+      "100-pine-center-verified-1",
+      "100-pine-center-verified-2"
+    ],
+    "one-california": [
+      "one-california-verified-1",
+      "one-california-verified-2"
+    ],
+    "one-maritime-plaza": [
+      "one-maritime-plaza-verified-1",
+      "one-maritime-plaza-verified-2"
+    ],
+    "388-market-street": [
+      "388-market-street-verified-1",
+      "388-market-street-verified-2"
+    ],
+    "150-california-street": [
+      "150-california-street-verified-1",
+      "150-california-street-verified-2"
     ]
   },
   "overrides": {

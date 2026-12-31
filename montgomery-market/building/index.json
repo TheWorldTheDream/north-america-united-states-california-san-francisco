@@ -1,0 +1,395 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "adcode": "06075",
+  "name": "旧金山 · 蒙哥马利街与市场街金融区",
+  "nameEn": "San Francisco · Montgomery–Market Financial District",
+  "updatedAt": "2026-12-31T16:10:48Z",
+  "summary": {
+    "heroLandmarksCount": 17,
+    "batchBuildingsCount": 195
+  },
+  "landmarks": [
+    {
+      "buildingId": "06075-575-market-street",
+      "slug": "575-market-street",
+      "tier": "LoD3-Hero",
+      "name": "市场街575号（Market Center）",
+      "nameEn": "575 Market Street",
+      "lon": -122.4003788423307,
+      "lat": 37.78954527242663,
+      "heightM": 174.7,
+      "triangles": 24620,
+      "bytes": 1878804,
+      "sha256": "8ef39f707a4f5e0b49305b40a7f6a3709d1d7f2332a29cfec12bbdc87b95836d",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/575-market-street.json",
+      "glbFile": "landmarks/575-market-street.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-44-montgomery",
+      "slug": "44-montgomery",
+      "tier": "LoD3-Hero",
+      "name": "蒙哥马利街44号",
+      "nameEn": "44 Montgomery Street",
+      "lon": -122.40183270376026,
+      "lat": 37.78970160520611,
+      "heightM": 172.3,
+      "triangles": 43988,
+      "bytes": 3351220,
+      "sha256": "e88f03613a7f46e16b3975e1a64154478edcdd0ba918d68c7cf4ce27de9098aa",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/44-montgomery.json",
+      "glbFile": "landmarks/44-montgomery.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-one-sansome-street",
+      "slug": "one-sansome-street",
+      "tier": "LoD3-Hero",
+      "name": "桑索姆街1号",
+      "nameEn": "One Sansome Street",
+      "lon": -122.4011425464332,
+      "lat": 37.79044905298138,
+      "heightM": 168.0,
+      "triangles": 29218,
+      "bytes": 2228956,
+      "sha256": "b999848c45eb789a6bd20ed6cea077b60f8f0374f668acea8ffcc7cbb96965bf",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/one-sansome-street.json",
+      "glbFile": "landmarks/one-sansome-street.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-mckesson-plaza",
+      "slug": "mckesson-plaza",
+      "tier": "LoD3-Hero",
+      "name": "麦克森广场",
+      "nameEn": "McKesson Plaza",
+      "lon": -122.40265974117139,
+      "lat": 37.788781577077316,
+      "heightM": 161.2,
+      "triangles": 26100,
+      "bytes": 1991432,
+      "sha256": "32f24e0b2685b6e1a517882e38d9d345f1562875e1cf7da0a54b8d4c262bcab1",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/mckesson-plaza.json",
+      "glbFile": "landmarks/mckesson-plaza.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-one-montgomery-tower",
+      "slug": "one-montgomery-tower",
+      "tier": "LoD3-Hero",
+      "name": "蒙哥马利一号塔楼",
+      "nameEn": "One Montgomery Tower",
+      "lon": -122.40333696166377,
+      "lat": 37.789191696907615,
+      "heightM": 152.4,
+      "triangles": 28356,
+      "bytes": 2162884,
+      "sha256": "41da8d73841a5321ee07a9a7f2d7d878fbaa1d0a92e3857b007083ada8acf007",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/one-montgomery-tower.json",
+      "glbFile": "landmarks/one-montgomery-tower.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-333-bush-street",
+      "slug": "333-bush-street",
+      "tier": "LoD3-Hero",
+      "name": "布什街333号",
+      "nameEn": "333 Bush Street",
+      "lon": -122.40305471756058,
+      "lat": 37.790594930151165,
+      "heightM": 150.9,
+      "triangles": 39755,
+      "bytes": 3027572,
+      "sha256": "bd9f2ea118aa0c9a791c570b95c6ae449f230de96a7bea027eae8bc936922cab",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/333-bush-street.json",
+      "glbFile": "landmarks/333-bush-street.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-russ-building",
+      "slug": "russ-building",
+      "tier": "LoD3-Hero",
+      "name": "拉斯大厦",
+      "nameEn": "Russ Building",
+      "lon": -122.40286242494768,
+      "lat": 37.79141915225075,
+      "heightM": 132.6,
+      "triangles": 50137,
+      "bytes": 3817448,
+      "sha256": "7f8dd3635c5705031820ee668b91fe5b47331015e039bb00055db3dd5fccd141",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/russ-building.json",
+      "glbFile": "landmarks/russ-building.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-595-market-street",
+      "slug": "595-market-street",
+      "tier": "LoD3-Hero",
+      "name": "市场街595号",
+      "nameEn": "595 Market Street",
+      "lon": -122.40079162938233,
+      "lat": 37.789229154677265,
+      "heightM": 125.0,
+      "triangles": 19552,
+      "bytes": 1494500,
+      "sha256": "29a35372d619c297340a38be88d16d5ea09ccf9a4603892a9f134279ade4225f",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/595-market-street.json",
+      "glbFile": "landmarks/595-market-street.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-101-montgomery",
+      "slug": "101-montgomery",
+      "tier": "LoD3-Hero",
+      "name": "蒙哥马利街101号",
+      "nameEn": "101 Montgomery",
+      "lon": -122.40249046549494,
+      "lat": 37.79036477888792,
+      "heightM": 123.0,
+      "triangles": 15632,
+      "bytes": 1196268,
+      "sha256": "6971b854d04c9a330ce89ec002a8ed2cb8c59caf48c05046220a9846ab6f4d8c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/101-montgomery.json",
+      "glbFile": "landmarks/101-montgomery.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-33-new-montgomery",
+      "slug": "33-new-montgomery",
+      "tier": "LoD3-Hero",
+      "name": "新蒙哥马利街33号",
+      "nameEn": "33 New Montgomery",
+      "lon": -122.40147263125063,
+      "lat": 37.78864668354355,
+      "heightM": 116.5,
+      "triangles": 14104,
+      "bytes": 1085580,
+      "sha256": "27364e917fe3bdab3cf9a4a017d183256492dc87d37d5a60ab198f2c7c2e43c0",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/33-new-montgomery.json",
+      "glbFile": "landmarks/33-new-montgomery.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-shell-building",
+      "slug": "shell-building",
+      "tier": "LoD3-Hero",
+      "name": "壳牌大厦",
+      "nameEn": "Shell Building",
+      "lon": -122.39998015105797,
+      "lat": 37.79157150307181,
+      "heightM": 115.2,
+      "triangles": 26072,
+      "bytes": 1989228,
+      "sha256": "8bada2816bc85287a9ba046576d8de88a0d3161e5d65db2f16a4084375f37659",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/shell-building.json",
+      "glbFile": "landmarks/shell-building.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-88-kearny-street",
+      "slug": "88-kearny-street",
+      "tier": "LoD3-Hero",
+      "name": "卡尼街88号",
+      "nameEn": "88 Kearny Street",
+      "lon": -122.40334734048876,
+      "lat": 37.788687759982736,
+      "heightM": 110.6,
+      "triangles": 19066,
+      "bytes": 1448288,
+      "sha256": "1628e9583fbcf7a033d73e669cd8be6946bd18406ee757ceb7db41817b559e19",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/88-kearny-street.json",
+      "glbFile": "landmarks/88-kearny-street.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-180-montgomery-street",
+      "slug": "180-montgomery-street",
+      "tier": "LoD3-Hero",
+      "name": "蒙哥马利街180号",
+      "nameEn": "180 Montgomery Street",
+      "lon": -122.40201552219531,
+      "lat": 37.790747742102006,
+      "heightM": 109.8,
+      "triangles": 13264,
+      "bytes": 1016332,
+      "sha256": "033b141e46803d1563801e511f9018724d44590b13ae0dbdfeafe48a4d07d941",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/180-montgomery-street.json",
+      "glbFile": "landmarks/180-montgomery-street.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-100-montgomery-street",
+      "slug": "100-montgomery-street",
+      "tier": "LoD3-Hero",
+      "name": "蒙哥马利街100号",
+      "nameEn": "100 Montgomery Street",
+      "lon": -122.40187009749164,
+      "lat": 37.790343341661504,
+      "heightM": 108.5,
+      "triangles": 21366,
+      "bytes": 1632120,
+      "sha256": "531d969d1323152bb765f7d6c777fe379f429dc503cfac45d2f444315d3805be",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/100-montgomery-street.json",
+      "glbFile": "landmarks/100-montgomery-street.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-71-stevenson-street",
+      "slug": "71-stevenson-street",
+      "tier": "LoD3-Hero",
+      "name": "史蒂文森街71号（Stevenson Place）",
+      "nameEn": "71 Stevenson Street",
+      "lon": -122.39973460962547,
+      "lat": 37.78934362012119,
+      "heightM": 103.0,
+      "triangles": 16210,
+      "bytes": 1240884,
+      "sha256": "e25fae56602b217ffd007ac46f1ffc58126e189b6ccf366f88ae9c8677ffda8c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/71-stevenson-street.json",
+      "glbFile": "landmarks/71-stevenson-street.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-kpmg-building",
+      "slug": "kpmg-building",
+      "tier": "LoD3-Hero",
+      "name": "毕马威大厦",
+      "nameEn": "KPMG Building",
+      "lon": -122.40033358157602,
+      "lat": 37.788814571024794,
+      "heightM": 100.6,
+      "triangles": 17594,
+      "bytes": 1343020,
+      "sha256": "c6fda1d955f792ef8d040c3db55262e357620f91fdc5a357be4895f69c80f964",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/kpmg-building.json",
+      "glbFile": "landmarks/kpmg-building.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-225-bush-street",
+      "slug": "225-bush-street",
+      "tier": "LoD3-Hero",
+      "name": "布什街225号",
+      "nameEn": "225 Bush Street",
+      "lon": -122.40130938805632,
+      "lat": 37.79083710122505,
+      "heightM": 100.0,
+      "triangles": 33392,
+      "bytes": 2545760,
+      "sha256": "88e91f5ff0c97914497f9e355062ddf464913c9f65227b35cb5bc6737f78dcd0",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/225-bush-street.json",
+      "glbFile": "landmarks/225-bush-street.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "06075-osm-dsm-urban-buildings",
+      "buildingsCount": 195,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

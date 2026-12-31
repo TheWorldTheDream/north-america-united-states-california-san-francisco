@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-salesforce-transit-center",
+  "slug": "salesforce-transit-center",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
+  "adcode": "06075",
+  "name": "Salesforce交通中心与空中公园",
+  "nameEn": "Salesforce Transit Center & Park",
+  "category": "civic",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39688840223543,
+    "lat": 37.78910149119946,
+    "baseAltM": 5.595,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      542375290
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "Salesforce Transit Center & Park",
+    "architect": "Pelli Clarke & Partners; PWP Landscape Architecture",
+    "architecturalHeightM": 30.0,
+    "floors": 5,
+    "structuralSystem": "Elevated steel-framed multimodal terminal with perforated aluminium wave facade, grade-level pedestrian and street passages, bus deck and landscaped roof.",
+    "keyFeaturesVerified": [
+      "Architect documents 5.4-acre roof park 70 ft (21.336m) above street level. Ground-level images confirm supported elevated screen over actual streets.",
+      "The actual OSM parent outline, level-3 roof path linework and mapped lawns/plazas, oculi and bridge lines provide the park layout. The actual 1st Street, Fremont Street and Beale Street road passages are open beneath the upper deck.",
+      "Official aerial verifies the meandering parallel perimeter paths, glass oculi and planted compartments. Elevated Commons photo independently confirms park layout."
+    ],
+    "modelAssumptions": [
+      "The OSM total height tag is 30m (includes upper roof features; exact highest roof fixture not documented). Roof deck uses 21.336m, tree and skylight heights remain visual estimates. Original rhombus perforations reproduce screen transparency, without reproducing exact Penrose design. Vegetation and individual furniture are illustrative, actual roof paths are mapped.",
+      "Exact full OSM parent footprint, deterministic original geometry in ENU Y-up meters; reference photos support facts only. Shared PBR facades and individual physical relief.",
+      "Ground datum from USGS 1m NAVD88 bare-earth raster. Architectural dimensions have published or measured basis; detail spacing, fit, glazing reflectance and LED placement are exterior visual approximations."
+    ],
+    "referenceSources": [
+      "https://pcparch.com/work/salesforce-transit-center",
+      "https://www.pwpla.com/projects/salesforce-park",
+      "https://www.openstreetmap.org/way/542375290",
+      "https://www.openstreetmap.org/way/616385872",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    ],
+    "photoReferences": [
+      {
+        "author": "Fullmetal2887",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Salesforce_Park_and_bus_bridge%2C_seen_from_Salesforce_Tower.jpg",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salesforce_Park_and_bus_bridge%2C_seen_from_Salesforce_Tower.jpg",
+        "observation": "从塔楼向下看，公园实际长形草地、两侧曲线步行道、绿植及玻璃采光设施，屋面随街网延伸；交通匝道桥另属真实设施。",
+        "cameraView": "2018-08-17 Salesforce Tower 37.789836,-122.396881 heading212.15°，楼层和AGL未公布。",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Jason O’Rear, Tim Griffith, Vittoria Zupicich / Pelli Clarke & Partners",
+        "license": "Reference-only; photographer rights retained, no image redistribution",
+        "url": "https://pcparch.com/work/salesforce-transit-center",
+        "imageUrl": "https://pcparch.com/media/pages/work/salesforce-transit-center/d64ad5617c-1737998025/salesforce-transit-center-drone-aerial.jpg",
+        "observation": "垂直俯拍清晰显示曲折双侧环道、椭圆玻璃采光顶、条形景观铺装、草坪与植物分区。",
+        "cameraView": "实际无人机高位俯拍，AGL未公开。",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Jason O’Rear, Tim Griffith, Vittoria Zupicich / Pelli Clarke & Partners",
+        "license": "Reference-only; photographer rights retained, no image redistribution",
+        "url": "https://pcparch.com/work/salesforce-transit-center",
+        "imageUrl": "https://pcparch.com/media/pages/work/salesforce-transit-center/3166d2beb4-1737998039/salesforce-transit-center-street-level-pedestrian.jpg",
+        "observation": "道路穿过底层而白色波曲孔板在高层跨街，首层有向外展开的斜撑混凝土柱。",
+        "cameraView": "街面实景，拍摄高度未公开。",
+        "cameraHeightAGLM": null
+      },
+      {
+        "author": "Jason O’Rear, Tim Griffith, Vittoria Zupicich / Pelli Clarke & Partners",
+        "license": "Reference-only; photographer rights retained, no image redistribution",
+        "url": "https://pcparch.com/work/salesforce-transit-center",
+        "imageUrl": "https://pcparch.com/media/pages/work/salesforce-transit-center/e0350a9cfa-1737998038/salesforce-transit-center-sir-roger-penrose2.jpg",
+        "observation": "白色不规则几何孔板形成近似织物的半透明立面屏，后方有钢结构与玻璃围护。孔板由原创建模的真实孔洞表示。",
+        "cameraView": "近地实景，拍摄高度未公开。",
+        "cameraHeightAGLM": null
+      }
+    ],
+    "nightLighting": {
+      "signature": "Original restrained window illumination and documented exterior crown, walkway and entrance luminaires.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary",
+        "architectural_luminaire"
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/salesforce-transit-center.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/salesforce-transbay/landmarks/salesforce-transit-center.glb",
+    "sha256": "2dc5faf6bfd661a1e094a59134c56970627835782f8e0cc060111893193aa3d5",
+    "bytes": 5944772,
+    "vertices": 141927,
+    "triangles": 115321,
+    "primitives": 15,
+    "materialSlots": [
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "architectural_luminaire",
+      "park_lawn",
+      "garden_planting",
+      "mat_foliage_canopy_lush",
+      "mat_foliage_canopy_lush",
+      "mat_foliage_canopy_lush",
+      "mat_glass_clear_structural",
+      "tree_bark",
+      "mat_stone_granite_plaza",
+      "mat_metal_anodized_silver",
+      "mat_asphalt_road_lanes"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_salesforce_core.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

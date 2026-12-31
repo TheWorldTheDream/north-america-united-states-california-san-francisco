@@ -3,8 +3,8 @@
   "id": "north-america/united-states/california/san-francisco",
   "name": "旧金山 · 金门湾与市中心",
   "nameEn": "San Francisco Bay and Urban Core",
-  "buildId": "metro-8d602621e531",
-  "description": "从金门大桥和 Presidio 经渔人码头、滨水轮渡大厦到市政中心，保留旧金山真实山丘和湾岸。",
+  "buildId": "metro-a981658edb73",
+  "description": "连接金门大桥、渔人码头、九曲花街、渡轮大厦和真实金融区百米塔楼群，保留旧金山山地、海湾及市政广场。",
   "origin": {
     "lon": -122.435,
     "lat": 37.785,
@@ -43,13 +43,13 @@
   },
   "spawnPoints": {
     "overview": {
-      "name": "San Francisco Bay over the downtown waterfront",
-      "lon": -122.3865,
-      "lat": 37.806,
-      "altM": 550,
-      "headingDeg": 240,
-      "pitchDeg": -19,
-      "distanceM": 1800
+      "name": "旧金山湾 · Salesforce 与 Transamerica 金融区天际线",
+      "lon": -122.3857,
+      "lat": 37.7903,
+      "altM": 400,
+      "headingDeg": 282,
+      "pitchDeg": -12,
+      "distanceM": 1320
     },
     "drone": {
       "name": "湾岸低空穿越 · 港口与钟塔",
@@ -63,15 +63,802 @@
       "endAltM": 84.5
     },
     "drive": {
-      "name": "The Embarcadero · 面向渡轮大厦",
-      "lon": -122.39253,
-      "lat": 37.79391,
-      "altM": 3.336,
-      "headingDeg": 322.82,
-      "pitchDeg": 2,
-      "endLon": -122.39613,
-      "endLat": 37.79766,
-      "endAltM": 3.415
+      "name": "Lombard Street 红砖车道",
+      "lon": -122.4196302,
+      "lat": 37.8019952,
+      "altM": 86.006,
+      "headingDeg": 80,
+      "pitchDeg": -5,
+      "endLon": -122.418007,
+      "endLat": 37.8022186,
+      "endAltM": 53.181,
+      "path": [
+        [
+          -122.4196302,
+          37.8019952,
+          86.006
+        ],
+        [
+          -122.4196077,
+          37.8019959,
+          86.006
+        ],
+        [
+          -122.4195397,
+          37.8019977,
+          85.762
+        ],
+        [
+          -122.4195324,
+          37.8019983,
+          85.68900000000001
+        ],
+        [
+          -122.4195245,
+          37.8019995,
+          85.598
+        ],
+        [
+          -122.4195162,
+          37.8020015,
+          85.489
+        ],
+        [
+          -122.4195086,
+          37.8020041,
+          85.37100000000001
+        ],
+        [
+          -122.4195015,
+          37.8020073,
+          85.244
+        ],
+        [
+          -122.4194949,
+          37.8020111,
+          85.101
+        ],
+        [
+          -122.4194886,
+          37.8020157,
+          84.955
+        ],
+        [
+          -122.4194836,
+          37.8020202,
+          84.83
+        ],
+        [
+          -122.4194241,
+          37.8020754,
+          83.254
+        ],
+        [
+          -122.4194176,
+          37.8020809,
+          83.092
+        ],
+        [
+          -122.4194103,
+          37.8020858,
+          82.932
+        ],
+        [
+          -122.419402,
+          37.8020898,
+          82.783
+        ],
+        [
+          -122.4193933,
+          37.8020926,
+          82.643
+        ],
+        [
+          -122.419383,
+          37.8020947,
+          82.492
+        ],
+        [
+          -122.4193727,
+          37.8020953,
+          82.33200000000001
+        ],
+        [
+          -122.4193628,
+          37.8020948,
+          82.16900000000001
+        ],
+        [
+          -122.4193534,
+          37.8020935,
+          82.015
+        ],
+        [
+          -122.4193437,
+          37.8020908,
+          81.84100000000001
+        ],
+        [
+          -122.4193355,
+          37.8020878,
+          81.686
+        ],
+        [
+          -122.4193263,
+          37.8020831,
+          81.501
+        ],
+        [
+          -122.4193185,
+          37.8020784,
+          81.34100000000001
+        ],
+        [
+          -122.4193118,
+          37.8020731,
+          81.187
+        ],
+        [
+          -122.4192561,
+          37.8020192,
+          79.741
+        ],
+        [
+          -122.41925,
+          37.8020142,
+          79.59700000000001
+        ],
+        [
+          -122.4192431,
+          37.8020096,
+          79.443
+        ],
+        [
+          -122.4192355,
+          37.8020058,
+          79.299
+        ],
+        [
+          -122.4192272,
+          37.8020024,
+          79.147
+        ],
+        [
+          -122.4192182,
+          37.8019997,
+          79.0
+        ],
+        [
+          -122.4192099,
+          37.8019981,
+          78.88000000000001
+        ],
+        [
+          -122.4192019,
+          37.801998,
+          78.77000000000001
+        ],
+        [
+          -122.4191938,
+          37.8019985,
+          78.65
+        ],
+        [
+          -122.4191839,
+          37.8020005,
+          78.494
+        ],
+        [
+          -122.4191769,
+          37.8020034,
+          78.367
+        ],
+        [
+          -122.4191708,
+          37.8020067,
+          78.24600000000001
+        ],
+        [
+          -122.4191629,
+          37.8020116,
+          78.07000000000001
+        ],
+        [
+          -122.4191548,
+          37.8020176,
+          77.864
+        ],
+        [
+          -122.4191499,
+          37.8020221,
+          77.72800000000001
+        ],
+        [
+          -122.4191456,
+          37.802028,
+          77.566
+        ],
+        [
+          -122.4191416,
+          37.8020358,
+          77.37700000000001
+        ],
+        [
+          -122.4191146,
+          37.8021002,
+          76.117
+        ],
+        [
+          -122.4191098,
+          37.8021078,
+          75.953
+        ],
+        [
+          -122.4191041,
+          37.8021135,
+          75.81700000000001
+        ],
+        [
+          -122.4190986,
+          37.8021187,
+          75.684
+        ],
+        [
+          -122.4190909,
+          37.8021239,
+          75.527
+        ],
+        [
+          -122.4190833,
+          37.8021282,
+          75.367
+        ],
+        [
+          -122.4190751,
+          37.8021315,
+          75.21900000000001
+        ],
+        [
+          -122.4190664,
+          37.8021343,
+          75.065
+        ],
+        [
+          -122.419056,
+          37.8021363,
+          74.893
+        ],
+        [
+          -122.4190457,
+          37.802137,
+          74.73100000000001
+        ],
+        [
+          -122.4190358,
+          37.8021365,
+          74.57600000000001
+        ],
+        [
+          -122.4190306,
+          37.8021359,
+          74.494
+        ],
+        [
+          -122.4190263,
+          37.8021352,
+          74.426
+        ],
+        [
+          -122.4190166,
+          37.8021325,
+          74.26700000000001
+        ],
+        [
+          -122.419008,
+          37.8021292,
+          74.122
+        ],
+        [
+          -122.419006,
+          37.8021282,
+          74.083
+        ],
+        [
+          -122.418998,
+          37.8021244,
+          73.937
+        ],
+        [
+          -122.4189915,
+          37.8021201,
+          73.80000000000001
+        ],
+        [
+          -122.418987,
+          37.802117,
+          73.70100000000001
+        ],
+        [
+          -122.4189847,
+          37.8021146,
+          73.638
+        ],
+        [
+          -122.4189284,
+          37.8020608,
+          72.075
+        ],
+        [
+          -122.4189223,
+          37.8020559,
+          71.937
+        ],
+        [
+          -122.4189149,
+          37.8020513,
+          71.798
+        ],
+        [
+          -122.4189073,
+          37.8020474,
+          71.65700000000001
+        ],
+        [
+          -122.418899,
+          37.802044,
+          71.518
+        ],
+        [
+          -122.4188913,
+          37.8020421,
+          71.393
+        ],
+        [
+          -122.4188823,
+          37.8020409,
+          71.24900000000001
+        ],
+        [
+          -122.4188763,
+          37.8020407,
+          71.15400000000001
+        ],
+        [
+          -122.4188724,
+          37.802041,
+          71.09100000000001
+        ],
+        [
+          -122.4188668,
+          37.8020421,
+          70.998
+        ],
+        [
+          -122.4188602,
+          37.8020435,
+          70.885
+        ],
+        [
+          -122.4188528,
+          37.8020455,
+          70.75200000000001
+        ],
+        [
+          -122.4188458,
+          37.8020486,
+          70.61
+        ],
+        [
+          -122.4188386,
+          37.8020531,
+          70.443
+        ],
+        [
+          -122.4188316,
+          37.8020589,
+          70.247
+        ],
+        [
+          -122.4188263,
+          37.8020663,
+          70.05600000000001
+        ],
+        [
+          -122.4188216,
+          37.8020739,
+          69.855
+        ],
+        [
+          -122.4188161,
+          37.8020855,
+          69.565
+        ],
+        [
+          -122.4187888,
+          37.8021433,
+          68.485
+        ],
+        [
+          -122.4187851,
+          37.8021517,
+          68.342
+        ],
+        [
+          -122.4187809,
+          37.8021592,
+          68.25800000000001
+        ],
+        [
+          -122.4187736,
+          37.8021671,
+          68.02300000000001
+        ],
+        [
+          -122.4187644,
+          37.8021729,
+          67.822
+        ],
+        [
+          -122.418756,
+          37.8021766,
+          67.629
+        ],
+        [
+          -122.4187463,
+          37.802179,
+          67.456
+        ],
+        [
+          -122.4187367,
+          37.8021804,
+          67.29700000000001
+        ],
+        [
+          -122.4187265,
+          37.802181,
+          67.141
+        ],
+        [
+          -122.4187166,
+          37.8021805,
+          66.99000000000001
+        ],
+        [
+          -122.418707,
+          37.8021794,
+          66.85000000000001
+        ],
+        [
+          -122.4187018,
+          37.8021787,
+          66.775
+        ],
+        [
+          -122.4186958,
+          37.8021774,
+          66.68900000000001
+        ],
+        [
+          -122.4186864,
+          37.8021744,
+          66.542
+        ],
+        [
+          -122.4186784,
+          37.8021714,
+          66.40700000000001
+        ],
+        [
+          -122.4186705,
+          37.8021665,
+          66.251
+        ],
+        [
+          -122.4186629,
+          37.8021618,
+          66.092
+        ],
+        [
+          -122.4186559,
+          37.8021564,
+          65.92500000000001
+        ],
+        [
+          -122.418651,
+          37.8021525,
+          65.801
+        ],
+        [
+          -122.4185996,
+          37.8021026,
+          64.357
+        ],
+        [
+          -122.4185934,
+          37.8020976,
+          64.211
+        ],
+        [
+          -122.4185861,
+          37.8020929,
+          64.051
+        ],
+        [
+          -122.4185785,
+          37.8020891,
+          63.904999999999994
+        ],
+        [
+          -122.4185702,
+          37.8020857,
+          63.75
+        ],
+        [
+          -122.4185613,
+          37.8020831,
+          63.601
+        ],
+        [
+          -122.418553,
+          37.8020814,
+          63.477999999999994
+        ],
+        [
+          -122.418543,
+          37.8020804,
+          63.324999999999996
+        ],
+        [
+          -122.4185339,
+          37.8020819,
+          63.178999999999995
+        ],
+        [
+          -122.4185263,
+          37.802084,
+          63.053
+        ],
+        [
+          -122.4185182,
+          37.8020869,
+          62.91
+        ],
+        [
+          -122.4185101,
+          37.8020904,
+          62.769999999999996
+        ],
+        [
+          -122.4185035,
+          37.8020954,
+          62.628
+        ],
+        [
+          -122.4184977,
+          37.8021011,
+          62.485
+        ],
+        [
+          -122.4184924,
+          37.8021063,
+          62.355
+        ],
+        [
+          -122.4184882,
+          37.8021117,
+          62.233
+        ],
+        [
+          -122.4184841,
+          37.8021183,
+          62.08
+        ],
+        [
+          -122.4184748,
+          37.8021395,
+          61.590999999999994
+        ],
+        [
+          -122.4184559,
+          37.8021832,
+          60.681999999999995
+        ],
+        [
+          -122.4184519,
+          37.8021913,
+          60.549
+        ],
+        [
+          -122.4184477,
+          37.802197,
+          60.416999999999994
+        ],
+        [
+          -122.4184428,
+          37.8022035,
+          60.294
+        ],
+        [
+          -122.4184369,
+          37.8022084,
+          60.165
+        ],
+        [
+          -122.4184299,
+          37.8022125,
+          60.041999999999994
+        ],
+        [
+          -122.4184207,
+          37.8022165,
+          59.906
+        ],
+        [
+          -122.4184103,
+          37.8022186,
+          59.751999999999995
+        ],
+        [
+          -122.4183992,
+          37.8022204,
+          59.586
+        ],
+        [
+          -122.4183888,
+          37.8022204,
+          59.434
+        ],
+        [
+          -122.4183789,
+          37.8022199,
+          59.291999999999994
+        ],
+        [
+          -122.4183694,
+          37.8022186,
+          59.154999999999994
+        ],
+        [
+          -122.4183597,
+          37.8022159,
+          59.003
+        ],
+        [
+          -122.4183511,
+          37.8022126,
+          58.854
+        ],
+        [
+          -122.4183425,
+          37.8022086,
+          58.687
+        ],
+        [
+          -122.4183347,
+          37.8022033,
+          58.512
+        ],
+        [
+          -122.4183285,
+          37.802198,
+          58.355
+        ],
+        [
+          -122.4182722,
+          37.8021442,
+          56.897999999999996
+        ],
+        [
+          -122.4182662,
+          37.8021392,
+          56.754999999999995
+        ],
+        [
+          -122.4182589,
+          37.8021345,
+          56.601
+        ],
+        [
+          -122.4182513,
+          37.8021307,
+          56.446
+        ],
+        [
+          -122.418243,
+          37.8021273,
+          56.294
+        ],
+        [
+          -122.4182341,
+          37.8021246,
+          56.14
+        ],
+        [
+          -122.4182258,
+          37.802123,
+          55.997
+        ],
+        [
+          -122.4182158,
+          37.802122,
+          55.824
+        ],
+        [
+          -122.4182067,
+          37.8021222,
+          55.665
+        ],
+        [
+          -122.4181976,
+          37.8021238,
+          55.504
+        ],
+        [
+          -122.4181887,
+          37.8021267,
+          55.338
+        ],
+        [
+          -122.4181806,
+          37.8021302,
+          55.181999999999995
+        ],
+        [
+          -122.4181731,
+          37.8021349,
+          55.022
+        ],
+        [
+          -122.4181664,
+          37.8021419,
+          54.833
+        ],
+        [
+          -122.4181304,
+          37.8021921,
+          53.683
+        ],
+        [
+          -122.4181229,
+          37.8021999,
+          53.544
+        ],
+        [
+          -122.4181136,
+          37.8022062,
+          53.425
+        ],
+        [
+          -122.4181037,
+          37.8022102,
+          53.327
+        ],
+        [
+          -122.4180923,
+          37.802213,
+          53.254999999999995
+        ],
+        [
+          -122.4180781,
+          37.8022146,
+          53.227999999999994
+        ],
+        [
+          -122.4180519,
+          37.8022167,
+          53.213
+        ],
+        [
+          -122.4180215,
+          37.8022181,
+          53.189
+        ],
+        [
+          -122.418007,
+          37.8022186,
+          53.181
+        ]
+      ]
     },
     "walk": {
       "name": "Market Street · 渡轮大厦入口",
@@ -110,14 +897,23 @@
   "streaming": {
     "radiusM": 5500,
     "districtRadiusM": 4500,
-    "maxTiles": 8,
-    "maxDistricts": 3
+    "maxTiles": 10,
+    "maxDistricts": 12
   },
   "districts": [
     "north-america/united-states/california/san-francisco/civic-plaza",
     "north-america/united-states/california/san-francisco/pier-39",
     "north-america/united-states/california/san-francisco/ferry-building",
-    "north-america/united-states/california/san-francisco/golden-gate-south"
+    "north-america/united-states/california/san-francisco/golden-gate-south",
+    "north-america/united-states/california/san-francisco/salesforce-transbay",
+    "north-america/united-states/california/san-francisco/transamerica",
+    "north-america/united-states/california/san-francisco/lombard-street",
+    "north-america/united-states/california/san-francisco/montgomery-market",
+    "north-america/united-states/california/san-francisco/yerba-buena",
+    "north-america/united-states/california/san-francisco/rincon-hill",
+    "north-america/united-states/california/san-francisco/union-square",
+    "north-america/united-states/california/san-francisco/market-van-ness",
+    "north-america/united-states/california/san-francisco/russian-hill"
   ],
   "districtLayers": {},
   "contextTiles": [
@@ -164,6 +960,15 @@
           "roads": 8728,
           "water": 710
         },
+        "contextStyleStats": {
+          "residentialPalette": 314,
+          "commercialStonePalette": 49,
+          "taggedFacadeColour": 4,
+          "calibratedTypologyHeights": 45,
+          "industrialPalette": 10,
+          "glassPalette": 1,
+          "brickPalette": 1
+        },
         "excludedFootprints": 0
       }
     },
@@ -205,10 +1010,19 @@
         },
         "maxBuildingHeightM": 30.2,
         "triangles": {
-          "low": 12036,
-          "mid": 11758,
+          "low": 12046,
+          "mid": 11768,
           "roads": 8824,
           "water": 137
+        },
+        "contextStyleStats": {
+          "commercialStonePalette": 48,
+          "residentialPalette": 310,
+          "industrialPalette": 8,
+          "taggedRoofSimplified": 6,
+          "calibratedTypologyHeights": 29,
+          "taggedRoofBuilt:gabled": 1,
+          "taggedRoofBuilt:pyramidal": 1
         },
         "excludedFootprints": 0
       }
@@ -251,10 +1065,20 @@
         },
         "maxBuildingHeightM": 50.0,
         "triangles": {
-          "low": 172948,
-          "mid": 172948,
+          "low": 173056,
+          "mid": 173056,
           "roads": 11142,
           "water": 401
+        },
+        "contextStyleStats": {
+          "commercialStonePalette": 136,
+          "residentialPalette": 3869,
+          "taggedRoofBuilt:hipped": 16,
+          "industrialPalette": 3,
+          "taggedRoofBuilt:gabled": 2,
+          "calibratedTypologyHeights": 84,
+          "taggedFacadeColour": 2,
+          "taggedRoofSimplified": 26
         },
         "excludedFootprints": 0
       }
@@ -280,27 +1104,35 @@
         "roads": "metro/r0c3/roads/roads.glb",
         "buildings": {
           "low": "metro/r0c3/buildings/low.glb",
-          "mid": "metro/r0c3/buildings/low.glb"
+          "mid": "metro/r0c3/buildings/mid.glb"
         },
         "water": "metro/r0c3/water/water.glb"
       },
       "stats": {
         "inputFootprints": 4892,
         "buildingsCount": 4892,
-        "contextBuildingsCount": 4892,
+        "contextBuildingsCount": 4825,
         "roadSegments": 832,
         "heightSources": {
-          "osm": 4019,
+          "osm": 3965,
           "dsm": 0,
           "typology": 239,
-          "reference": 634
+          "reference": 688
         },
         "maxBuildingHeightM": 72.0,
         "triangles": {
           "low": 175448,
-          "mid": 175448,
-          "roads": 12328,
+          "mid": 173464,
+          "roads": 13846,
           "water": 495
+        },
+        "contextStyleStats": {
+          "commercialStonePalette": 435,
+          "taggedFacadeColour": 2,
+          "industrialPalette": 41,
+          "taggedRoofSimplified": 1,
+          "residentialPalette": 4414,
+          "calibratedTypologyHeights": 204
         },
         "excludedFootprints": 0
       }
@@ -333,20 +1165,29 @@
       "stats": {
         "inputFootprints": 4684,
         "buildingsCount": 4683,
-        "contextBuildingsCount": 4597,
+        "contextBuildingsCount": 4254,
         "roadSegments": 1140,
         "heightSources": {
-          "osm": 3116,
+          "osm": 3084,
           "dsm": 0,
-          "typology": 294,
-          "reference": 1273
+          "typology": 264,
+          "reference": 1335
         },
         "maxBuildingHeightM": 260.0,
         "triangles": {
           "low": 162202,
-          "mid": 159273,
+          "mid": 151378,
           "roads": 14670,
           "water": 595
+        },
+        "contextStyleStats": {
+          "commercialStonePalette": 653,
+          "taggedRoofSimplified": 2,
+          "glassPalette": 8,
+          "taggedFacadeColour": 4,
+          "residentialPalette": 3981,
+          "industrialPalette": 37,
+          "calibratedTypologyHeights": 224
         },
         "excludedFootprints": 1
       }
@@ -379,20 +1220,30 @@
       "stats": {
         "inputFootprints": 134,
         "buildingsCount": 134,
-        "contextBuildingsCount": 48,
+        "contextBuildingsCount": 15,
         "roadSegments": 261,
         "heightSources": {
-          "osm": 99,
+          "osm": 79,
           "dsm": 0,
           "typology": 8,
-          "reference": 27
+          "reference": 47
         },
-        "maxBuildingHeightM": 197.0,
+        "maxBuildingHeightM": 196.6,
         "triangles": {
-          "low": 5473,
-          "mid": 2251,
+          "low": 5479,
+          "mid": 744,
           "roads": 2652,
           "water": 534
+        },
+        "contextStyleStats": {
+          "commercialStonePalette": 73,
+          "industrialPalette": 12,
+          "glassPalette": 15,
+          "taggedRoofSimplified": 4,
+          "residentialPalette": 32,
+          "brickPalette": 2,
+          "taggedRoofBuilt:gabled": 1,
+          "calibratedTypologyHeights": 5
         },
         "excludedFootprints": 0
       }
@@ -433,12 +1284,18 @@
           "typology": 35,
           "reference": 136
         },
-        "maxBuildingHeightM": 26.8,
+        "maxBuildingHeightM": 25.0,
         "triangles": {
           "low": 141254,
           "mid": 141254,
           "roads": 6462,
           "water": 32
+        },
+        "contextStyleStats": {
+          "commercialStonePalette": 36,
+          "residentialPalette": 3337,
+          "calibratedTypologyHeights": 35,
+          "industrialPalette": 20
         },
         "excludedFootprints": 0
       }
@@ -486,6 +1343,15 @@
           "roads": 6186,
           "water": 62
         },
+        "contextStyleStats": {
+          "commercialStonePalette": 65,
+          "residentialPalette": 3357,
+          "industrialPalette": 15,
+          "calibratedTypologyHeights": 33,
+          "taggedFacadeColour": 2,
+          "brickPalette": 3,
+          "taggedRoofSimplified": 1
+        },
         "excludedFootprints": 0
       }
     },
@@ -531,6 +1397,12 @@
           "roads": 8782,
           "water": 0
         },
+        "contextStyleStats": {
+          "commercialStonePalette": 157,
+          "industrialPalette": 3,
+          "residentialPalette": 2871,
+          "calibratedTypologyHeights": 72
+        },
         "excludedFootprints": 1
       }
     },
@@ -565,17 +1437,26 @@
         "contextBuildingsCount": 1649,
         "roadSegments": 819,
         "heightSources": {
-          "osm": 1185,
+          "osm": 1183,
           "dsm": 0,
           "typology": 91,
-          "reference": 398
+          "reference": 400
         },
-        "maxBuildingHeightM": 105.0,
+        "maxBuildingHeightM": 95.0,
         "triangles": {
-          "low": 71642,
-          "mid": 70172,
+          "low": 71648,
+          "mid": 70178,
           "roads": 9360,
           "water": 64
+        },
+        "contextStyleStats": {
+          "commercialStonePalette": 441,
+          "taggedRoofSimplified": 4,
+          "residentialPalette": 1210,
+          "calibratedTypologyHeights": 65,
+          "industrialPalette": 18,
+          "taggedRoofBuilt:gabled": 1,
+          "taggedFacadeColour": 5
         },
         "excludedFootprints": 0
       }
@@ -607,23 +1488,32 @@
       },
       "stats": {
         "inputFootprints": 1497,
-        "buildingsCount": 1495,
-        "contextBuildingsCount": 1481,
+        "buildingsCount": 1496,
+        "contextBuildingsCount": 943,
         "roadSegments": 753,
         "heightSources": {
-          "osm": 1257,
+          "osm": 1221,
           "dsm": 0,
-          "typology": 51,
-          "reference": 187
+          "typology": 50,
+          "reference": 225
         },
-        "maxBuildingHeightM": 175.0,
+        "maxBuildingHeightM": 174.7,
         "triangles": {
-          "low": 40287,
-          "mid": 39761,
+          "low": 40336,
+          "mid": 25489,
           "roads": 8116,
           "water": 55
         },
-        "excludedFootprints": 2
+        "contextStyleStats": {
+          "commercialStonePalette": 799,
+          "glassPalette": 14,
+          "brickPalette": 11,
+          "industrialPalette": 49,
+          "residentialPalette": 611,
+          "calibratedTypologyHeights": 25,
+          "taggedFacadeColour": 12
+        },
+        "excludedFootprints": 1
       }
     },
     {
@@ -647,29 +1537,40 @@
         "roads": "metro/r1c5/roads/roads.glb",
         "buildings": {
           "low": "metro/r1c5/buildings/low.glb",
-          "mid": "metro/r1c5/buildings/low.glb"
+          "mid": "metro/r1c5/buildings/mid.glb"
         },
         "water": "metro/r1c5/water/water.glb"
       },
       "stats": {
         "inputFootprints": 511,
-        "buildingsCount": 510,
-        "contextBuildingsCount": 510,
+        "buildingsCount": 511,
+        "contextBuildingsCount": 365,
         "roadSegments": 572,
         "heightSources": {
-          "osm": 391,
+          "osm": 354,
           "dsm": 0,
-          "typology": 29,
-          "reference": 90
+          "typology": 23,
+          "reference": 134
         },
         "maxBuildingHeightM": 326.0,
         "triangles": {
-          "low": 13904,
-          "mid": 13904,
+          "low": 14584,
+          "mid": 9451,
           "roads": 6428,
           "water": 119
         },
-        "excludedFootprints": 1
+        "contextStyleStats": {
+          "commercialStonePalette": 262,
+          "residentialPalette": 205,
+          "glassPalette": 22,
+          "industrialPalette": 20,
+          "calibratedTypologyHeights": 15,
+          "taggedRoofSimplified": 3,
+          "brickPalette": 1,
+          "taggedFacadeColour": 1,
+          "taggedRoofBuilt:gabled": 1
+        },
+        "excludedFootprints": 0
       }
     },
     {
@@ -708,12 +1609,19 @@
           "typology": 31,
           "reference": 83
         },
-        "maxBuildingHeightM": 39.7,
+        "maxBuildingHeightM": 39.6,
         "triangles": {
           "low": 120213,
           "mid": 120213,
           "roads": 4898,
           "water": 494
+        },
+        "contextStyleStats": {
+          "residentialPalette": 2804,
+          "commercialStonePalette": 15,
+          "calibratedTypologyHeights": 26,
+          "taggedRoofSimplified": 3,
+          "industrialPalette": 6
         },
         "excludedFootprints": 0
       }
@@ -756,10 +1664,20 @@
         },
         "maxBuildingHeightM": 32.3,
         "triangles": {
-          "low": 81927,
-          "mid": 81927,
+          "low": 81939,
+          "mid": 81939,
           "roads": 4670,
           "water": 477
+        },
+        "contextStyleStats": {
+          "glassPalette": 1,
+          "commercialStonePalette": 28,
+          "residentialPalette": 2226,
+          "taggedRoofBuilt:hipped": 2,
+          "taggedRoofSimplified": 4,
+          "industrialPalette": 5,
+          "brickPalette": 1,
+          "calibratedTypologyHeights": 36
         },
         "excludedFootprints": 0
       }
@@ -807,6 +1725,15 @@
           "roads": 6970,
           "water": 4
         },
+        "contextStyleStats": {
+          "residentialPalette": 3168,
+          "commercialStonePalette": 88,
+          "calibratedTypologyHeights": 35,
+          "brickPalette": 2,
+          "industrialPalette": 13,
+          "taggedRoofSimplified": 1,
+          "taggedFacadeColour": 1
+        },
         "excludedFootprints": 1
       }
     },
@@ -838,20 +1765,30 @@
       "stats": {
         "inputFootprints": 2700,
         "buildingsCount": 2698,
-        "contextBuildingsCount": 2690,
+        "contextBuildingsCount": 2629,
         "roadSegments": 891,
         "heightSources": {
-          "osm": 2047,
+          "osm": 2042,
           "dsm": 0,
-          "typology": 99,
-          "reference": 552
+          "typology": 97,
+          "reference": 559
         },
-        "maxBuildingHeightM": 126.0,
+        "maxBuildingHeightM": 128.6,
         "triangles": {
-          "low": 97532,
-          "mid": 97002,
+          "low": 97544,
+          "mid": 95555,
           "roads": 10164,
           "water": 2
+        },
+        "contextStyleStats": {
+          "commercialStonePalette": 245,
+          "glassPalette": 5,
+          "residentialPalette": 2406,
+          "industrialPalette": 27,
+          "calibratedTypologyHeights": 77,
+          "taggedFacadeColour": 15,
+          "taggedRoofSimplified": 8,
+          "taggedRoofBuilt:gabled": 2
         },
         "excludedFootprints": 2
       }
@@ -884,7 +1821,7 @@
       "stats": {
         "inputFootprints": 1462,
         "buildingsCount": 1462,
-        "contextBuildingsCount": 1455,
+        "contextBuildingsCount": 1446,
         "roadSegments": 997,
         "heightSources": {
           "osm": 905,
@@ -895,9 +1832,18 @@
         "maxBuildingHeightM": 95.0,
         "triangles": {
           "low": 33085,
-          "mid": 33006,
+          "mid": 32802,
           "roads": 11464,
           "water": 11
+        },
+        "contextStyleStats": {
+          "industrialPalette": 58,
+          "commercialStonePalette": 345,
+          "residentialPalette": 1055,
+          "calibratedTypologyHeights": 39,
+          "brickPalette": 1,
+          "taggedFacadeColour": 2,
+          "glassPalette": 1
         },
         "excludedFootprints": 0
       }
@@ -945,6 +1891,14 @@
           "roads": 6328,
           "water": 280
         },
+        "contextStyleStats": {
+          "commercialStonePalette": 113,
+          "industrialPalette": 45,
+          "taggedRoofSimplified": 2,
+          "residentialPalette": 113,
+          "calibratedTypologyHeights": 41,
+          "brickPalette": 1
+        },
         "excludedFootprints": 0
       }
     },
@@ -984,12 +1938,22 @@
           "typology": 36,
           "reference": 212
         },
-        "maxBuildingHeightM": 36.3,
+        "maxBuildingHeightM": 30.3,
         "triangles": {
-          "low": 124420,
-          "mid": 124420,
+          "low": 124426,
+          "mid": 124426,
           "roads": 5980,
           "water": 386
+        },
+        "contextStyleStats": {
+          "residentialPalette": 3600,
+          "industrialPalette": 17,
+          "taggedRoofSimplified": 10,
+          "commercialStonePalette": 26,
+          "calibratedTypologyHeights": 31,
+          "brickPalette": 1,
+          "taggedRoofBuilt:gabled": 1,
+          "taggedFacadeColour": 2
         },
         "excludedFootprints": 1
       }
@@ -1037,6 +2001,15 @@
           "roads": 6706,
           "water": 170
         },
+        "contextStyleStats": {
+          "industrialPalette": 9,
+          "commercialStonePalette": 89,
+          "residentialPalette": 2618,
+          "brickPalette": 1,
+          "calibratedTypologyHeights": 34,
+          "taggedFacadeColour": 1,
+          "taggedRoofSimplified": 1
+        },
         "excludedFootprints": 0
       }
     },
@@ -1075,12 +2048,19 @@
           "typology": 70,
           "reference": 401
         },
-        "maxBuildingHeightM": 38.6,
+        "maxBuildingHeightM": 29.2,
         "triangles": {
           "low": 157017,
           "mid": 157017,
           "roads": 7606,
           "water": 0
+        },
+        "contextStyleStats": {
+          "residentialPalette": 4369,
+          "commercialStonePalette": 40,
+          "taggedRoofSimplified": 2,
+          "calibratedTypologyHeights": 67,
+          "industrialPalette": 36
         },
         "excludedFootprints": 0
       }
@@ -1120,12 +2100,19 @@
           "typology": 99,
           "reference": 409
         },
-        "maxBuildingHeightM": 39.0,
+        "maxBuildingHeightM": 36.9,
         "triangles": {
           "low": 120384,
           "mid": 120384,
           "roads": 7474,
           "water": 0
+        },
+        "contextStyleStats": {
+          "brickPalette": 1,
+          "commercialStonePalette": 167,
+          "industrialPalette": 48,
+          "residentialPalette": 3787,
+          "calibratedTypologyHeights": 87
         },
         "excludedFootprints": 0
       }
@@ -1171,6 +2158,12 @@
           "mid": 63251,
           "roads": 8628,
           "water": 0
+        },
+        "contextStyleStats": {
+          "commercialStonePalette": 221,
+          "industrialPalette": 38,
+          "residentialPalette": 1825,
+          "calibratedTypologyHeights": 38
         },
         "excludedFootprints": 0
       }
@@ -1218,6 +2211,12 @@
           "roads": 6372,
           "water": 153
         },
+        "contextStyleStats": {
+          "commercialStonePalette": 115,
+          "industrialPalette": 30,
+          "residentialPalette": 1126,
+          "calibratedTypologyHeights": 24
+        },
         "excludedFootprints": 1
       }
     },
@@ -1263,6 +2262,13 @@
           "roads": 5608,
           "water": 0
         },
+        "contextStyleStats": {
+          "residentialPalette": 4387,
+          "commercialStonePalette": 22,
+          "calibratedTypologyHeights": 85,
+          "industrialPalette": 1,
+          "taggedRoofSimplified": 6
+        },
         "excludedFootprints": 0
       }
     },
@@ -1304,10 +2310,19 @@
         },
         "maxBuildingHeightM": 53.9,
         "triangles": {
-          "low": 78144,
-          "mid": 78144,
+          "low": 78162,
+          "mid": 78162,
           "roads": 8072,
           "water": 128
+        },
+        "contextStyleStats": {
+          "industrialPalette": 3,
+          "commercialStonePalette": 42,
+          "residentialPalette": 2836,
+          "calibratedTypologyHeights": 24,
+          "taggedRoofBuilt:gabled": 2,
+          "taggedRoofSimplified": 2,
+          "taggedRoofBuilt:hipped": 1
         },
         "excludedFootprints": 0
       }
@@ -1355,6 +2370,12 @@
           "roads": 8060,
           "water": 114
         },
+        "contextStyleStats": {
+          "residentialPalette": 3158,
+          "commercialStonePalette": 64,
+          "industrialPalette": 14,
+          "calibratedTypologyHeights": 53
+        },
         "excludedFootprints": 0
       }
     },
@@ -1400,6 +2421,14 @@
           "roads": 7318,
           "water": 0
         },
+        "contextStyleStats": {
+          "commercialStonePalette": 95,
+          "industrialPalette": 41,
+          "residentialPalette": 4632,
+          "calibratedTypologyHeights": 172,
+          "taggedFacadeColour": 1,
+          "taggedRoofSimplified": 1
+        },
         "excludedFootprints": 1
       }
     },
@@ -1444,6 +2473,14 @@
           "mid": 126823,
           "roads": 9458,
           "water": 0
+        },
+        "contextStyleStats": {
+          "commercialStonePalette": 108,
+          "residentialPalette": 3762,
+          "calibratedTypologyHeights": 106,
+          "industrialPalette": 13,
+          "taggedRoofSimplified": 1,
+          "taggedFacadeColour": 2
         },
         "excludedFootprints": 0
       }
@@ -1491,6 +2528,12 @@
           "roads": 8510,
           "water": 216
         },
+        "contextStyleStats": {
+          "commercialStonePalette": 150,
+          "residentialPalette": 295,
+          "industrialPalette": 20,
+          "calibratedTypologyHeights": 25
+        },
         "excludedFootprints": 0
       }
     },
@@ -1532,10 +2575,20 @@
         },
         "maxBuildingHeightM": 37.0,
         "triangles": {
-          "low": 137668,
-          "mid": 137668,
+          "low": 137680,
+          "mid": 137680,
           "roads": 5964,
           "water": 70
+        },
+        "contextStyleStats": {
+          "commercialStonePalette": 27,
+          "residentialPalette": 3613,
+          "calibratedTypologyHeights": 32,
+          "taggedFacadeColour": 1,
+          "taggedRoofSimplified": 1,
+          "industrialPalette": 4,
+          "taggedRoofBuilt:gabled": 1,
+          "taggedRoofBuilt:hipped": 1
         },
         "excludedFootprints": 0
       }
@@ -1582,6 +2635,13 @@
           "roads": 8030,
           "water": 0
         },
+        "contextStyleStats": {
+          "industrialPalette": 29,
+          "residentialPalette": 3093,
+          "commercialStonePalette": 32,
+          "calibratedTypologyHeights": 32,
+          "taggedRoofSimplified": 1
+        },
         "excludedFootprints": 0
       }
     },
@@ -1620,12 +2680,18 @@
           "typology": 57,
           "reference": 514
         },
-        "maxBuildingHeightM": 37.7,
+        "maxBuildingHeightM": 22.8,
         "triangles": {
           "low": 78273,
           "mid": 78273,
           "roads": 7736,
           "water": 0
+        },
+        "contextStyleStats": {
+          "commercialStonePalette": 64,
+          "residentialPalette": 2895,
+          "industrialPalette": 25,
+          "calibratedTypologyHeights": 56
         },
         "excludedFootprints": 0
       }
@@ -1665,12 +2731,18 @@
           "typology": 478,
           "reference": 894
         },
-        "maxBuildingHeightM": 41.8,
+        "maxBuildingHeightM": 30.9,
         "triangles": {
           "low": 152013,
           "mid": 152013,
           "roads": 7268,
           "water": 0
+        },
+        "contextStyleStats": {
+          "commercialStonePalette": 57,
+          "industrialPalette": 30,
+          "residentialPalette": 5060,
+          "calibratedTypologyHeights": 471
         },
         "excludedFootprints": 0
       }
@@ -1717,6 +2789,12 @@
           "roads": 10220,
           "water": 0
         },
+        "contextStyleStats": {
+          "industrialPalette": 14,
+          "commercialStonePalette": 130,
+          "residentialPalette": 3170,
+          "calibratedTypologyHeights": 20
+        },
         "excludedFootprints": 0
       }
     },
@@ -1756,12 +2834,18 @@
           "typology": 65,
           "reference": 428
         },
-        "maxBuildingHeightM": 40.7,
+        "maxBuildingHeightM": 31.1,
         "triangles": {
           "low": 46832,
           "mid": 46832,
           "roads": 9132,
           "water": 272
+        },
+        "contextStyleStats": {
+          "commercialStonePalette": 150,
+          "residentialPalette": 1518,
+          "industrialPalette": 22,
+          "calibratedTypologyHeights": 59
         },
         "excludedFootprints": 0
       }
@@ -2046,26 +3130,95 @@
       "name": "TheWorld Contributors",
       "license": "CC-BY-4.0",
       "notes": "Original procedural architectural geometry; photographs inspected as visual sources and not distributed."
+    },
+    {
+      "name": "USGS 3DEP CA_SanFrancisco_1_B23 lidar point cloud",
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "license": "Public Domain (USGS)",
+      "notes": "Classification 1, EPT levels 2–6. Independent observed vertical and horizontal building envelope samples; no point cloud or source imagery distributed."
+    },
+    {
+      "name": "USGS 3DEP California San Francisco B23 LiDAR",
+      "license": "Public Domain",
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "notes": "Class 1 point distributions within OSM polygons. USGS 3DEP 2023 acquisition. NAVD88 metres."
+    },
+    {
+      "name": "USGS 3DEP San Francisco B23 point cloud",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
+      "license": "Public Domain (USGS)"
+    },
+    {
+      "name": "USDA / USGS NAIP orthorectified aerial photography",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image",
+      "license": "Public Domain (US Government)"
+    },
+    {
+      "name": "TheWorld Contributors (Codex)",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC-BY-4.0",
+      "notes": "Original geometry; street images used only to verify factual architecture."
+    },
+    {
+      "name": "USGS 3DEP CA San Francisco 1 B23 EPT",
+      "license": "Public Domain (USGS)",
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "notes": "Class 1 exterior point returns; roof validation only. Classes 7/18 excluded."
+    },
+    {
+      "name": "USGS 3DEP CA San Francisco 1 B23 airborne lidar",
+      "license": "Public domain",
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    },
+    {
+      "name": "USDA NAIP via USGS The National Map",
+      "license": "Public domain",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.3927,37.7862,-122.3899,37.7907&bboxSR=4326&imageSR=4326&size=820,1667&format=jpg&adjustAspectRatio=false&f=image"
+    },
+    {
+      "name": "USGS 3DEP B23 point cloud",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
+      "license": "Public Domain (USGS)"
+    },
+    {
+      "name": "USDA / USGS NAIP aerial",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+      "license": "Public Domain (US Government)"
+    },
+    {
+      "name": "USGS 3DEP CA San Francisco 1 B23 point cloud",
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "notes": "2023 lidar. Class 1 samples within mapped outlines were checked for roof and setback estimates."
+    },
+    {
+      "name": "TheWorld contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Original architecture in metres. Photo observations only. No reference photographs embedded."
     }
   ],
   "stats": {
     "inputFootprints": 98557,
-    "buildingsCount": 98546,
-    "contextBuildingsCount": 98208,
-    "excludedFootprints": 11,
-    "districtFootprints": 338,
+    "buildingsCount": 98548,
+    "contextBuildingsCount": 97012,
+    "excludedFootprints": 9,
+    "districtFootprints": 1536,
     "districtDuplicatesRemoved": 0,
-    "districtBuildingsMidCount": 300,
-    "landmarksCount": 25,
-    "landmarkBuildingsCount": 24,
-    "landmarkCutouts": 38,
+    "districtBuildingsMidCount": 1390,
+    "landmarksCount": 135,
+    "landmarkBuildingsCount": 132,
+    "landmarkCutouts": 146,
     "roadWaysClipped": 16762,
     "waterPolygons": 73,
+    "tallBuildingsCount": 100,
+    "tallBuildingsModeledCount": 100,
     "heightSources": {
-      "osm": 83240,
+      "osm": 83054,
       "dsm": 0,
-      "typology": 2957,
-      "reference": 12349
+      "typology": 2918,
+      "reference": 12576
     },
     "districtCoverage": {
       "civic-plaza": {
@@ -2085,9 +3238,9 @@
       "ferry-building": {
         "buildingsCount": 130,
         "distinctOwnedFootprints": 130,
-        "landmarksCount": 8,
-        "landmarkBuildingsCount": 8,
-        "buildingLandmarkRatio": 0.06153846153846154
+        "landmarksCount": 16,
+        "landmarkBuildingsCount": 16,
+        "buildingLandmarkRatio": 0.12307692307692308
       },
       "golden-gate-south": {
         "buildingsCount": 112,
@@ -2095,15 +3248,93 @@
         "landmarksCount": 7,
         "landmarkBuildingsCount": 6,
         "buildingLandmarkRatio": 0.05357142857142857
+      },
+      "salesforce-transbay": {
+        "buildingsCount": 188,
+        "distinctOwnedFootprints": 188,
+        "landmarksCount": 32,
+        "landmarkBuildingsCount": 32,
+        "buildingLandmarkRatio": 0.1702127659574468
+      },
+      "transamerica": {
+        "buildingsCount": 205,
+        "distinctOwnedFootprints": 205,
+        "landmarksCount": 13,
+        "landmarkBuildingsCount": 13,
+        "buildingLandmarkRatio": 0.06341463414634146
+      },
+      "lombard-street": {
+        "buildingsCount": 67,
+        "distinctOwnedFootprints": 67,
+        "landmarksCount": 5,
+        "landmarkBuildingsCount": 4,
+        "buildingLandmarkRatio": 0.05970149253731343
+      },
+      "montgomery-market": {
+        "buildingsCount": 195,
+        "distinctOwnedFootprints": 195,
+        "landmarksCount": 17,
+        "landmarkBuildingsCount": 17,
+        "buildingLandmarkRatio": 0.08717948717948718
+      },
+      "yerba-buena": {
+        "buildingsCount": 171,
+        "distinctOwnedFootprints": 171,
+        "landmarksCount": 9,
+        "landmarkBuildingsCount": 9,
+        "buildingLandmarkRatio": 0.05263157894736842
+      },
+      "rincon-hill": {
+        "buildingsCount": 38,
+        "distinctOwnedFootprints": 38,
+        "landmarksCount": 6,
+        "landmarkBuildingsCount": 6,
+        "buildingLandmarkRatio": 0.15789473684210525
+      },
+      "union-square": {
+        "buildingsCount": 227,
+        "distinctOwnedFootprints": 227,
+        "landmarksCount": 13,
+        "landmarkBuildingsCount": 12,
+        "buildingLandmarkRatio": 0.05286343612334802
+      },
+      "market-van-ness": {
+        "buildingsCount": 70,
+        "distinctOwnedFootprints": 70,
+        "landmarksCount": 5,
+        "landmarkBuildingsCount": 5,
+        "buildingLandmarkRatio": 0.07142857142857142
+      },
+      "russian-hill": {
+        "buildingsCount": 37,
+        "distinctOwnedFootprints": 37,
+        "landmarksCount": 2,
+        "landmarkBuildingsCount": 2,
+        "buildingLandmarkRatio": 0.05405405405405406
       }
     },
-    "cityBuildingLandmarkRatio": 0.0002435410874109553,
-    "detailedBuildingLandmarkRatio": 0.07100591715976332,
+    "cityBuildingLandmarkRatio": 0.001339448796525551,
+    "detailedBuildingLandmarkRatio": 0.0859375,
     "maxBuildingHeightM": 326.0,
     "elevationRangeM": [
       -6.008,
       284.138
     ],
-    "contextBytes": 426540468
-  }
+    "contextBytes": 441030172,
+    "contextStyleStats": {
+      "residentialPalette": 92027,
+      "commercialStonePalette": 5587,
+      "taggedFacadeColour": 57,
+      "calibratedTypologyHeights": 2506,
+      "industrialPalette": 784,
+      "glassPalette": 67,
+      "brickPalette": 26,
+      "taggedRoofSimplified": 90,
+      "taggedRoofBuilt:gabled": 12,
+      "taggedRoofBuilt:pyramidal": 1,
+      "taggedRoofBuilt:hipped": 20
+    }
+  },
+  "contextStyle": "san-francisco",
+  "tallBuildingInventory": "tall-building-inventory.json"
 }

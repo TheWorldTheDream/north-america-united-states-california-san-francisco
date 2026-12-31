@@ -1,0 +1,365 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "north-america/united-states/california/san-francisco/lombard-street",
+  "name": "美国旧金山市（俄罗斯山 · 九曲花街）",
+  "nameEn": "San Francisco — Russian Hill / Lombard Street",
+  "wgs84Origin": {
+    "lon": -122.418875,
+    "lat": 37.8022,
+    "altM": 0.0
+  },
+  "bounds": [
+    -122.41975,
+    37.8012,
+    -122.418,
+    37.8032
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "1040-lombard",
+      "name": "1040号 玻璃花房住宅",
+      "nameEn": "1040 Lombard Street",
+      "file": "landmarks/1040-lombard.glb",
+      "wgs84": {
+        "lon": -122.41869936329766,
+        "lat": 37.80230913754968,
+        "baseAltM": 66.975
+      },
+      "threejs": {
+        "positionM": [
+          15.468,
+          66.975,
+          -12.113
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -15.468,
+          66.975,
+          -12.113
+        ],
+        "worldEnuPositionM": [
+          15.468,
+          66.975,
+          12.113
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          1211.35,
+          1546.8,
+          6697.5
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "1033-1037-lombard",
+      "name": "1033–1037号 Anchorage Place",
+      "nameEn": "1033–1037 Lombard Street / Anchorage Place",
+      "file": "landmarks/1033-1037-lombard.glb",
+      "wgs84": {
+        "lon": -122.41859566034462,
+        "lat": 37.801979584506626,
+        "baseAltM": 63.945
+      },
+      "threejs": {
+        "positionM": [
+          24.601,
+          63.945,
+          24.465
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -24.601,
+          63.945,
+          24.465
+        ],
+        "worldEnuPositionM": [
+          24.601,
+          63.945,
+          -24.465
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -2446.45,
+          2460.09,
+          6394.5
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "1025-lombard",
+      "name": "1025号 约翰·博尔斯住宅",
+      "nameEn": "1025 Lombard Street",
+      "file": "landmarks/1025-lombard.glb",
+      "wgs84": {
+        "lon": -122.41844834222701,
+        "lat": 37.80197514460667,
+        "baseAltM": 60.0
+      },
+      "threejs": {
+        "positionM": [
+          37.575,
+          60.0,
+          24.957
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -37.575,
+          60.0,
+          24.957
+        ],
+        "worldEnuPositionM": [
+          37.575,
+          60.0,
+          -24.957
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -2495.73,
+          3757.49,
+          6000.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "1001-1011-lombard",
+      "name": "1001–1011号 路口住宅",
+      "nameEn": "1001–1011 Lombard Street",
+      "file": "landmarks/1001-1011-lombard.glb",
+      "wgs84": {
+        "lon": -122.41812106743248,
+        "lat": 37.80203003209775,
+        "baseAltM": 53.414
+      },
+      "threejs": {
+        "positionM": [
+          66.397,
+          53.414,
+          18.865
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -66.397,
+          53.414,
+          18.865
+        ],
+        "worldEnuPositionM": [
+          66.397,
+          53.414,
+          -18.865
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -1886.52,
+          6639.73,
+          5341.4
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "lombard-crooked-street",
+      "name": "九曲花街 · 公共花坛及阶梯",
+      "nameEn": "Lombard Street Garden and Stairs",
+      "file": "landmarks/lombard-crooked-street.glb",
+      "wgs84": {
+        "lon": -122.418818,
+        "lat": 37.802107,
+        "baseAltM": 69.0
+      },
+      "threejs": {
+        "positionM": [
+          5.02,
+          69.0,
+          10.322
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -5.02,
+          69.0,
+          10.322
+        ],
+        "worldEnuPositionM": [
+          5.02,
+          69.0,
+          -10.322
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -1032.23,
+          501.99,
+          6900.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

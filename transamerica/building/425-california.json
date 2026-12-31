@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-425-california",
+  "slug": "425-california",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/transamerica",
+  "adcode": "06075",
+  "name": "加利福尼亚街425号",
+  "nameEn": "425 California Street",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40137287259628,
+    "lat": 37.79281079396848,
+    "baseAltM": 4.882,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      260283289
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "425 California Street",
+    "architect": "John Carl Warnecke & Associates",
+    "architecturalHeightM": 109.4,
+    "floors": 27,
+    "structuralSystem": "Dark bronze glass curtain wall with fine projecting bays returning to flat corners.",
+    "keyFeaturesVerified": [
+      "From above the broad west elevation is a tight grid of bronze-grey glass with a flat roof and setback ventilation equipment.",
+      "A low-angle view confirms repeated dark, narrow projected window bays and a lighter service grille below the cornice."
+    ],
+    "modelAssumptions": [
+      "Published CVU architectural height and floors supersede generic OSM labels. Point-cloud elevations are cross-checks only, not surveyed roof datums.",
+      "Panel spacing, individual interior lights, site furniture and landscaping are representative exterior reconstructions. No image pixels are embedded."
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/425-california-street/17636",
+      "https://www.openstreetmap.org/way/260283289",
+      "https://www.425cal.com/building-info.html",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    ],
+    "nightLighting": {
+      "signature": "Interpreted office and lobby light, selective warm room occupancy and restrained architectural edge highlights. Exact circuitry not verified.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural"
+      ]
+    },
+    "photoReferences": [
+      {
+        "title": "425 California Street",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/425-california-street/17636",
+        "artistHtml": "© Nathaniel Lindsey",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/34000_500x650.jpg",
+        "license": "Reference only. Photographer rights retained. No image redistributed.",
+        "discoveryMode": "visualReview",
+        "cameraHeightAGLM": null,
+        "observation": "From above the broad west elevation is a tight grid of bronze-grey glass with a flat roof and setback ventilation equipment.",
+        "cameraView": "Exterior architectural photograph. Camera AGL not established."
+      },
+      {
+        "title": "425 California Street",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/425-california-street/17636",
+        "artistHtml": "© Nathaniel Lindsey",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79122_500x650.jpg",
+        "license": "Reference only. Photographer rights retained. No image redistributed.",
+        "discoveryMode": "visualReview",
+        "cameraHeightAGLM": null,
+        "observation": "A low-angle view confirms repeated dark, narrow projected window bays and a lighter service grille below the cornice.",
+        "cameraView": "Exterior architectural photograph. Camera AGL not established."
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:425_California_St_-_Looking_Up.jpg",
+        "artistHtml": "Douglaswth",
+        "license": "CC BY-SA 4.0",
+        "observation": "Street view upward: dark brown/charcoal continuous vertical piers and reflective blue-gray narrow bay strips; deep stepped bay glazing alternating with black mullions, straight rectangular top. No stepped crown.",
+        "cameraView": "ground-level street photograph, visually inspected from downloaded 500px thumbnail",
+        "cameraHeightAGLM": null,
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/425_California_St_-_Looking_Up.jpg/500px-425_California_St_-_Looking_Up.jpg",
+        "title": "File:425 California St - Looking Up.jpg"
+      }
+    ],
+    "surveyCheck": {
+      "count": 342,
+      "navd88BaseM": 4.882,
+      "heightPercentiles": [
+        65.1,
+        109.05,
+        109.9,
+        112.52,
+        112.59,
+        113.82,
+        114.92
+      ],
+      "sourceTagHeightM": "109",
+      "tagLevels": null,
+      "method": "USGS 3DEP CA San Francisco B23. Vertical NAVD88, Class 1 unclassified LiDAR returns within the full OSM outline minus local DEM at centroid. Percentiles 50/90/95/98/99/99.5/100. Can include plant and adjacent objects."
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/425-california.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/transamerica/landmarks/425-california.glb",
+    "sha256": "7ade1be523f25543c192fd401924ea322e0e2d2df77e72b7a055d806f9791964",
+    "bytes": 3155532,
+    "vertices": 82386,
+    "triangles": 41996,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "mat_stone_granite_plaza",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_transamerica.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-shell-building",
+  "slug": "shell-building",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "adcode": "06075",
+  "name": "壳牌大厦",
+  "nameEn": "Shell Building",
+  "category": "office",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39998015105797,
+    "lat": 37.79157150307181,
+    "baseAltM": 5.173,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      260282390
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "壳牌大厦",
+    "officialNameEn": "Shell Building",
+    "tallBuildingRank": 68,
+    "architect": "George W. Kelham",
+    "yearCompleted": 1929,
+    "architecturalHeightM": 115.2,
+    "modelMaximumY": 115.2,
+    "heightNote": "Published ranked architectural height and CTBUH reference. The source OSM height/levels may differ; 3DEP exterior returns include unclassified roof structures and are useful independent cross-checks, not an architectural definition.",
+    "floors": "Ranked data 29 stories; OSM tag 28. 1929 Gothic Moderne/Art Deco office tower. Heritage restoration documentation 28 levels, preserved original details, external shell cornice decorations.",
+    "structuralSystem": "1929 Gothic Moderne/Art Deco office tower. Heritage restoration documentation 28 levels, preserved original details, external shell cornice decorations.",
+    "realDimensions": "Mapped oriented footprint 37.06 × 41.84 m, area 1547.9 m²; published architectural height 115.2m.",
+    "keyFeaturesVerified": [
+      "Tall restrained Art Deco vertical fins and narrow recessed slots, shoulder setbacks and faceted tapering upper crown. Lower ten-storey portion is mapped separately in OSM.",
+      "Exact independent OSM parent footprint",
+      "Geometric windows, recessed panes and architectural façade articulation",
+      "Mapped 10- and 28-storey components locate tower and rear wing; narrow crenellated/setback Art Deco crown from photo and LiDAR cross-section."
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_stone_travertine_warm"
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/shell-building/16088",
+      "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "https://www.openstreetmap.org/way/260282390",
+      "https://www.hellermanus.com/shell-building",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://commons.wikimedia.org/wiki/File:Shell_Building,_San_Francisco_2023-07-18.jpg"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:Shell Building, San Francisco 2023-07-18.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shell_Building,_San_Francisco_2023-07-18.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Shell_Building%2C_San_Francisco_2023-07-18.jpg/250px-Shell_Building%2C_San_Francisco_2023-07-18.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:The_wub\" title=\"User:The wub\">The wub</a>",
+        "license": "CC BY-SA 4.0",
+        "date": "2023-07-18 17:58:13",
+        "observation": "Tall restrained Art Deco vertical fins and narrow recessed slots, shoulder setbacks and faceted tapering upper crown. Lower ten-storey portion is mapped separately in OSM.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
+    ],
+    "nightLighting": {
+      "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/260282390",
+      "pivotWGS84": [
+        -122.39998015105797,
+        37.79157150307181
+      ],
+      "baseAltM": 5.173,
+      "groundDatum": "NAVD88",
+      "centroidGroundM": 5.111,
+      "perimeterGroundM": {
+        "min": 4.689,
+        "max": 5.819
+      },
+      "bakedYawDeg": -8.673723,
+      "lowestLocalY": -2.984,
+      "method": "Median of 1m USGS bare-earth footprint-perimeter samples. Foundation side bottoms below sampled ground."
+    },
+    "heightEvidence": {
+      "sourceInventoryRank": 68,
+      "publishedArchitecturalHeightM": 115.2,
+      "osmRawHeight": "115.22",
+      "osmRawLevels": "28",
+      "sourceReferences": [
+        "https://www.skyscrapercenter.com/building/shell-building/16088"
+      ],
+      "lidar": {
+        "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+        "sourceArchiveSHA256": "5ca7ada1e0a1d464636d6ec633b654d7f533a3e912fb5c1438df6e0cc19d4305",
+        "class": 1,
+        "percentiles": [
+          50,
+          90,
+          95,
+          98,
+          99,
+          99.5,
+          100
+        ],
+        "nearHeightM": [
+          55.11,
+          109.52,
+          114.59,
+          115.94,
+          117.62,
+          125.25,
+          130.81
+        ],
+        "nearReturnCount": 788,
+        "footprintReturnCount": 960,
+        "referenceGroundNAVD88M": 5.22,
+        "referenceLonLat": [
+          -122.39991,
+          37.791481
+        ],
+        "note": "Near return samples within 23 m of verified reference; tall returns may be antennas or roof equipment. Lower quantiles include exterior side-wall returns."
+      }
+    },
+    "focusCameraAudit": {
+      "yaw": 135,
+      "pitch": 22,
+      "distance": 170,
+      "focusAltM": 69.69,
+      "blockers": 0
+    },
+    "modelMassTiers": [
+      {
+        "baseM": 0.18,
+        "topM": 9.1,
+        "floorCount": 2,
+        "areaM2": 1546.93,
+        "outlineLocalXZ": [
+          [
+            [
+              -18.51,
+              -20.94
+            ],
+            [
+              -18.51,
+              20.89
+            ],
+            [
+              18.5,
+              20.89
+            ],
+            [
+              18.55,
+              -20.81
+            ],
+            [
+              -18.51,
+              -20.94
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 9.1,
+        "topM": 38.7,
+        "floorCount": 8,
+        "areaM2": 1546.93,
+        "outlineLocalXZ": [
+          [
+            [
+              -18.51,
+              -20.94
+            ],
+            [
+              -18.51,
+              20.89
+            ],
+            [
+              18.5,
+              20.89
+            ],
+            [
+              18.55,
+              -20.81
+            ],
+            [
+              -18.51,
+              -20.94
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 38.7,
+        "topM": 80.0,
+        "floorCount": 11,
+        "areaM2": 698.29,
+        "outlineLocalXZ": [
+          [
+            [
+              -8.02,
+              20.89
+            ],
+            [
+              18.5,
+              20.89
+            ],
+            [
+              18.53,
+              -5.41
+            ],
+            [
+              -8.02,
+              -5.43
+            ],
+            [
+              -8.02,
+              20.89
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 80.0,
+        "topM": 102.3,
+        "floorCount": 6,
+        "areaM2": 584.6,
+        "outlineLocalXZ": [
+          [
+            [
+              -6.82,
+              19.84
+            ],
+            [
+              17.31,
+              19.84
+            ],
+            [
+              17.34,
+              -4.36
+            ],
+            [
+              -6.83,
+              -4.38
+            ],
+            [
+              -6.82,
+              19.84
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 102.3,
+        "topM": 110.0,
+        "floorCount": 2,
+        "areaM2": 419.25,
+        "outlineLocalXZ": [
+          [
+            [
+              -4.83,
+              18.13
+            ],
+            [
+              15.32,
+              18.13
+            ],
+            [
+              15.34,
+              -2.65
+            ],
+            [
+              -4.83,
+              -2.67
+            ],
+            [
+              -4.83,
+              18.13
+            ]
+          ]
+        ]
+      }
+    ],
+    "sourceBuildingParts": [
+      {
+        "uid": "way/1258748457",
+        "sourceLevels": "10",
+        "sourceHeightM": null
+      },
+      {
+        "uid": "way/1258748458",
+        "sourceLevels": "28",
+        "sourceHeightM": "115.22"
+      }
+    ],
+    "modelAssumptions": [
+      "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
+      "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
+      "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
+      "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
+      "Mapped 10- and 28-storey components locate tower and rear wing; narrow crenellated/setback Art Deco crown from photo and LiDAR cross-section."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/shell-building.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/montgomery-market/landmarks/shell-building.glb",
+    "sha256": "8bada2816bc85287a9ba046576d8de88a0d3161e5d65db2f16a4084375f37659",
+    "bytes": 1989228,
+    "vertices": 52118,
+    "triangles": 26072,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-union-square-plaza",
+  "slug": "union-square-plaza",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/union-square",
+  "adcode": "06075",
+  "name": "联合广场和德威纪念柱",
+  "nameEn": "Union Square and Dewey Monument",
+  "category": "plaza",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.407526,
+    "lat": 37.787943,
+    "baseAltM": 24.347260177783,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": []
+  },
+  "architecturalAudit": {
+    "officialName": "联合广场和德威纪念柱",
+    "officialNameEn": "Union Square and Dewey Monument",
+    "architecturalHeightM": 28.74,
+    "floors": null,
+    "structuralSystem": "1903年花岗岩科林斯式纪念柱，青铜雕塑；2002年更新花岗岩广场与花坛。",
+    "keyFeaturesVerified": [
+      "真实OSM park way/25278818边界。2.6英亩市政广场，双色铺装、中心纪念柱、角部棕榈和边缘植栽。",
+      "Duke资料记载约26米花岗岩柱及2.7米Nike青铜雕塑，模型上部细节和姿态从实拍近似重建。"
+    ],
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/25278818",
+      "https://sfrecpark.org/DocumentCenter/View/11038/Item-5F-Union-Square-ADA-Enhancement-Contract-Staff-Report-11176#page=1",
+      "https://alameida.com/union-square/",
+      "https://migrationmemorials.trinity.duke.edu/items/dewey-monument.html",
+      "https://www.si.edu/object/dewey-monument-sculpture%3Asiris_ari_342041",
+      "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+      "https://commons.wikimedia.org/wiki/File:2017_Union_Square_San_Francisco_3_with_Dewey_Monument.jpg",
+      "https://commons.wikimedia.org/wiki/File:Union_Square%2C_San_Francisco%2C_with_Dewey_Monument_2016.jpg",
+      "https://commons.wikimedia.org/wiki/File:Union_Square%2C_San_Francisco._%2839776431142%29.jpg"
+    ],
+    "photoReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Union_Square_San_Francisco_3_with_Dewey_Monument.jpg",
+        "author": "Beyond My Ken",
+        "license": "CC BY-SA 4.0",
+        "date": "2017-04-22",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "实拍暖灰双拼花岗岩、广场台阶、中心纪念柱及周边建筑。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Union_Square%2C_San_Francisco%2C_with_Dewey_Monument_2016.jpg",
+        "author": "Pierre André Leclercq",
+        "license": "CC BY-SA 4.0",
+        "date": "2016-10-17 19:08:48",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "实拍真实浅灰花岗岩柱、雕饰柱头与青铜胜利女神，双色横向铺装。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Union_Square%2C_San_Francisco._%2839776431142%29.jpg",
+        "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+        "license": "CC0",
+        "date": "2017-10-18 10:54",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "实际广场坐阶、边缘种植、历史石柱及街坊。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "摄影高度未知。",
+        "observation": "实际广场完整边界和中央条纹铺装、绿植、附属亭的位置。"
+      }
+    ],
+    "visualReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Union_Square_San_Francisco_3_with_Dewey_Monument.jpg",
+        "author": "Beyond My Ken",
+        "license": "CC BY-SA 4.0",
+        "date": "2017-04-22",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "实拍暖灰双拼花岗岩、广场台阶、中心纪念柱及周边建筑。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Union_Square%2C_San_Francisco%2C_with_Dewey_Monument_2016.jpg",
+        "author": "Pierre André Leclercq",
+        "license": "CC BY-SA 4.0",
+        "date": "2016-10-17 19:08:48",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "实拍真实浅灰花岗岩柱、雕饰柱头与青铜胜利女神，双色横向铺装。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Union_Square%2C_San_Francisco._%2839776431142%29.jpg",
+        "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+        "license": "CC0",
+        "date": "2017-10-18 10:54",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "实际广场坐阶、边缘种植、历史石柱及街坊。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "摄影高度未知。",
+        "observation": "实际广场完整边界和中央条纹铺装、绿植、附属亭的位置。"
+      }
+    ],
+    "nightLighting": {
+      "signature": "低强度暖色模拟广场灯具。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "modelingNotes": "地表按1m DTM及实拍双色铺装估计；树冠、台阶、石雕刻纹和灯具位置近似。公共景观与1903年公共领域雕塑，不计入建筑覆盖。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/union-square-plaza.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/union-square/landmarks/union-square-plaza.glb",
+    "sha256": "a41fa382fd210179a1923c424dd31ab6720390bbad2f5284e9140fa72b656c8c",
+    "bytes": 1887504,
+    "vertices": 45320,
+    "triangles": 27482,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "sf_union_dark_granite",
+      "sf_union_buff_granite",
+      "mat_concrete_architectural",
+      "sf_dewey_patinated_bronze",
+      "sf_union_leaf_canopy",
+      "sf_union_palm_trunk",
+      "sf_union_planter_grass",
+      "mat_metal_anodized_silver",
+      "LED_warm_plaza"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/configure_sf_union_square.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:12:25Z"
+  }
+}

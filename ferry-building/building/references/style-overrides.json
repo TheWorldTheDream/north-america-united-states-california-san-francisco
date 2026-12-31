@@ -40,7 +40,10 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 121.3,
+      "heightSource": "https://www.skyscrapercenter.com/building/one-maritime-plaza/12805",
+      "reference": "https://www.skyscrapercenter.com/building/one-maritime-plaza/12805"
     },
     "28319370": {
       "osmId": "28319370",
@@ -70,7 +73,10 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 133.5,
+      "heightSource": "https://www.skyscrapercenter.com/building/one-california/12783",
+      "reference": "https://www.skyscrapercenter.com/building/one-california/12783"
     },
     "32612484": {
       "osmId": "32612484",
@@ -79,7 +85,10 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 148.4,
+      "heightSource": "https://www.skyscrapercenter.com/building/50-california-street/9929",
+      "reference": "https://www.skyscrapercenter.com/building/50-california-street/9929"
     },
     "32612487": {
       "osmId": "32612487",
@@ -212,7 +221,11 @@
       "facadeMaterial": "mat_glass_curtain_teal",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "stepped_parapet",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "sharedTallTowerParts": [
+        "way/132238423",
+        "way/132238431"
+      ]
     },
     "132238425": {
       "osmId": "132238425",
@@ -380,7 +393,13 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 18.65,
+      "heightSource": "USGS 3DEP CA_SanFrancisco_1_B23. Median ground-relative return across the three-storey garage.",
+      "sourceIds": [
+        "way/260291408"
+      ],
+      "source": "https://archives.sfplanning.org/CDG/docs/transit_center/Survey_A_and_B_forms.pdf#page=9"
     },
     "260930240": {
       "osmId": "260930240",
@@ -482,7 +501,10 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 145.1,
+      "heightSource": "https://www.skyscrapercenter.com/building/100-pine-center/12689",
+      "reference": "https://www.skyscrapercenter.com/building/100-pine-center/12689"
     },
     "1168879939": {
       "osmId": "1168879939",
@@ -563,7 +585,10 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 100.6,
+      "heightSource": "https://www.skyscrapercenter.com/building/150-california-street/17647",
+      "reference": "https://www.skyscrapercenter.com/building/150-california-street/17647"
     },
     "1279504248": {
       "osmId": "1279504248",
@@ -599,7 +624,10 @@
       "facadeMaterial": "mat_glass_curtain_sky",
       "roofMaterial": "mat_concrete_architectural",
       "roofShape": "illuminated_crown",
-      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall"
+      "rationale": "Modern urban high-rise -> Low-E sky/teal glass curtain wall",
+      "heightM": 114.3,
+      "heightSource": "https://www.skyscrapercenter.com/building/388-market-street/14158",
+      "reference": "https://www.skyscrapercenter.com/building/388-market-street/14158"
     },
     "1279505488": {
       "osmId": "1279505488",

@@ -1,0 +1,1825 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-333-bush-street",
+  "slug": "333-bush-street",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "adcode": "06075",
+  "name": "布什街333号",
+  "nameEn": "333 Bush Street",
+  "category": "office",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40305471756058,
+    "lat": 37.790594930151165,
+    "baseAltM": 12.018,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      132125167
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "布什街333号",
+    "officialNameEn": "333 Bush Street",
+    "tallBuildingRank": 25,
+    "architect": "Skidmore, Owings & Merrill",
+    "yearCompleted": 1986,
+    "architecturalHeightM": 150.9,
+    "modelMaximumY": 150.9,
+    "heightNote": "Published ranked architectural height and CTBUH reference. The source OSM height/levels may differ; 3DEP exterior returns include unclassified roof structures and are useful independent cross-checks, not an architectural definition.",
+    "floors": "Ranked data 43 stories; OSM tag 43. 1986 mixed office/residential tower with distinctive late-modern Postmodern stepped masonry crown. Precisely mapped OSM parts state individual tier floor counts.",
+    "structuralSystem": "1986 mixed office/residential tower with distinctive late-modern Postmodern stepped masonry crown. Precisely mapped OSM parts state individual tier floor counts.",
+    "realDimensions": "Mapped oriented footprint 46.29 × 52.04 m, area 1962.7 m²; published architectural height 150.9m.",
+    "keyFeaturesVerified": [
+      "Warm pale beige articulated stone grid with major center and side bays, distinct repeated stepbacks forming a sculpted tower crown. OSM contains dozens of individually height-tagged projections.",
+      "Exact independent OSM parent footprint",
+      "Geometric windows, recessed panes and architectural façade articulation",
+      "Dozens of mapped component heights define actual stepped shoulders and projecting top tiers; source geometric union used."
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_stone_travertine_warm"
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/333-bush-street/3923",
+      "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "https://www.openstreetmap.org/way/132125167",
+      "https://commons.wikimedia.org/wiki/Category:333_Bush_Street",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://commons.wikimedia.org/wiki/File:333_Bush_Street_from_California_and_Grant.jpg"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:333 Bush Street from California and Grant.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:333_Bush_Street_from_California_and_Grant.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/333_Bush_Street_from_California_and_Grant.jpg/250px-333_Bush_Street_from_California_and_Grant.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+        "license": "CC BY-SA 4.0",
+        "date": "2021-04-11 19:04:36",
+        "observation": "Warm pale beige articulated stone grid with major center and side bays, distinct repeated stepbacks forming a sculpted tower crown. OSM contains dozens of individually height-tagged projections.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
+    ],
+    "nightLighting": {
+      "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/132125167",
+      "pivotWGS84": [
+        -122.40305471756058,
+        37.790594930151165
+      ],
+      "baseAltM": 12.018,
+      "groundDatum": "NAVD88",
+      "centroidGroundM": 11.162,
+      "perimeterGroundM": {
+        "min": 10.949,
+        "max": 15.414
+      },
+      "bakedYawDeg": -9.340084,
+      "lowestLocalY": -3.553,
+      "method": "Median of 1m USGS bare-earth footprint-perimeter samples. Foundation side bottoms below sampled ground."
+    },
+    "heightEvidence": {
+      "sourceInventoryRank": 25,
+      "publishedArchitecturalHeightM": 150.9,
+      "osmRawHeight": "151",
+      "osmRawLevels": "43",
+      "sourceReferences": [
+        "https://www.skyscrapercenter.com/building/333-bush-street/3923"
+      ],
+      "lidar": {
+        "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+        "sourceArchiveSHA256": "5ca7ada1e0a1d464636d6ec633b654d7f533a3e912fb5c1438df6e0cc19d4305",
+        "class": 1,
+        "percentiles": [
+          50,
+          90,
+          95,
+          98,
+          99,
+          99.5,
+          100
+        ],
+        "nearHeightM": [
+          74.56,
+          148.21,
+          151.94,
+          154.94,
+          157.26,
+          157.97,
+          158.12
+        ],
+        "nearReturnCount": 1742,
+        "footprintReturnCount": 2123,
+        "referenceGroundNAVD88M": 11.54,
+        "referenceLonLat": [
+          -122.40309,
+          37.79061
+        ],
+        "note": "Near return samples within 23 m of verified reference; tall returns may be antennas or roof equipment. Lower quantiles include exterior side-wall returns."
+      }
+    },
+    "focusCameraAudit": {
+      "yaw": 135,
+      "pitch": 22,
+      "distance": 233.9,
+      "focusAltM": 96.52,
+      "blockers": 0
+    },
+    "modelMassTiers": [
+      {
+        "baseM": 0.18,
+        "topM": 10.528,
+        "floorCount": 3,
+        "areaM2": 1962.58,
+        "outlineLocalXZ": [
+          [
+            [
+              -24.97,
+              -11.47
+            ],
+            [
+              -24.97,
+              9.21
+            ],
+            [
+              -20.69,
+              9.22
+            ],
+            [
+              -20.69,
+              14.17
+            ],
+            [
+              -16.4,
+              14.17
+            ],
+            [
+              -16.41,
+              19.04
+            ],
+            [
+              -6.9,
+              19.05
+            ],
+            [
+              1.94,
+              19.07
+            ],
+            [
+              6.52,
+              19.07
+            ],
+            [
+              8.95,
+              19.11
+            ],
+            [
+              8.95,
+              30.31
+            ],
+            [
+              21.32,
+              30.32
+            ],
+            [
+              21.31,
+              14.11
+            ],
+            [
+              21.31,
+              11.34
+            ],
+            [
+              21.31,
+              9.62
+            ],
+            [
+              21.31,
+              8.07
+            ],
+            [
+              21.31,
+              5.12
+            ],
+            [
+              21.31,
+              -13.19
+            ],
+            [
+              21.31,
+              -15.47
+            ],
+            [
+              21.31,
+              -17.46
+            ],
+            [
+              21.31,
+              -21.68
+            ],
+            [
+              11.41,
+              -21.69
+            ],
+            [
+              6.59,
+              -21.69
+            ],
+            [
+              -24.97,
+              -21.72
+            ],
+            [
+              -24.97,
+              -14.45
+            ],
+            [
+              -24.97,
+              -13.21
+            ],
+            [
+              -24.97,
+              -11.47
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 10.528,
+        "topM": 21.056,
+        "floorCount": 3,
+        "areaM2": 1758.27,
+        "outlineLocalXZ": [
+          [
+            [
+              -20.46,
+              -21.71
+            ],
+            [
+              -20.46,
+              -17.51
+            ],
+            [
+              -24.97,
+              -17.46
+            ],
+            [
+              -24.97,
+              -13.21
+            ],
+            [
+              -24.97,
+              -8.91
+            ],
+            [
+              -24.97,
+              -4.24
+            ],
+            [
+              -24.97,
+              0.74
+            ],
+            [
+              -24.97,
+              4.9
+            ],
+            [
+              -24.97,
+              4.9
+            ],
+            [
+              -24.97,
+              9.21
+            ],
+            [
+              -20.69,
+              9.22
+            ],
+            [
+              -20.69,
+              14.17
+            ],
+            [
+              -16.4,
+              14.17
+            ],
+            [
+              -16.41,
+              19.04
+            ],
+            [
+              -11.38,
+              19.05
+            ],
+            [
+              -6.9,
+              19.05
+            ],
+            [
+              1.94,
+              19.07
+            ],
+            [
+              6.52,
+              19.07
+            ],
+            [
+              10.97,
+              19.15
+            ],
+            [
+              16.1,
+              19.19
+            ],
+            [
+              16.15,
+              14.08
+            ],
+            [
+              21.31,
+              14.11
+            ],
+            [
+              21.31,
+              9.62
+            ],
+            [
+              21.31,
+              5.12
+            ],
+            [
+              21.31,
+              0.54
+            ],
+            [
+              21.31,
+              -4.37
+            ],
+            [
+              21.31,
+              -8.87
+            ],
+            [
+              21.31,
+              -13.19
+            ],
+            [
+              21.31,
+              -17.46
+            ],
+            [
+              16.35,
+              -17.5
+            ],
+            [
+              16.3,
+              -21.68
+            ],
+            [
+              11.41,
+              -21.69
+            ],
+            [
+              6.59,
+              -21.69
+            ],
+            [
+              2.3,
+              -21.69
+            ],
+            [
+              -6.81,
+              -21.71
+            ],
+            [
+              -11.25,
+              -21.71
+            ],
+            [
+              -15.84,
+              -21.72
+            ],
+            [
+              -20.46,
+              -21.71
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 21.056,
+        "topM": 108.788,
+        "floorCount": 25,
+        "areaM2": 1627.37,
+        "outlineLocalXZ": [
+          [
+            [
+              -20.46,
+              -17.51
+            ],
+            [
+              -20.38,
+              -13.19
+            ],
+            [
+              -24.97,
+              -13.21
+            ],
+            [
+              -24.97,
+              -8.91
+            ],
+            [
+              -24.97,
+              -4.24
+            ],
+            [
+              -24.97,
+              0.74
+            ],
+            [
+              -24.97,
+              4.9
+            ],
+            [
+              -24.97,
+              4.9
+            ],
+            [
+              -24.97,
+              9.21
+            ],
+            [
+              -20.69,
+              9.22
+            ],
+            [
+              -20.69,
+              14.17
+            ],
+            [
+              -16.4,
+              14.17
+            ],
+            [
+              -16.41,
+              19.04
+            ],
+            [
+              -11.38,
+              19.05
+            ],
+            [
+              -6.9,
+              19.05
+            ],
+            [
+              1.94,
+              19.07
+            ],
+            [
+              6.52,
+              19.07
+            ],
+            [
+              10.97,
+              19.15
+            ],
+            [
+              11.01,
+              14.03
+            ],
+            [
+              16.15,
+              14.08
+            ],
+            [
+              16.07,
+              9.5
+            ],
+            [
+              21.31,
+              9.62
+            ],
+            [
+              21.31,
+              5.12
+            ],
+            [
+              21.31,
+              0.54
+            ],
+            [
+              21.31,
+              -4.37
+            ],
+            [
+              21.31,
+              -8.87
+            ],
+            [
+              21.31,
+              -13.19
+            ],
+            [
+              16.43,
+              -13.27
+            ],
+            [
+              16.35,
+              -17.5
+            ],
+            [
+              11.25,
+              -17.41
+            ],
+            [
+              11.41,
+              -21.69
+            ],
+            [
+              6.59,
+              -21.69
+            ],
+            [
+              2.3,
+              -21.69
+            ],
+            [
+              -6.81,
+              -21.71
+            ],
+            [
+              -11.25,
+              -21.71
+            ],
+            [
+              -15.84,
+              -21.72
+            ],
+            [
+              -15.84,
+              -17.5
+            ],
+            [
+              -20.46,
+              -17.51
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 108.788,
+        "topM": 112.298,
+        "floorCount": 1,
+        "areaM2": 1369.53,
+        "outlineLocalXZ": [
+          [
+            [
+              -20.38,
+              -13.19
+            ],
+            [
+              -20.48,
+              -8.78
+            ],
+            [
+              -24.97,
+              -8.91
+            ],
+            [
+              -24.97,
+              -4.24
+            ],
+            [
+              -24.97,
+              0.74
+            ],
+            [
+              -24.97,
+              5.03
+            ],
+            [
+              -20.62,
+              4.94
+            ],
+            [
+              -20.69,
+              9.22
+            ],
+            [
+              -16.26,
+              8.98
+            ],
+            [
+              -16.4,
+              14.17
+            ],
+            [
+              -11.47,
+              14.03
+            ],
+            [
+              -11.38,
+              19.05
+            ],
+            [
+              -6.9,
+              19.05
+            ],
+            [
+              1.94,
+              19.07
+            ],
+            [
+              6.52,
+              19.07
+            ],
+            [
+              6.56,
+              13.99
+            ],
+            [
+              11.01,
+              14.03
+            ],
+            [
+              10.95,
+              9.35
+            ],
+            [
+              16.07,
+              9.5
+            ],
+            [
+              16.19,
+              5.1
+            ],
+            [
+              21.31,
+              5.12
+            ],
+            [
+              21.31,
+              0.54
+            ],
+            [
+              21.31,
+              -4.37
+            ],
+            [
+              21.31,
+              -8.87
+            ],
+            [
+              16.36,
+              -8.8
+            ],
+            [
+              16.43,
+              -13.27
+            ],
+            [
+              11.33,
+              -13.18
+            ],
+            [
+              11.25,
+              -17.41
+            ],
+            [
+              6.56,
+              -17.38
+            ],
+            [
+              6.59,
+              -21.69
+            ],
+            [
+              2.3,
+              -21.69
+            ],
+            [
+              -6.81,
+              -21.71
+            ],
+            [
+              -11.25,
+              -21.71
+            ],
+            [
+              -11.18,
+              -17.31
+            ],
+            [
+              -15.84,
+              -17.5
+            ],
+            [
+              -15.79,
+              -13.09
+            ],
+            [
+              -20.38,
+              -13.19
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 112.298,
+        "topM": 122.826,
+        "floorCount": 3,
+        "areaM2": 1284.71,
+        "outlineLocalXZ": [
+          [
+            [
+              -20.38,
+              -13.19
+            ],
+            [
+              -20.48,
+              -8.78
+            ],
+            [
+              -20.6,
+              -4.24
+            ],
+            [
+              -24.97,
+              -4.24
+            ],
+            [
+              -24.97,
+              0.74
+            ],
+            [
+              -20.61,
+              0.81
+            ],
+            [
+              -20.62,
+              4.94
+            ],
+            [
+              -20.69,
+              9.22
+            ],
+            [
+              -16.26,
+              8.98
+            ],
+            [
+              -16.4,
+              14.17
+            ],
+            [
+              -11.47,
+              14.03
+            ],
+            [
+              -11.38,
+              19.05
+            ],
+            [
+              -6.9,
+              19.05
+            ],
+            [
+              1.94,
+              19.07
+            ],
+            [
+              6.52,
+              19.07
+            ],
+            [
+              6.56,
+              13.99
+            ],
+            [
+              11.01,
+              14.03
+            ],
+            [
+              10.95,
+              9.35
+            ],
+            [
+              16.07,
+              9.5
+            ],
+            [
+              16.19,
+              5.1
+            ],
+            [
+              16.33,
+              0.54
+            ],
+            [
+              21.31,
+              0.54
+            ],
+            [
+              21.31,
+              -4.37
+            ],
+            [
+              16.3,
+              -4.04
+            ],
+            [
+              16.36,
+              -8.8
+            ],
+            [
+              16.43,
+              -13.27
+            ],
+            [
+              11.33,
+              -13.18
+            ],
+            [
+              11.25,
+              -17.41
+            ],
+            [
+              6.56,
+              -17.38
+            ],
+            [
+              6.59,
+              -21.69
+            ],
+            [
+              2.3,
+              -21.69
+            ],
+            [
+              -6.81,
+              -21.71
+            ],
+            [
+              -11.25,
+              -21.71
+            ],
+            [
+              -11.18,
+              -17.31
+            ],
+            [
+              -15.84,
+              -17.5
+            ],
+            [
+              -15.79,
+              -13.09
+            ],
+            [
+              -20.38,
+              -13.19
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 122.826,
+        "topM": 133.353,
+        "floorCount": 3,
+        "areaM2": 1068.29,
+        "outlineLocalXZ": [
+          [
+            [
+              -11.18,
+              -17.31
+            ],
+            [
+              -15.84,
+              -17.5
+            ],
+            [
+              -15.79,
+              -13.09
+            ],
+            [
+              -20.38,
+              -13.19
+            ],
+            [
+              -20.48,
+              -8.78
+            ],
+            [
+              -20.6,
+              -4.24
+            ],
+            [
+              -20.61,
+              0.81
+            ],
+            [
+              -20.62,
+              4.94
+            ],
+            [
+              -16.08,
+              4.97
+            ],
+            [
+              -16.26,
+              8.98
+            ],
+            [
+              -11.47,
+              8.99
+            ],
+            [
+              -11.47,
+              14.03
+            ],
+            [
+              -6.82,
+              14.1
+            ],
+            [
+              -6.9,
+              19.05
+            ],
+            [
+              1.94,
+              19.07
+            ],
+            [
+              1.98,
+              14.01
+            ],
+            [
+              2.23,
+              14.01
+            ],
+            [
+              6.56,
+              13.99
+            ],
+            [
+              6.38,
+              8.98
+            ],
+            [
+              10.95,
+              9.35
+            ],
+            [
+              11.07,
+              4.95
+            ],
+            [
+              16.19,
+              5.1
+            ],
+            [
+              16.33,
+              0.54
+            ],
+            [
+              16.3,
+              -4.04
+            ],
+            [
+              16.36,
+              -8.8
+            ],
+            [
+              16.43,
+              -13.27
+            ],
+            [
+              11.33,
+              -13.18
+            ],
+            [
+              11.25,
+              -17.41
+            ],
+            [
+              6.56,
+              -17.38
+            ],
+            [
+              2.3,
+              -17.4
+            ],
+            [
+              2.3,
+              -21.69
+            ],
+            [
+              -6.81,
+              -21.71
+            ],
+            [
+              -7.02,
+              -17.42
+            ],
+            [
+              -11.18,
+              -17.31
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 133.353,
+        "topM": 143.881,
+        "floorCount": 3,
+        "areaM2": 838.0,
+        "outlineLocalXZ": [
+          [
+            [
+              -15.79,
+              -13.09
+            ],
+            [
+              -15.9,
+              -8.83
+            ],
+            [
+              -20.48,
+              -8.78
+            ],
+            [
+              -20.6,
+              -4.24
+            ],
+            [
+              -20.61,
+              0.81
+            ],
+            [
+              -20.62,
+              4.94
+            ],
+            [
+              -16.08,
+              4.97
+            ],
+            [
+              -16.26,
+              8.98
+            ],
+            [
+              -11.47,
+              8.99
+            ],
+            [
+              -11.47,
+              14.03
+            ],
+            [
+              -6.82,
+              14.1
+            ],
+            [
+              2.23,
+              14.01
+            ],
+            [
+              6.56,
+              13.99
+            ],
+            [
+              6.38,
+              8.98
+            ],
+            [
+              10.95,
+              9.35
+            ],
+            [
+              11.07,
+              4.95
+            ],
+            [
+              16.19,
+              5.1
+            ],
+            [
+              16.33,
+              0.54
+            ],
+            [
+              16.3,
+              -4.04
+            ],
+            [
+              10.94,
+              -4.0
+            ],
+            [
+              11.36,
+              -8.69
+            ],
+            [
+              6.56,
+              -8.51
+            ],
+            [
+              6.56,
+              -13.18
+            ],
+            [
+              2.29,
+              -13.19
+            ],
+            [
+              2.3,
+              -17.4
+            ],
+            [
+              -7.02,
+              -17.42
+            ],
+            [
+              -11.18,
+              -17.31
+            ],
+            [
+              -11.22,
+              -13.12
+            ],
+            [
+              -15.79,
+              -13.09
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 143.881,
+        "topM": 147.391,
+        "floorCount": 1,
+        "areaM2": 654.35,
+        "outlineLocalXZ": [
+          [
+            [
+              -7.02,
+              -17.42
+            ],
+            [
+              -7.03,
+              -13.23
+            ],
+            [
+              -11.22,
+              -13.12
+            ],
+            [
+              -11.29,
+              -8.94
+            ],
+            [
+              -15.9,
+              -8.83
+            ],
+            [
+              -16.08,
+              -4.18
+            ],
+            [
+              -20.6,
+              -4.24
+            ],
+            [
+              -20.61,
+              0.81
+            ],
+            [
+              -16.07,
+              0.76
+            ],
+            [
+              -16.08,
+              4.97
+            ],
+            [
+              -11.54,
+              4.89
+            ],
+            [
+              -11.47,
+              8.99
+            ],
+            [
+              -6.85,
+              9.09
+            ],
+            [
+              -6.82,
+              14.1
+            ],
+            [
+              2.23,
+              14.01
+            ],
+            [
+              2.17,
+              8.97
+            ],
+            [
+              6.38,
+              8.98
+            ],
+            [
+              6.36,
+              4.83
+            ],
+            [
+              11.07,
+              4.95
+            ],
+            [
+              10.97,
+              0.57
+            ],
+            [
+              16.33,
+              0.54
+            ],
+            [
+              16.3,
+              -4.04
+            ],
+            [
+              10.94,
+              -4.0
+            ],
+            [
+              11.36,
+              -8.69
+            ],
+            [
+              6.56,
+              -8.51
+            ],
+            [
+              6.56,
+              -13.18
+            ],
+            [
+              2.29,
+              -13.19
+            ],
+            [
+              2.3,
+              -17.4
+            ],
+            [
+              -7.02,
+              -17.42
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 147.391,
+        "topM": 150.9,
+        "floorCount": 1,
+        "areaM2": 365.4,
+        "outlineLocalXZ": [
+          [
+            [
+              -16.07,
+              0.76
+            ],
+            [
+              -11.53,
+              0.75
+            ],
+            [
+              -11.54,
+              4.89
+            ],
+            [
+              -6.85,
+              4.89
+            ],
+            [
+              -6.85,
+              9.09
+            ],
+            [
+              2.17,
+              8.97
+            ],
+            [
+              2.12,
+              4.83
+            ],
+            [
+              6.36,
+              4.83
+            ],
+            [
+              6.35,
+              0.51
+            ],
+            [
+              10.97,
+              0.57
+            ],
+            [
+              10.94,
+              -4.0
+            ],
+            [
+              6.31,
+              -4.1
+            ],
+            [
+              6.56,
+              -8.51
+            ],
+            [
+              2.34,
+              -8.5
+            ],
+            [
+              2.29,
+              -13.19
+            ],
+            [
+              -7.03,
+              -13.23
+            ],
+            [
+              -7.08,
+              -8.94
+            ],
+            [
+              -11.29,
+              -8.94
+            ],
+            [
+              -11.29,
+              -4.18
+            ],
+            [
+              -16.08,
+              -4.18
+            ],
+            [
+              -16.07,
+              0.76
+            ]
+          ]
+        ]
+      }
+    ],
+    "sourceBuildingParts": [
+      {
+        "uid": "way/1091966772",
+        "sourceHeightM": null,
+        "sourceLevels": "3",
+        "modeledTopM": 10.528
+      },
+      {
+        "uid": "way/1091966773",
+        "sourceHeightM": null,
+        "sourceLevels": "6",
+        "modeledTopM": 21.056
+      },
+      {
+        "uid": "way/1091966774",
+        "sourceHeightM": null,
+        "sourceLevels": "6",
+        "modeledTopM": 21.056
+      },
+      {
+        "uid": "way/1091966775",
+        "sourceHeightM": null,
+        "sourceLevels": "3",
+        "modeledTopM": 10.528
+      },
+      {
+        "uid": "way/1091966776",
+        "sourceHeightM": null,
+        "sourceLevels": "6",
+        "modeledTopM": 21.056
+      },
+      {
+        "uid": "way/1091966777",
+        "sourceHeightM": null,
+        "sourceLevels": "6",
+        "modeledTopM": 21.056
+      },
+      {
+        "uid": "way/1091966778",
+        "sourceHeightM": null,
+        "sourceLevels": "1",
+        "modeledTopM": 3.509
+      },
+      {
+        "uid": "way/1091966781",
+        "sourceHeightM": null,
+        "sourceLevels": "6",
+        "modeledTopM": 21.056
+      },
+      {
+        "uid": "way/1091966782",
+        "sourceHeightM": null,
+        "sourceLevels": "6",
+        "modeledTopM": 21.056
+      },
+      {
+        "uid": "way/1091966783",
+        "sourceHeightM": null,
+        "sourceLevels": "31",
+        "modeledTopM": 108.788
+      },
+      {
+        "uid": "way/1091966784",
+        "sourceHeightM": null,
+        "sourceLevels": "31",
+        "modeledTopM": 108.788
+      },
+      {
+        "uid": "way/1091966785",
+        "sourceHeightM": null,
+        "sourceLevels": "31",
+        "modeledTopM": 108.788
+      },
+      {
+        "uid": "way/1091966786",
+        "sourceHeightM": null,
+        "sourceLevels": "31",
+        "modeledTopM": 108.788
+      },
+      {
+        "uid": "way/1091966787",
+        "sourceHeightM": null,
+        "sourceLevels": "31",
+        "modeledTopM": 108.788
+      },
+      {
+        "uid": "way/1091966788",
+        "sourceHeightM": null,
+        "sourceLevels": "31",
+        "modeledTopM": 108.788
+      },
+      {
+        "uid": "way/1091966789",
+        "sourceHeightM": null,
+        "sourceLevels": "31",
+        "modeledTopM": 108.788
+      },
+      {
+        "uid": "way/1091966790",
+        "sourceHeightM": null,
+        "sourceLevels": "31",
+        "modeledTopM": 108.788
+      },
+      {
+        "uid": "way/1091966791",
+        "sourceHeightM": null,
+        "sourceLevels": "31",
+        "modeledTopM": 108.788
+      },
+      {
+        "uid": "way/1091966792",
+        "sourceHeightM": null,
+        "sourceLevels": "31",
+        "modeledTopM": 108.788
+      },
+      {
+        "uid": "way/1091966793",
+        "sourceHeightM": null,
+        "sourceLevels": "31",
+        "modeledTopM": 108.788
+      },
+      {
+        "uid": "way/1091966794",
+        "sourceHeightM": null,
+        "sourceLevels": "31",
+        "modeledTopM": 108.788
+      },
+      {
+        "uid": "way/1112133667",
+        "sourceHeightM": null,
+        "sourceLevels": "35",
+        "modeledTopM": 122.826
+      },
+      {
+        "uid": "way/1112133668",
+        "sourceHeightM": null,
+        "sourceLevels": "35",
+        "modeledTopM": 122.826
+      },
+      {
+        "uid": "way/1112133669",
+        "sourceHeightM": null,
+        "sourceLevels": "35",
+        "modeledTopM": 122.826
+      },
+      {
+        "uid": "way/1112133670",
+        "sourceHeightM": null,
+        "sourceLevels": "35",
+        "modeledTopM": 122.826
+      },
+      {
+        "uid": "way/1112133671",
+        "sourceHeightM": null,
+        "sourceLevels": "35",
+        "modeledTopM": 122.826
+      },
+      {
+        "uid": "way/1112133672",
+        "sourceHeightM": null,
+        "sourceLevels": "35",
+        "modeledTopM": 122.826
+      },
+      {
+        "uid": "way/1112133673",
+        "sourceHeightM": null,
+        "sourceLevels": "35",
+        "modeledTopM": 122.826
+      },
+      {
+        "uid": "way/1112133674",
+        "sourceHeightM": null,
+        "sourceLevels": "32",
+        "modeledTopM": 112.298
+      },
+      {
+        "uid": "way/1112133675",
+        "sourceHeightM": null,
+        "sourceLevels": "32",
+        "modeledTopM": 112.298
+      },
+      {
+        "uid": "way/1112133676",
+        "sourceHeightM": null,
+        "sourceLevels": "32",
+        "modeledTopM": 112.298
+      },
+      {
+        "uid": "way/1112133677",
+        "sourceHeightM": null,
+        "sourceLevels": "32",
+        "modeledTopM": 112.298
+      },
+      {
+        "uid": "way/1112133678",
+        "sourceHeightM": null,
+        "sourceLevels": "35",
+        "modeledTopM": 122.826
+      },
+      {
+        "uid": "way/1112133679",
+        "sourceHeightM": null,
+        "sourceLevels": "35",
+        "modeledTopM": 122.826
+      },
+      {
+        "uid": "way/1112133680",
+        "sourceHeightM": null,
+        "sourceLevels": "38",
+        "modeledTopM": 133.353
+      },
+      {
+        "uid": "way/1112133681",
+        "sourceHeightM": null,
+        "sourceLevels": "35",
+        "modeledTopM": 122.826
+      },
+      {
+        "uid": "way/1112133682",
+        "sourceHeightM": null,
+        "sourceLevels": "38",
+        "modeledTopM": 133.353
+      },
+      {
+        "uid": "way/1112133683",
+        "sourceHeightM": null,
+        "sourceLevels": "41",
+        "modeledTopM": 143.881
+      },
+      {
+        "uid": "way/1112133684",
+        "sourceHeightM": null,
+        "sourceLevels": "41",
+        "modeledTopM": 143.881
+      },
+      {
+        "uid": "way/1112133685",
+        "sourceHeightM": null,
+        "sourceLevels": "41",
+        "modeledTopM": 143.881
+      },
+      {
+        "uid": "way/1112133686",
+        "sourceHeightM": null,
+        "sourceLevels": "38",
+        "modeledTopM": 133.353
+      },
+      {
+        "uid": "way/1112133687",
+        "sourceHeightM": null,
+        "sourceLevels": "42",
+        "modeledTopM": 147.391
+      },
+      {
+        "uid": "way/1112133688",
+        "sourceHeightM": null,
+        "sourceLevels": "41",
+        "modeledTopM": 143.881
+      },
+      {
+        "uid": "way/1112133689",
+        "sourceHeightM": null,
+        "sourceLevels": "38",
+        "modeledTopM": 133.353
+      },
+      {
+        "uid": "way/1112133690",
+        "sourceHeightM": null,
+        "sourceLevels": "38",
+        "modeledTopM": 133.353
+      },
+      {
+        "uid": "way/1112133691",
+        "sourceHeightM": null,
+        "sourceLevels": "41",
+        "modeledTopM": 143.881
+      },
+      {
+        "uid": "way/1112133692",
+        "sourceHeightM": null,
+        "sourceLevels": "41",
+        "modeledTopM": 143.881
+      },
+      {
+        "uid": "way/1112133693",
+        "sourceHeightM": null,
+        "sourceLevels": "42",
+        "modeledTopM": 147.391
+      },
+      {
+        "uid": "way/1112133694",
+        "sourceHeightM": null,
+        "sourceLevels": "42",
+        "modeledTopM": 147.391
+      },
+      {
+        "uid": "way/1112133695",
+        "sourceHeightM": null,
+        "sourceLevels": "42",
+        "modeledTopM": 147.391
+      },
+      {
+        "uid": "way/1112133696",
+        "sourceHeightM": null,
+        "sourceLevels": "38",
+        "modeledTopM": 133.353
+      },
+      {
+        "uid": "way/1112133697",
+        "sourceHeightM": null,
+        "sourceLevels": "38",
+        "modeledTopM": 133.353
+      },
+      {
+        "uid": "way/1112133698",
+        "sourceHeightM": null,
+        "sourceLevels": "38",
+        "modeledTopM": 133.353
+      },
+      {
+        "uid": "way/1112133699",
+        "sourceHeightM": null,
+        "sourceLevels": "42",
+        "modeledTopM": 147.391
+      },
+      {
+        "uid": "way/1112133700",
+        "sourceHeightM": null,
+        "sourceLevels": "41",
+        "modeledTopM": 143.881
+      },
+      {
+        "uid": "way/1112133701",
+        "sourceHeightM": null,
+        "sourceLevels": "42",
+        "modeledTopM": 147.391
+      },
+      {
+        "uid": "way/1112133702",
+        "sourceHeightM": null,
+        "sourceLevels": "41",
+        "modeledTopM": 143.881
+      },
+      {
+        "uid": "way/1112133703",
+        "sourceHeightM": null,
+        "sourceLevels": "41",
+        "modeledTopM": 143.881
+      },
+      {
+        "uid": "way/1112133704",
+        "sourceHeightM": null,
+        "sourceLevels": "42",
+        "modeledTopM": 147.391
+      },
+      {
+        "uid": "way/1112133705",
+        "sourceHeightM": null,
+        "sourceLevels": "42",
+        "modeledTopM": 147.391
+      },
+      {
+        "uid": "way/1112133706",
+        "sourceHeightM": null,
+        "sourceLevels": "38",
+        "modeledTopM": 133.353
+      },
+      {
+        "uid": "way/1112133707",
+        "sourceHeightM": null,
+        "sourceLevels": "42",
+        "modeledTopM": 147.391
+      },
+      {
+        "uid": "way/1112133708",
+        "sourceHeightM": null,
+        "sourceLevels": "42",
+        "modeledTopM": 147.391
+      },
+      {
+        "uid": "way/1112133709",
+        "sourceHeightM": null,
+        "sourceLevels": "42",
+        "modeledTopM": 147.391
+      },
+      {
+        "uid": "way/1112133710",
+        "sourceHeightM": null,
+        "sourceLevels": "42",
+        "modeledTopM": 147.391
+      },
+      {
+        "uid": "way/1112133711",
+        "sourceHeightM": "151",
+        "sourceLevels": "43",
+        "modeledTopM": 150.9
+      }
+    ],
+    "modelAssumptions": [
+      "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
+      "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
+      "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
+      "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
+      "Dozens of mapped component heights define actual stepped shoulders and projecting top tiers; source geometric union used."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/333-bush-street.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/montgomery-market/landmarks/333-bush-street.glb",
+    "sha256": "bd9f2ea118aa0c9a791c570b95c6ae449f230de96a7bea027eae8bc936922cab",
+    "bytes": 3027572,
+    "vertices": 79434,
+    "triangles": 39755,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

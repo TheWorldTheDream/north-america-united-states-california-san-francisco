@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v5-973056a764cf",
+  "buildId": "v5-5c8d3c88dc05",
   "id": "north-america/united-states/california/san-francisco/ferry-building",
   "adcode": "06075",
   "name": "旧金山市 · 渡轮大厦与内河码头金融区",
@@ -106,19 +106,20 @@
   },
   "stats": {
     "buildingsCount": 130,
-    "buildingsMidCount": 122,
-    "landmarkCutouts": 8,
-    "landmarksCount": 8,
-    "landmarkBuildingsCount": 8,
+    "buildingsMidCount": 115,
+    "landmarkCutouts": 15,
+    "landmarksCount": 16,
+    "landmarkBuildingsCount": 16,
+    "unmodeledOver100mCount": 0,
     "heightSources": {
-      "osm": 92,
+      "osm": 85,
       "dsm": 0,
       "typology": 17,
-      "reference": 21
+      "reference": 28
     },
     "buildingArchetypes": {
       "industrial_depot": 3,
-      "modern_curtain_tower": 62,
+      "modern_curtain_tower": 55,
       "tech_headquarters": 2,
       "residential_balcony_tower": 26,
       "commercial_mall": 3,
@@ -136,7 +137,7 @@
       "water": 9060,
       "roads": 180688,
       "buildingsLow": 401008,
-      "buildingsMid": 732420
+      "buildingsMid": 637116
     },
     "triangles": {
       "terrainLow": 6000,
@@ -144,7 +145,7 @@
       "water": 184,
       "roads": 1774,
       "buildingsLow": 4463,
-      "buildingsMid": 9749
+      "buildingsMid": 8401
     }
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",

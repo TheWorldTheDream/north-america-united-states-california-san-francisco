@@ -1,0 +1,582 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "north-america/united-states/california/san-francisco/union-square",
+  "landmarks": [
+    {
+      "id": "beacon-grand",
+      "name": "Beacon Grand 历史酒店",
+      "nameEn": "Beacon Grand Hotel (Sir Francis Drake)",
+      "category": "hotel",
+      "heightM": 96.0,
+      "floors": 21,
+      "lon": -122.4082693881801,
+      "lat": 37.788979419615664,
+      "baseAltM": 29.75,
+      "replacesOsmIds": [
+        32863429
+      ],
+      "countsTowardBuildingCoverage": true,
+      "extentRadiusM": 30.81785103098817,
+      "yawDeg": 0,
+      "scale": 1,
+      "focusYawDeg": 25,
+      "focusPitchDeg": 25,
+      "focusDistanceM": 150,
+      "file": "landmarks/beacon-grand.glb",
+      "description": "真实西南角两翼连续竖窗节奏、底座深色门廊、几何装饰梁、退台顶部和五尖星。；官方21层Starlite休息室；2023 USGS 3DEP 屋顶P95 124.8m NAVD88，中心DTM 29.75m，参考建筑96m；OSM高度62m未能反映完整顶部。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_sf_union_square_heritage.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 176264,
+        "triangles": 87743,
+        "primitives": 9,
+        "textures": 16,
+        "bytes": 6705608
+      },
+      "focusAltM": 84.75
+    },
+    {
+      "id": "flood-building",
+      "name": "弗拉德大楼",
+      "nameEn": "Flood Building",
+      "category": "heritage",
+      "heightM": 49.0,
+      "floors": 12,
+      "lon": -122.40742945018532,
+      "lat": 37.78511784212063,
+      "baseAltM": 11.881,
+      "replacesOsmIds": [
+        1547963
+      ],
+      "countsTowardBuildingCoverage": true,
+      "extentRadiusM": 49.818871959181244,
+      "yawDeg": 0,
+      "scale": 1,
+      "focusYawDeg": 20,
+      "focusPitchDeg": 19,
+      "focusDistanceM": 79,
+      "file": "landmarks/flood-building.glb",
+      "description": "12层古典复兴办公楼，Powell与Market交汇处的实际曲线弧角、三段式外立面及重檐口。；原位OSM高度49m与12层官方记录一致合理；内部中庭空洞按源面环保留。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_sf_union_square_heritage.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 190877,
+        "triangles": 96115,
+        "primitives": 7,
+        "textures": 10,
+        "bytes": 7270520
+      },
+      "focusAltM": 38.881
+    },
+    {
+      "id": "curran-theatre",
+      "name": "柯伦剧院",
+      "nameEn": "Curran Theatre",
+      "category": "theatre",
+      "heightM": 21.0,
+      "floors": null,
+      "lon": -122.41059680798159,
+      "lat": 37.78678049467992,
+      "baseAltM": 23.819,
+      "replacesOsmIds": [
+        71504452
+      ],
+      "countsTowardBuildingCoverage": true,
+      "extentRadiusM": 28.918801459958345,
+      "yawDeg": 0,
+      "scale": 1,
+      "focusYawDeg": 0,
+      "focusPitchDeg": 5,
+      "focusDistanceM": 29,
+      "file": "landmarks/curran-theatre.glb",
+      "description": "实际三组高拱窗；真三维柱饰、细部凹凸线脚、檐口托饰、灰蓝斜屋檐与竖立红字招牌。；真实独立OSM轮廓与21m标签高度，剧院内部楼层分配未测。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_sf_union_square_heritage.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 23605,
+        "triangles": 16978,
+        "primitives": 11,
+        "textures": 13,
+        "bytes": 972380
+      },
+      "focusAltM": 31.619
+    },
+    {
+      "id": "toni-rembe-theater",
+      "name": "托尼·伦比剧院（盖瑞剧院）",
+      "nameEn": "Toni Rembe Theater (Geary Theater)",
+      "category": "theatre",
+      "heightM": 23.0,
+      "floors": null,
+      "lon": -122.41023162911618,
+      "lat": 37.78681843079103,
+      "baseAltM": 23.595,
+      "replacesOsmIds": [
+        71504438
+      ],
+      "countsTowardBuildingCoverage": true,
+      "extentRadiusM": 34.490086370728974,
+      "yawDeg": 0,
+      "scale": 1,
+      "focusYawDeg": 0,
+      "focusPitchDeg": 6,
+      "focusDistanceM": 38,
+      "file": "landmarks/toni-rembe-theater.glb",
+      "description": "四根高柱分隔三组拱窗，顶部彩色镶饰横框与小方窗，深色三重拱形入口雨棚。；现名Toni Rembe，原Geary剧院，真实独立OSM轮廓和23m标签高度。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_sf_union_square_heritage.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 21335,
+        "triangles": 14983,
+        "primitives": 10,
+        "textures": 13,
+        "bytes": 874964
+      },
+      "focusAltM": 32.495
+    },
+    {
+      "id": "apple-union-square",
+      "name": "苹果联合广场店",
+      "nameEn": "Apple Union Square",
+      "category": "retail",
+      "heightM": 15.0,
+      "floors": 2,
+      "lon": -122.40716318204278,
+      "lat": 37.788672749190916,
+      "baseAltM": 22.942,
+      "replacesOsmIds": [
+        332223480
+      ],
+      "countsTowardBuildingCoverage": true,
+      "extentRadiusM": 24.20783242279065,
+      "yawDeg": 0,
+      "scale": 1,
+      "focusYawDeg": 0,
+      "focusPitchDeg": 10,
+      "focusDistanceM": 51,
+      "file": "landmarks/apple-union-square.glb",
+      "description": "南面两片42英尺（12.8m）高、20.5英尺（6.25m）宽门叶；北面8m高门叶。；真实两层挑空、连续玻璃与少量金属竖框、独立屋顶PV、玻璃楼梯和可见木台；不以窗格贴图代替玻璃。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_sf_union_square_heritage.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 31237,
+        "triangles": 15455,
+        "primitives": 7,
+        "textures": 10,
+        "bytes": 1194052
+      },
+      "focusAltM": 30.242
+    },
+    {
+      "id": "hilton-union-square-tower-i",
+      "name": "联合广场希尔顿一期塔楼",
+      "nameEn": "Hilton San Francisco Union Square",
+      "category": "tower",
+      "file": "landmarks/hilton-union-square-tower-i.glb",
+      "lon": -122.41042096118122,
+      "lat": 37.78565612060592,
+      "baseAltM": 20.543,
+      "yawDeg": 9,
+      "scale": 1,
+      "heightM": 150.3,
+      "floors": 46,
+      "tallBuildingRank": 26,
+      "replacesOsmIds": [
+        700791868
+      ],
+      "extentRadiusM": 79,
+      "cutoutRadiusM": 0,
+      "focusYawDeg": 120,
+      "focusPitchDeg": 19,
+      "focusDistanceM": 296.1,
+      "description": "窄板式塔楼的客房阳台分上下两段，顶层餐厅外挑。东侧旧楼环抱露天泳池。",
+      "descriptionEn": "Thin balcony slab with a recessed service belt, end walls and a broad glazed restaurant under paired rooftop boxes. The 1964 hotel encloses a pool deck.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_union_square_towers.py",
+      "towerPartId": "way/79375246",
+      "focusLon": -122.41096589757402,
+      "focusLat": 37.785393546027436
+    },
+    {
+      "id": "westin-st-francis-tower",
+      "name": "圣弗朗西斯威斯汀酒店塔楼",
+      "nameEn": "Westin-St. Francis Hotel Tower",
+      "category": "tower",
+      "file": "landmarks/westin-st-francis-tower.glb",
+      "lon": -122.40894715939109,
+      "lat": 37.78776196634477,
+      "baseAltM": 24.882,
+      "yawDeg": 9,
+      "scale": 1,
+      "heightM": 121.9,
+      "floors": 32,
+      "tallBuildingRank": 59,
+      "replacesOsmIds": [
+        332378158
+      ],
+      "extentRadiusM": 67,
+      "cutoutRadiusM": 0,
+      "focusYawDeg": 83,
+      "focusPitchDeg": 19,
+      "focusDistanceM": 240.1,
+      "description": "西侧高楼外置观景电梯面向广场，东侧历史翼楼保留凹院、石柱、红色穹篷和多层檐线。",
+      "descriptionEn": "The long west tower carries projecting elevator shafts. The older Powell Street wings have deep courts, repeated cornices, pilasters, columns and red awnings.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_union_square_towers.py",
+      "towerPartId": "way/435582543",
+      "focusLon": -122.40932725879446,
+      "focusLat": 37.787732401749174
+    },
+    {
+      "id": "grand-hyatt-san-francisco",
+      "name": "旧金山君悦酒店",
+      "nameEn": "Grand Hyatt San Francisco",
+      "category": "tower",
+      "file": "landmarks/grand-hyatt-san-francisco.glb",
+      "lon": -122.40724035735397,
+      "lat": 37.78912414338734,
+      "baseAltM": 26.603,
+      "yawDeg": 9,
+      "scale": 1,
+      "heightM": 108.2,
+      "floors": 35,
+      "tallBuildingRank": 81,
+      "replacesOsmIds": [
+        32863494
+      ],
+      "extentRadiusM": 28,
+      "cutoutRadiusM": 0,
+      "focusYawDeg": 30,
+      "focusPitchDeg": 19,
+      "focusDistanceM": 213.2,
+      "description": "四根实体角柱夹住内收阳台，楼顶餐厅及深色通风带低于两端墙顶。",
+      "descriptionEn": "Deep concrete corner walls frame horizontal recessed balconies. A dark grille and glazed restaurant sit below the paired raised ends.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_union_square_towers.py"
+    },
+    {
+      "id": "450-sutter-street",
+      "name": "萨特街450号医疗大楼",
+      "nameEn": "450 Sutter Street",
+      "category": "tower",
+      "file": "landmarks/450-sutter-street.glb",
+      "lon": -122.40787519624762,
+      "lat": 37.78963757286261,
+      "baseAltM": 29.616,
+      "yawDeg": 9,
+      "scale": 1,
+      "heightM": 106.7,
+      "floors": 26,
+      "tallBuildingRank": 85,
+      "replacesOsmIds": [
+        1186086081
+      ],
+      "extentRadiusM": 36,
+      "cutoutRadiusM": 0,
+      "focusYawDeg": -18,
+      "focusPitchDeg": 19,
+      "focusDistanceM": 210.2,
+      "description": "白釉陶板包覆丁字形塔身。折角窗与圆肋交替排列，入口上方是金色折檐与几何格栅。",
+      "descriptionEn": "Pflueger’s T-shaped office shaft above parking wings. Shallow V-shaped window bays alternate with rounded piers and stepped terra-cotta. A projecting gilded canopy fronts the grille.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_union_square_towers.py",
+      "towerPartId": "way/32946778",
+      "focusLon": -122.4078605361455,
+      "focusLat": 37.78958948030862
+    },
+    {
+      "id": "parc-55-san-francisco",
+      "name": "旧金山帕克55酒店",
+      "nameEn": "Parc 55 San Francisco",
+      "category": "tower",
+      "file": "landmarks/parc-55-san-francisco.glb",
+      "lon": -122.40897483870252,
+      "lat": 37.78489787012013,
+      "baseAltM": 14.38,
+      "yawDeg": 9,
+      "scale": 1,
+      "heightM": 106.7,
+      "floors": 32,
+      "tallBuildingRank": 86,
+      "replacesOsmIds": [
+        288512967
+      ],
+      "extentRadiusM": 56,
+      "cutoutRadiusM": 0,
+      "focusYawDeg": 131,
+      "focusPitchDeg": 19,
+      "focusDistanceM": 210.2,
+      "description": "折面凸窗沿两翼展开，在角部升高。南翼向低层退台，街面设置连续石拱。",
+      "descriptionEn": "Two uneven banks of angular projecting room bays meet at a raised corner. The south arm steps down to lower roofs. Deep stone arches line the street.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_union_square_towers.py"
+    },
+    {
+      "id": "hilton-union-square-tower-ii",
+      "name": "联合广场希尔顿二期塔楼",
+      "nameEn": "Hilton San Francisco Union Square Tower II",
+      "category": "tower",
+      "file": "landmarks/hilton-union-square-tower-ii.glb",
+      "lon": -122.4108817187137,
+      "lat": 37.7858407377584,
+      "baseAltM": 22.464,
+      "yawDeg": 9,
+      "scale": 1,
+      "heightM": 106.0,
+      "floors": 23,
+      "tallBuildingRank": 90,
+      "replacesOsmIds": [
+        700791868
+      ],
+      "extentRadiusM": 45,
+      "cutoutRadiusM": 0,
+      "focusYawDeg": -132,
+      "focusPitchDeg": 19,
+      "focusDistanceM": 208.8,
+      "description": "折角塔身包覆玫瑰铜色饰板，经两级带护栏的退台收至有肋穹顶。",
+      "descriptionEn": "An L-shaped wing turns around the rose-coloured faceted shaft. Two railed retreats support a metal-ribbed dome and narrow finial.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_union_square_towers.py",
+      "towerPartId": "way/436647632",
+      "focusLon": -122.4108817187137,
+      "focusLat": 37.7858407377584
+    },
+    {
+      "id": "marriott-union-square",
+      "name": "旧金山联合广场万豪酒店",
+      "nameEn": "San Francisco Marriott Union Square",
+      "category": "tower",
+      "file": "landmarks/marriott-union-square.glb",
+      "lon": -122.40831476192855,
+      "lat": 37.789462647973764,
+      "baseAltM": 32.427,
+      "yawDeg": 9,
+      "scale": 1,
+      "heightM": 100.3,
+      "floors": 29,
+      "tallBuildingRank": 98,
+      "replacesOsmIds": [
+        32946774
+      ],
+      "extentRadiusM": 27,
+      "cutoutRadiusM": 0,
+      "focusYawDeg": -40,
+      "focusPitchDeg": 19,
+      "focusDistanceM": 197.6,
+      "description": "萨特街一侧的折面凸窗连续排布，下设通风百叶、玻璃大堂和挑檐。侧墙留两列窄窗。",
+      "descriptionEn": "Serrated bays project above a deep vent band. Nearly blind end walls have twin narrow slots. A projecting canopy shields the glazed Sutter Street entrance.",
+      "author": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_union_square_towers.py"
+    },
+    {
+      "id": "union-square-plaza",
+      "name": "联合广场和德威纪念柱",
+      "nameEn": "Union Square and Dewey Monument",
+      "category": "plaza",
+      "countsTowardBuildingCoverage": false,
+      "replacesOsmIds": [],
+      "cutoutRadiusM": 0,
+      "heightM": 28.74,
+      "lon": -122.407526,
+      "lat": 37.787943,
+      "baseAltM": 24.347260177783,
+      "yawDeg": 0,
+      "scale": 1,
+      "extentRadiusM": 72,
+      "focusYawDeg": 100,
+      "focusPitchDeg": 23,
+      "focusDistanceM": 126,
+      "file": "landmarks/union-square-plaza.glb",
+      "author": "TheWorld Contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/configure_sf_union_square.py",
+      "stats": {
+        "vertices": 45320,
+        "triangles": 27482,
+        "primitives": 10,
+        "textures": 9,
+        "bytes": 1887504
+      },
+      "description": "实际公共广场边界、双色花岗岩铺装、棕榈、1903年德威纪念柱与青铜胜利女神。",
+      "focusAltM": 32.347260177783
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "USGS 3DEP B23 point cloud",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
+      "license": "Public Domain (USGS)"
+    },
+    {
+      "name": "USDA / USGS NAIP aerial",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+      "license": "Public Domain (US Government)"
+    },
+    {
+      "name": "TheWorld Contributors (Codex)",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC-BY-4.0",
+      "notes": "Independently authored architecture. Original photos used solely as factual references."
+    }
+  ]
+}

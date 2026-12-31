@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-456-montgomery",
+  "slug": "456-montgomery",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/transamerica",
+  "adcode": "06075",
+  "name": "蒙哥马利街456号",
+  "nameEn": "456 Montgomery Street",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.4026319958769,
+    "lat": 37.79359871526929,
+    "baseAltM": 5.597,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      151183779
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "456 Montgomery Street",
+    "architect": "MLT Associates",
+    "architecturalHeightM": 115.2,
+    "floors": 26,
+    "structuralSystem": "Bright aluminium ribs over dark vertical glazing, raised over restored historic bank fronts.",
+    "keyFeaturesVerified": [
+      "Narrow light-coloured ribs sweep vertically into larger open bays beneath a flat rim. The service core is a large opaque blade.",
+      "Rear aspect confirms a blank pale shaft with high roof overrun, beside a strongly modelled upper colonnade."
+    ],
+    "modelAssumptions": [
+      "Published CVU architectural height and floors supersede generic OSM labels. Point-cloud elevations are cross-checks only, not surveyed roof datums.",
+      "Panel spacing, individual interior lights, site furniture and landscaping are representative exterior reconstructions. No image pixels are embedded."
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/456-montgomery-street/17630",
+      "https://www.openstreetmap.org/way/151183779",
+      "https://www.cushmanwakefield.com/en/united-states/properties/for-lease/office/ca/san-francisco/456-montgomery-street/s234247-264959-l",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    ],
+    "nightLighting": {
+      "signature": "Interpreted office and lobby light, selective warm room occupancy and restrained architectural edge highlights. Exact circuitry not verified.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural"
+      ]
+    },
+    "photoReferences": [
+      {
+        "title": "456 Montgomery Street",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/456-montgomery-street/17630",
+        "artistHtml": "© Nathaniel Lindsey",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47475_500x650.jpg",
+        "license": "Reference only. Photographer rights retained. No image redistributed.",
+        "discoveryMode": "visualReview",
+        "cameraHeightAGLM": null,
+        "observation": "Narrow light-coloured ribs sweep vertically into larger open bays beneath a flat rim. The service core is a large opaque blade.",
+        "cameraView": "Exterior architectural photograph. Camera AGL not established."
+      },
+      {
+        "title": "456 Montgomery Street",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/456-montgomery-street/17630",
+        "artistHtml": "© Nathaniel Lindsey",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/22250_500x650.jpg",
+        "license": "Reference only. Photographer rights retained. No image redistributed.",
+        "discoveryMode": "visualReview",
+        "cameraHeightAGLM": null,
+        "observation": "Rear aspect confirms a blank pale shaft with high roof overrun, beside a strongly modelled upper colonnade.",
+        "cameraView": "Exterior architectural photograph. Camera AGL not established."
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:456_Montgomery_Street.jpg",
+        "artistHtml": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "observation": "Upward oblique street view: narrow light gray vertical fins, dark narrow continuous window bands, chamfered acute corner, simple flat upper roof with a small horizontal mechanical band. Modern shaft visibly cantilevers over retained classical bank façades with heavy stone cornice and columns.",
+        "cameraView": "ground-level street photograph, visually inspected from downloaded 500px thumbnail",
+        "cameraHeightAGLM": null,
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/456_Montgomery_Street.jpg/500px-456_Montgomery_Street.jpg",
+        "title": "File:456 Montgomery Street.jpg"
+      }
+    ],
+    "surveyCheck": {
+      "count": 898,
+      "navd88BaseM": 5.597,
+      "heightPercentiles": [
+        62.16,
+        109.28,
+        114.29,
+        115.68,
+        115.74,
+        115.88,
+        120.89
+      ],
+      "sourceTagHeightM": "114",
+      "tagLevels": "22",
+      "method": "USGS 3DEP CA San Francisco B23. Vertical NAVD88, Class 1 unclassified LiDAR returns within the full OSM outline minus local DEM at centroid. Percentiles 50/90/95/98/99/99.5/100. Can include plant and adjacent objects."
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/456-montgomery.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/transamerica/landmarks/456-montgomery.glb",
+    "sha256": "1d67303f6bd3f9ba8cf11966ecdaec45c818aa8383533979cd1ab100a50a1c7c",
+    "bytes": 2431804,
+    "vertices": 63135,
+    "triangles": 32885,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "mat_stone_granite_plaza",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_transamerica.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

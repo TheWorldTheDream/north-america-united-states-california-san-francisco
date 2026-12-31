@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-hilton-union-square-tower-ii",
+  "slug": "hilton-union-square-tower-ii",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/union-square",
+  "adcode": "06075",
+  "name": "联合广场希尔顿二期塔楼",
+  "nameEn": "Hilton San Francisco Union Square Tower II",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.4108817187137,
+    "lat": 37.7858407377584,
+    "baseAltM": 22.464,
+    "yawDeg": 9,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      700791868
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "Hilton San Francisco Union Square Tower II",
+    "yearBuilt": 1987,
+    "architecturalHeightM": 106.0,
+    "floors": 23,
+    "structuralSystem": "Only exterior geometry represented. Internal frame not established by photographs.",
+    "dimensionStatus": "Architectural height, above-ground floors and completion per CVU.",
+    "keyFeaturesVerified": [
+      "An L-shaped wing turns around the rose-coloured faceted shaft. Two railed retreats support a metal-ribbed dome and narrow finial.",
+      "折角塔身包覆玫瑰铜色饰板，经两级带护栏的退台收至有肋穹顶。"
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/hilton-san-francisco-union-square-tower-ii/17561",
+      "https://www.openstreetmap.org/way/700791868",
+      "https://en.wikipedia.org/wiki/Hilton_San_Francisco_Union_Square",
+      "https://www.openstreetmap.org/way/436647632"
+    ],
+    "photoReferences": [
+      {
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Hilton_San_Francisco_Union_Square_03.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "Two of S.F.’s biggest downtown hotels are being sold",
+        "url": "https://www.sfchronicle.com/realestate/article/sf-hotels-sold-21026990.php",
+        "image": "https://s.hdnux.com/photos/01/40/43/26/25310603/5/rawImage.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "Hilton San Francisco Union Square | £19pp Deposits",
+        "url": "https://www.onthebeach.co.uk/hotels/usa/san-francisco/union-square/hilton-san-francisco-union-square",
+        "image": "https://bynder.onthebeach.co.uk/m/690677d68dab20dc/original/Hilton-San-Francisco-Union-Square-United-States-SAN-FRANCISCO-General-view-7.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      }
+    ],
+    "heightCrossCheck": {
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "credit": "USGS 3DEP, public domain. San Francisco B23.",
+      "sampleSha256": "3b43f486d376fab3dee91ce6bf37616e1f46631934ce7eefd2ebba10891fae8e",
+      "points": 827,
+      "footprint": "way/436647632",
+      "p75M": 71.23,
+      "p90M": 99.52,
+      "p95M": 125.28,
+      "p99M": 145.78,
+      "method": "Returns within this OSM polygon less parent centroid terrain, excluding classes 7/18 and points below grade minus 1 m. Includes adjacent clutter and aerials.",
+      "baseSampleLonLat": [
+        -122.4108817187137,
+        37.7858407377584
+      ],
+      "baseAltM": 22.464
+    },
+    "nightLighting": {
+      "signature": "The dusk view supports a luminous gold dome, amber setbacks and dark ribs.",
+      "status": "No measured photometry or verified operating schedules.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "modelAssumptions": [
+      "The 23-storey CVU entry controls over 26 levels on the OSM part. Height splits between wing, steps and dome are photo estimates. This model owns the northwest wing only.",
+      "Bay counts, relief depths, inaccessible roofs and mechanical details estimated."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hilton-union-square-tower-ii.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/union-square/landmarks/hilton-union-square-tower-ii.glb",
+    "sha256": "7cc8556a19fb90a62b27f4ee1ac8944691df3bafb33ad35832a3d5de9d28c11a",
+    "bytes": 2048948,
+    "vertices": 53095,
+    "triangles": 27670,
+    "primitives": 14,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "aircraft_warning_lights",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "mat_stone_travertine_warm",
+      "mat_stone_travertine_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_union_square_towers.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:12:25Z"
+  }
+}

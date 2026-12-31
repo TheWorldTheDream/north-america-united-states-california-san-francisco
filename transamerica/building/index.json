@@ -1,0 +1,307 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "north-america/united-states/california/san-francisco/transamerica",
+  "adcode": "06075",
+  "name": "旧金山 · 泛美金字塔与北金融区",
+  "nameEn": "San Francisco · Transamerica and the Northern Financial District",
+  "updatedAt": "2026-12-31T16:10:48Z",
+  "summary": {
+    "heroLandmarksCount": 13,
+    "batchBuildingsCount": 205
+  },
+  "landmarks": [
+    {
+      "buildingId": "06075-transamerica-pyramid",
+      "slug": "transamerica-pyramid",
+      "tier": "LoD3-Hero",
+      "name": "泛美金字塔",
+      "nameEn": "Transamerica Pyramid",
+      "lon": -122.40278580290332,
+      "lat": 37.795166309954254,
+      "heightM": 260,
+      "triangles": 104118,
+      "bytes": 7759976,
+      "sha256": "8b4de7cd8c8befdd24e9c5428db7839e4c85c68a9253be0a8b720caa19169670",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/transamerica-pyramid.json",
+      "glbFile": "landmarks/transamerica-pyramid.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-555-california",
+      "slug": "555-california",
+      "tier": "LoD3-Hero",
+      "name": "加利福尼亚街555号",
+      "nameEn": "555 California Street",
+      "lon": -122.40371221396701,
+      "lat": 37.79211331623335,
+      "heightM": 237.4,
+      "triangles": 73195,
+      "bytes": 5537928,
+      "sha256": "3a726833a3bf4e4e53784f5daaa8db8a4a026d54ea3a2c9ab6598550b0730326",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/555-california.json",
+      "glbFile": "landmarks/555-california.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-345-california",
+      "slug": "345-california",
+      "tier": "LoD3-Hero",
+      "name": "加利福尼亚中心",
+      "nameEn": "345 California Center",
+      "lon": -122.40045639446559,
+      "lat": 37.7925879326507,
+      "heightM": 211.8,
+      "triangles": 45560,
+      "bytes": 3437940,
+      "sha256": "702aee27c5780a8931caa2ecd47294cecc4f993aee1f437e5996b516771e85a0",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/345-california.json",
+      "glbFile": "landmarks/345-california.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-one-embarcadero-center",
+      "slug": "one-embarcadero-center",
+      "tier": "LoD3-Hero",
+      "name": "内河码头中心一号楼",
+      "nameEn": "One Embarcadero Center",
+      "lon": -122.39963690420072,
+      "lat": 37.79448391980986,
+      "heightM": 173.4,
+      "triangles": 34118,
+      "bytes": 2560388,
+      "sha256": "5f0247d3ae2111e6df08fc78c98ae3a9b4bedf0fc343cc40c4b3e044118f2992",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/one-embarcadero-center.json",
+      "glbFile": "landmarks/one-embarcadero-center.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-650-california",
+      "slug": "650-california",
+      "tier": "LoD3-Hero",
+      "name": "加利福尼亚街650号",
+      "nameEn": "650 California Street",
+      "lon": -122.4052191429915,
+      "lat": 37.792866994510156,
+      "heightM": 142.0,
+      "triangles": 47284,
+      "bytes": 3555552,
+      "sha256": "f92e9bd13559718a28686c292aab4f4437e2321c91a596e6686e5d4866ce7155",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/650-california.json",
+      "glbFile": "landmarks/650-california.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-505-montgomery",
+      "slug": "505-montgomery",
+      "tier": "LoD3-Hero",
+      "name": "蒙哥马利街505号",
+      "nameEn": "505 Montgomery Street",
+      "lon": -122.40335963928729,
+      "lat": 37.79397427759507,
+      "heightM": 129.5,
+      "triangles": 25301,
+      "bytes": 1898876,
+      "sha256": "83b91c9dc7ef17c63dee4c424942f8785f01ce8e2a2aa4185ccfcf47963ad5cd",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/505-montgomery.json",
+      "glbFile": "landmarks/505-montgomery.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-embarcadero-center-west",
+      "slug": "embarcadero-center-west",
+      "tier": "LoD3-Hero",
+      "name": "内河码头中心西楼",
+      "nameEn": "Embarcadero Center West, 275 Battery Street",
+      "lon": -122.40046742696761,
+      "lat": 37.79385992605864,
+      "heightM": 123.0,
+      "triangles": 65337,
+      "bytes": 5171884,
+      "sha256": "a1cc0fa6ba32df3bf30d369f0707245a09e0b034c4454b06bd670697aa337378",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/embarcadero-center-west.json",
+      "glbFile": "landmarks/embarcadero-center-west.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-456-montgomery",
+      "slug": "456-montgomery",
+      "tier": "LoD3-Hero",
+      "name": "蒙哥马利街456号",
+      "nameEn": "456 Montgomery Street",
+      "lon": -122.4026319958769,
+      "lat": 37.79359871526929,
+      "heightM": 115.2,
+      "triangles": 32885,
+      "bytes": 2431804,
+      "sha256": "1d67303f6bd3f9ba8cf11966ecdaec45c818aa8383533979cd1ab100a50a1c7c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/456-montgomery.json",
+      "glbFile": "landmarks/456-montgomery.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-hilton-financial-district",
+      "slug": "hilton-financial-district",
+      "tier": "LoD3-Hero",
+      "name": "金融区希尔顿酒店",
+      "nameEn": "San Francisco Hilton Hotel Financial District",
+      "lon": -122.4042707914673,
+      "lat": 37.7951506814413,
+      "heightM": 111.3,
+      "triangles": 45156,
+      "bytes": 3398936,
+      "sha256": "b37f9952ab8d691ebfe540429b80cda51df80269fbf28746bf25ef7bf4ee30c8",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/hilton-financial-district.json",
+      "glbFile": "landmarks/hilton-financial-district.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-two-transamerica-plaza",
+      "slug": "two-transamerica-plaza",
+      "tier": "LoD3-Hero",
+      "name": "泛美中心二号楼",
+      "nameEn": "Two Transamerica Plaza",
+      "lon": -122.40183098088572,
+      "lat": 37.795075724361595,
+      "heightM": 110.3,
+      "triangles": 95349,
+      "bytes": 7212096,
+      "sha256": "510393aeaf531e806aef67913b08c497e515afb69c0a4765b49259dde0f44798",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/two-transamerica-plaza.json",
+      "glbFile": "landmarks/two-transamerica-plaza.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-425-california",
+      "slug": "425-california",
+      "tier": "LoD3-Hero",
+      "name": "加利福尼亚街425号",
+      "nameEn": "425 California Street",
+      "lon": -122.40137287259628,
+      "lat": 37.79281079396848,
+      "heightM": 109.4,
+      "triangles": 41996,
+      "bytes": 3155532,
+      "sha256": "7ade1be523f25543c192fd401924ea322e0e2d2df77e72b7a055d806f9791964",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/425-california.json",
+      "glbFile": "landmarks/425-california.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-580-california",
+      "slug": "580-california",
+      "tier": "LoD3-Hero",
+      "name": "加利福尼亚街580号",
+      "nameEn": "580 California Street",
+      "lon": -122.40415200000001,
+      "lat": 37.79298435,
+      "heightM": 107.0,
+      "triangles": 48384,
+      "bytes": 3517732,
+      "sha256": "9a91b644c2d31d9b962e4f88c387da0dcb345ea74ab47f8147cb03962becfa9d",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/580-california.json",
+      "glbFile": "landmarks/580-california.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-601-california",
+      "slug": "601-california",
+      "tier": "LoD3-Hero",
+      "name": "加利福尼亚街601号",
+      "nameEn": "601 California Street",
+      "lon": -122.40479917533293,
+      "lat": 37.79230124367674,
+      "heightM": 106.4,
+      "triangles": 39082,
+      "bytes": 2908444,
+      "sha256": "5960045045e0072a5bcdda8f895631ef9f1639b0416cf45f3bf2b2e414d83c5c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/601-california.json",
+      "glbFile": "landmarks/601-california.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "06075-osm-dsm-urban-buildings",
+      "buildingsCount": 205,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

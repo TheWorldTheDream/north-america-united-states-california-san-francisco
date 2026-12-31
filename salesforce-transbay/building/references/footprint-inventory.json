@@ -1,0 +1,3194 @@
+{
+  "slug": "salesforce-transbay",
+  "bounds": [
+    -122.3995,
+    37.785,
+    -122.392,
+    37.792
+  ],
+  "sourceArchive": "raw-sources/san-francisco/salesforce-transbay/osm/salesforce-transbay.zip",
+  "sha256": "27ba89c50e1f31786b8ba049c0c677d2f86f3d929588de5bcb2047fad4ebe670",
+  "counts": {
+    "building": 188,
+    "road": 248,
+    "water": 4,
+    "channel": 0
+  },
+  "origins": {
+    "osm": 187,
+    "gers": 1
+  },
+  "command": "python pipeline/prepare_san_francisco_extensions.py --slug salesforce-transbay",
+  "parentArchive": "raw-sources/san-francisco/metro/osm/metro.zip",
+  "parentSha256": "d28bd83d996136e8eac8001e87fe49c5314129a6dd27325379355b601bf7bdb2",
+  "parentCommand": "python pipeline/prepare_san_francisco_osm.py --fetch --metro",
+  "environment": "osmium 4.4.0, pyarrow 27.0.0, shapely 2.2.0, numpy 2.6.0",
+  "retention": "Use cached source bytes in raw-sources/san-francisco/planning. BBBike and DataSF URLs roll. A changed response requires restoring the matching snapshot or a fresh audit.",
+  "selection": [
+    "WGS84 centroid in [west,east) and [south,north). Keep complete polygons, including tiny and ancillary candidates, without truncating the denominator.",
+    "Use current OSM buildings. Keep distinct components, consolidating identical exterior rings. Ignore part-only, roof-only, underground and explicitly negated records.",
+    "Prefer the direct PBF over Overture's older OSM feed. Add other above-ground Overture footprints, then historic municipal polygons in pilot windows, only when overlap stays below 20% of the smaller footprint against every preceding source.",
+    "The candidate denominator includes uncertain historic records, podiums, floating or temporary structures and bridge parts. Only independently identified physical buildings can earn landmark credit.",
+    "Polygonize the right side of directed OSM coastlines. Include inland waters and subtract piers. Clip surface road centerlines to boundaries and ferry lines to water.",
+    "Exact subset of the frozen metro archive. No municipal additions outside the four initial pilots.",
+    "Use the same full polygons, stable IDs and centroid coordinates as the parent. Clip vector lines and water only."
+  ],
+  "supplementalHeights": {
+    "count": 8,
+    "sha256": "16ac8f85816e604ec3d85eb0e7266ef725dd9506f6d577087e33b9ca84c22d92",
+    "method": "Retain the parent height reference where no explicit OSM height is present."
+  },
+  "sources": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    }
+  ],
+  "minimumDistinctLandmarks": 10,
+  "distinctSourceObjects": 188,
+  "geometryHash": "SHA-256 of WGS84 WKB, little endian, before mesh cleaning",
+  "candidates": [
+    {
+      "uid": "way/32862406",
+      "centroid": [
+        -122.39244050323126,
+        37.791936395551964
+      ],
+      "approximateAreaM2": 4650.72,
+      "geometrySha256": "327f833b2f5f60ad75f36401d47b3f87672973ce0a19888ee6680ef8b69addb4",
+      "tags": {
+        "building": "yes",
+        "building:levels": "24",
+        "height": "93",
+        "name": "The Towers at Rincon"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32862919",
+      "centroid": [
+        -122.39492894256514,
+        37.791158722229284
+      ],
+      "approximateAreaM2": 3556.72,
+      "geometrySha256": "a0c3722f5d6481f66b395dcf6dbd9ebb6fa193f3b54c48652dddb18bedd20ae0",
+      "tags": {
+        "addr:housenumber": "201",
+        "addr:street": "Mission Street",
+        "building": "yes",
+        "building:levels": "30",
+        "height": "138 m",
+        "name": "Providian Financial Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946526",
+      "centroid": [
+        -122.398153,
+        37.791203599999996
+      ],
+      "approximateAreaM2": 2357.45,
+      "geometrySha256": "a03a462d3a48c3d49f702ddb2ac5f7fbf55bfd15b9d4dac49647726361a4f360",
+      "tags": {
+        "addr:housenumber": "425",
+        "addr:street": "Market Street",
+        "building": "office",
+        "building:levels": "38",
+        "height": "156",
+        "name": "425 Market",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946535",
+      "centroid": [
+        -122.39714909050578,
+        37.791230617137344
+      ],
+      "approximateAreaM2": 1753.56,
+      "geometrySha256": "02da5f715dbc8458a77f09ae79acb55ff778065248e0b711bfaadd962894e54f",
+      "tags": {
+        "addr:housenumber": "45",
+        "addr:street": "Fremont Street",
+        "building": "office",
+        "height": "149",
+        "name": "45 Fremont Center"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946570",
+      "centroid": [
+        -122.39915812963217,
+        37.79050736960799
+      ],
+      "approximateAreaM2": 2808.73,
+      "geometrySha256": "8643c92043c67ea8b26367ed58b8376b0aaffce68d4165c1c81367bcf424af19",
+      "tags": {
+        "addr:housenumber": "525",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "building:levels": "39",
+        "height": "169 m",
+        "name": "First Market Tower"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/72963089",
+      "centroid": [
+        -122.39618963070376,
+        37.790409236028744
+      ],
+      "approximateAreaM2": 1487.67,
+      "geometrySha256": "9a9db264a96a342e8607cd1c6e41d491c0bcf5c315da4f8b63ae9dd24dd33c5d",
+      "tags": {
+        "addr:housenumber": "301",
+        "addr:street": "Mission Street",
+        "building": "yes",
+        "building:levels": "58",
+        "building:material": "glass",
+        "height": "197",
+        "layer": "1",
+        "name": "Millennium Tower",
+        "start_date": "2005"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/73348851",
+      "centroid": [
+        -122.39581596614478,
+        37.79066886957918
+      ],
+      "approximateAreaM2": 2757.94,
+      "geometrySha256": "2d6e319f1800ccf64892d719f99a4a22d0de488cc6f47fea9433ef46a2b89f90",
+      "tags": {
+        "building": "yes",
+        "height": "44",
+        "layer": "1",
+        "name": "Millennium Lofts"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377152",
+      "centroid": [
+        -122.39913306506733,
+        37.78661260680925
+      ],
+      "approximateAreaM2": 1154.53,
+      "geometrySha256": "8ad279ae0764190fd675b98efbfccaeadf249ea721ed974095802f56123f4f30",
+      "tags": {
+        "addr:housenumber": "199",
+        "addr:street": "New Montgomery Street",
+        "building": "yes",
+        "height": "46"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377182",
+      "centroid": [
+        -122.39911815000384,
+        37.7871173686683
+      ],
+      "approximateAreaM2": 447.79,
+      "geometrySha256": "15c16a1d2c04875ce0dcec91d60320070a2d28975e1d7b0c5151ebcf03a6160d",
+      "tags": {
+        "addr:housenumber": "156",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "25",
+        "name": "Startup HQ"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377194",
+      "centroid": [
+        -122.39891697662067,
+        37.78669970252695
+      ],
+      "approximateAreaM2": 858.78,
+      "geometrySha256": "84e9ca28797d4147847a48e480d147a63f85bf53a7c3e73337a088700ad5fdf0",
+      "tags": {
+        "addr:housenumber": "606;608;612",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "26"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377216",
+      "centroid": [
+        -122.3994814936119,
+        37.78878120213038
+      ],
+      "approximateAreaM2": 2043.43,
+      "geometrySha256": "1c5ee4e89e3005fde055d867ffd9b6b9d60640ce459cc87eaef24e69528947d2",
+      "tags": {
+        "addr:housenumber": "560",
+        "addr:street": "Mission Street",
+        "building": "yes",
+        "building:levels": "30",
+        "height": "128",
+        "name": "JPMorgan Chase Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377218",
+      "centroid": [
+        -122.39938319721115,
+        37.78731480718841
+      ],
+      "approximateAreaM2": 612.13,
+      "geometrySha256": "584a7804e2f8d0db3f32cd3ba2e82975fd8819943a83d06f40ebc658996aaadb",
+      "tags": {
+        "addr:housenumber": "140",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "25"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377222",
+      "centroid": [
+        -122.39867338336025,
+        37.78678236683878
+      ],
+      "approximateAreaM2": 579.69,
+      "geometrySha256": "a99ab093d4bf01860616898cd4c78467839b5b6653ea47437e213a1387898422",
+      "tags": {
+        "addr:housenumber": "182",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "23"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79377227",
+      "centroid": [
+        -122.39892958683433,
+        37.78698672701922
+      ],
+      "approximateAreaM2": 235.38,
+      "geometrySha256": "0326cec1675be84b97f3d2f2f28bc21273d9c77efc4b2404140cf22649a4118d",
+      "tags": {
+        "addr:housenumber": "168",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80214913",
+      "centroid": [
+        -122.39880556901547,
+        37.78774473131183
+      ],
+      "approximateAreaM2": 362.87,
+      "geometrySha256": "44956efea19193ece72b6ece150631a39a22a93f182046b3e10f7b4563c931b2",
+      "tags": {
+        "addr:housenumber": "83",
+        "addr:street": "Minna Street",
+        "building": "yes",
+        "height": "7"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80214914",
+      "centroid": [
+        -122.39891320336874,
+        37.787597616242095
+      ],
+      "approximateAreaM2": 372.96,
+      "geometrySha256": "7e9ffec6121fb0a50b931a9d889c814ade950f00bfa24934f4c37bcda384805c",
+      "tags": {
+        "addr:housenumber": "143",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "21"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80214915",
+      "centroid": [
+        -122.3987486533255,
+        37.787520950433404
+      ],
+      "approximateAreaM2": 445.78,
+      "geometrySha256": "8863f912dd3d3411ff3a6d9562fdd3f2fa9a5812bed63e5f3d3f78a98fed7649",
+      "tags": {
+        "addr:housenumber": "149",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296706",
+      "centroid": [
+        -122.39877408839678,
+        37.7850998229764
+      ],
+      "approximateAreaM2": 1754.74,
+      "geometrySha256": "b286168561a5b40ff5e0d17c5d577845b8119f10229a7401763ae674763498f3",
+      "tags": {
+        "addr:housenumber": "50",
+        "addr:street": "Hawthorne Street",
+        "building": "yes",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296709",
+      "centroid": [
+        -122.39895245485084,
+        37.78822199463539
+      ],
+      "approximateAreaM2": 356.73,
+      "geometrySha256": "553a196539667dc7ff3aafbbe2057d84752163c77bb552404b8b2f777bd5c070",
+      "tags": {
+        "building": "yes",
+        "height": "99"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296710",
+      "centroid": [
+        -122.39842106984491,
+        37.78876493346416
+      ],
+      "approximateAreaM2": 219.28,
+      "geometrySha256": "c3e0e7a6cf62ae38ab4a459683d10e07f79b6718b3ad5cbfbd242d9f2a5b3a14",
+      "tags": {
+        "building": "yes",
+        "height": "23"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296716",
+      "centroid": [
+        -122.39924017191875,
+        37.78803515033472
+      ],
+      "approximateAreaM2": 854.97,
+      "geometrySha256": "651b08cad03d468affbc8bcab7d1c3f668c2981d21ae35e7e34bf8d125f0efc1",
+      "tags": {
+        "building": "yes",
+        "building:levels": "24",
+        "height": "99"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296717",
+      "centroid": [
+        -122.39824843554304,
+        37.78632787855833
+      ],
+      "approximateAreaM2": 2209.61,
+      "geometrySha256": "b4aa5c90473bc0fbdce224c13d0fe1aeede64dd812e532665cbcf8484d1c3ac0",
+      "tags": {
+        "addr:housenumber": "222",
+        "addr:street": "2nd Street",
+        "building": "office",
+        "building:levels": "27",
+        "height": "106",
+        "name": "LinkedIn"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296721",
+      "centroid": [
+        -122.39846490085692,
+        37.78611856178244
+      ],
+      "approximateAreaM2": 805.17,
+      "geometrySha256": "291dd32272d01c039874de80248d6e57fd9bc23b4b0b0f7bc2799cc054c81b5e",
+      "tags": {
+        "building": "yes",
+        "height": "93 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296724",
+      "centroid": [
+        -122.39943659619307,
+        37.78795218936851
+      ],
+      "approximateAreaM2": 300.18,
+      "geometrySha256": "0468a10242a6854d5692dbca559018a06bd8bb8db045b42f1a878d164dfc2b27",
+      "tags": {
+        "addr:housenumber": "101",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "99"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296730",
+      "centroid": [
+        -122.39705920754035,
+        37.78652078187485
+      ],
+      "approximateAreaM2": 3836.18,
+      "geometrySha256": "b85d4c741983bd88276377035eec65a9a76c471e7ab55215349c49dc736c7a96",
+      "tags": {
+        "addr:housenumber": "235",
+        "addr:street": "2nd Street",
+        "building": "commercial",
+        "building:levels": "5",
+        "height": "27",
+        "name": "CBS Interactive"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296735",
+      "centroid": [
+        -122.39823315042437,
+        37.788614906560525
+      ],
+      "approximateAreaM2": 165.12,
+      "geometrySha256": "1fe9d7808e564254fbe9924a29556b31cf468d55b362c3bce7baaee4cdb38581",
+      "tags": {
+        "building": "yes",
+        "height": "23"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296740",
+      "centroid": [
+        -122.3990571960457,
+        37.788139116964864
+      ],
+      "approximateAreaM2": 890.77,
+      "geometrySha256": "23fb705ca8f88a0ac7c10bd8c14735b3cc977fc1da7ada85b0a50c781cfdb236",
+      "tags": {
+        "building": "yes",
+        "building:levels": "26",
+        "height": "108"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296743",
+      "centroid": [
+        -122.39922750710329,
+        37.787223457665036
+      ],
+      "approximateAreaM2": 470.92,
+      "geometrySha256": "c6ae2145b9763510d3dbd7993c2c007788300ec5dc774dae7884a4a71ca65811",
+      "tags": {
+        "addr:housenumber": "144",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "20"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296751",
+      "centroid": [
+        -122.39920252660245,
+        37.78783547661781
+      ],
+      "approximateAreaM2": 416.05,
+      "geometrySha256": "e4e5d73bd526654e80752fd8304ba296258797eeab1fb7910e9f00f033bff198",
+      "tags": {
+        "addr:housenumber": "121",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "27",
+        "name": "The Rapp Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296753",
+      "centroid": [
+        -122.39841369589963,
+        37.785632251094874
+      ],
+      "approximateAreaM2": 2068.5,
+      "geometrySha256": "9519b556124eb4b6307a61445f451c915c72b2a410da53e22aeb2d21d8531d7d",
+      "tags": {
+        "addr:housenumber": "55",
+        "addr:street": "Hawthorne Street",
+        "building": "yes",
+        "building:levels": "9",
+        "height": "57 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/80296761",
+      "centroid": [
+        -122.39855667874566,
+        37.78853605452301
+      ],
+      "approximateAreaM2": 2005.39,
+      "geometrySha256": "5f0d250d853562d16b0e20f9fd2c6aab1cfd8c5241941a26a61aca38fb3ec1e8",
+      "tags": {
+        "addr:housenumber": "555",
+        "addr:street": "Mission Street",
+        "building": "commercial",
+        "building:levels": "34",
+        "height": "148",
+        "name": "555 Mission Street"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/91626348",
+      "centroid": [
+        -122.3977061896585,
+        37.78920089314617
+      ],
+      "approximateAreaM2": 3533.27,
+      "geometrySha256": "822eee1ebcc4d5794345e9c13fd1c2a6580ab57009cbbd96b3dfd92cd8dc1cb2",
+      "tags": {
+        "addr:housenumber": "100",
+        "addr:street": "1st Street",
+        "building": "office",
+        "building:levels": "3",
+        "name": "100 First Street"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/112774489",
+      "centroid": [
+        -122.39560120754784,
+        37.78533054554432
+      ],
+      "approximateAreaM2": 9370.36,
+      "geometrySha256": "8cc66033031ba3e7b0e801eb25fce37f5ad05a454ed834ff6df665be6de2a9fe",
+      "tags": {
+        "addr:housenumber": "303",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "62",
+        "name": "303 Second Street"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/112774492",
+      "centroid": [
+        -122.39675791089338,
+        37.78600598380988
+      ],
+      "approximateAreaM2": 1572.27,
+      "geometrySha256": "b8f5135441163775f271a63869a6f0a54b0324ddff067eab6162c40fb23c3004",
+      "tags": {
+        "addr:housenumber": "299",
+        "addr:street": "2nd Street",
+        "building": "hotel",
+        "building:levels": "17",
+        "height": "50",
+        "name": "The Clancy, Autograph Collection",
+        "name:zh": "旧金山市中心万怡酒店",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/112774496",
+      "centroid": [
+        -122.39714269999999,
+        37.7855432
+      ],
+      "approximateAreaM2": 735.56,
+      "geometrySha256": "5f8c0cdfcebbc694a7084027d8cc36e29fb26e18a0563312a687e1f96a030394",
+      "tags": {
+        "addr:housenumber": "600",
+        "addr:street": "Folsom Street",
+        "building": "retail",
+        "height": "32 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/112934097",
+      "centroid": [
+        -122.39852240205263,
+        37.787289726335594
+      ],
+      "approximateAreaM2": 318.32,
+      "geometrySha256": "738b6a3349cf369b460cce97bd904662c55f54843920c7c9e6f03bdda732affb",
+      "tags": {
+        "addr:housenumber": "171",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "24"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/112934098",
+      "centroid": [
+        -122.39838673667656,
+        37.787180110387986
+      ],
+      "approximateAreaM2": 450.38,
+      "geometrySha256": "a83b6d81426cecaf3ca78d810af13c7d9286df26b10c549518250c561c88b193",
+      "tags": {
+        "addr:housenumber": "181",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/112934103",
+      "centroid": [
+        -122.39821446092267,
+        37.787115622956186
+      ],
+      "approximateAreaM2": 576.05,
+      "geometrySha256": "51da1e45fd46f7a1c2caeb19cec4c5d27e880ed2245c03f881bd7477c4566479",
+      "tags": {
+        "addr:housenumber": "594",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/112994905",
+      "centroid": [
+        -122.39762529436888,
+        37.78660054839513
+      ],
+      "approximateAreaM2": 461.7,
+      "geometrySha256": "ccca8430531279fe6272586511866ac32f7a90f0ef3a338b9f87ee78a68cb2d8",
+      "tags": {
+        "addr:housenumber": "217",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "16"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/112994906",
+      "centroid": [
+        -122.39775830582953,
+        37.78670596549041
+      ],
+      "approximateAreaM2": 411.55,
+      "geometrySha256": "8ca1b1b448cf9d24d7cd4bec8f0a69b25cc840936b090779125f547e57c82c07",
+      "tags": {
+        "addr:housenumber": "215",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/113096845",
+      "centroid": [
+        -122.3974124251306,
+        37.785755058470485
+      ],
+      "approximateAreaM2": 995.53,
+      "geometrySha256": "bc16a22f625381514e4dc2d3437a02367c06ea232739a394fbf1bf50b0b5e70c",
+      "tags": {
+        "addr:housenumber": "246",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "building:levels": "15",
+        "height": "73 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/113096847",
+      "centroid": [
+        -122.39770252723386,
+        37.786036719903464
+      ],
+      "approximateAreaM2": 935.48,
+      "geometrySha256": "5b01705a43f524cdc98ea32039c6a6b3fc08d98c3ff9411e8df3119916598804",
+      "tags": {
+        "addr:housenumber": "240",
+        "addr:street": "2nd Street",
+        "building": "office",
+        "height": "22 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/113347423",
+      "centroid": [
+        -122.39738506512494,
+        37.78544674361466
+      ],
+      "approximateAreaM2": 617.29,
+      "geometrySha256": "c2173089019e43c49f4687ca82f747a5eeacf7ee4fecbab10744478115b13f14",
+      "tags": {
+        "addr:housenumber": "608",
+        "addr:street": "Folsom Street",
+        "building": "yes",
+        "height": "27 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/113347425",
+      "centroid": [
+        -122.39759109999999,
+        37.78526365
+      ],
+      "approximateAreaM2": 1481.26,
+      "geometrySha256": "a34d5638279a68348a4ffbcf86728b2e3fe05f8b600550d601c3282afc9952ec",
+      "tags": {
+        "addr:housenumber": "620",
+        "addr:street": "Folsom Street",
+        "building": "yes",
+        "height": "31 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/113347426",
+      "centroid": [
+        -122.39791727947257,
+        37.7850541229785
+      ],
+      "approximateAreaM2": 1548.88,
+      "geometrySha256": "917b3bab016351b4508146f350aaeac64865690a3766478a4682afbc785a5b77",
+      "tags": {
+        "addr:housenumber": "95",
+        "addr:street": "Hawthorne Street",
+        "building": "office",
+        "height": "39 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/113347427",
+      "centroid": [
+        -122.39806294967676,
+        37.78546738184597
+      ],
+      "approximateAreaM2": 1972.31,
+      "geometrySha256": "fa036c834ea856f938391ac98a03ac4a3a3a2cffa603368a2153c8b8eed304b1",
+      "tags": {
+        "addr:housenumber": "75",
+        "addr:street": "Hawthorne Street",
+        "building": "yes",
+        "building:levels": "18",
+        "height": "99 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/113505811",
+      "centroid": [
+        -122.39671752916973,
+        37.78848323641988
+      ],
+      "approximateAreaM2": 2598.91,
+      "geometrySha256": "07cfc270548e139962d5e7e9f960cf664f9aa001a757643e6ab34fb47db8ab66",
+      "tags": {
+        "addr:housenumber": "500",
+        "addr:street": "Howard Street",
+        "building": "office",
+        "height": "46",
+        "name": "Foundry Square IV"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/114709397",
+      "centroid": [
+        -122.394470144943,
+        37.78697897232302
+      ],
+      "approximateAreaM2": 593.84,
+      "geometrySha256": "2fb353b6b2b29686124bcd359012b6d329f2a8de646e99bf43f81e9a7285a32f",
+      "tags": {
+        "addr:housenumber": "501",
+        "addr:street": "Folsom Street",
+        "building": "commercial",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/114709398",
+      "centroid": [
+        -122.3956945678731,
+        37.787730632674474
+      ],
+      "approximateAreaM2": 1265.76,
+      "geometrySha256": "2d6f494b7b1d6a07e7843ff38916b3dc702f7d8129dbe20d0ae05cd73fc67e03",
+      "tags": {
+        "building": "yes",
+        "height": "24"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/114709401",
+      "centroid": [
+        -122.39568140652364,
+        37.78683235063105
+      ],
+      "approximateAreaM2": 1164.79,
+      "geometrySha256": "cd60ef9d7adb1efe881cdbae3f67fe942bd79d2df6d1a066b31eeb9246184f5e",
+      "tags": {
+        "addr:housenumber": "532",
+        "addr:street": "Folsom Street",
+        "building": "public",
+        "height": "21",
+        "name": "Consulate General of Mexico, San Francisco",
+        "name:en": "Consulate General of Mexico, San Francisco"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/118229927",
+      "centroid": [
+        -122.39245955000001,
+        37.7867386
+      ],
+      "approximateAreaM2": 436.53,
+      "geometrySha256": "7bc2700a4f3c9440aba77d5cd25fcfb0a0f67c17dd31ab526fb77ba57ba7b1f1",
+      "tags": {
+        "addr:housenumber": "390",
+        "addr:street": "Fremont Street",
+        "building": "yes",
+        "height": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/118229928",
+      "centroid": [
+        -122.39423389491074,
+        37.786792913519555
+      ],
+      "approximateAreaM2": 311.08,
+      "geometrySha256": "34103507fbd7da4b720079f6c4279fb740fd5f525b2784607fae9d0b67bc4a64",
+      "tags": {
+        "addr:housenumber": "330",
+        "addr:street": "1st Street",
+        "building": "yes",
+        "height": "7"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/118229930",
+      "centroid": [
+        -122.39471351428708,
+        37.786791347847064
+      ],
+      "approximateAreaM2": 1010.58,
+      "geometrySha256": "2ed1ca092033f1a741fe12e29cc857f91a92bfc526b4d81a3742926977081157",
+      "tags": {
+        "addr:housenumber": "515",
+        "addr:street": "Folsom Street",
+        "building": "office",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/127460048",
+      "centroid": [
+        -122.39815961215784,
+        37.788875650726354
+      ],
+      "approximateAreaM2": 1245.83,
+      "geometrySha256": "ecf5e1beb20216e81f8192bd2f461dcb6b8d028f29c4e6fac32f1c1bd2546382",
+      "tags": {
+        "addr:housenumber": "535",
+        "addr:street": "Mission Street",
+        "building": "yes",
+        "building:levels": "27",
+        "height": "115"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/136104345",
+      "centroid": [
+        -122.39531929999998,
+        37.788261750000004
+      ],
+      "approximateAreaM2": 264.99,
+      "geometrySha256": "57d27cf01775a37a412bb23541dcda43559df07626d8be7840efce4c4764b2ba",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/136104346",
+      "centroid": [
+        -122.39514189586438,
+        37.78812203395084
+      ],
+      "approximateAreaM2": 317.25,
+      "geometrySha256": "e3fa46eff108cf2ea124e83e69406c168bb85e6e15dbaa0c37fd72bf43fe7a21",
+      "tags": {
+        "building": "yes",
+        "name": "Orrick Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/136104348",
+      "centroid": [
+        -122.39587526268164,
+        37.78916149335272
+      ],
+      "approximateAreaM2": 3661.23,
+      "geometrySha256": "64ebf59a3aac12117e4f3c0cdb1ba8ae55bad6202afdfdf79b34b93d831eceb7",
+      "tags": {
+        "addr:housenumber": "400",
+        "addr:street": "Howard Street",
+        "building": "office",
+        "height": "32",
+        "name": "Foundry Square I"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/136104349",
+      "centroid": [
+        -122.39511252466619,
+        37.788583799703
+      ],
+      "approximateAreaM2": 5640.6,
+      "geometrySha256": "75fe6753f44f1876a7ba76034f99c7a9699fb1ea3f2cd2cf64e3577321fbae99",
+      "tags": {
+        "addr:housenumber": "405",
+        "addr:street": "Howard Street",
+        "building": "office",
+        "height": "55",
+        "name": "Foundry Square II"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/136694409",
+      "centroid": [
+        -122.39546390737223,
+        37.787179242069676
+      ],
+      "approximateAreaM2": 830.49,
+      "geometrySha256": "bee6f6c66161f0d88a769263fae7939ba8db0ab41b22310ed56b9c276a2d0327",
+      "tags": {
+        "addr:housenumber": "19",
+        "addr:street": "Clementina Street",
+        "building": "yes",
+        "height": "21"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148285585",
+      "centroid": [
+        -122.3990186899447,
+        37.78768053653556
+      ],
+      "approximateAreaM2": 218.9,
+      "geometrySha256": "e56f5e9966687c289b40eb6c585a47e92b8cb3ed9471b4eddb2324b6b89702d2",
+      "tags": {
+        "addr:housenumber": "95",
+        "addr:street": "Minna Street",
+        "building": "yes",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148285589",
+      "centroid": [
+        -122.39870429999998,
+        37.7874322
+      ],
+      "approximateAreaM2": 182.51,
+      "geometrySha256": "87315307306ab50bf41fc6a622695014c8a7bafb5931e0ad7c6eff5153d8f833",
+      "tags": {
+        "addr:housenumber": "163",
+        "addr:street": "2nd Street",
+        "building": "yes",
+        "height": "16"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148288762",
+      "centroid": [
+        -122.3989335475989,
+        37.789254748529615
+      ],
+      "approximateAreaM2": 2746.85,
+      "geometrySha256": "1c20212a1a7aa76800dcfe36f38d11c445b4793533c19511c1284a46a009880c",
+      "tags": {
+        "addr:housenumber": "536",
+        "addr:street": "Mission Street",
+        "building": "yes",
+        "height": "25"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148288770",
+      "centroid": [
+        -122.39769521871841,
+        37.786911971374515
+      ],
+      "approximateAreaM2": 231.51,
+      "geometrySha256": "713f17809166998491e35e5c211b3fa56f0ca219b2b7d291e8cbd1e98950e499",
+      "tags": {
+        "addr:housenumber": "589;591",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "21"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148288771",
+      "centroid": [
+        -122.39748900749903,
+        37.78675055426203
+      ],
+      "approximateAreaM2": 219.93,
+      "geometrySha256": "31877313657c9df985f2b09135dfe6f2d357fb0153387d158f87d8a89666be35",
+      "tags": {
+        "addr:housenumber": "90",
+        "addr:street": "Tehama Street",
+        "building": "yes",
+        "height": "5"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148288772",
+      "centroid": [
+        -122.39719984999999,
+        37.7869165
+      ],
+      "approximateAreaM2": 99.12,
+      "geometrySha256": "7a5e81b82af5a8f1e479f5379657b51aa24f59aa5a8e795ab925d7add4b94f8c",
+      "tags": {
+        "addr:housenumber": "74",
+        "addr:street": "Tehama Street",
+        "building": "yes",
+        "height": "7"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148288773",
+      "centroid": [
+        -122.39738271613945,
+        37.78715534036663
+      ],
+      "approximateAreaM2": 198.1,
+      "geometrySha256": "c02ae12edb48ef442cc3e823398cc53587f1187528ecb8e16ed136a6de81262f",
+      "tags": {
+        "addr:housenumber": "571",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "4"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148288774",
+      "centroid": [
+        -122.39750188491583,
+        37.787072960332274
+      ],
+      "approximateAreaM2": 182.6,
+      "geometrySha256": "e01016a0e21188a7ad9a4512e72ba8bc24382fee22f73e5d9288415e535e2541",
+      "tags": {
+        "addr:housenumber": "577;579",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "16"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148288775",
+      "centroid": [
+        -122.39803732790249,
+        37.787294658840416
+      ],
+      "approximateAreaM2": 569.39,
+      "geometrySha256": "87a6e82c819a698ce3d1d93611969a9cf31382d45129e92253452b3efd85a20f",
+      "tags": {
+        "addr:housenumber": "580",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "21"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148288776",
+      "centroid": [
+        -122.39718119460821,
+        37.78699445285981
+      ],
+      "approximateAreaM2": 186.33,
+      "geometrySha256": "a5a917332a00b269db8cae08f3c64a52208936cbf234ede9a58a0df80b5b0d64",
+      "tags": {
+        "addr:housenumber": "72",
+        "addr:street": "Tehama Street",
+        "building": "yes",
+        "height": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148288777",
+      "centroid": [
+        -122.39729505066396,
+        37.786904049188024
+      ],
+      "approximateAreaM2": 168.17,
+      "geometrySha256": "9acfd9682289512bd847cc6f03feb511a4aed1aef4cb1a01672e976ef500da22",
+      "tags": {
+        "addr:housenumber": "78;80",
+        "addr:street": "Tehama Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148288778",
+      "centroid": [
+        -122.39743896937503,
+        37.787111176477445
+      ],
+      "approximateAreaM2": 163.24,
+      "geometrySha256": "e96be9acb457626b44bfccc55eba2aaac709026ba4de615e3c62397956db2c70",
+      "tags": {
+        "addr:housenumber": "575",
+        "addr:street": "Howard Street",
+        "amenity": "pub",
+        "building": "yes",
+        "height": "5",
+        "name": "Southside Spirit House"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148288779",
+      "centroid": [
+        -122.397495304681,
+        37.7869149498315
+      ],
+      "approximateAreaM2": 825.33,
+      "geometrySha256": "4d99b33b2f5e09c6041894b4014f7258fc2bd90e57421580b34944ffae0baed0",
+      "tags": {
+        "addr:housenumber": "583;585",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148710877",
+      "centroid": [
+        -122.39885192863831,
+        37.79182639134896
+      ],
+      "approximateAreaM2": 1953.44,
+      "geometrySha256": "059d740b67a3cff9d7720f3f27ef524d8d705e8855704b601f3f6f616a73155f",
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:street": "Front Street",
+        "building": "office",
+        "height": "171",
+        "name": "One Front Street"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148710881",
+      "centroid": [
+        -122.39933938580474,
+        37.79184885573637
+      ],
+      "approximateAreaM2": 1194.19,
+      "geometrySha256": "ddd9fab697369efc5726b2f94b5accddd55e6537c67e2e03d4a75ee7cf2bbe42",
+      "tags": {
+        "addr:housenumber": "32",
+        "addr:street": "Battery Street",
+        "building": "yes",
+        "height": "20"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148710884",
+      "centroid": [
+        -122.39939910339477,
+        37.79157806033171
+      ],
+      "approximateAreaM2": 633.49,
+      "geometrySha256": "456aac8bc0458aa2624282566abc30da7889157a477ce6252cfddff67a972e29",
+      "tags": {
+        "addr:housenumber": "10;18;2;22",
+        "addr:street": "Battery Street",
+        "building": "yes",
+        "height": "55"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148710885",
+      "centroid": [
+        -122.39917837454016,
+        37.79165233010422
+      ],
+      "approximateAreaM2": 302.93,
+      "geometrySha256": "fc4dbfe62cf28848519572b6d52d7eb7d55d55be4a81674fabb610279ca3f649",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149606032",
+      "centroid": [
+        -122.39943642515608,
+        37.78708972516341
+      ],
+      "approximateAreaM2": 643.1,
+      "geometrySha256": "b476e204786d45abb5eb9e6078f871653a32c9f74044e087f0c23aa6c0bc65d7",
+      "tags": {
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149837256",
+      "centroid": [
+        -122.3993945252982,
+        37.78970907611484
+      ],
+      "approximateAreaM2": 1044.76,
+      "geometrySha256": "1a49593e601d08d16deabc62acd9f93162131236579e06300a25dc2ef1a36bbf",
+      "tags": {
+        "addr:housenumber": "49",
+        "addr:street": "Stevenson Street",
+        "building": "commercial",
+        "height": "60"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149837280",
+      "centroid": [
+        -122.39866035235497,
+        37.78966887247563
+      ],
+      "approximateAreaM2": 618.5,
+      "geometrySha256": "151ba927f0b73143a982d6364d5a2bfc9b937d667a4fe2b212db65f1800da2f3",
+      "tags": {
+        "addr:housenumber": "25",
+        "addr:street": "Jessie Street",
+        "building": "yes",
+        "height": "83",
+        "layer": "1"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/149837286",
+      "centroid": [
+        -122.39897610630702,
+        37.78991613178513
+      ],
+      "approximateAreaM2": 1276.96,
+      "geometrySha256": "1f62071c33ae60bdc24dec13d31bbd31c638aa26c602ef3010f15edb1ca0e9b3",
+      "tags": {
+        "addr:housenumber": "16",
+        "addr:street": "Elim Street",
+        "building": "yes",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/154217696",
+      "centroid": [
+        -122.39285425664808,
+        37.79059472275067
+      ],
+      "approximateAreaM2": 2090.67,
+      "geometrySha256": "763f9869f0b86b7fcb6b34696956a06efd241e854872dc9173f265e90228f3bf",
+      "tags": {
+        "addr:housenumber": "211",
+        "addr:street": "Main Street",
+        "building": "office",
+        "building:levels": "18",
+        "height": "85",
+        "name": "The Charles Schwab Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/159280390",
+      "centroid": [
+        -122.3977726858886,
+        37.79032514443868
+      ],
+      "approximateAreaM2": 671.19,
+      "geometrySha256": "930bd855787597961b8688924dc717820e130141da5b99bb2648c0290e08feca",
+      "tags": {
+        "building": "yes",
+        "height": "7"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/159280391",
+      "centroid": [
+        -122.39755226027893,
+        37.79016161651994
+      ],
+      "approximateAreaM2": 1401.8,
+      "geometrySha256": "03759ec7d0bdf99f54aefe461c7546530e99942256adb76176ed973574d9752b",
+      "tags": {
+        "building": "yes",
+        "height": "32 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/159280393",
+      "centroid": [
+        -122.39770003825114,
+        37.79074189259826
+      ],
+      "approximateAreaM2": 1121.94,
+      "geometrySha256": "22858c9c448d22076e9c95fe3d0dc94ee492cadc7ec2b9d85543fb97e5e76d3d",
+      "tags": {
+        "addr:housenumber": "50",
+        "addr:street": "Fremont Street",
+        "building": "yes",
+        "height": "12 m",
+        "name": "Fremont Center"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/159280395",
+      "centroid": [
+        -122.39843570812975,
+        37.79080384139854
+      ],
+      "approximateAreaM2": 2414.27,
+      "geometrySha256": "2ec61f584df18d4410d11d082e77fe5d7044dab6c465434438bd436bd6cf6c8e",
+      "tags": {
+        "building": "yes",
+        "building:levels": "7"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/165097695",
+      "centroid": [
+        -122.39725777152098,
+        37.78796106900997
+      ],
+      "approximateAreaM2": 933.93,
+      "geometrySha256": "9f03019f4baa45085d0d35b9d903230cce24085b08c27bcf29dee5cb0cccf4b5",
+      "tags": {
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/181368882",
+      "centroid": [
+        -122.3985915294885,
+        37.78761185920673
+      ],
+      "approximateAreaM2": 158.2,
+      "geometrySha256": "624fd21448391312d29b210e421d64aac7c094c0cedd89bdcc904ea3e4d3f8ed",
+      "tags": {
+        "addr:housenumber": "90",
+        "addr:street": "Natoma Street",
+        "building": "yes",
+        "height": "5"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/189138938",
+      "centroid": [
+        -122.3966019462992,
+        37.78778300762181
+      ],
+      "approximateAreaM2": 197.5,
+      "geometrySha256": "71178265d032b45166588bd2ad7586b578fd7a02125f81583314d24ca348ad25",
+      "tags": {
+        "addr:housenumber": "531;533",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "15"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192026932",
+      "centroid": [
+        -122.39386425,
+        37.79193809999999
+      ],
+      "approximateAreaM2": 589.71,
+      "geometrySha256": "57bf590bb19d6d5ddd6dc70389c96ce149dc758924a0b079aa4cd31c23ab2c2c",
+      "tags": {
+        "addr:housenumber": "128",
+        "addr:street": "Spear Street",
+        "building": "yes",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192026933",
+      "centroid": [
+        -122.39445620565314,
+        37.7918304390073
+      ],
+      "approximateAreaM2": 1331.84,
+      "geometrySha256": "dda010390f464b56a5cc62e697c56bb6fb2f4247659049d3e4b95bd786808690",
+      "tags": {
+        "addr:housenumber": "123",
+        "addr:street": "Mission Street",
+        "building": "office",
+        "building:levels": "29",
+        "height": "133",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192026934",
+      "centroid": [
+        -122.39340916666615,
+        37.791044200087384
+      ],
+      "approximateAreaM2": 1623.49,
+      "geometrySha256": "4503adde58c06015e2a0dfe77693003b378cbcf1d4f5f11320fd78511983616a",
+      "tags": {
+        "addr:housenumber": "180",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "57"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192026935",
+      "centroid": [
+        -122.39413244730169,
+        37.79156669349807
+      ],
+      "approximateAreaM2": 1270.84,
+      "geometrySha256": "306817546d8c705147fe18b61cbb23ca525d69cb85f50fb2fb3e7ee8c701362c",
+      "tags": {
+        "addr:housenumber": "135",
+        "addr:street": "Main Street",
+        "building": "yes",
+        "height": "104"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192026937",
+      "centroid": [
+        -122.3930791336513,
+        37.791351914274045
+      ],
+      "approximateAreaM2": 1638.96,
+      "geometrySha256": "6f04401b434e317940a339bd2ce0f1f4a2f11ea796c0536771ca168f18581171",
+      "tags": {
+        "addr:housenumber": "120",
+        "addr:street": "Howard Street",
+        "building": "office",
+        "building:levels": "11",
+        "height": "44",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192026939",
+      "centroid": [
+        -122.39361777462553,
+        37.79176595897815
+      ],
+      "approximateAreaM2": 1391.39,
+      "geometrySha256": "70406527f010d0d19cf1c9fc55e585cf6612fdf5421b90dc192b23d526f95e25",
+      "tags": {
+        "addr:housenumber": "150",
+        "addr:street": "Spear Street",
+        "building": "yes",
+        "height": "80 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192305907",
+      "centroid": [
+        -122.39241724476133,
+        37.79078925867953
+      ],
+      "approximateAreaM2": 676.3,
+      "geometrySha256": "3fae7c660a3ef1bfbd160ad138caa9936f8dca5785029a5803bc1c6118e9c04e",
+      "tags": {
+        "addr:housenumber": "210",
+        "addr:street": "Spear Street",
+        "building": "yes",
+        "building:levels": "4"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192305909",
+      "centroid": [
+        -122.39259758850207,
+        37.790931413269625
+      ],
+      "approximateAreaM2": 1219.05,
+      "geometrySha256": "63fedf66e27b2a9f49d0add6a1165cf1c29e7e4b1f66542859b8b84f16dbc43b",
+      "tags": {
+        "building": "yes",
+        "building:levels": "5",
+        "name": "The Folger Coffee Company Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192883909",
+      "centroid": [
+        -122.39437998952505,
+        37.78917897035932
+      ],
+      "approximateAreaM2": 4017.32,
+      "geometrySha256": "aa58d670034db94cee82093f89dacaf65309d4db5c18944402399cecb17dcbd6",
+      "tags": {
+        "building": "yes",
+        "building:levels": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192883910",
+      "centroid": [
+        -122.39267065996607,
+        37.78818256946757
+      ],
+      "approximateAreaM2": 2661.67,
+      "geometrySha256": "373ad9396e640c03339ac59d216b92ad67d9dd366317bc8e7a4e4fd275366a12",
+      "tags": {
+        "building": "yes",
+        "building:levels": "5",
+        "height": "20"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192883913",
+      "centroid": [
+        -122.39486546767431,
+        37.78999596927518
+      ],
+      "approximateAreaM2": 2072.04,
+      "geometrySha256": "532bafa5a8beb6838dee06654f28de43a98937613deae749f85bd9959f61d6b6",
+      "tags": {
+        "building": "yes",
+        "height": "115",
+        "name": "199 Fremont"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192883914",
+      "centroid": [
+        -122.39505588525047,
+        37.78953289912472
+      ],
+      "approximateAreaM2": 439.25,
+      "geometrySha256": "d5d4dbfe5c5c6c35618c69e1843520dba0c86bdd0794b27482891c567e8fa54e",
+      "tags": {
+        "building": "yes",
+        "height": "24 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192883918",
+      "centroid": [
+        -122.39325919639181,
+        37.78800459764656
+      ],
+      "approximateAreaM2": 349.57,
+      "geometrySha256": "b270e0f20b90289f9640fd6da5edc1a4102d34c5f2e7eeeb69e1ef72e0c881db",
+      "tags": {
+        "addr:housenumber": "353",
+        "addr:street": "Folsom Street",
+        "building": "office",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192883920",
+      "centroid": [
+        -122.39309921611745,
+        37.78812394225017
+      ],
+      "approximateAreaM2": 127.76,
+      "geometrySha256": "ff041a83b90a6a98bc358f02d71d614fa5ac09ccbb16e710f8089b328bf79ee1",
+      "tags": {
+        "building": "yes",
+        "height": "15"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/192883977",
+      "centroid": [
+        -122.39346224999998,
+        37.787518
+      ],
+      "approximateAreaM2": 2099.66,
+      "geometrySha256": "c2ef8bd3bb59890a7023fa6b51bb7c8ced504be6f5180d280b0684ec16de4d3d",
+      "tags": {
+        "building": "industrial",
+        "height": "51 m",
+        "name": "Embarcadero Substation"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/226514310",
+      "centroid": [
+        -122.39672036188318,
+        37.79087225860357
+      ],
+      "approximateAreaM2": 1465.34,
+      "geometrySha256": "e545346ca9e8078dd8595fc335c8d4f068e8965f140f31aa21a4f13656e7dd86",
+      "tags": {
+        "addr:housenumber": "340;350",
+        "addr:street": "Mission Street",
+        "building": "commercial",
+        "building:levels": "27",
+        "height": "129",
+        "name": "350 Mission Street"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/227689990",
+      "centroid": [
+        -122.39376962154424,
+        37.78587847234964
+      ],
+      "approximateAreaM2": 1327.86,
+      "geometrySha256": "5e399ffdcfb1a13fee279e6eb60f45f5e9f339178c47cfda601aea4da6a08194",
+      "tags": {
+        "addr:housenumber": "45",
+        "addr:street": "Lansing Street",
+        "building": "apartments",
+        "building:levels": "39",
+        "height": "131",
+        "name": "Jasper"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/242940296",
+      "centroid": [
+        -122.39612991184683,
+        37.78797300015191
+      ],
+      "approximateAreaM2": 3014.23,
+      "geometrySha256": "e7907465ecb4cf58043bcb74cbebacbfa1b2d3615f7b88b89ba71e7006238973",
+      "tags": {
+        "addr:housenumber": "505",
+        "addr:street": "Howard Street",
+        "building": "office",
+        "height": "44",
+        "name": "Foundry Square III",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/251587650",
+      "centroid": [
+        -122.3922444497609,
+        37.78733764913093
+      ],
+      "approximateAreaM2": 3340.16,
+      "geometrySha256": "94c8e1e57361ab87979093d8e341ef563e1d5361997ccddd21457f223c7a4a2e",
+      "tags": {
+        "addr:housenumber": "399",
+        "addr:street": "Fremont Street",
+        "building": "apartments",
+        "building:levels": "42",
+        "height": "134",
+        "name": "399 Fremont"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256062978",
+      "centroid": [
+        -122.39271353794607,
+        37.787690620253755
+      ],
+      "approximateAreaM2": 1210.18,
+      "geometrySha256": "ff8e14b72dc17b6ef0a9d4aa3ee620d5a1059936d74be55d706ae24081f96dbe",
+      "tags": {
+        "building": "yes",
+        "height": "28"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256062979",
+      "centroid": [
+        -122.3948574480224,
+        37.78622949675839
+      ],
+      "approximateAreaM2": 430.18,
+      "geometrySha256": "c97e06f959370236acb054e6cac855fe28e741c7d2a3c29995b0bb42ee247072",
+      "tags": {
+        "addr:housenumber": "88",
+        "addr:street": "Guy Place",
+        "building": "yes",
+        "height": "24"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256062981",
+      "centroid": [
+        -122.3944728360265,
+        37.7866013557102
+      ],
+      "approximateAreaM2": 149.23,
+      "geometrySha256": "300d387439e55d78e15a072b5ce6608e8340d488de668097fc4cc81c43d97470",
+      "tags": {
+        "addr:housenumber": "10;12",
+        "addr:street": "Guy Place",
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256062988",
+      "centroid": [
+        -122.39475020000002,
+        37.7863813
+      ],
+      "approximateAreaM2": 207.36,
+      "geometrySha256": "def406a102526f2f9872d92d24d1ee9ef519862ffc0ae5e947f51ffd2d0eb8b9",
+      "tags": {
+        "addr:housenumber": "50;52;54;56;58;60;62;64",
+        "addr:street": "Guy Place",
+        "building": "yes",
+        "height": "15"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256062990",
+      "centroid": [
+        -122.39612089485013,
+        37.78625201580055
+      ],
+      "approximateAreaM2": 86.66,
+      "geometrySha256": "b8fe6fa8f960cd2c6a0cfd1279ad1c55fcbddc4afb60dc6ac887df81977ed7e4",
+      "tags": {
+        "addr:housenumber": "566",
+        "addr:street": "Folsom Street",
+        "building": "house",
+        "height": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256062991",
+      "centroid": [
+        -122.3962316,
+        37.786345749999995
+      ],
+      "approximateAreaM2": 67.7,
+      "geometrySha256": "b4faf4252688e11282f6629b134750726f26351e879e9b3d0bb7162e11f5b9a5",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256062992",
+      "centroid": [
+        -122.39457149999998,
+        37.7864846
+      ],
+      "approximateAreaM2": 87.0,
+      "geometrySha256": "34aefd6fa5e094916958ea0e1bf21652afb26b640d4c770c29252ed428bcd255",
+      "tags": {
+        "addr:housenumber": "16",
+        "addr:street": "Guy Place",
+        "building": "yes",
+        "height": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256062994",
+      "centroid": [
+        -122.39631855679191,
+        37.786162939218755
+      ],
+      "approximateAreaM2": 364.39,
+      "geometrySha256": "9c2742d701db867fb9cf186570afa501dabe462dffe3099052eb6b9cb0a50d29",
+      "tags": {
+        "addr:housenumber": "572;576",
+        "addr:street": "Folsom Street",
+        "building": "office",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256062999",
+      "centroid": [
+        -122.39453640646047,
+        37.78655109665104
+      ],
+      "approximateAreaM2": 136.41,
+      "geometrySha256": "33537e7f7e0cbbc72fb2bfd623fdabda2393fb7d6a66919d0ca903e226595638",
+      "tags": {
+        "addr:housenumber": "14",
+        "addr:street": "Guy Place",
+        "building": "yes",
+        "height": "16"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256063000",
+      "centroid": [
+        -122.39621059709401,
+        37.786227846680234
+      ],
+      "approximateAreaM2": 142.78,
+      "geometrySha256": "be46d39ca3c28b8b4cf37ad3e4bd7fd2232060a4c749acae235227d8815d92b1",
+      "tags": {
+        "addr:housenumber": "568",
+        "addr:street": "Folsom Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256063001",
+      "centroid": [
+        -122.39466006395406,
+        37.78645874573527
+      ],
+      "approximateAreaM2": 147.5,
+      "geometrySha256": "ba33335a20ac30ab068d92cbef0d412ce19f3cd6031e76d648d54b8ead7cb5c9",
+      "tags": {
+        "addr:housenumber": "18",
+        "addr:street": "Guy Place",
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256065251",
+      "centroid": [
+        -122.39648627565283,
+        37.791256473346905
+      ],
+      "approximateAreaM2": 2790.98,
+      "geometrySha256": "7e5514f59604b51caaa41076f9aa6ac6ca28410d3bbfdf9f4bb87d16914ca0b7",
+      "tags": {
+        "addr:housenumber": "50",
+        "addr:street": "Beale Street",
+        "building": "commercial",
+        "building:levels": "23",
+        "height": "105",
+        "name": "50 Beale Street"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256969671",
+      "centroid": [
+        -122.39793854999998,
+        37.7897728
+      ],
+      "approximateAreaM2": 326.33,
+      "geometrySha256": "bc22a822de412221d4c28f61b0c2e389bf37853bcc7a23745c6d8b7b275276a8",
+      "tags": {
+        "addr:housenumber": "88",
+        "addr:street": "1st Street",
+        "building": "yes",
+        "height": "25"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256969673",
+      "centroid": [
+        -122.39808729598998,
+        37.78981156484889
+      ],
+      "approximateAreaM2": 209.26,
+      "geometrySha256": "0c41953f48e8d0555acc10978330a7c007d2bf805acd53ae61522044a77b6f62",
+      "tags": {
+        "addr:housenumber": "84",
+        "addr:street": "1st Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256972183",
+      "centroid": [
+        -122.39699242047251,
+        37.787317468939825
+      ],
+      "approximateAreaM2": 395.2,
+      "geometrySha256": "36f765e80730e78ced765c06a23cd40dfe36b37543cd04ca2b07cce162b47cc7",
+      "tags": {
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256972184",
+      "centroid": [
+        -122.3968983744458,
+        37.78738943288303
+      ],
+      "approximateAreaM2": 763.9,
+      "geometrySha256": "712a427cd48083ca48c58a50203e5e2f7a35d240b66ee230d2a3c0c7cf7e221d",
+      "tags": {
+        "addr:housenumber": "555",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256972185",
+      "centroid": [
+        -122.39665537029,
+        37.78760434716041
+      ],
+      "approximateAreaM2": 1315.44,
+      "geometrySha256": "b677d1de8ac31131c46e962e7a909d9db80d6be58c3c4cd2883a3dabf9a4d3e5",
+      "tags": {
+        "addr:housenumber": "543",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "19",
+        "name": "Galvanize"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256973654",
+      "centroid": [
+        -122.39654865858175,
+        37.786312607302904
+      ],
+      "approximateAreaM2": 390.6,
+      "geometrySha256": "1ddd9e96519c23bac2b1a93665476f8b86d9e9a947337951cbcc3a31d6e49730",
+      "tags": {
+        "addr:housenumber": "580",
+        "addr:street": "Folsom Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256974932",
+      "centroid": [
+        -122.39520530402554,
+        37.786465842726564
+      ],
+      "approximateAreaM2": 851.67,
+      "geometrySha256": "7fa7a2e26bedd9df2a96465e1e5e505c1370bbcc448866d46ed2b19b137023ab",
+      "tags": {
+        "building": "yes",
+        "height": "29"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260291405",
+      "centroid": [
+        -122.39575491518961,
+        37.7917823273802
+      ],
+      "approximateAreaM2": 2428.38,
+      "geometrySha256": "aab178353100cc12368c047211a661281dd0b214fa2e050b313e8690fb656b17",
+      "tags": {
+        "addr:housenumber": "77",
+        "addr:street": "Beale Street",
+        "building": "office",
+        "building:levels": "34",
+        "height": "154",
+        "name": "Pacific Gas & Electric Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260298022",
+      "centroid": [
+        -122.39939603456041,
+        37.78942268851235
+      ],
+      "approximateAreaM2": 270.36,
+      "geometrySha256": "303c40b23b8888add0b46fcba043b58c546097549c031a5c2e6b3680c72cf9b5",
+      "tags": {
+        "building": "yes",
+        "height": "98"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260298023",
+      "centroid": [
+        -122.39920086538943,
+        37.789588500569145
+      ],
+      "approximateAreaM2": 560.87,
+      "geometrySha256": "5eaef7038d2a03665fb96b066a9de7adb7d1381732ddd0bf7d1181bfb81ca29b",
+      "tags": {
+        "addr:housenumber": "40",
+        "addr:street": "Jessie Street",
+        "building": "yes",
+        "height": "24"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/3492945",
+      "centroid": [
+        -122.39407037340025,
+        37.78567451401637
+      ],
+      "approximateAreaM2": 1387.97,
+      "geometrySha256": "e8f23b3da1863c57a5fb42ca1e9bbdad825c21ac462988e221794a32f84d78f4",
+      "tags": {
+        "addr:housenumber": "81",
+        "addr:street": "Lansing Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260318171",
+      "centroid": [
+        -122.39863805,
+        37.78601054999999
+      ],
+      "approximateAreaM2": 1087.19,
+      "geometrySha256": "dc3e055c9b309a2e72a57600a4b846d541091469504dc4cbb41dc41c62fd3ed8",
+      "tags": {
+        "addr:housenumber": "631",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "building:levels": "4",
+        "height": "93 m",
+        "name": "Optimizely, Inc."
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260318173",
+      "centroid": [
+        -122.39932557766316,
+        37.785649740354174
+      ],
+      "approximateAreaM2": 338.4,
+      "geometrySha256": "021ed95cf55a4c3375befaf6b6e2300e542fe4b17705989298915f45e19e1036",
+      "tags": {
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260318174",
+      "centroid": [
+        -122.3988555743809,
+        37.78594535825207
+      ],
+      "approximateAreaM2": 511.97,
+      "geometrySha256": "d13a0ac95b4f973d299c0280e8b70053594cf1c81f4d97c506dd73c4260f0e92",
+      "tags": {
+        "addr:housenumber": "633;639",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "93 m"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260318175",
+      "centroid": [
+        -122.39928711570622,
+        37.78547069306316
+      ],
+      "approximateAreaM2": 1290.15,
+      "geometrySha256": "299fa132ab8747a999151e0267504f5d1d795c98ae3ca0c080ace77e1d4f3fbc",
+      "tags": {
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260318176",
+      "centroid": [
+        -122.398911388286,
+        37.78577513492213
+      ],
+      "approximateAreaM2": 1176.95,
+      "geometrySha256": "00335f0d14c158b683651088568f4c219afa5c35a3b5fec292eb202df71b09d4",
+      "tags": {
+        "building": "yes",
+        "building:levels": "23",
+        "height": "93 m",
+        "name": "One Hawthorne Street"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260320982",
+      "centroid": [
+        -122.39218688103485,
+        37.78607383848646
+      ],
+      "approximateAreaM2": 4590.23,
+      "geometrySha256": "8854317375ca9f9b04cfd2c6179613e08a7bc856436cbecd186ba5c880985a49",
+      "tags": {
+        "building": "yes",
+        "building:levels": "5",
+        "name": "One Rincon Hill"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260320985",
+      "centroid": [
+        -122.39300437750776,
+        37.78656435524183
+      ],
+      "approximateAreaM2": 1796.97,
+      "geometrySha256": "0a7907f89872577ff683c7fa2798a14a64447485c4041acff3229dbb8592fbb9",
+      "tags": {
+        "addr:housenumber": "450",
+        "addr:street": "Harrison Street",
+        "building": "yes",
+        "height": "54 m",
+        "name": "Sailors' Union of the Pacific"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260323189",
+      "centroid": [
+        -122.39442392490663,
+        37.7859317995285
+      ],
+      "approximateAreaM2": 324.02,
+      "geometrySha256": "50b742975b951eaaa80a97177af3bdfc98937804ed3c212baac4822cf346f954",
+      "tags": {
+        "addr:housenumber": "66;68;70;72;74;76",
+        "addr:street": "Lansing Street",
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260323191",
+      "centroid": [
+        -122.39430064993599,
+        37.786423005519566
+      ],
+      "approximateAreaM2": 262.55,
+      "geometrySha256": "f5109db1af1dfaee3f88ed9d3b344a3b8c90d46ed03cc996508b24044371ad3d",
+      "tags": {
+        "addr:housenumber": "29;31",
+        "addr:street": "Guy Place",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260323193",
+      "centroid": [
+        -122.39431334622228,
+        37.78613911471498
+      ],
+      "approximateAreaM2": 1582.43,
+      "geometrySha256": "5e58762bdfd485d88f4d022c830733ab6866db7b2936d8e909c1ebcc18e7d3c1",
+      "tags": {
+        "addr:housenumber": "50",
+        "addr:street": "Lansing Street",
+        "building": "yes",
+        "height": "26"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260323196",
+      "centroid": [
+        -122.39384130496187,
+        37.786387213640985
+      ],
+      "approximateAreaM2": 856.53,
+      "geometrySha256": "2638657c116102a99bb12712389715a72ad08e8e7d341817e6ebfaa1f755f59d",
+      "tags": {
+        "addr:housenumber": "18",
+        "addr:street": "Lansing Street",
+        "building": "yes",
+        "height": "22"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260323197",
+      "centroid": [
+        -122.39402981805452,
+        37.78655122732869
+      ],
+      "approximateAreaM2": 893.83,
+      "geometrySha256": "e6b4b38100a9c73f9a841cfe1c7005a2f0e7921f611e7c049a775bec2ffe3945",
+      "tags": {
+        "addr:housenumber": "346",
+        "addr:street": "1st Street",
+        "building": "yes",
+        "height": "20"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288505729",
+      "centroid": [
+        -122.39740330950475,
+        37.79193840147337
+      ],
+      "approximateAreaM2": 1813.72,
+      "geometrySha256": "408e18d5dac900d0029c8d3357d9c9a4bde7aa4887bdfffa038eb98d26782f6c",
+      "tags": {
+        "addr:housenumber": "333",
+        "addr:street": "Market Street",
+        "building": "office",
+        "building:levels": "33",
+        "height": "149 m",
+        "layer": "1",
+        "name": "333 Market"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288645261",
+      "centroid": [
+        -122.3937564970556,
+        37.79132183518392
+      ],
+      "approximateAreaM2": 1467.35,
+      "geometrySha256": "fd709a0ada52216aed581133f72d4989ae7ba9f0126f38c2d8ec0ca160a2455a",
+      "tags": {
+        "building": "yes",
+        "height": "83"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288645264",
+      "centroid": [
+        -122.39313412514012,
+        37.78967548453416
+      ],
+      "approximateAreaM2": 88.65,
+      "geometrySha256": "c74700b39ccbfd6d0eeb899731639554cb7451034448a1fef1564721f27632c5",
+      "tags": {
+        "building": "transportation",
+        "height": "4"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288645265",
+      "centroid": [
+        -122.39341130036358,
+        37.789966702857654
+      ],
+      "approximateAreaM2": 71.68,
+      "geometrySha256": "5112cb1e23f2e388f805bf60244c53c2b3b4897af2fcc88fe04e547150cb11d0",
+      "tags": {
+        "building": "transportation",
+        "height": "4"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288647263",
+      "centroid": [
+        -122.39300241825127,
+        37.785553430631374
+      ],
+      "approximateAreaM2": 951.48,
+      "geometrySha256": "932f4052ce2166764f4e1d080d7917ff6604a0022f01a9a127fbc5c642b09a7d",
+      "tags": {
+        "addr:housenumber": "511;515",
+        "addr:street": "Harrison Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288647264",
+      "centroid": [
+        -122.39339493068809,
+        37.78537897228457
+      ],
+      "approximateAreaM2": 1014.18,
+      "geometrySha256": "84ad429333ad80061d4e7492defd258825e37a42cae50f30601cbeba1eb0e56a",
+      "tags": {
+        "addr:housenumber": "525",
+        "addr:street": "Harrison Street",
+        "building": "yes",
+        "height": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288647267",
+      "centroid": [
+        -122.39401212907833,
+        37.787377671371665
+      ],
+      "approximateAreaM2": 160.62,
+      "geometrySha256": "9e210e2ba238854a3e15bf15ceddb1d532d7df73b1af00bfca935a21d1883ed1",
+      "tags": {
+        "building": "yes",
+        "height": "6",
+        "name": "Edwin Klockars Blacksmithing"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288714525",
+      "centroid": [
+        -122.39215781706957,
+        37.79039507956795
+      ],
+      "approximateAreaM2": 3190.34,
+      "geometrySha256": "390954584354002aeea3341dca3822ccc4e8aea5b7d108ac5cab5184912591fe",
+      "tags": {
+        "addr:housenumber": "221",
+        "addr:street": "Main Street",
+        "building": "yes",
+        "height": "76"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288716396",
+      "centroid": [
+        -122.39724160226932,
+        37.79050966548376
+      ],
+      "approximateAreaM2": 1946.94,
+      "geometrySha256": "48e34f3552ba2c764c364b0947af298b1ab27e267b2083e43c65668539b79ea5",
+      "tags": {
+        "addr:housenumber": "50",
+        "addr:street": "Fremont Street",
+        "building": "office",
+        "building:levels": "43",
+        "height": "183",
+        "name": "50 Fremont Center"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/320721968",
+      "centroid": [
+        -122.39320925151031,
+        37.78874949196276
+      ],
+      "approximateAreaM2": 664.46,
+      "geometrySha256": "283603421d7d210a2233ee2e8a079760183444ae58a0af3e115ce17433ea1be0",
+      "tags": {
+        "addr:housenumber": "280",
+        "addr:street": "Beale Street",
+        "building": "apartments",
+        "building:levels": "8",
+        "height": "25",
+        "name": "280 Beale"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/320721969",
+      "centroid": [
+        -122.39357545682802,
+        37.78844022535318
+      ],
+      "approximateAreaM2": 1637.43,
+      "geometrySha256": "224ae84a38117478f73d00e88cb70617c0d5d23fc7a58b3b859c8a0179b9c85a",
+      "tags": {
+        "building": "apartments"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/324914570",
+      "centroid": [
+        -122.39558472682255,
+        37.786992581645805
+      ],
+      "approximateAreaM2": 216.45,
+      "geometrySha256": "3fd9ae93fcd51356e8b8666f262e6d8fddb0ec28de87ea6c681bea36e9deae6b",
+      "tags": {
+        "addr:housenumber": "528",
+        "addr:street": "Folsom Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/359267373",
+      "centroid": [
+        -122.39293525854814,
+        37.78704836645086
+      ],
+      "approximateAreaM2": 2246.69,
+      "geometrySha256": "7f21118cc8acfd4bb9954bb0e9807d4c7bafe50f86992680c8488870c9eea8df",
+      "tags": {
+        "addr:housenumber": "340;350;360;374",
+        "addr:street": "Fremont Street",
+        "building": "yes",
+        "building:levels": "40",
+        "height": "134",
+        "name": "340 Fremont Street"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/363213099",
+      "centroid": [
+        -122.3969054123855,
+        37.78754294825578
+      ],
+      "approximateAreaM2": 191.52,
+      "geometrySha256": "5aaa07e47670f967e6e4adeefd9d2a0f5303358e926e70ba42a61d5f0047d76d",
+      "tags": {
+        "addr:housenumber": "547",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/363233146",
+      "centroid": [
+        -122.39715335545881,
+        37.78811255777868
+      ],
+      "approximateAreaM2": 480.78,
+      "geometrySha256": "f1f41efdfdcb5cc4f4822e680d12ad1461709713b446eece93f4a42d1135cfd3",
+      "tags": {
+        "addr:housenumber": "530",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/363233148",
+      "centroid": [
+        -122.39654035306475,
+        37.78783334223453
+      ],
+      "approximateAreaM2": 195.15,
+      "geometrySha256": "abd0182002bfd8bc2635223ac87d50f88fbbd7e7691c2ea58f39adcb3f592132",
+      "tags": {
+        "addr:housenumber": "527;529",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/425425754",
+      "centroid": [
+        -122.3980820852826,
+        37.78990664518835
+      ],
+      "approximateAreaM2": 115.95,
+      "geometrySha256": "56760b12c0cb901cd910dfffa5c8c11c1da3e7e728e6e2bc6c44078afe44f08f",
+      "tags": {
+        "addr:housenumber": "78",
+        "addr:street": "1st Street",
+        "building": "yes",
+        "height": "24"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/431972186",
+      "centroid": [
+        -122.3969270504316,
+        37.78977561358203
+      ],
+      "approximateAreaM2": 2668.18,
+      "geometrySha256": "ea34cbf59a233b36b63346be299c73e4c4bdf51f4ae48159cb079753421b517b",
+      "tags": {
+        "addr:housenumber": "415",
+        "addr:street": "Mission Street",
+        "building": "office",
+        "building:colour": "#FFFFFF",
+        "building:levels": "61",
+        "building:material": "glass",
+        "height": "326",
+        "name": "Salesforce Tower",
+        "name:en": "Salesforce Tower"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/436484312",
+      "centroid": [
+        -122.39761525444236,
+        37.79158277562507
+      ],
+      "approximateAreaM2": 1437.61,
+      "geometrySha256": "33256e1be166887d3fe260d9f9817d82c17da8e0bcea7d2119fc56bd83d9c16d",
+      "tags": {
+        "building": "yes",
+        "height": "25"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/438098525",
+      "centroid": [
+        -122.3951139544657,
+        37.78725488104524
+      ],
+      "approximateAreaM2": 2322.26,
+      "geometrySha256": "2728f15b59bf9ae98260c784cb172f3259d4b537ee96f6dcc4668d7d16de40e7",
+      "tags": {
+        "addr:housenumber": "500;510",
+        "addr:street": "Folsom Street",
+        "building": "yes",
+        "building:levels": "43",
+        "height": "134",
+        "name": "500 Folsom"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/441638842",
+      "centroid": [
+        -122.39629074560621,
+        37.78726984903502
+      ],
+      "approximateAreaM2": 1914.75,
+      "geometrySha256": "1256c109c9b85f95e5a2de250aa7ed397de7b59eeba6029dbd5473c2ff262195",
+      "tags": {
+        "addr:housenumber": "33;39;41",
+        "addr:street": "Tehama Street",
+        "building": "residential",
+        "building:levels": "34",
+        "name": "Spera"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/445566153",
+      "centroid": [
+        -122.39533256572132,
+        37.78976527473868
+      ],
+      "approximateAreaM2": 1294.42,
+      "geometrySha256": "2c12dea87f62317c853c56bff529441bd5964b4c360bbb01a60e2bc6e9d2ff28",
+      "tags": {
+        "addr:housenumber": "181",
+        "addr:street": "Fremont Street",
+        "building": "yes",
+        "building:levels": "57",
+        "height": "244.4",
+        "name": "181 Fremont Tower"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/474354576",
+      "centroid": [
+        -122.39640848474866,
+        37.786428175158626
+      ],
+      "approximateAreaM2": 311.62,
+      "geometrySha256": "776dec7e10af50ba3cedcc1e820d06a422c49ce831d85d2cd78128bd60be81d7",
+      "tags": {
+        "addr:housenumber": "69",
+        "addr:street": "Clementina Street",
+        "building": "yes",
+        "height": "22"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/542375290",
+      "centroid": [
+        -122.39688840223543,
+        37.78910149119946
+      ],
+      "approximateAreaM2": 22003.12,
+      "geometrySha256": "b67b86ac4e9e5950afc98cd338859c03c75f706ee171a320b55e647977d08169",
+      "tags": {
+        "addr:housenumber": "425",
+        "addr:street": "Mission Street",
+        "building": "transportation",
+        "building:levels": "5",
+        "height": "30",
+        "layer": "-1",
+        "name": "Salesforce Transit Center"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/611390934",
+      "centroid": [
+        -122.39429069579528,
+        37.79041185691845
+      ],
+      "approximateAreaM2": 2777.95,
+      "geometrySha256": "266439a448840da074062c0a00f220ee2b4d4cb39e6e556a4cf083d069da0252",
+      "tags": {
+        "building": "office",
+        "building:levels": "43",
+        "height": "183",
+        "name": "Park Tower at Transbay"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/616385883",
+      "centroid": [
+        -122.39547848166326,
+        37.78989138241268
+      ],
+      "approximateAreaM2": 54.67,
+      "geometrySha256": "8b018edd48b92412dbb4ef9a7ecb2f19811ff5d22beaf288a2577db7b3efd656",
+      "tags": {
+        "addr:housenumber": "147",
+        "addr:street": "Fremont Street",
+        "building": "bridge",
+        "building:levels": "3"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/693629257",
+      "centroid": [
+        -122.39450639581564,
+        37.787767271837545
+      ],
+      "approximateAreaM2": 1707.98,
+      "geometrySha256": "dc990f362f28bebab219bab6a7a31e161b2ed63fb4233b3db5b483ceb0f6f91b",
+      "tags": {
+        "addr:housenumber": "488",
+        "addr:street": "Folsom Street",
+        "building": "apartments",
+        "building:levels": "56",
+        "height": "188"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939460954",
+      "centroid": [
+        -122.39385289094982,
+        37.78891092301313
+      ],
+      "approximateAreaM2": 2481.95,
+      "geometrySha256": "6a900f750595fa960b945210fba159e1298ba9e7ea9b1acb7a13acdcc5471db3",
+      "tags": {
+        "building": "yes",
+        "building:levels": "7"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939497443",
+      "centroid": [
+        -122.39437052812706,
+        37.786312078736955
+      ],
+      "approximateAreaM2": 174.84,
+      "geometrySha256": "0e30e8db9ec8ea2af3f85f6235cccceb35b508b722dde5f3fb2096cb6a0904a7",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939497444",
+      "centroid": [
+        -122.39431856175409,
+        37.7868660199173
+      ],
+      "approximateAreaM2": 140.12,
+      "geometrySha256": "8e67e41188b364ab232d25554385628a133206499105f9cace2029d0c0527194",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939497446",
+      "centroid": [
+        -122.39349532104787,
+        37.78609683708711
+      ],
+      "approximateAreaM2": 1700.8,
+      "geometrySha256": "b7aaafc24c8a7be3adfe3c606a8d269174f1f7ed54bb920cdab7c03c5826820f",
+      "tags": {
+        "building": "apartments",
+        "building:levels": "12",
+        "name": "Modera Rincon Hill"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/941650784",
+      "centroid": [
+        -122.39937742552031,
+        37.79024582208952
+      ],
+      "approximateAreaM2": 183.47,
+      "geometrySha256": "543e602ee253f5429451d1a71b26fce0013918f4a803fe15c5684171430f35f6",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/945194181",
+      "centroid": [
+        -122.39420232833514,
+        37.78809507400142
+      ],
+      "approximateAreaM2": 1048.93,
+      "geometrySha256": "731f724c55bb615343aa2d1b39ec749fa8d81620d07291c5e0b776417f0abfdf",
+      "tags": {
+        "building": "apartments",
+        "building:levels": "7"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/945361247",
+      "centroid": [
+        -122.39370018092411,
+        37.78705204035992
+      ],
+      "approximateAreaM2": 2818.21,
+      "geometrySha256": "c7285ae3b3d0ad68285ce4452f433f361aa26206f2a60936593ccf8cf61c6460",
+      "tags": {
+        "addr:housenumber": "333",
+        "addr:street": "1st Street",
+        "building": "residential",
+        "name": "The Metropolitan",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1154710859",
+      "centroid": [
+        -122.39381707358926,
+        37.78739128436812
+      ],
+      "approximateAreaM2": 569.14,
+      "geometrySha256": "feb1dbe410d702e3445dcfad0b1f29904c2b381c6cb295b92d0ab0578548a794",
+      "tags": {
+        "building": "industrial",
+        "name": "Embarcadero Substation"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1249795795",
+      "centroid": [
+        -122.39804262813846,
+        37.78969116749427
+      ],
+      "approximateAreaM2": 128.85,
+      "geometrySha256": "f7fdbbefd1153d9b583b8b78be8be681135721ac1b1bfaeb0c9b474d457dbb97",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1271258671",
+      "centroid": [
+        -122.39837651162432,
+        37.7895081
+      ],
+      "approximateAreaM2": 571.71,
+      "geometrySha256": "675123037992f26061366735e2cdd0f3028ed19c9ac2efb7939e59aacbbd5c82",
+      "tags": {
+        "building": "yes",
+        "height": "0"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1279483248",
+      "centroid": [
+        -122.39480135,
+        37.790692699999994
+      ],
+      "approximateAreaM2": 373.72,
+      "geometrySha256": "88dacee4096a30040dafc1281cb8835bf789e571e1bcfa3adb6d9e8bc0088c06",
+      "tags": {
+        "building": "yes",
+        "building:levels": "1"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1309156961",
+      "centroid": [
+        -122.39339020000001,
+        37.788894750000004
+      ],
+      "approximateAreaM2": 102.2,
+      "geometrySha256": "bbe788451e8219f3e0ef82930105406cc865e1d6227f635353d2b22380821fa8",
+      "tags": {
+        "building": "yes",
+        "building:levels": "2"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1309156963",
+      "centroid": [
+        -122.39373641266344,
+        37.7886137577294
+      ],
+      "approximateAreaM2": 288.65,
+      "geometrySha256": "ec70b921f84daac03e5d342d714c4566dc4226f9517ec5c88ad784055bbd99b3",
+      "tags": {
+        "building": "yes",
+        "building:levels": "2"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1309156966",
+      "centroid": [
+        -122.39429252624294,
+        37.78949525933834
+      ],
+      "approximateAreaM2": 1617.23,
+      "geometrySha256": "c496e316ef6ad997b4b536a10bc30e722125c9c86ba9677eee0f340981be3352",
+      "tags": {
+        "addr:housenumber": "301;305;315",
+        "addr:street": "Howard Street",
+        "building": "yes",
+        "height": "97"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1313339504",
+      "centroid": [
+        -122.39947951065798,
+        37.790373687622164
+      ],
+      "approximateAreaM2": 44.55,
+      "geometrySha256": "9311df4355fdcb1e6452d9613ce48d6072c18903691bb2a7dfdc01a1466eeb35",
+      "tags": {
+        "building": "yes",
+        "building:levels": "1",
+        "building:material": "glass",
+        "roof:shape": "skillion"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1389914425",
+      "centroid": [
+        -122.39238179466916,
+        37.78941600738835
+      ],
+      "approximateAreaM2": 1277.9,
+      "geometrySha256": "ef635893b2048fcae5f943ee7b75b6aa128a48858955f55baa487033be0e6827",
+      "tags": {
+        "addr:housenumber": "230",
+        "addr:street": "Folsom Street",
+        "building": "construction",
+        "building:levels": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1389915136",
+      "centroid": [
+        -122.39275964677141,
+        37.78912176551111
+      ],
+      "approximateAreaM2": 1310.08,
+      "geometrySha256": "e718a33c2b3e432af6c3f2ab0168975fd20fa161e4c8a81f042b880955b42a28",
+      "tags": {
+        "addr:street": "Folsom Street",
+        "building": "construction",
+        "building:levels": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1410037752",
+      "centroid": [
+        -122.39619181569843,
+        37.78884794261601
+      ],
+      "approximateAreaM2": 51.87,
+      "geometrySha256": "3c6312b0b93c8468dafa543d73d2d5c8a8e77e68e5890649fcace89121d8bdb7",
+      "tags": {
+        "building": "yes",
+        "height": "28"
+      },
+      "review": []
+    },
+    {
+      "uid": "gers/fbc4aed5-d0d2-4a2a-bbf6-4fe495afca14",
+      "centroid": [
+        -122.39517975294173,
+        37.786224333713086
+      ],
+      "approximateAreaM2": 178.25,
+      "geometrySha256": "85a298a5094e63b8e0da9e3c4a867f8d1caf88fab5ed53165b5b1b7a73946942",
+      "tags": {
+        "names": null,
+        "height": 10.905043601989746,
+        "sources": [
+          {
+            "property": "",
+            "dataset": "Microsoft ML Buildings",
+            "license": "ODbL-1.0",
+            "record_id": null,
+            "update_time": null,
+            "confidence": 0.9965999722480774,
+            "between": null,
+            "provider": "microsoft",
+            "resource": "ml_buildings",
+            "version": "2026-12-04"
+          }
+        ],
+        "class": null,
+        "subtype": null,
+        "num_floors": null,
+        "is_underground": false,
+        "building": "yes"
+      },
+      "review": []
+    }
+  ]
+}

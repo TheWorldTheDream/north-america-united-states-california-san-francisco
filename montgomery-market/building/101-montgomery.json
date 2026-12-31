@@ -1,0 +1,266 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-101-montgomery",
+  "slug": "101-montgomery",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "adcode": "06075",
+  "name": "蒙哥马利街101号",
+  "nameEn": "101 Montgomery",
+  "category": "office",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40249046549494,
+    "lat": 37.79036477888792,
+    "baseAltM": 10.799,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      132125159
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "蒙哥马利街101号",
+    "officialNameEn": "101 Montgomery",
+    "tallBuildingRank": 56,
+    "architect": "Cahill Contractors (builder); architect unverified",
+    "yearCompleted": 1984,
+    "architecturalHeightM": 123.0,
+    "modelMaximumY": 123.0,
+    "heightNote": "Published ranked architectural height and CTBUH reference. The source OSM height/levels may differ; 3DEP exterior returns include unclassified roof structures and are useful independent cross-checks, not an architectural definition.",
+    "floors": "Ranked data 28 stories; OSM tag 28. 1984 concrete and steel high-rise with bay windows, offset center core and tall narrow plan. Owner describes 29 storeys; source ranking 28.",
+    "structuralSystem": "1984 concrete and steel high-rise with bay windows, offset center core and tall narrow plan. Owner describes 29 storeys; source ranking 28.",
+    "realDimensions": "Mapped oriented footprint 17.05 × 64.55 m, area 1095.8 m²; published architectural height 123.0m.",
+    "keyFeaturesVerified": [
+      "Long narrow footplate, lightly sculpted silver-beige masonry grid, dark recessed rectangular bays with deep shadow at head, strongly vertical rows above adjoining older lower part.",
+      "Exact independent OSM parent footprint",
+      "Geometric windows, recessed panes and architectural façade articulation"
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_stone_travertine_warm"
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/101-montgomery-street/12813",
+      "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "https://www.openstreetmap.org/way/132125159",
+      "https://www.101mont.com/building-info.html",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://commons.wikimedia.org/wiki/File:101_Montgomery_Street.jpg"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:101 Montgomery Street.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:101_Montgomery_Street.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/101_Montgomery_Street.jpg/250px-101_Montgomery_Street.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+        "license": "CC BY-SA 4.0",
+        "date": "2021-05-02 11:30:38",
+        "observation": "Long narrow footplate, lightly sculpted silver-beige masonry grid, dark recessed rectangular bays with deep shadow at head, strongly vertical rows above adjoining older lower part.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
+    ],
+    "nightLighting": {
+      "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/132125159",
+      "pivotWGS84": [
+        -122.40249046549494,
+        37.79036477888792
+      ],
+      "baseAltM": 10.799,
+      "groundDatum": "NAVD88",
+      "centroidGroundM": 10.585,
+      "perimeterGroundM": {
+        "min": 9.873,
+        "max": 11.464
+      },
+      "bakedYawDeg": -8.969032,
+      "lowestLocalY": -3.426,
+      "method": "Median of 1m USGS bare-earth footprint-perimeter samples. Foundation side bottoms below sampled ground."
+    },
+    "heightEvidence": {
+      "sourceInventoryRank": 56,
+      "publishedArchitecturalHeightM": 123.0,
+      "osmRawHeight": "123",
+      "osmRawLevels": "28",
+      "sourceReferences": [
+        "https://www.skyscrapercenter.com/building/101-montgomery-street/12813"
+      ],
+      "lidar": {
+        "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+        "sourceArchiveSHA256": "5ca7ada1e0a1d464636d6ec633b654d7f533a3e912fb5c1438df6e0cc19d4305",
+        "class": 1,
+        "percentiles": [
+          50,
+          90,
+          95,
+          98,
+          99,
+          99.5,
+          100
+        ],
+        "nearHeightM": [
+          57.33,
+          121.7,
+          124.64,
+          124.95,
+          124.98,
+          125.0,
+          125.03
+        ],
+        "nearReturnCount": 380,
+        "footprintReturnCount": 629,
+        "referenceGroundNAVD88M": 10.56,
+        "referenceLonLat": [
+          -122.402517,
+          37.790443
+        ],
+        "note": "Near return samples within 23 m of verified reference; tall returns may be antennas or roof equipment. Lower quantiles include exterior side-wall returns."
+      }
+    },
+    "focusCameraAudit": {
+      "yaw": 315,
+      "pitch": 22,
+      "distance": 190.65,
+      "focusAltM": 79.68,
+      "blockers": 0
+    },
+    "modelMassTiers": [
+      {
+        "baseM": 0.18,
+        "topM": 8.4,
+        "floorCount": 2,
+        "areaM2": 1096.64,
+        "outlineLocalXZ": [
+          [
+            [
+              -8.55,
+              -32.25
+            ],
+            [
+              -8.44,
+              32.3
+            ],
+            [
+              8.5,
+              32.3
+            ],
+            [
+              8.51,
+              -32.19
+            ],
+            [
+              -8.55,
+              -32.25
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 8.4,
+        "topM": 120.6,
+        "floorCount": 26,
+        "areaM2": 869.53,
+        "outlineLocalXZ": [
+          [
+            [
+              -8.46,
+              18.9
+            ],
+            [
+              8.5,
+              18.9
+            ],
+            [
+              8.51,
+              -32.19
+            ],
+            [
+              -8.55,
+              -32.25
+            ],
+            [
+              -8.46,
+              18.9
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 120.6,
+        "topM": 123.0,
+        "floorCount": 0,
+        "areaM2": 752.05,
+        "outlineLocalXZ": [
+          [
+            [
+              -7.87,
+              17.11
+            ],
+            [
+              7.9,
+              17.11
+            ],
+            [
+              7.91,
+              -30.41
+            ],
+            [
+              -7.95,
+              -30.46
+            ],
+            [
+              -7.87,
+              17.11
+            ]
+          ]
+        ]
+      }
+    ],
+    "sourceBuildingParts": [],
+    "modelAssumptions": [
+      "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
+      "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
+      "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
+      "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/101-montgomery.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/montgomery-market/landmarks/101-montgomery.glb",
+    "sha256": "6971b854d04c9a330ce89ec002a8ed2cb8c59caf48c05046220a9846ab6f4d8c",
+    "bytes": 1196268,
+    "vertices": 31254,
+    "triangles": 15632,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

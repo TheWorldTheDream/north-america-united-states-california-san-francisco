@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-westin-st-francis-tower",
+  "slug": "westin-st-francis-tower",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/union-square",
+  "adcode": "06075",
+  "name": "圣弗朗西斯威斯汀酒店塔楼",
+  "nameEn": "Westin-St. Francis Hotel Tower",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40894715939109,
+    "lat": 37.78776196634477,
+    "baseAltM": 24.882,
+    "yawDeg": 9,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      332378158
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "Westin-St. Francis Hotel Tower",
+    "yearBuilt": 1972,
+    "architecturalHeightM": 121.9,
+    "floors": 32,
+    "structuralSystem": "Only exterior geometry represented. Internal frame not established by photographs.",
+    "dimensionStatus": "Architectural height, above-ground floors and completion per CVU.",
+    "keyFeaturesVerified": [
+      "The long west tower carries projecting elevator shafts. The older Powell Street wings have deep courts, repeated cornices, pilasters, columns and red awnings.",
+      "西侧高楼外置观景电梯面向广场，东侧历史翼楼保留凹院、石柱、红色穹篷和多层檐线。"
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/westin-st-francis-hotel-tower/17629",
+      "https://www.openstreetmap.org/way/332378158",
+      "https://en.wikipedia.org/wiki/Westin_St._Francis",
+      "https://www.openstreetmap.org/way/435582543"
+    ],
+    "photoReferences": [
+      {
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_The_Westin_St._Francis_--_2022_--_2912.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "author": "prayitno",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Westin_St._Francis_Hotel_San_Francisco.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "The Westin St. Francis San Francisco on Union Square | Wota Luxe | Club Wota",
+        "url": "https://wota.co/ja/hotel/detail/the-westin-st-francis-san-francisco-on-union-square/san-francisco-us",
+        "image": "https://travelport.leonardocontentcloud.com/imageRepo/6/0/101/52/664/sfouw-exterior-1716-hor-clsc_S.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      }
+    ],
+    "heightCrossCheck": {
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "credit": "USGS 3DEP, public domain. San Francisco B23.",
+      "sampleSha256": "3b43f486d376fab3dee91ce6bf37616e1f46631934ce7eefd2ebba10891fae8e",
+      "points": 1885,
+      "footprint": "way/435582543",
+      "p75M": 106.12,
+      "p90M": 119.32,
+      "p95M": 140.39,
+      "p99M": 187.14,
+      "method": "Returns within this OSM polygon less parent centroid terrain, excluding classes 7/18 and points below grade minus 1 m. Includes adjacent clutter and aerials.",
+      "baseSampleLonLat": [
+        -122.40894715939109,
+        37.78776196634477
+      ],
+      "baseAltM": 24.882
+    },
+    "nightLighting": {
+      "signature": "A dusk view shows amber glazing just under the crown and globes at the street entrance.",
+      "status": "No measured photometry or verified operating schedules.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "modelAssumptions": [
+      "OSM parent height 60 m refers to the old hotel. The 32-storey western part rises above it. Upper lidar outliers are excluded from height selection.",
+      "Bay counts, relief depths, inaccessible roofs and mechanical details estimated."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/westin-st-francis-tower.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/union-square/landmarks/westin-st-francis-tower.glb",
+    "sha256": "39e226b168cd6c6cbac47164d86d0eea36e80a920f3f8ca5d1fd506294304c18",
+    "bytes": 3790552,
+    "vertices": 98786,
+    "triangles": 51044,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "aircraft_warning_lights",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "mat_stone_travertine_warm"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_union_square_towers.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:12:25Z"
+  }
+}

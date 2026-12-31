@@ -298,6 +298,73 @@
       "name": "TheWorld Contributors",
       "license": "CC-BY-4.0",
       "notes": "Original procedural architectural geometry; photographs inspected as visual sources and not distributed."
+    },
+    {
+      "name": "USGS 3DEP CA_SanFrancisco_1_B23 lidar point cloud",
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "license": "Public Domain (USGS)",
+      "notes": "Classification 1, EPT levels 2–6. Independent observed vertical and horizontal building envelope samples; no point cloud or source imagery distributed."
+    },
+    {
+      "name": "USGS 3DEP California San Francisco B23 LiDAR",
+      "license": "Public Domain",
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "notes": "Class 1 point distributions within OSM polygons. USGS 3DEP 2023 acquisition. NAVD88 metres."
+    },
+    {
+      "name": "USGS 3DEP San Francisco B23 point cloud",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
+      "license": "Public Domain (USGS)"
+    },
+    {
+      "name": "USDA / USGS NAIP orthorectified aerial photography",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image",
+      "license": "Public Domain (US Government)"
+    },
+    {
+      "name": "TheWorld Contributors (Codex)",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC-BY-4.0",
+      "notes": "Original geometry; street images used only to verify factual architecture."
+    },
+    {
+      "name": "USGS 3DEP CA San Francisco 1 B23 EPT",
+      "license": "Public Domain (USGS)",
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "notes": "Class 1 exterior point returns; roof validation only. Classes 7/18 excluded."
+    },
+    {
+      "name": "USGS 3DEP CA San Francisco 1 B23 airborne lidar",
+      "license": "Public domain",
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    },
+    {
+      "name": "USDA NAIP via USGS The National Map",
+      "license": "Public domain",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.3927,37.7862,-122.3899,37.7907&bboxSR=4326&imageSR=4326&size=820,1667&format=jpg&adjustAspectRatio=false&f=image"
+    },
+    {
+      "name": "USGS 3DEP B23 point cloud",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
+      "license": "Public Domain (USGS)"
+    },
+    {
+      "name": "USDA / USGS NAIP aerial",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+      "license": "Public Domain (US Government)"
+    },
+    {
+      "name": "USGS 3DEP CA San Francisco 1 B23 point cloud",
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "notes": "2023 lidar. Class 1 samples within mapped outlines were checked for roof and setback estimates."
+    },
+    {
+      "name": "TheWorld contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Original architecture in metres. Photo observations only. No reference photographs embedded."
     }
   ],
   "sourceCounts": {
@@ -306,7 +373,7 @@
     "datasf": 24
   },
   "includedSourceCounts": {
-    "osm": 97694,
+    "osm": 97696,
     "gers": 828,
     "datasf": 24
   },
@@ -3987,12 +4054,13 @@
   "waterBodyMethod": "Tidal mean across the bay; SF detached polygons farther than 0.00006 degrees from the largest bay polygon and with median sampled ground above 2.5 m NAVD88 receive individual estimated planes. Raw water source geometry and terrain heights are retained; the render floor is not bathymetry.",
   "inputSha256": {
     "osm/metro.zip": "d28bd83d996136e8eac8001e87fe49c5314129a6dd27325379355b601bf7bdb2",
-    "district-styles.json": "bf250118e7db9ef67b92668b3bb2e7f9ffdef8d10707ebc0c0fffd342e49eb33",
+    "district-styles.json": "d5e9364cf566ea6014e33c99fe248e9551596d017206392bb76eaa24ae745a49",
     "raster/dem.json": "4f95bdbc108505b0b003883fb2af00c61498395db633a1ff29741397d6046f90",
     "raster/ground.json": "96c738123ab3a6e2213e5ea209526124497b73a439208d129c272803e976a32f",
     "raster/landcover.json": "362fd4f8fa1663ea608ca3ce359b7c7b69a6cf7c6154cd07cd28d45ef2f51640",
     "osm/height-overrides.json": "c57768e96072b85181b7b9ff3bbdfdeb88d8deccee89d3b198b2a89730eba6da",
     "osm/supplemental-heights.json": "85b08368c9e2bed5ef6e5cca418bca82dd5302ef7ca7311823c3158d490c7ce7",
+    "osm/reviewed-height-overrides.json": "d38da2fbf811106d05b2d296af7c8b137568d08e7019a3b51197548f38ceb9f7",
     "osm/attribution.json": "55f2947b8b457eb265e18a1cdcbad8d0b01479fc79329f6245ef2aee501cbb26",
     "raster/sources.json": "db59b84e7a6d444a99cd5be805c19ed57d33a2f4220d7362cebf6bbff2ff24d3",
     "../planning/golden-gate-road-profile.json": "6928d22aabb3be00944f09b90b5452ac72520d39fa08fa24ebdd35caab5719db",
@@ -4002,25 +4070,61 @@
     "civic-plaza": "583fa96d12f1088b434626a41d8a46c9e165de4effb98facb658f0681a42088b",
     "pier-39": "0698910c1c0740557ff738a60f8716ebdd8642c107918177e524c69275d4d0b9",
     "ferry-building": "f9a18f213a695a55c576774cfc6623987a9e72cde86d665f283f41c48f714981",
-    "golden-gate-south": "21743bb1b7fc347040d56d98c03abb76f5ee0dccbccaf56bad8320f79ccdac77"
+    "golden-gate-south": "21743bb1b7fc347040d56d98c03abb76f5ee0dccbccaf56bad8320f79ccdac77",
+    "salesforce-transbay": "27ba89c50e1f31786b8ba049c0c677d2f86f3d929588de5bcb2047fad4ebe670",
+    "transamerica": "2d83ef774a1432d0736438e07a275c8b43c1c738408b08b6875bf66226539a47",
+    "lombard-street": "bd1810f7013c2e0c6459025c33dd2b01b380ed73355d2b159097268fcf4bdcfd",
+    "montgomery-market": "19f0b798ca12f2fc564ca9da11ce2cc0b80fae441339b613125da892dead18cf",
+    "yerba-buena": "28fd34f9dbd1b7d210fd1e64acd0dd69c05c625aa6c4c00f5582105ea08aa171",
+    "rincon-hill": "64a814cd44c8b2b12f9cd4bb0dc2c59e356c8242e06c6f2e465aba04dc553e76",
+    "union-square": "5bf661516767b934d916ced60fc2a298b96973e3fedb36364e6f64c96b0ef425",
+    "market-van-ness": "f8ad2d35e4ebff7b29fc9fec0310b885a2801810b8a35bc19a3cf8978cf24b36",
+    "russian-hill": "e5a6724354d6259b2fb26465ad924bb5252861581fa26663b08165286093d7bc"
   },
   "districtStyleSHA256": {
     "civic-plaza": "563eea837559566b756ceda7e7ca34107fa912c62cb104fb4a3cf4fd7d2ec74d",
     "pier-39": "1b62f005d04263272d0714e3c2b4da76f0390cf47aa6ec233b3b2641b9b2d3cf",
-    "ferry-building": "1c5dee1bc9ba85a4f92bec40f6f9605b28fe0dd1906aaf38f296a6c11c56857c",
-    "golden-gate-south": "50ee914114d8001f6460c862a17a91ac11b0b592be2e2bca48b4090cea523b59"
+    "ferry-building": "cb0e9c8c47bcb4b08b3d24ae393ffb1c0efa48009c07a41f17b1f228aedca429",
+    "golden-gate-south": "50ee914114d8001f6460c862a17a91ac11b0b592be2e2bca48b4090cea523b59",
+    "salesforce-transbay": "750c4518b5348fb83892bfd6a1a8c43a4dcd772dbabf294e2aa053e00c51c8b9",
+    "transamerica": "2a3d01f5fcd22e73eee66ca798709f0c7205f143d59b7e91296e86f674982ef8",
+    "lombard-street": "0a93248d141326aa65fb982bc7fa45255cb01e0d6a777793415ee77a8b612677",
+    "montgomery-market": "d2547cb55f25de8bca7ffe7d8ffefa4c11f120934828c23b81a5a3846ec262e2",
+    "yerba-buena": "df2922fc7b33d76b2a0e7694e3a7bab71c2d75cded3d0cadc625e081b47cc8f5",
+    "rincon-hill": "6c940bd7d4a24261e9d13a19c8fcb76030cdfb44944142c47b57393215c79a13",
+    "union-square": "a9a1d65d5ad615935495cbae3f92c818bb90c7bab4988d40340e74fcc4bad0ba",
+    "market-van-ness": "7efe91673433bc07d26d1a5daa2d57704448b29ea7531f66e732aa8ffa4c75ac",
+    "russian-hill": "9b2f62588f84e9b9a52414393514251f194f77b8c88dcf63fa969777641bdd3e"
   },
   "districtBuildingLedgers": [
     "civic-plaza/building/index.json",
     "pier-39/building/index.json",
     "ferry-building/building/index.json",
-    "golden-gate-south/building/index.json"
+    "golden-gate-south/building/index.json",
+    "salesforce-transbay/building/index.json",
+    "transamerica/building/index.json",
+    "lombard-street/building/index.json",
+    "montgomery-market/building/index.json",
+    "yerba-buena/building/index.json",
+    "rincon-hill/building/index.json",
+    "union-square/building/index.json",
+    "market-van-ness/building/index.json",
+    "russian-hill/building/index.json"
   ],
   "districtPriority": [
     "civic-plaza",
     "pier-39",
     "ferry-building",
-    "golden-gate-south"
+    "golden-gate-south",
+    "salesforce-transbay",
+    "transamerica",
+    "lombard-street",
+    "montgomery-market",
+    "yerba-buena",
+    "rincon-hill",
+    "union-square",
+    "market-van-ness",
+    "russian-hill"
   ],
   "districtVariants": {},
   "excludedCopies": {},
@@ -4029,7 +4133,27 @@
     "civic-plaza": [],
     "pier-39": [],
     "ferry-building": [],
-    "golden-gate-south": []
+    "golden-gate-south": [],
+    "salesforce-transbay": [],
+    "transamerica": [],
+    "lombard-street": [],
+    "montgomery-market": [],
+    "yerba-buena": [
+      {
+        "source": "osm",
+        "sourceType": "way",
+        "id": 256029752,
+        "centroid": [
+          -122.40549105388091,
+          37.78465000938281
+        ],
+        "reason": "underground-or-tunnel"
+      }
+    ],
+    "rincon-hill": [],
+    "union-square": [],
+    "market-van-ness": [],
+    "russian-hill": []
   },
   "compilerExclusions": [
     {
@@ -4062,28 +4186,6 @@
       "centroid": [
         -122.40549105388091,
         37.78465000938281
-      ],
-      "reason": "underground-or-tunnel"
-    },
-    {
-      "tileId": "r1c4",
-      "source": "osm",
-      "sourceType": "way",
-      "id": 1108078698,
-      "centroid": [
-        -122.401774227629,
-        37.78217604030327
-      ],
-      "reason": "compiler-unmeasured-rail-station"
-    },
-    {
-      "tileId": "r1c5",
-      "source": "osm",
-      "sourceType": "way",
-      "id": 542375290,
-      "centroid": [
-        -122.39688840223543,
-        37.78910149119946
       ],
       "reason": "underground-or-tunnel"
     },
@@ -4155,8 +4257,8 @@
     }
   ],
   "compilerExclusionReasons": {
-    "compiler-unmeasured-rail-station": 2,
-    "underground-or-tunnel": 9
+    "compiler-unmeasured-rail-station": 1,
+    "underground-or-tunnel": 8
   },
   "districtCoverage": {
     "civic-plaza": {
@@ -4176,9 +4278,9 @@
     "ferry-building": {
       "buildingsCount": 130,
       "distinctOwnedFootprints": 130,
-      "landmarksCount": 8,
-      "landmarkBuildingsCount": 8,
-      "buildingLandmarkRatio": 0.06153846153846154
+      "landmarksCount": 16,
+      "landmarkBuildingsCount": 16,
+      "buildingLandmarkRatio": 0.12307692307692308
     },
     "golden-gate-south": {
       "buildingsCount": 112,
@@ -4186,30 +4288,95 @@
       "landmarksCount": 7,
       "landmarkBuildingsCount": 6,
       "buildingLandmarkRatio": 0.05357142857142857
+    },
+    "salesforce-transbay": {
+      "buildingsCount": 188,
+      "distinctOwnedFootprints": 188,
+      "landmarksCount": 32,
+      "landmarkBuildingsCount": 32,
+      "buildingLandmarkRatio": 0.1702127659574468
+    },
+    "transamerica": {
+      "buildingsCount": 205,
+      "distinctOwnedFootprints": 205,
+      "landmarksCount": 13,
+      "landmarkBuildingsCount": 13,
+      "buildingLandmarkRatio": 0.06341463414634146
+    },
+    "lombard-street": {
+      "buildingsCount": 67,
+      "distinctOwnedFootprints": 67,
+      "landmarksCount": 5,
+      "landmarkBuildingsCount": 4,
+      "buildingLandmarkRatio": 0.05970149253731343
+    },
+    "montgomery-market": {
+      "buildingsCount": 195,
+      "distinctOwnedFootprints": 195,
+      "landmarksCount": 17,
+      "landmarkBuildingsCount": 17,
+      "buildingLandmarkRatio": 0.08717948717948718
+    },
+    "yerba-buena": {
+      "buildingsCount": 171,
+      "distinctOwnedFootprints": 171,
+      "landmarksCount": 9,
+      "landmarkBuildingsCount": 9,
+      "buildingLandmarkRatio": 0.05263157894736842
+    },
+    "rincon-hill": {
+      "buildingsCount": 38,
+      "distinctOwnedFootprints": 38,
+      "landmarksCount": 6,
+      "landmarkBuildingsCount": 6,
+      "buildingLandmarkRatio": 0.15789473684210525
+    },
+    "union-square": {
+      "buildingsCount": 227,
+      "distinctOwnedFootprints": 227,
+      "landmarksCount": 13,
+      "landmarkBuildingsCount": 12,
+      "buildingLandmarkRatio": 0.05286343612334802
+    },
+    "market-van-ness": {
+      "buildingsCount": 70,
+      "distinctOwnedFootprints": 70,
+      "landmarksCount": 5,
+      "landmarkBuildingsCount": 5,
+      "buildingLandmarkRatio": 0.07142857142857142
+    },
+    "russian-hill": {
+      "buildingsCount": 37,
+      "distinctOwnedFootprints": 37,
+      "landmarksCount": 2,
+      "landmarkBuildingsCount": 2,
+      "buildingLandmarkRatio": 0.05405405405405406
     }
   },
   "stats": {
     "inputFootprints": 98557,
-    "buildingsCount": 98546,
-    "contextBuildingsCount": 98208,
-    "excludedFootprints": 11,
-    "districtFootprints": 338,
+    "buildingsCount": 98548,
+    "contextBuildingsCount": 97012,
+    "excludedFootprints": 9,
+    "districtFootprints": 1536,
     "districtDuplicatesRemoved": 0,
-    "districtBuildingsMidCount": 300,
-    "landmarksCount": 25,
-    "landmarkBuildingsCount": 24,
-    "landmarkCutouts": 38,
+    "districtBuildingsMidCount": 1390,
+    "landmarksCount": 135,
+    "landmarkBuildingsCount": 132,
+    "landmarkCutouts": 146,
     "roadWaysClipped": 16762,
-    "waterPolygons": 73
+    "waterPolygons": 73,
+    "tallBuildingsCount": 100,
+    "tallBuildingsModeledCount": 100
   },
   "artifacts": {
     "metro/r0c0/buildings/low.glb": {
       "bytes": 1066280,
-      "sha256": "069334a7343bfdcf62742e79c006142bfd5c21d4ba0e3e5d59ac942dc57070db"
+      "sha256": "18a0db9e7f7768859448745ea937f55bfb7e444813e686d3c4904cb974236783"
     },
     "metro/r0c0/buildings/mid.glb": {
-      "bytes": 839452,
-      "sha256": "1cfb864b79cf2791fc689bc47b88f38bcb77bf38098dc94126987f682a2b3bb5"
+      "bytes": 839456,
+      "sha256": "fc2c00cbb7a90625420bd22482a3de42f03911525157727dd284c139cdfabd88"
     },
     "metro/r0c0/roads/roads.glb": {
       "bytes": 876116,
@@ -4228,12 +4395,12 @@
       "sha256": "62d97802e7f83051f30c07fc6815b52b64e33a32fb7abfbee761d9788d30a92a"
     },
     "metro/r0c1/buildings/low.glb": {
-      "bytes": 1081976,
-      "sha256": "72ffc60f6de7f6dad70527736c47a46c19f783633e0410c6ab84e5baa635a6e1"
+      "bytes": 1083240,
+      "sha256": "12365c2c7d9d1d6a5df5a638a0f167406d96c419bd0c418ffdbe96dbebfc7877"
     },
     "metro/r0c1/buildings/mid.glb": {
-      "bytes": 1056200,
-      "sha256": "fa7775ac29e11ea899a82d4e62a355bd623559cb43e0caa41104d2c4aba0eb29"
+      "bytes": 1057464,
+      "sha256": "f040ae019bc90993f0a6a85ebaeb059bbee174c9ca842f5c193dbcfb5d8a72c3"
     },
     "metro/r0c1/roads/roads.glb": {
       "bytes": 885716,
@@ -4252,8 +4419,8 @@
       "sha256": "a3972316e4623eed73a1940b50a08244eefccb065afffaba691ec6d46cdadd4a"
     },
     "metro/r0c2/buildings/low.glb": {
-      "bytes": 15344288,
-      "sha256": "92b9042401d090c05f8b17bb1db62129a632eee670909971cb4f66ed11bd9491"
+      "bytes": 15356672,
+      "sha256": "3478a8cc8b74623a5973206637587aa55e97f4b6a3f50fe57c6bb0cf536e3083"
     },
     "metro/r0c2/roads/roads.glb": {
       "bytes": 1117520,
@@ -4273,19 +4440,23 @@
     },
     "metro/r0c3/buildings/low.glb": {
       "bytes": 15682548,
-      "sha256": "ad4a284a86333a503983e8edd80bc72cc3d4290036a04bc1c80615e8582eed2c"
+      "sha256": "9a5b1b4d1597ce42c046f0495477ec0bc5edca94f3bc472742abcd6e7f6dd74d"
+    },
+    "metro/r0c3/buildings/mid.glb": {
+      "bytes": 15503508,
+      "sha256": "5770a35eda32fc57215687f2cdbf84547719778437be977605677fa971e3cca2"
     },
     "metro/r0c3/roads/roads.glb": {
-      "bytes": 1236112,
-      "sha256": "95fe2fdecd356d4eb5001e565b68aa55ba9a0147139e2d33b1ad8a961121c176"
+      "bytes": 1409688,
+      "sha256": "aec7cfd8e64434be735c5fd384f7c1ae1f03738be0170162caf25a21cf1ee90a"
     },
     "metro/r0c3/terrain/terrain-low.glb": {
-      "bytes": 415188,
-      "sha256": "98bcb7cc90d7564f4a4394bf30a404a82d512e996d3683c9d6884d0673ed203e"
+      "bytes": 498900,
+      "sha256": "547257a9e76d755ea48659da519f49618add1a8e9eda223ed3d58b2676842397"
     },
     "metro/r0c3/terrain/terrain-mid.glb": {
-      "bytes": 859832,
-      "sha256": "7eb512d237f84e94cba72a2a3dd664936234e5f3ed7a0332e4644fc277089a41"
+      "bytes": 944968,
+      "sha256": "3edaf9ae7f6cbb6d83c5e34073aed3579feca0d3b401f0cb0317827d84c61098"
     },
     "metro/r0c3/water/water.glb": {
       "bytes": 23004,
@@ -4293,11 +4464,11 @@
     },
     "metro/r0c4/buildings/low.glb": {
       "bytes": 14521104,
-      "sha256": "93fa918ff02740c914671c6de4e0aadf4f5d094b9d447bffa42fab027ecb16a9"
+      "sha256": "a30235c92128147f12cd83c197caec886401ae75545327c5980f7c720d089f79"
     },
     "metro/r0c4/buildings/mid.glb": {
-      "bytes": 14258608,
-      "sha256": "7eb7a0a4cac6e2d89049638c0dc1660fe4d4f1f4ae0a4556df3eed01f5285811"
+      "bytes": 13534716,
+      "sha256": "f995ed45636581afcc0cae74841e7b413529ef38287209c95ca3a23e63ac5505"
     },
     "metro/r0c4/roads/roads.glb": {
       "bytes": 1470312,
@@ -4316,12 +4487,12 @@
       "sha256": "5ae9381311105603002cd24886a50d1e5df8939f9e2c5fd932c66bf0ff4e95e7"
     },
     "metro/r0c5/buildings/low.glb": {
-      "bytes": 487752,
-      "sha256": "b5283e5e506fc87f5b03385dbe2845f5fd2ad43a4c5ed29d694438d91cd32785"
+      "bytes": 488440,
+      "sha256": "9634b2cc3aa1fb9ea4a4066807e8fc75afd23a39b399b930194b96f2c965bf1c"
     },
     "metro/r0c5/buildings/mid.glb": {
-      "bytes": 200484,
-      "sha256": "4f86f9abc705ff6abf2cead3f8171fc36efad72fbc6aaed742f5a9429c8b97ae"
+      "bytes": 67068,
+      "sha256": "453d55cfc14bfbdc4e88d177e42f059c210284a5b706432edb66969bd890c3ee"
     },
     "metro/r0c5/roads/roads.glb": {
       "bytes": 268504,
@@ -4341,7 +4512,7 @@
     },
     "metro/r1c0/buildings/low.glb": {
       "bytes": 12548884,
-      "sha256": "4f1235a11962fa8d429e7d0dcd8d9e2d707ee9dd46757ccff5df656c61f70de2"
+      "sha256": "3d81cd194263b584de3c3ca4ef1f12217ac0414724e2e52c9dad148ba602c04b"
     },
     "metro/r1c0/roads/roads.glb": {
       "bytes": 649508,
@@ -4361,7 +4532,7 @@
     },
     "metro/r1c1/buildings/low.glb": {
       "bytes": 12816468,
-      "sha256": "78a45bac062854041ce8a0ba9a475d5921561bd710e15cd97a4c855cc7db0c97"
+      "sha256": "b31d085f80010516dc8184e408df30727795c5ff5deff292f3bfca8326db762b"
     },
     "metro/r1c1/roads/roads.glb": {
       "bytes": 621912,
@@ -4381,7 +4552,7 @@
     },
     "metro/r1c2/buildings/low.glb": {
       "bytes": 11347344,
-      "sha256": "03bdcc42b3fdd803fd4f2fe4ca2749d293b969c89306f04bdf474dd79a5338b9"
+      "sha256": "45f9d1772ea26c4d591ddec5e255863c5e6702662194e4f506a0d907fe95bf0c"
     },
     "metro/r1c2/roads/roads.glb": {
       "bytes": 881504,
@@ -4396,12 +4567,12 @@
       "sha256": "ab1c84902977b3c1ed771d9a9217cf9ad630a4d3d20653e166bb0c1d711c4932"
     },
     "metro/r1c3/buildings/low.glb": {
-      "bytes": 6356360,
-      "sha256": "ad3f2dcb532ccb201bc1dcb2a36923623a1e75b8e866f4df979e9381c6e5da8a"
+      "bytes": 6357052,
+      "sha256": "b7d895e8c04a7e148bf4d4a797ad3f72e20a5fe02d9a7ea2357bd9f6e326e3ba"
     },
     "metro/r1c3/buildings/mid.glb": {
-      "bytes": 6227316,
-      "sha256": "de6d8b3f4fdfe2ddd84ee7535161fe4929c335f29c9ea796a4162f9ddafe9ff1"
+      "bytes": 6228004,
+      "sha256": "732e9eeea289ee99b42bb2bcc1332be2f7816cdd6b7a50778fd4fa0d094e573d"
     },
     "metro/r1c3/roads/roads.glb": {
       "bytes": 939312,
@@ -4420,12 +4591,12 @@
       "sha256": "e14de2511057ead1d41d63c02beca054021a7c0efa772545468cc075dcf89be1"
     },
     "metro/r1c4/buildings/low.glb": {
-      "bytes": 3656236,
-      "sha256": "ea01c4feb8a03d7cdada3f93499ab24c5730abbdac130115e2c03bc4febc1d6f"
+      "bytes": 3660564,
+      "sha256": "ab86b5730ebc6c9bd1726968a2962e5e629c9261886f332f57ecd1f2c235fba7"
     },
     "metro/r1c4/buildings/mid.glb": {
-      "bytes": 3609356,
-      "sha256": "240d78ccecb9b24343c56db98e84d1de77ec04d2bd67a58fff613b3eca3ebbb6"
+      "bytes": 2313804,
+      "sha256": "16db871c1bfd46c9facf656fad068a79323c53430ec6eae6e7ddf042670c2c5a"
     },
     "metro/r1c4/roads/roads.glb": {
       "bytes": 814904,
@@ -4444,8 +4615,12 @@
       "sha256": "1d7dba4e384f9d9be75c9c12772af2981651547acdbf9f64d636a6c9f40d6b56"
     },
     "metro/r1c5/buildings/low.glb": {
-      "bytes": 1261644,
-      "sha256": "711eafbc4c38acbbeea6776d097d8af92d4ebfd142efe2aa96036da8a9be7f5f"
+      "bytes": 1319968,
+      "sha256": "7873784d678455ce689193b842fab2e3cf277bdb17ea2c3fd4c32d994792ede9"
+    },
+    "metro/r1c5/buildings/mid.glb": {
+      "bytes": 860916,
+      "sha256": "48704354b008d2d82b89a7010060c5ef5b3ff180f6c36d3b79a693928554e0ee"
     },
     "metro/r1c5/roads/roads.glb": {
       "bytes": 646108,
@@ -4465,7 +4640,7 @@
     },
     "metro/r2c0/buildings/low.glb": {
       "bytes": 10668612,
-      "sha256": "b840e251a01b66e180b490ded99c1ebbe0e2ca3f95617b3fc73b746c4a722bfb"
+      "sha256": "00248cf95e5d2762d98b05d94392f7a66d1f7f28eda2c622bc396fb5869f6f94"
     },
     "metro/r2c0/roads/roads.glb": {
       "bytes": 493104,
@@ -4484,8 +4659,8 @@
       "sha256": "a7d5bfcc992ce52624cc72d6b6037e40dc95845b95e182796747aba176a3eb56"
     },
     "metro/r2c1/buildings/low.glb": {
-      "bytes": 7322952,
-      "sha256": "695431eb4e596b47f3c710b084a87f3104a76b874406121bde7a4c55264e53fd"
+      "bytes": 7324328,
+      "sha256": "183a5815f1af0459a42caf85c462ce451c568210f6e2327fba677fca428c7c95"
     },
     "metro/r2c1/roads/roads.glb": {
       "bytes": 470296,
@@ -4505,7 +4680,7 @@
     },
     "metro/r2c2/buildings/low.glb": {
       "bytes": 12043604,
-      "sha256": "15ef3bb3d083d53a2e37b048c305e68598667d4e633c1b48308ef76eb28959ce"
+      "sha256": "4590d7763736976a5cad3bbce2797406c1f76eb51386f1bf71e1968b6a469cd4"
     },
     "metro/r2c2/roads/roads.glb": {
       "bytes": 700312,
@@ -4524,12 +4699,12 @@
       "sha256": "e5161557e62e16f1148293cbc9f7f87f5dc0b21d4f13f7bab4faf0b9ad76d598"
     },
     "metro/r2c3/buildings/low.glb": {
-      "bytes": 8717004,
-      "sha256": "622933b3eb40f6bebbbaf64dace362e5addf6f5509c3e09698319d7f1cf4f3de"
+      "bytes": 8718380,
+      "sha256": "da9f3f1082264d152e99f8738537a9842f98d373448efc5f39c61e2eb8e74f66"
     },
     "metro/r2c3/buildings/mid.glb": {
-      "bytes": 8670604,
-      "sha256": "e27d15e2a9fe346f54fe286b43e36a2b8a72289d053a51bcc6062f7e5e112210"
+      "bytes": 8538532,
+      "sha256": "e1054f78d0a278e01891d94de67043fc828324704a81547d7487471ee61f1aa4"
     },
     "metro/r2c3/roads/roads.glb": {
       "bytes": 1019716,
@@ -4549,11 +4724,11 @@
     },
     "metro/r2c4/buildings/low.glb": {
       "bytes": 3038556,
-      "sha256": "cffb9c070f6389c3538e67a4216549902232de53582d2fcbd2117e0ff499060f"
+      "sha256": "d50eff26b89f793d1e8d44d6ae381996161fecdc36558317250419b199987fd1"
     },
     "metro/r2c4/buildings/mid.glb": {
-      "bytes": 3030788,
-      "sha256": "911f9a77baedf129f3e34bab6e2688c437d28a76f894cb94e46343bbd32f90e0"
+      "bytes": 3012060,
+      "sha256": "fbf357ea1847a71ffaab9e1689d4f1155a29fc7a268181b4c6724ff6bc5b6435"
     },
     "metro/r2c4/roads/roads.glb": {
       "bytes": 1149720,
@@ -4573,7 +4748,7 @@
     },
     "metro/r2c5/buildings/low.glb": {
       "bytes": 714480,
-      "sha256": "47d426df36828647229f490e55db3f2976cc6b0a777a8282b6363cfaff7df6ed"
+      "sha256": "4138ca9f60eb0290aa6f271e2d3cdd242a71534511e2776fa5f2e8db8f234e6a"
     },
     "metro/r2c5/roads/roads.glb": {
       "bytes": 636112,
@@ -4592,8 +4767,8 @@
       "sha256": "2c4c9380ef5100951865d7a3071e8c1ad4732d1559dcb547cf577884f2d978dc"
     },
     "metro/r3c0/buildings/low.glb": {
-      "bytes": 11151832,
-      "sha256": "5fab528cc0195fecfa1714cc3ae36c875d93c4903089b4fa0e00bad8ee55eaeb"
+      "bytes": 11152520,
+      "sha256": "c3b922c2b742e37147c0023754260248074591d5d6ac8256c9732ace22e834dc"
     },
     "metro/r3c0/roads/roads.glb": {
       "bytes": 601308,
@@ -4613,7 +4788,7 @@
     },
     "metro/r3c1/buildings/low.glb": {
       "bytes": 9109956,
-      "sha256": "ff4abf5449b3ed7080db8ea9b763e6cf686e5d2025b81424c141b29f0dbbfc90"
+      "sha256": "1e5c50141f7cc312485febf7523131c6d285260ecac486249b61604b8c7169cf"
     },
     "metro/r3c1/roads/roads.glb": {
       "bytes": 673908,
@@ -4633,7 +4808,7 @@
     },
     "metro/r3c2/buildings/low.glb": {
       "bytes": 14049464,
-      "sha256": "bea330fd0ee9cbf6c1eb593ae265d6b512208097578b72c5379ce84a20a3d7bb"
+      "sha256": "5cfef3e636a6cac91ca409729e3703d6730bab1c0c98017e0b9fa4b79df9468a"
     },
     "metro/r3c2/roads/roads.glb": {
       "bytes": 763904,
@@ -4649,7 +4824,7 @@
     },
     "metro/r3c3/buildings/low.glb": {
       "bytes": 10859296,
-      "sha256": "6f8bca723818b62af22b8c328523609183b0347e0e21018b07b836af08929fd0"
+      "sha256": "4bb651d1a6fc8a3c97860d20c77d21bc269f8f70e3cf91ea9b926ad66ad074ee"
     },
     "metro/r3c3/roads/roads.glb": {
       "bytes": 750700,
@@ -4665,7 +4840,7 @@
     },
     "metro/r3c4/buildings/low.glb": {
       "bytes": 5703516,
-      "sha256": "8196160cd983f7762fa1c88c832ec361aa2fa4bf63abbda520b544b41b3cb785"
+      "sha256": "8379aa9c95f1cf65a685468d740d0ff9f716d327586ee7a46df921404fb0757e"
     },
     "metro/r3c4/roads/roads.glb": {
       "bytes": 866104,
@@ -4681,7 +4856,7 @@
     },
     "metro/r3c5/buildings/low.glb": {
       "bytes": 3377724,
-      "sha256": "d57ea623c434c648f17eb2d7a765a892330b9d124b6d748956f1e3e8cf8d0736"
+      "sha256": "2eb914a003ab064eb25e322c9af936a9a48465590293b29a6c862b74d6f302d1"
     },
     "metro/r3c5/roads/roads.glb": {
       "bytes": 640512,
@@ -4701,7 +4876,7 @@
     },
     "metro/r4c0/buildings/low.glb": {
       "bytes": 10669028,
-      "sha256": "01ae6ca11ff9d3ec19886f1f822bc5b994ea132da48b34541a4626ce2a931810"
+      "sha256": "f6474b2eedadaf3d4b63cbd492f68d25c3b58482c269d2629b889cceb71d4803"
     },
     "metro/r4c0/roads/roads.glb": {
       "bytes": 564104,
@@ -4716,8 +4891,8 @@
       "sha256": "42088debb2076b09926f28aa251915d92522c4f91a6ea3fdd97aed5435daacea"
     },
     "metro/r4c1/buildings/low.glb": {
-      "bytes": 7090516,
-      "sha256": "0341fd2de19b6b93aafc8de6d095e5a29326d4b331ac6f2c082275c15ae8ee66"
+      "bytes": 7092580,
+      "sha256": "95c744be22df5d48abc1e09d8326810ab294aeb17c81569e3d741485d680c292"
     },
     "metro/r4c1/roads/roads.glb": {
       "bytes": 809316,
@@ -4737,7 +4912,7 @@
     },
     "metro/r4c2/buildings/low.glb": {
       "bytes": 9082452,
-      "sha256": "3d6bcc60828834badd4d82fbf950b7834ef37958e150f1f6045b749f8d69662f"
+      "sha256": "408ed97a295d386eea37d7f0393159f7fd1873f6fe15cdec50ce1c88d1b502d7"
     },
     "metro/r4c2/roads/roads.glb": {
       "bytes": 809312,
@@ -4757,7 +4932,7 @@
     },
     "metro/r4c3/buildings/low.glb": {
       "bytes": 14234344,
-      "sha256": "7cf4a69f1e84a8eb5189f09bef71f06e9b49a31315b681728a6506a64223acc7"
+      "sha256": "ffabeb6060a28752add7901eeb906caa5c8bdbf68e51a70cec028851e223a60c"
     },
     "metro/r4c3/roads/roads.glb": {
       "bytes": 735100,
@@ -4773,7 +4948,7 @@
     },
     "metro/r4c4/buildings/low.glb": {
       "bytes": 11392008,
-      "sha256": "2ffdc64e5df477d537d19af67db287bd35e3bd4069aa44b7062f3ce377ea0458"
+      "sha256": "1dcf4d8cdfb418531d81ed69b46451459624049d18da4b0d11bc0459f352c10f"
     },
     "metro/r4c4/roads/roads.glb": {
       "bytes": 949120,
@@ -4789,7 +4964,7 @@
     },
     "metro/r4c5/buildings/low.glb": {
       "bytes": 895968,
-      "sha256": "3ae390dd5d8d5867b1c13611159c8180eceda5bd15ee87225196eb95e0c3e415"
+      "sha256": "28564ca823fd044f85b4bdf485cf183e0e6ad086fc0677e9fb2c47641f0badf6"
     },
     "metro/r4c5/roads/roads.glb": {
       "bytes": 854316,
@@ -4808,8 +4983,8 @@
       "sha256": "1f5a314cef15e3b7f18dfb12dd5b6ef13ee17536489f37077a7707517f7252bb"
     },
     "metro/r5c0/buildings/low.glb": {
-      "bytes": 12268696,
-      "sha256": "9f1d72d8d913bc92dcecb53934412520438f84af924d5d03af44c5438eda131b"
+      "bytes": 12270072,
+      "sha256": "eef0620e8870edfd356f88a56f08d504c6d1991115e6c9b239453d60523fbe96"
     },
     "metro/r5c0/roads/roads.glb": {
       "bytes": 599708,
@@ -4829,7 +5004,7 @@
     },
     "metro/r5c1/buildings/low.glb": {
       "bytes": 8246000,
-      "sha256": "7622e09def07b81c4a326216215296358cadb26dcad5754664bb2215df9e7298"
+      "sha256": "a4315bd03de58ce09fb7831c89e4c0e5c7f87816a38301744a193bf3995b328e"
     },
     "metro/r5c1/roads/roads.glb": {
       "bytes": 806308,
@@ -4845,7 +5020,7 @@
     },
     "metro/r5c2/buildings/low.glb": {
       "bytes": 7117716,
-      "sha256": "3d1ac9e4c73e51ef00a7dd9993af9e1ce82af2e4f5402854a05a34dcb3e6bf12"
+      "sha256": "257cf7c9cd90ba250fff7b7115c10b219e9fd6be6654c215b336b2574f16be3e"
     },
     "metro/r5c2/roads/roads.glb": {
       "bytes": 776904,
@@ -4861,7 +5036,7 @@
     },
     "metro/r5c3/buildings/low.glb": {
       "bytes": 13726472,
-      "sha256": "c127a3f26eb0b3094002fc783ca9d8528fa830f1c7bd2350b4bb76c6f423819b"
+      "sha256": "0a35fa643f74d68b7cc8d0e26cc5fd5e403982b3286aeef108b7dc544185b7f0"
     },
     "metro/r5c3/roads/roads.glb": {
       "bytes": 730112,
@@ -4877,7 +5052,7 @@
     },
     "metro/r5c4/buildings/low.glb": {
       "bytes": 7213960,
-      "sha256": "837516bff2d3d5e32e732d119da03e6514211615fa0e4f3c99ac0161d8cff7da"
+      "sha256": "48789e2b227d08f97de57ac4ba4310fef956ba1dc877df10b959ea925a39e8ee"
     },
     "metro/r5c4/roads/roads.glb": {
       "bytes": 1025320,
@@ -4893,7 +5068,7 @@
     },
     "metro/r5c5/buildings/low.glb": {
       "bytes": 4243992,
-      "sha256": "2ecf17df8b8351f11679587760cec997c59bfc4c963cc6c4395780175c6d1773"
+      "sha256": "6e8cb3c18c9851ff469b2c8ca22de9a55d352d792ad608a1c5cea258038a740f"
     },
     "metro/r5c5/roads/roads.glb": {
       "bytes": 916512,
@@ -7047,5 +7222,1467 @@
       "heightM": 3.2,
       "cells": 5
     }
-  ]
+  ],
+  "roadSurfaceProfiles": {
+    "402111597": {
+      "type": "sf-lombard-brick",
+      "widthM": 3.9,
+      "verticalDatum": "NAVD88 orthometric",
+      "source": "OSM way/402111597 vertices aligned to USGS B23 NAVD88 1m terrain. Looking downhill from Hyde to Leavenworth. Side heights sample ground 1.95m to each side, not actual curb measurements. Unclassified LiDAR returns are within each official OSM outline, roof-height candidates can include trees or walls. Treat as cross-checks only. Authored architecture and original photographs take priority. https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
+      "samples": [
+        {
+          "lon": -122.4196302,
+          "lat": 37.8019952,
+          "distanceM": 0,
+          "center": 85.886,
+          "left": 85.881,
+          "right": 85.886
+        },
+        {
+          "lon": -122.4196077,
+          "lat": 37.8019959,
+          "distanceM": 1.983,
+          "center": 85.886,
+          "left": 85.883,
+          "right": 85.884
+        },
+        {
+          "lon": -122.4195397,
+          "lat": 37.8019977,
+          "distanceM": 7.975,
+          "center": 85.642,
+          "left": 85.566,
+          "right": 85.704
+        },
+        {
+          "lon": -122.4195324,
+          "lat": 37.8019983,
+          "distanceM": 8.621,
+          "center": 85.569,
+          "left": 85.514,
+          "right": 85.611
+        },
+        {
+          "lon": -122.4195245,
+          "lat": 37.8019995,
+          "distanceM": 9.33,
+          "center": 85.478,
+          "left": 85.438,
+          "right": 85.503
+        },
+        {
+          "lon": -122.4195162,
+          "lat": 37.8020015,
+          "distanceM": 10.094,
+          "center": 85.369,
+          "left": 85.353,
+          "right": 85.374
+        },
+        {
+          "lon": -122.4195086,
+          "lat": 37.8020041,
+          "distanceM": 10.823,
+          "center": 85.251,
+          "left": 85.267,
+          "right": 85.224
+        },
+        {
+          "lon": -122.4195015,
+          "lat": 37.8020073,
+          "distanceM": 11.542,
+          "center": 85.124,
+          "left": 85.181,
+          "right": 85.046
+        },
+        {
+          "lon": -122.4194949,
+          "lat": 37.8020111,
+          "distanceM": 12.26,
+          "center": 84.981,
+          "left": 85.091,
+          "right": 84.851
+        },
+        {
+          "lon": -122.4194886,
+          "lat": 37.8020157,
+          "distanceM": 13.014,
+          "center": 84.835,
+          "left": 84.994,
+          "right": 84.662
+        },
+        {
+          "lon": -122.4194836,
+          "lat": 37.8020202,
+          "distanceM": 13.68,
+          "center": 84.71,
+          "left": 84.902,
+          "right": 84.511
+        },
+        {
+          "lon": -122.4194241,
+          "lat": 37.8020754,
+          "distanceM": 21.742,
+          "center": 83.134,
+          "left": 83.505,
+          "right": 82.946
+        },
+        {
+          "lon": -122.4194176,
+          "lat": 37.8020809,
+          "distanceM": 22.578,
+          "center": 82.972,
+          "left": 83.35,
+          "right": 82.825
+        },
+        {
+          "lon": -122.4194103,
+          "lat": 37.8020858,
+          "distanceM": 23.421,
+          "center": 82.812,
+          "left": 83.197,
+          "right": 82.708
+        },
+        {
+          "lon": -122.419402,
+          "lat": 37.8020898,
+          "distanceM": 24.276,
+          "center": 82.663,
+          "left": 82.98,
+          "right": 82.592
+        },
+        {
+          "lon": -122.4193933,
+          "lat": 37.8020926,
+          "distanceM": 25.103,
+          "center": 82.523,
+          "left": 82.76,
+          "right": 82.488
+        },
+        {
+          "lon": -122.419383,
+          "lat": 37.8020947,
+          "distanceM": 26.039,
+          "center": 82.372,
+          "left": 82.524,
+          "right": 82.339
+        },
+        {
+          "lon": -122.4193727,
+          "lat": 37.8020953,
+          "distanceM": 26.949,
+          "center": 82.212,
+          "left": 82.298,
+          "right": 82.198
+        },
+        {
+          "lon": -122.4193628,
+          "lat": 37.8020948,
+          "distanceM": 27.822,
+          "center": 82.049,
+          "left": 82.092,
+          "right": 82.039
+        },
+        {
+          "lon": -122.4193534,
+          "lat": 37.8020935,
+          "distanceM": 28.663,
+          "center": 81.895,
+          "left": 81.903,
+          "right": 81.897
+        },
+        {
+          "lon": -122.4193437,
+          "lat": 37.8020908,
+          "distanceM": 29.568,
+          "center": 81.721,
+          "left": 81.721,
+          "right": 81.725
+        },
+        {
+          "lon": -122.4193355,
+          "lat": 37.8020878,
+          "distanceM": 30.363,
+          "center": 81.566,
+          "left": 81.574,
+          "right": 81.589
+        },
+        {
+          "lon": -122.4193263,
+          "lat": 37.8020831,
+          "distanceM": 31.327,
+          "center": 81.381,
+          "left": 81.388,
+          "right": 81.401
+        },
+        {
+          "lon": -122.4193185,
+          "lat": 37.8020784,
+          "distanceM": 32.189,
+          "center": 81.221,
+          "left": 81.231,
+          "right": 81.254
+        },
+        {
+          "lon": -122.4193118,
+          "lat": 37.8020731,
+          "distanceM": 33.023,
+          "center": 81.067,
+          "left": 81.041,
+          "right": 81.142
+        },
+        {
+          "lon": -122.4192561,
+          "lat": 37.8020192,
+          "distanceM": 40.759,
+          "center": 79.621,
+          "left": 79.505,
+          "right": 80.015
+        },
+        {
+          "lon": -122.41925,
+          "lat": 37.8020142,
+          "distanceM": 41.531,
+          "center": 79.477,
+          "left": 79.396,
+          "right": 79.895
+        },
+        {
+          "lon": -122.4192431,
+          "lat": 37.8020096,
+          "distanceM": 42.325,
+          "center": 79.323,
+          "left": 79.265,
+          "right": 79.726
+        },
+        {
+          "lon": -122.4192355,
+          "lat": 37.8020058,
+          "distanceM": 43.116,
+          "center": 79.179,
+          "left": 79.138,
+          "right": 79.451
+        },
+        {
+          "lon": -122.4192272,
+          "lat": 37.8020024,
+          "distanceM": 43.939,
+          "center": 79.027,
+          "left": 78.992,
+          "right": 79.253
+        },
+        {
+          "lon": -122.4192182,
+          "lat": 37.8019997,
+          "distanceM": 44.786,
+          "center": 78.88,
+          "left": 78.849,
+          "right": 79.074
+        },
+        {
+          "lon": -122.4192099,
+          "lat": 37.8019981,
+          "distanceM": 45.539,
+          "center": 78.76,
+          "left": 78.75,
+          "right": 78.895
+        },
+        {
+          "lon": -122.4192019,
+          "lat": 37.801998,
+          "distanceM": 46.243,
+          "center": 78.65,
+          "left": 78.66,
+          "right": 78.727
+        },
+        {
+          "lon": -122.4191938,
+          "lat": 37.8019985,
+          "distanceM": 46.959,
+          "center": 78.53,
+          "left": 78.556,
+          "right": 78.565
+        },
+        {
+          "lon": -122.4191839,
+          "lat": 37.8020005,
+          "distanceM": 47.858,
+          "center": 78.374,
+          "left": 78.422,
+          "right": 78.38
+        },
+        {
+          "lon": -122.4191769,
+          "lat": 37.8020034,
+          "distanceM": 48.554,
+          "center": 78.247,
+          "left": 78.344,
+          "right": 78.217
+        },
+        {
+          "lon": -122.4191708,
+          "lat": 37.8020067,
+          "distanceM": 49.204,
+          "center": 78.126,
+          "left": 78.238,
+          "right": 78.099
+        },
+        {
+          "lon": -122.4191629,
+          "lat": 37.8020116,
+          "distanceM": 50.087,
+          "center": 77.95,
+          "left": 78.053,
+          "right": 77.947
+        },
+        {
+          "lon": -122.4191548,
+          "lat": 37.8020176,
+          "distanceM": 51.063,
+          "center": 77.744,
+          "left": 77.863,
+          "right": 77.761
+        },
+        {
+          "lon": -122.4191499,
+          "lat": 37.8020221,
+          "distanceM": 51.723,
+          "center": 77.608,
+          "left": 77.784,
+          "right": 77.598
+        },
+        {
+          "lon": -122.4191456,
+          "lat": 37.802028,
+          "distanceM": 52.48,
+          "center": 77.446,
+          "left": 77.694,
+          "right": 77.4
+        },
+        {
+          "lon": -122.4191416,
+          "lat": 37.8020358,
+          "distanceM": 53.414,
+          "center": 77.257,
+          "left": 77.587,
+          "right": 77.185
+        },
+        {
+          "lon": -122.4191146,
+          "lat": 37.8021002,
+          "distanceM": 60.947,
+          "center": 75.997,
+          "left": 76.585,
+          "right": 75.8
+        },
+        {
+          "lon": -122.4191098,
+          "lat": 37.8021078,
+          "distanceM": 61.891,
+          "center": 75.833,
+          "left": 76.348,
+          "right": 75.705
+        },
+        {
+          "lon": -122.4191041,
+          "lat": 37.8021135,
+          "distanceM": 62.698,
+          "center": 75.697,
+          "left": 76.162,
+          "right": 75.593
+        },
+        {
+          "lon": -122.4190986,
+          "lat": 37.8021187,
+          "distanceM": 63.452,
+          "center": 75.564,
+          "left": 76.009,
+          "right": 75.483
+        },
+        {
+          "lon": -122.4190909,
+          "lat": 37.8021239,
+          "distanceM": 64.342,
+          "center": 75.407,
+          "left": 75.799,
+          "right": 75.34
+        },
+        {
+          "lon": -122.4190833,
+          "lat": 37.8021282,
+          "distanceM": 65.164,
+          "center": 75.247,
+          "left": 75.595,
+          "right": 75.213
+        },
+        {
+          "lon": -122.4190751,
+          "lat": 37.8021315,
+          "distanceM": 65.974,
+          "center": 75.099,
+          "left": 75.379,
+          "right": 75.083
+        },
+        {
+          "lon": -122.4190664,
+          "lat": 37.8021343,
+          "distanceM": 66.801,
+          "center": 74.945,
+          "left": 75.151,
+          "right": 74.945
+        },
+        {
+          "lon": -122.419056,
+          "lat": 37.8021363,
+          "distanceM": 67.743,
+          "center": 74.773,
+          "left": 74.894,
+          "right": 74.788
+        },
+        {
+          "lon": -122.4190457,
+          "lat": 37.802137,
+          "distanceM": 68.654,
+          "center": 74.611,
+          "left": 74.65,
+          "right": 74.636
+        },
+        {
+          "lon": -122.4190358,
+          "lat": 37.8021365,
+          "distanceM": 69.527,
+          "center": 74.456,
+          "left": 74.471,
+          "right": 74.475
+        },
+        {
+          "lon": -122.4190306,
+          "lat": 37.8021359,
+          "distanceM": 69.99,
+          "center": 74.374,
+          "left": 74.383,
+          "right": 74.4
+        },
+        {
+          "lon": -122.4190263,
+          "lat": 37.8021352,
+          "distanceM": 70.377,
+          "center": 74.306,
+          "left": 74.3,
+          "right": 74.365
+        },
+        {
+          "lon": -122.4190166,
+          "lat": 37.8021325,
+          "distanceM": 71.282,
+          "center": 74.147,
+          "left": 74.161,
+          "right": 74.193
+        },
+        {
+          "lon": -122.419008,
+          "lat": 37.8021292,
+          "distanceM": 72.123,
+          "center": 74.002,
+          "left": 74.023,
+          "right": 74.037
+        },
+        {
+          "lon": -122.419006,
+          "lat": 37.8021282,
+          "distanceM": 72.332,
+          "center": 73.963,
+          "left": 73.973,
+          "right": 74.022
+        },
+        {
+          "lon": -122.418998,
+          "lat": 37.8021244,
+          "distanceM": 73.153,
+          "center": 73.817,
+          "left": 73.837,
+          "right": 73.87
+        },
+        {
+          "lon": -122.4189915,
+          "lat": 37.8021201,
+          "distanceM": 73.898,
+          "center": 73.68,
+          "left": 73.692,
+          "right": 73.749
+        },
+        {
+          "lon": -122.418987,
+          "lat": 37.802117,
+          "distanceM": 74.423,
+          "center": 73.581,
+          "left": 73.578,
+          "right": 73.675
+        },
+        {
+          "lon": -122.4189847,
+          "lat": 37.8021146,
+          "distanceM": 74.758,
+          "center": 73.518,
+          "left": 73.485,
+          "right": 73.644
+        },
+        {
+          "lon": -122.4189284,
+          "lat": 37.8020608,
+          "distanceM": 82.519,
+          "center": 71.955,
+          "left": 71.82,
+          "right": 72.348
+        },
+        {
+          "lon": -122.4189223,
+          "lat": 37.8020559,
+          "distanceM": 83.284,
+          "center": 71.817,
+          "left": 71.716,
+          "right": 72.188
+        },
+        {
+          "lon": -122.4189149,
+          "lat": 37.8020513,
+          "distanceM": 84.111,
+          "center": 71.678,
+          "left": 71.585,
+          "right": 71.989
+        },
+        {
+          "lon": -122.4189073,
+          "lat": 37.8020474,
+          "distanceM": 84.909,
+          "center": 71.537,
+          "left": 71.449,
+          "right": 71.78
+        },
+        {
+          "lon": -122.418899,
+          "lat": 37.802044,
+          "distanceM": 85.731,
+          "center": 71.398,
+          "left": 71.321,
+          "right": 71.56
+        },
+        {
+          "lon": -122.4188913,
+          "lat": 37.8020421,
+          "distanceM": 86.441,
+          "center": 71.273,
+          "left": 71.231,
+          "right": 71.392
+        },
+        {
+          "lon": -122.4188823,
+          "lat": 37.8020409,
+          "distanceM": 87.245,
+          "center": 71.129,
+          "left": 71.094,
+          "right": 71.245
+        },
+        {
+          "lon": -122.4188763,
+          "lat": 37.8020407,
+          "distanceM": 87.774,
+          "center": 71.034,
+          "left": 71.03,
+          "right": 71.111
+        },
+        {
+          "lon": -122.4188724,
+          "lat": 37.802041,
+          "distanceM": 88.119,
+          "center": 70.971,
+          "left": 71.027,
+          "right": 70.964
+        },
+        {
+          "lon": -122.4188668,
+          "lat": 37.8020421,
+          "distanceM": 88.627,
+          "center": 70.878,
+          "left": 70.942,
+          "right": 70.844
+        },
+        {
+          "lon": -122.4188602,
+          "lat": 37.8020435,
+          "distanceM": 89.229,
+          "center": 70.765,
+          "left": 70.82,
+          "right": 70.731
+        },
+        {
+          "lon": -122.4188528,
+          "lat": 37.8020455,
+          "distanceM": 89.917,
+          "center": 70.632,
+          "left": 70.709,
+          "right": 70.598
+        },
+        {
+          "lon": -122.4188458,
+          "lat": 37.8020486,
+          "distanceM": 90.623,
+          "center": 70.49,
+          "left": 70.618,
+          "right": 70.439
+        },
+        {
+          "lon": -122.4188386,
+          "lat": 37.8020531,
+          "distanceM": 91.43,
+          "center": 70.323,
+          "left": 70.501,
+          "right": 70.267
+        },
+        {
+          "lon": -122.4188316,
+          "lat": 37.8020589,
+          "distanceM": 92.322,
+          "center": 70.127,
+          "left": 70.405,
+          "right": 70.051
+        },
+        {
+          "lon": -122.4188263,
+          "lat": 37.8020663,
+          "distanceM": 93.266,
+          "center": 69.936,
+          "left": 70.308,
+          "right": 69.838
+        },
+        {
+          "lon": -122.4188216,
+          "lat": 37.8020739,
+          "distanceM": 94.206,
+          "center": 69.735,
+          "left": 70.188,
+          "right": 69.649
+        },
+        {
+          "lon": -122.4188161,
+          "lat": 37.8020855,
+          "distanceM": 95.582,
+          "center": 69.445,
+          "left": 69.916,
+          "right": 69.375
+        },
+        {
+          "lon": -122.4187888,
+          "lat": 37.8021433,
+          "distanceM": 102.433,
+          "center": 68.365,
+          "left": 69.343,
+          "right": 68.087
+        },
+        {
+          "lon": -122.4187851,
+          "lat": 37.8021517,
+          "distanceM": 103.42,
+          "center": 68.222,
+          "left": 69.284,
+          "right": 67.924
+        },
+        {
+          "lon": -122.4187809,
+          "lat": 37.8021592,
+          "distanceM": 104.331,
+          "center": 68.138,
+          "left": 69.105,
+          "right": 67.821
+        },
+        {
+          "lon": -122.4187736,
+          "lat": 37.8021671,
+          "distanceM": 105.419,
+          "center": 67.903,
+          "left": 68.743,
+          "right": 67.696
+        },
+        {
+          "lon": -122.4187644,
+          "lat": 37.8021729,
+          "distanceM": 106.453,
+          "center": 67.702,
+          "left": 68.437,
+          "right": 67.567
+        },
+        {
+          "lon": -122.418756,
+          "lat": 37.8021766,
+          "distanceM": 107.3,
+          "center": 67.509,
+          "left": 68.119,
+          "right": 67.47
+        },
+        {
+          "lon": -122.4187463,
+          "lat": 37.802179,
+          "distanceM": 108.194,
+          "center": 67.336,
+          "left": 67.795,
+          "right": 67.345
+        },
+        {
+          "lon": -122.4187367,
+          "lat": 37.8021804,
+          "distanceM": 109.054,
+          "center": 67.177,
+          "left": 67.447,
+          "right": 67.206
+        },
+        {
+          "lon": -122.4187265,
+          "lat": 37.802181,
+          "distanceM": 109.955,
+          "center": 67.021,
+          "left": 67.153,
+          "right": 67.057
+        },
+        {
+          "lon": -122.4187166,
+          "lat": 37.8021805,
+          "distanceM": 110.828,
+          "center": 66.87,
+          "left": 66.941,
+          "right": 66.911
+        },
+        {
+          "lon": -122.418707,
+          "lat": 37.8021794,
+          "distanceM": 111.683,
+          "center": 66.73,
+          "left": 66.791,
+          "right": 66.747
+        },
+        {
+          "lon": -122.4187018,
+          "lat": 37.8021787,
+          "distanceM": 112.147,
+          "center": 66.655,
+          "left": 66.716,
+          "right": 66.675
+        },
+        {
+          "lon": -122.4186958,
+          "lat": 37.8021774,
+          "distanceM": 112.695,
+          "center": 66.569,
+          "left": 66.616,
+          "right": 66.605
+        },
+        {
+          "lon": -122.4186864,
+          "lat": 37.8021744,
+          "distanceM": 113.587,
+          "center": 66.422,
+          "left": 66.47,
+          "right": 66.441
+        },
+        {
+          "lon": -122.4186784,
+          "lat": 37.8021714,
+          "distanceM": 114.366,
+          "center": 66.287,
+          "left": 66.301,
+          "right": 66.338
+        },
+        {
+          "lon": -122.4186705,
+          "lat": 37.8021665,
+          "distanceM": 115.249,
+          "center": 66.131,
+          "left": 66.116,
+          "right": 66.225
+        },
+        {
+          "lon": -122.4186629,
+          "lat": 37.8021618,
+          "distanceM": 116.098,
+          "center": 65.972,
+          "left": 65.96,
+          "right": 66.074
+        },
+        {
+          "lon": -122.4186559,
+          "lat": 37.8021564,
+          "distanceM": 116.958,
+          "center": 65.805,
+          "left": 65.785,
+          "right": 65.946
+        },
+        {
+          "lon": -122.418651,
+          "lat": 37.8021525,
+          "distanceM": 117.569,
+          "center": 65.681,
+          "left": 65.642,
+          "right": 65.858
+        },
+        {
+          "lon": -122.4185996,
+          "lat": 37.8021026,
+          "distanceM": 124.722,
+          "center": 64.237,
+          "left": 64.129,
+          "right": 64.377
+        },
+        {
+          "lon": -122.4185934,
+          "lat": 37.8020976,
+          "distanceM": 125.501,
+          "center": 64.091,
+          "left": 64.019,
+          "right": 64.222
+        },
+        {
+          "lon": -122.4185861,
+          "lat": 37.8020929,
+          "distanceM": 126.329,
+          "center": 63.931,
+          "left": 63.879,
+          "right": 64.161
+        },
+        {
+          "lon": -122.4185785,
+          "lat": 37.8020891,
+          "distanceM": 127.12,
+          "center": 63.785,
+          "left": 63.732,
+          "right": 64.027
+        },
+        {
+          "lon": -122.4185702,
+          "lat": 37.8020857,
+          "distanceM": 127.942,
+          "center": 63.63,
+          "left": 63.563,
+          "right": 63.925
+        },
+        {
+          "lon": -122.4185613,
+          "lat": 37.8020831,
+          "distanceM": 128.778,
+          "center": 63.481,
+          "left": 63.414,
+          "right": 63.74
+        },
+        {
+          "lon": -122.418553,
+          "lat": 37.8020814,
+          "distanceM": 129.533,
+          "center": 63.358,
+          "left": 63.292,
+          "right": 63.57
+        },
+        {
+          "lon": -122.418543,
+          "lat": 37.8020804,
+          "distanceM": 130.42,
+          "center": 63.205,
+          "left": 63.185,
+          "right": 63.368
+        },
+        {
+          "lon": -122.4185339,
+          "lat": 37.8020819,
+          "distanceM": 131.239,
+          "center": 63.059,
+          "left": 63.105,
+          "right": 63.147
+        },
+        {
+          "lon": -122.4185263,
+          "lat": 37.802084,
+          "distanceM": 131.947,
+          "center": 62.933,
+          "left": 62.995,
+          "right": 63.002
+        },
+        {
+          "lon": -122.4185182,
+          "lat": 37.8020869,
+          "distanceM": 132.73,
+          "center": 62.79,
+          "left": 62.855,
+          "right": 62.857
+        },
+        {
+          "lon": -122.4185101,
+          "lat": 37.8020904,
+          "distanceM": 133.542,
+          "center": 62.65,
+          "left": 62.746,
+          "right": 62.695
+        },
+        {
+          "lon": -122.4185035,
+          "lat": 37.8020954,
+          "distanceM": 134.346,
+          "center": 62.508,
+          "left": 62.661,
+          "right": 62.534
+        },
+        {
+          "lon": -122.4184977,
+          "lat": 37.8021011,
+          "distanceM": 135.159,
+          "center": 62.365,
+          "left": 62.516,
+          "right": 62.396
+        },
+        {
+          "lon": -122.4184924,
+          "lat": 37.8021063,
+          "distanceM": 135.901,
+          "center": 62.235,
+          "left": 62.342,
+          "right": 62.277
+        },
+        {
+          "lon": -122.4184882,
+          "lat": 37.8021117,
+          "distanceM": 136.606,
+          "center": 62.113,
+          "left": 62.196,
+          "right": 62.137
+        },
+        {
+          "lon": -122.4184841,
+          "lat": 37.8021183,
+          "distanceM": 137.422,
+          "center": 61.96,
+          "left": 62.073,
+          "right": 61.965
+        },
+        {
+          "lon": -122.4184748,
+          "lat": 37.8021395,
+          "distanceM": 139.914,
+          "center": 61.471,
+          "left": 61.657,
+          "right": 61.453
+        },
+        {
+          "lon": -122.4184559,
+          "lat": 37.8021832,
+          "distanceM": 145.042,
+          "center": 60.562,
+          "left": 61.398,
+          "right": 60.427
+        },
+        {
+          "lon": -122.4184519,
+          "lat": 37.8021913,
+          "distanceM": 146.008,
+          "center": 60.429,
+          "left": 61.402,
+          "right": 60.287
+        },
+        {
+          "lon": -122.4184477,
+          "lat": 37.802197,
+          "distanceM": 146.74,
+          "center": 60.297,
+          "left": 61.216,
+          "right": 60.182
+        },
+        {
+          "lon": -122.4184428,
+          "lat": 37.8022035,
+          "distanceM": 147.581,
+          "center": 60.174,
+          "left": 61.0,
+          "right": 60.061
+        },
+        {
+          "lon": -122.4184369,
+          "lat": 37.8022084,
+          "distanceM": 148.333,
+          "center": 60.045,
+          "left": 60.672,
+          "right": 59.99
+        },
+        {
+          "lon": -122.4184299,
+          "lat": 37.8022125,
+          "distanceM": 149.099,
+          "center": 59.922,
+          "left": 60.353,
+          "right": 59.905
+        },
+        {
+          "lon": -122.4184207,
+          "lat": 37.8022165,
+          "distanceM": 150.023,
+          "center": 59.786,
+          "left": 60.031,
+          "right": 59.799
+        },
+        {
+          "lon": -122.4184103,
+          "lat": 37.8022186,
+          "distanceM": 150.968,
+          "center": 59.632,
+          "left": 59.743,
+          "right": 59.676
+        },
+        {
+          "lon": -122.4183992,
+          "lat": 37.8022204,
+          "distanceM": 151.966,
+          "center": 59.466,
+          "left": 59.526,
+          "right": 59.514
+        },
+        {
+          "lon": -122.4183888,
+          "lat": 37.8022204,
+          "distanceM": 152.882,
+          "center": 59.314,
+          "left": 59.34,
+          "right": 59.383
+        },
+        {
+          "lon": -122.4183789,
+          "lat": 37.8022199,
+          "distanceM": 153.756,
+          "center": 59.172,
+          "left": 59.194,
+          "right": 59.23
+        },
+        {
+          "lon": -122.4183694,
+          "lat": 37.8022186,
+          "distanceM": 154.605,
+          "center": 59.035,
+          "left": 59.041,
+          "right": 59.108
+        },
+        {
+          "lon": -122.4183597,
+          "lat": 37.8022159,
+          "distanceM": 155.51,
+          "center": 58.883,
+          "left": 58.875,
+          "right": 58.972
+        },
+        {
+          "lon": -122.4183511,
+          "lat": 37.8022126,
+          "distanceM": 156.351,
+          "center": 58.734,
+          "left": 58.706,
+          "right": 58.842
+        },
+        {
+          "lon": -122.4183425,
+          "lat": 37.8022086,
+          "distanceM": 157.229,
+          "center": 58.567,
+          "left": 58.502,
+          "right": 58.709
+        },
+        {
+          "lon": -122.4183347,
+          "lat": 37.8022033,
+          "distanceM": 158.134,
+          "center": 58.392,
+          "left": 58.285,
+          "right": 58.583
+        },
+        {
+          "lon": -122.4183285,
+          "lat": 37.802198,
+          "distanceM": 158.936,
+          "center": 58.235,
+          "left": 58.114,
+          "right": 58.46
+        },
+        {
+          "lon": -122.4182722,
+          "lat": 37.8021442,
+          "distanceM": 166.698,
+          "center": 56.778,
+          "left": 56.588,
+          "right": 57.254
+        },
+        {
+          "lon": -122.4182662,
+          "lat": 37.8021392,
+          "distanceM": 167.464,
+          "center": 56.635,
+          "left": 56.476,
+          "right": 57.126
+        },
+        {
+          "lon": -122.4182589,
+          "lat": 37.8021345,
+          "distanceM": 168.292,
+          "center": 56.481,
+          "left": 56.338,
+          "right": 56.941
+        },
+        {
+          "lon": -122.4182513,
+          "lat": 37.8021307,
+          "distanceM": 169.083,
+          "center": 56.326,
+          "left": 56.203,
+          "right": 56.774
+        },
+        {
+          "lon": -122.418243,
+          "lat": 37.8021273,
+          "distanceM": 169.906,
+          "center": 56.174,
+          "left": 56.055,
+          "right": 56.529
+        },
+        {
+          "lon": -122.4182341,
+          "lat": 37.8021246,
+          "distanceM": 170.745,
+          "center": 56.02,
+          "left": 55.899,
+          "right": 56.314
+        },
+        {
+          "lon": -122.4182258,
+          "lat": 37.802123,
+          "distanceM": 171.497,
+          "center": 55.877,
+          "left": 55.764,
+          "right": 56.158
+        },
+        {
+          "lon": -122.4182158,
+          "lat": 37.802122,
+          "distanceM": 172.385,
+          "center": 55.704,
+          "left": 55.592,
+          "right": 55.962
+        },
+        {
+          "lon": -122.4182067,
+          "lat": 37.8021222,
+          "distanceM": 173.187,
+          "center": 55.545,
+          "left": 55.474,
+          "right": 55.739
+        },
+        {
+          "lon": -122.4181976,
+          "lat": 37.8021238,
+          "distanceM": 174.007,
+          "center": 55.384,
+          "left": 55.366,
+          "right": 55.514
+        },
+        {
+          "lon": -122.4181887,
+          "lat": 37.8021267,
+          "distanceM": 174.855,
+          "center": 55.218,
+          "left": 55.236,
+          "right": 55.316
+        },
+        {
+          "lon": -122.4181806,
+          "lat": 37.8021302,
+          "distanceM": 175.667,
+          "center": 55.062,
+          "left": 55.107,
+          "right": 55.128
+        },
+        {
+          "lon": -122.4181731,
+          "lat": 37.8021349,
+          "distanceM": 176.509,
+          "center": 54.902,
+          "left": 55.009,
+          "right": 54.948
+        },
+        {
+          "lon": -122.4181664,
+          "lat": 37.8021419,
+          "distanceM": 177.484,
+          "center": 54.713,
+          "left": 54.918,
+          "right": 54.725
+        },
+        {
+          "lon": -122.4181304,
+          "lat": 37.8021921,
+          "distanceM": 183.895,
+          "center": 53.563,
+          "left": 53.865,
+          "right": 53.516
+        },
+        {
+          "lon": -122.4181229,
+          "lat": 37.8021999,
+          "distanceM": 184.984,
+          "center": 53.424,
+          "left": 53.61,
+          "right": 53.411
+        },
+        {
+          "lon": -122.4181136,
+          "lat": 37.8022062,
+          "distanceM": 186.061,
+          "center": 53.305,
+          "left": 53.34,
+          "right": 53.321
+        },
+        {
+          "lon": -122.4181037,
+          "lat": 37.8022102,
+          "distanceM": 187.039,
+          "center": 53.207,
+          "left": 53.161,
+          "right": 53.253
+        },
+        {
+          "lon": -122.4180923,
+          "lat": 37.802213,
+          "distanceM": 188.09,
+          "center": 53.135,
+          "left": 53.061,
+          "right": 53.19
+        },
+        {
+          "lon": -122.4180781,
+          "lat": 37.8022146,
+          "distanceM": 189.353,
+          "center": 53.108,
+          "left": 53.039,
+          "right": 53.14
+        },
+        {
+          "lon": -122.4180519,
+          "lat": 37.8022167,
+          "distanceM": 191.672,
+          "center": 53.093,
+          "left": 53.051,
+          "right": 53.102
+        },
+        {
+          "lon": -122.4180215,
+          "lat": 37.8022181,
+          "distanceM": 194.354,
+          "center": 53.069,
+          "left": 53.048,
+          "right": 53.074
+        },
+        {
+          "lon": -122.418007,
+          "lat": 37.8022186,
+          "distanceM": 195.632,
+          "center": 53.061,
+          "left": 53.042,
+          "right": 53.067
+        }
+      ]
+    },
+    "8916880": {
+      "type": "sf-lombard-concrete",
+      "widthM": 4.55,
+      "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image and https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg; actual OSM way 8916880; unmarked driveway/alley width estimated from imagery"
+    },
+    "8916026": {
+      "type": "sf-lombard-concrete",
+      "widthM": 3.1,
+      "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image and https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg; actual OSM way 8916026; unmarked driveway/alley width estimated from imagery"
+    },
+    "8920642": {
+      "type": "sf-lombard-concrete",
+      "widthM": 3.0,
+      "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image and https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg; actual OSM way 8920642; unmarked driveway/alley width estimated from imagery"
+    },
+    "951848647": {
+      "type": "sf-lombard-concrete",
+      "widthM": 2.8,
+      "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image and https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg; actual OSM way 951848647; unmarked driveway/alley width estimated from imagery"
+    },
+    "1011562121": {
+      "type": "sf-lombard-concrete",
+      "widthM": 2.65,
+      "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image and https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg; actual OSM way 1011562121; unmarked driveway/alley width estimated from imagery"
+    },
+    "1011562122": {
+      "type": "sf-lombard-concrete",
+      "widthM": 2.65,
+      "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image and https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg; actual OSM way 1011562122; unmarked driveway/alley width estimated from imagery"
+    },
+    "1011562123": {
+      "type": "sf-lombard-concrete",
+      "widthM": 2.65,
+      "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image and https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg; actual OSM way 1011562123; unmarked driveway/alley width estimated from imagery"
+    },
+    "1011562124": {
+      "type": "sf-lombard-concrete",
+      "widthM": 2.65,
+      "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image and https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg; actual OSM way 1011562124; unmarked driveway/alley width estimated from imagery"
+    },
+    "1011562125": {
+      "type": "sf-lombard-concrete",
+      "widthM": 2.65,
+      "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image and https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg; actual OSM way 1011562125; unmarked driveway/alley width estimated from imagery"
+    },
+    "1011562126": {
+      "type": "sf-lombard-concrete",
+      "widthM": 2.65,
+      "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image and https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg; actual OSM way 1011562126; unmarked driveway/alley width estimated from imagery"
+    },
+    "1011562127": {
+      "type": "sf-lombard-concrete",
+      "widthM": 2.65,
+      "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image and https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg; actual OSM way 1011562127; unmarked driveway/alley width estimated from imagery"
+    }
+  },
+  "roadSubgrade": {
+    "sourceWay": "way/402111597",
+    "method": "Triangulate the two exact measured road half-strips as terrain constraints, interpolate the same road surface facets and set ground 0.15 m below; retain original terrain outside the corridor. Both ground LODs use these same profiles."
+  },
+  "contextStyle": {
+    "profile": "san-francisco",
+    "compiler": "pipeline/sf_context_style.py",
+    "stats": {
+      "residentialPalette": 92027,
+      "commercialStonePalette": 5587,
+      "taggedFacadeColour": 57,
+      "calibratedTypologyHeights": 2506,
+      "industrialPalette": 784,
+      "glassPalette": 67,
+      "brickPalette": 26,
+      "taggedRoofSimplified": 90,
+      "taggedRoofBuilt:gabled": 12,
+      "taggedRoofBuilt:pyramidal": 1,
+      "taggedRoofBuilt:hipped": 20
+    },
+    "heightRule": "Only unsupported typology heights of small houses, sheds and workshops are calibrated. Source heights and reference estimates retain their original values.",
+    "roofRule": "Explicit OSM gabled, hipped or pyramidal tags generate simple pitched geometry when the footprint is a robust convex quadrilateral and the total height is 4–30m. Roof height is estimated within the recorded total. Untagged and unsupported shapes remain simplified.",
+    "colourRule": "Parse exact OSM facade colour when available. Otherwise use stable-ID selections from local light residential pastels, masonry, glass and metal palettes, with material/observed facade type when available. Colours of untagged individual houses are estimates.",
+    "architecturalReferences": [
+      "https://generalplan.sfplanning.org/I5_Urban_Design.htm",
+      "https://archives.sfplanning.org/documents/4976-parkside-statement%20march%202008.pdf",
+      "https://sfplanning.s3.amazonaws.com/default/files/Preservation/sunset_survey/PicturesquePeriodRevivalHD.pdf"
+    ]
+  },
+  "reviewedHeightOverrides": {
+    "260291408": {
+      "heightM": 18.65,
+      "heightSource": "USGS 3DEP CA_SanFrancisco_1_B23. Median ground-relative return across the three-storey garage.",
+      "sourceIds": [
+        "way/260291408"
+      ],
+      "source": "https://archives.sfplanning.org/CDG/docs/transit_center/Survey_A_and_B_forms.pdf#page=9"
+    },
+    "436648857": {
+      "heightM": 24.1,
+      "heightSource": "USGS 3DEP CA_SanFrancisco_1_B23. Median ground-relative return after five-metre inward offset to avoid the adjoining Paramount tower.",
+      "sourceIds": [
+        "way/436648857"
+      ],
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    },
+    "256487870": {
+      "heightM": 30.97,
+      "heightSource": "USGS 3DEP CA_SanFrancisco_1_B23. 99th percentile of unclassified returns minus 63.3 m local grade.",
+      "sourceIds": [
+        "way/256487870"
+      ],
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    },
+    "159280395": {
+      "heightM": 96.9,
+      "heightSource": "CVU / The Skyscraper Center, architectural height",
+      "sourceIds": [
+        "way/159280395",
+        "way/1410934053"
+      ],
+      "source": "https://www.skyscrapercenter.com/building/central-plaza/24155"
+    },
+    "256042681": {
+      "heightM": 94.5,
+      "heightSource": "CVU / The Skyscraper Center, architectural height",
+      "sourceIds": [
+        "way/256042681",
+        "way/165846556",
+        "relation/2210469"
+      ],
+      "source": "https://www.skyscrapercenter.com/building/mcallister-tower-apartments/26571"
+    },
+    "32946577": {
+      "heightM": 94.8,
+      "heightSource": "CVU / The Skyscraper Center, architectural height",
+      "sourceIds": [
+        "way/32946577"
+      ],
+      "source": "https://www.skyscrapercenter.com/building/555-market-street/32341"
+    },
+    "32859357": {
+      "heightM": 94.2,
+      "heightSource": "CVU / The Skyscraper Center, architectural height",
+      "sourceIds": [
+        "way/32859357"
+      ],
+      "source": "https://www.skyscrapercenter.com/building/bank-of-america-center-annex-building/32342"
+    },
+    "256072715": {
+      "heightM": 91.5,
+      "heightSource": "CVU / The Skyscraper Center, architectural height",
+      "sourceIds": [
+        "way/256072715"
+      ],
+      "source": "https://www.skyscrapercenter.com/building/montgomery-washington-tower/32338"
+    },
+    "103538672": {
+      "heightM": 96,
+      "heightSource": "CVU / The Skyscraper Center, architectural height",
+      "sourceIds": [
+        "way/103538672",
+        "way/308162685"
+      ],
+      "source": "https://www.skyscrapercenter.com/building/1455-market-street/32372"
+    },
+    "197462674": {
+      "heightM": 81,
+      "heightSource": "CVU / The Skyscraper Center, architectural height",
+      "sourceIds": [
+        "way/197462674",
+        "way/436473931"
+      ],
+      "source": "https://www.skyscrapercenter.com/building/wd/41751"
+    },
+    "16217497": {
+      "heightM": 99.1,
+      "heightSource": "CVU / The Skyscraper Center, architectural height",
+      "sourceIds": [
+        "relation/16217497",
+        "way/436477702"
+      ],
+      "source": "https://www.skyscrapercenter.com/building/wd/13714"
+    },
+    "945361247": {
+      "heightM": 85,
+      "heightSource": "OpenStreetMap building:part 260318167 and parent height, scale supported by 3DEP roof returns.",
+      "sourceIds": [
+        "way/945361247",
+        "way/288647269"
+      ],
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    }
+  },
+  "tallBuildingInventory": {
+    "file": "tall-building-inventory.json",
+    "sha256": "68085575cadd070d50f9bad7664f827afe2f4926d15e1f195549bf7b695a85c5",
+    "thresholdM": 100,
+    "required": 100,
+    "distinctModeled": 100
+  }
 }

@@ -1,0 +1,762 @@
+{
+  "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
+  "discoveryMode": "visualReview",
+  "references": [
+    {
+      "landmarkId": "salesforce-tower",
+      "author": "InvadingInvader",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Salesforce_Tower_Roof.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salesforce_Tower_Roof.jpg",
+      "observation": "实际冠顶为收分圆角方形外屏，内部有低于外缘的机械设备与屋顶平台；相邻空中公园和金融塔群为真实方位。",
+      "cameraView": "2022-08-30 DJI Mavic Air 2，文件标注37.789760,-122.396941。EXIF 377.7m above sea level；基准不详，不认定为≤100m AGL。",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "salesforce-tower",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Salesforce_Tower_from_Salesforce_Park.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salesforce_Tower_from_Salesforce_Park.jpg",
+      "observation": "从公园仰拍看清弧形蓝灰玻璃、连续白银色水平遮阳翼以及垂直格栅，上端渐缩而冠部近乎平顶。",
+      "cameraView": "2021-04-04 空中公园37.788375,-122.397561 heading14.96°。公园70ft高于街面为建筑师公开数据，实际相机AGL未测。",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "salesforce-tower",
+      "author": "Yair92002",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Salesforce_Tower_alongside_181_Fremont.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salesforce_Tower_alongside_181_Fremont.jpg",
+      "observation": "2018年高处远摄显示Salesforce连续收分平滑冠与181 Fremont的晶体斜撑体量及湾桥，181仍有施工吊机因此未将施工设备作为常设结构。",
+      "cameraView": "2018-02-19 Twin Peaks 高位照片，实际相机AGL未公布。",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "salesforce-tower",
+      "author": "Jason O’Rear / Pelli Clarke & Partners",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://pcparch.com/work/salesforce-tower",
+      "imageUrl": "https://pcparch.com/media/pages/work/salesforce-tower/5e0c6a52d1-1737998014/salesforce-tower-nighttime-park.jpg",
+      "observation": "高位夜照显示顶部发光帽、办公室零散暖白窗及沿空中公园走道的照明。光色分区原创重建。",
+      "cameraView": "高位暮夜，拍摄高度未公布。",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "181-fremont",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:181_Fremont_from_Salesforce_Park.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/181_Fremont_from_Salesforce_Park.jpg",
+      "observation": "由空中公园仰拍的实际外立面呈灰银巨型斜撑、尖顶坡面、横向转换带与深蓝绿玻璃，结构连接侧面为三角形。",
+      "cameraView": "2021-04-04 公园37.788914,-122.396928 heading81.24°。相机实际AGL未测。",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "181-fremont",
+      "author": "Jay Paul Company / Arup",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.arup.com/en-us/projects/181-fremont-tower/",
+      "imageUrl": "https://www.arup.com/globalassets/images/projects/1/181-freemont-tower/181-freemont-tower-header.webp",
+      "observation": "湾桥前高位夜景显露西侧斜尖塔冠、斜向外露钢梁、亮白灯带及三角形玻璃冠部，对比立面转折。",
+      "cameraView": "高位冠部实景照，时间及AGL未公布。",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "181-fremont",
+      "author": "Heller Manus Architects / project photographer",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.hellermanus.com/181-fremont",
+      "imageUrl": "https://www.hellermanus.com/181-fremont",
+      "observation": "项目照片中上段晶体冠部斜坡、斜向巨撑、横向三角带及分层玻璃外立面清晰。",
+      "cameraView": "高位专业建筑摄影实景，AGL未公布。",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "181-fremont",
+      "author": "Yair92002",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Salesforce_Tower_alongside_181_Fremont.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salesforce_Tower_alongside_181_Fremont.jpg",
+      "observation": "2018年高处远摄显示Salesforce连续收分平滑冠与181 Fremont的晶体斜撑体量及湾桥，181仍有施工吊机因此未将施工设备作为常设结构。",
+      "cameraView": "2018-02-19 Twin Peaks 高位照片，实际相机AGL未公布。",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "salesforce-transit-center",
+      "author": "Fullmetal2887",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Salesforce_Park_and_bus_bridge%2C_seen_from_Salesforce_Tower.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salesforce_Park_and_bus_bridge%2C_seen_from_Salesforce_Tower.jpg",
+      "observation": "从塔楼向下看，公园实际长形草地、两侧曲线步行道、绿植及玻璃采光设施，屋面随街网延伸；交通匝道桥另属真实设施。",
+      "cameraView": "2018-08-17 Salesforce Tower 37.789836,-122.396881 heading212.15°，楼层和AGL未公布。",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "salesforce-transit-center",
+      "author": "Jason O’Rear, Tim Griffith, Vittoria Zupicich / Pelli Clarke & Partners",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://pcparch.com/work/salesforce-transit-center",
+      "imageUrl": "https://pcparch.com/media/pages/work/salesforce-transit-center/d64ad5617c-1737998025/salesforce-transit-center-drone-aerial.jpg",
+      "observation": "垂直俯拍清晰显示曲折双侧环道、椭圆玻璃采光顶、条形景观铺装、草坪与植物分区。",
+      "cameraView": "实际无人机高位俯拍，AGL未公开。",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "salesforce-transit-center",
+      "author": "Jason O’Rear, Tim Griffith, Vittoria Zupicich / Pelli Clarke & Partners",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://pcparch.com/work/salesforce-transit-center",
+      "imageUrl": "https://pcparch.com/media/pages/work/salesforce-transit-center/3166d2beb4-1737998039/salesforce-transit-center-street-level-pedestrian.jpg",
+      "observation": "道路穿过底层而白色波曲孔板在高层跨街，首层有向外展开的斜撑混凝土柱。",
+      "cameraView": "街面实景，拍摄高度未公开。",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "salesforce-transit-center",
+      "author": "Jason O’Rear, Tim Griffith, Vittoria Zupicich / Pelli Clarke & Partners",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://pcparch.com/work/salesforce-transit-center",
+      "imageUrl": "https://pcparch.com/media/pages/work/salesforce-transit-center/e0350a9cfa-1737998038/salesforce-transit-center-sir-roger-penrose2.jpg",
+      "observation": "白色不规则几何孔板形成近似织物的半透明立面屏，后方有钢结构与玻璃围护。孔板由原创建模的真实孔洞表示。",
+      "cameraView": "近地实景，拍摄高度未公开。",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "millennium-tower",
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/millennium-tower/1801",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47387_500x650.jpg",
+      "observation": "圆角切面之外的多折角玻璃体量、细银色水平和垂直幕墙构件、斜向晶体冠部。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "millennium-tower",
+      "author": "Terri Meyer Boake / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/millennium-tower/1801",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/28198_500x650.jpg",
+      "observation": "圆角切面之外的多折角玻璃体量、细银色水平和垂直幕墙构件、斜向晶体冠部。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "millennium-tower",
+      "author": "The wub",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Salesforce_and_Millennium_towers%2C_San_Francisco_2023-07-18.jpg",
+      "observation": "圆角切面之外的多折角玻璃体量、细银色水平和垂直幕墙构件、斜向晶体冠部。",
+      "cameraView": "2023-07-18 park view 37.790288,-122.395859; camera AGL unknown.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "park-tower-transbay",
+      "author": "Lester Ali / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/park-tower-at-transbay/20058",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/78617_500x650.jpg",
+      "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "park-tower-transbay",
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/park-tower-at-transbay/20058",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/76823_500x650.jpg",
+      "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "park-tower-transbay",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Park_Tower_at_Transbay_from_ground.jpg",
+      "observation": "真实三级建筑体量、上段一侧由多层开敞露台切入，较低退台与玻璃围护。",
+      "cameraView": "April 2021 ground perspective 37.790439,-122.395156 heading130.34°; actual AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "jpmorgan-chase-building",
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/jpmorgan-chase-building/12797",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/19494_500x650.jpg",
+      "observation": "墨灰玻璃幕墙、深色水平框与连续竖向细肋，整齐平顶和沿街基座。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "jpmorgan-chase-building",
+      "author": "Terri Meyer Boake / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/jpmorgan-chase-building/12797",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/36270_500x650.jpg",
+      "observation": "墨灰玻璃幕墙、深色水平框与连续竖向细肋，整齐平顶和沿街基座。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "jpmorgan-chase-building",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:JPMorgan_Chase_Building_from_Salesforce_Park.jpg",
+      "observation": "墨灰玻璃幕墙、深色水平框与连续竖向细肋，整齐平顶和沿街基座。",
+      "cameraView": "2021-04-04 roof park 37.787900,-122.398383 heading286°; actual AGL not measured.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "535-mission-street",
+      "author": "Tim Griffith / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/535-mission-street/18048",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/49247_500x650.jpg",
+      "observation": "通高蓝灰玻璃、细窄金属接缝、折面转角与斜向屋顶收口。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "535-mission-street",
+      "author": "Tim Griffith / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/535-mission-street/18048",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/11376_500x650.jpg",
+      "observation": "通高蓝灰玻璃、细窄金属接缝、折面转角与斜向屋顶收口。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "535-mission-street",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:535_Mission_Street_from_Salesforce_Park.jpg",
+      "observation": "通高蓝灰玻璃、细窄金属接缝、折面转角与斜向屋顶收口。",
+      "cameraView": "2021-04-04 roof park 37.788431,-122.398025 heading267.83°; AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "222-second-street",
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/222-second-street/17459",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79102_500x650.jpg",
+      "observation": "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "222-second-street",
+      "author": "Tishman Speyer / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/222-second-street/17459",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/39502_500x650.jpg",
+      "observation": "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "222-second-street",
+      "author": "Mx. Granger",
+      "license": "CC0 1.0",
+      "url": "https://commons.wikimedia.org/wiki/File:222_Second_Street_from_Salesforce_Tower.jpg",
+      "observation": "三段叠置的偏心几何体、宽裙层、上部明显退台，玻璃有细微方向变化。",
+      "cameraView": "2025-08-04 tower-level camera 37.789661,-122.396894, file camera heading81°; exact floor/AGL unknown.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "199-fremont-street",
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/199-fremont-street/17633",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47535_500x650.jpg",
+      "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "199-fremont-street",
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/199-fremont-street/17633",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47536_500x650.jpg",
+      "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "199-fremont-street",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:199_Fremont_Street.jpg",
+      "observation": "浅灰石材竖向窗列、水平楼板带与不同层次的退台冠部，顶层细长柱式框。",
+      "cameraView": "2021-05-09 37.789647,-122.394906 heading352.77° ground perspective, AGL unknown.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "101-second-street",
+      "author": "Terri Meyer Boake / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/101-second-street/16102",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/36164_500x650.jpg",
+      "observation": "真实错层塔楼、浅暖色石材侧翼、绿色玻璃外立面和四层通高玻璃公共中庭。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "101-second-street",
+      "author": "Nathaniel Lindsey / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/101-second-street/16102",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/6798_500x650.jpg",
+      "observation": "真实错层塔楼、浅暖色石材侧翼、绿色玻璃外立面和四层通高玻璃公共中庭。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "101-second-street",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:101_Second_Street_from_Salesforce_Park.jpg",
+      "observation": "真实错层塔楼、浅暖色石材侧翼、绿色玻璃外立面和四层通高玻璃公共中庭。",
+      "cameraView": "2021-04-04 park 37.787978,-122.398322 heading225.34°; actual AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "50-beale-street",
+      "author": "Terri Meyer Boake / CVU",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "url": "https://www.skyscrapercenter.com/building/bechtel-building/18829",
+      "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/31639_500x650.jpg",
+      "observation": "青铜色真实竖向金属窗框、深灰棕玻璃、连续平顶及规则长方形塔身。",
+      "cameraView": "Professional exterior view; actual time and height AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "50-beale-street",
+      "author": "Tim Kelley, Kelley & VerPlanck / City and County of San Francisco",
+      "license": "Reference-only public municipal record; photograph rights retained",
+      "url": "https://sfplanninggis.org/docs/DPRForms/3710018.pdf",
+      "observation": "2007 primary-record photograph shows the original continuous bronze metal mullions and bronze glass with repetitive facade bays.",
+      "cameraView": "2007-09-18 westward ground perspective, actual AGL unrecorded.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "salesforce-west",
+      "page": "https://commons.wikimedia.org/wiki/File:Salesforce_West_2021.jpg",
+      "credit": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "salesforce-west",
+      "page": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/1173_500x650.jpg",
+      "credit": "CVU / The Skyscraper Center",
+      "heightAGLM": null,
+      "use": "Visual study only. No reuse of imagery."
+    },
+    {
+      "landmarkId": "one-front-street",
+      "page": "https://commons.wikimedia.org/wiki/File:Shaklee_Terraces.jpg",
+      "credit": "Eric Hunt",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "one-front-street",
+      "page": "https://images.skyscrapercenter.com/building/nathaniel-lindsey_4727.jpg",
+      "credit": "CVU / The Skyscraper Center",
+      "heightAGLM": null,
+      "use": "Visual study only. No reuse of imagery."
+    },
+    {
+      "landmarkId": "first-market-tower",
+      "page": "https://commons.wikimedia.org/wiki/File:First_Market_Tower.jpg",
+      "credit": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "first-market-tower",
+      "page": "https://commons.wikimedia.org/wiki/File:Looking_up,_525_Market,_SF.jpg",
+      "credit": "Gianluca Cogoli",
+      "license": "CC BY 3.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "425-market-street",
+      "page": "https://commons.wikimedia.org/wiki/File:425_Market_Street_2021_corner.jpg",
+      "credit": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "425-market-street",
+      "page": "https://commons.wikimedia.org/wiki/File:425_Market_Street_2021.jpg",
+      "credit": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "pacific-gas-electric-building",
+      "page": "https://commons.wikimedia.org/wiki/File:77_Beale_Street,_San_Francisco.jpg",
+      "credit": "Minesweeper",
+      "license": "CC BY-SA 3.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "pacific-gas-electric-building",
+      "page": "https://commons.wikimedia.org/wiki/File:Pacific_Gas_%26_Electric_Building_02.jpg",
+      "credit": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "45-fremont-center",
+      "page": "https://commons.wikimedia.org/wiki/File:45_Fremont_Center,_San_Francisco.jpg",
+      "credit": "Minesweeper",
+      "license": "CC0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "45-fremont-center",
+      "page": "https://commons.wikimedia.org/wiki/File:45_Fremont_Center.jpg",
+      "credit": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "333-market-street",
+      "page": "https://commons.wikimedia.org/wiki/File:333_Market_Street_2021.jpg",
+      "credit": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "333-market-street",
+      "page": "https://commons.wikimedia.org/wiki/File:333_Market_Street.JPG",
+      "credit": "Minesweeper",
+      "license": "CC BY-SA 3.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "100-first-plaza",
+      "page": "https://commons.wikimedia.org/wiki/File:100_First_Plaza_from_Salesforce_Park_02.jpg",
+      "credit": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "100-first-plaza",
+      "page": "https://commons.wikimedia.org/wiki/File:100_First_Plaza_from_Salesforce_Park_03.jpg",
+      "credit": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "100-first-plaza",
+      "page": "https://commons.wikimedia.org/wiki/File:100_First_Plaza_from_Salesforce_Park.jpg",
+      "credit": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "100-first-plaza",
+      "page": "https://commons.wikimedia.org/wiki/File:100FirstPlaza.png",
+      "credit": "Miguel Chavez",
+      "license": "Public domain",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "100-first-plaza",
+      "page": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/22741_500x650.jpg",
+      "credit": "CVU / The Skyscraper Center",
+      "heightAGLM": null,
+      "use": "Visual study only. No reuse of imagery."
+    },
+    {
+      "landmarkId": "providian-financial-building",
+      "page": "https://commons.wikimedia.org/wiki/File:201_Mission_Street,_San_Francisco.jpg",
+      "credit": "Minesweeper",
+      "license": "CC BY-SA 3.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "providian-financial-building",
+      "page": "https://www.201mission.com/uploads/1/5/3/2/153220932/201mission_brochure_custom_design_6.20.25.pdf#page=1",
+      "credit": "201 Mission / JLL",
+      "heightAGLM": null,
+      "use": "Visual study only. No reuse of imagery."
+    },
+    {
+      "landmarkId": "350-mission-street",
+      "page": "https://commons.wikimedia.org/wiki/File:350_Mission_Street,_San_Francisco.jpg",
+      "credit": "Minesweeper",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "350-mission-street",
+      "page": "https://commons.wikimedia.org/wiki/File:Salesforce_East_2021.jpg",
+      "credit": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "350-mission-street",
+      "page": "https://commons.wikimedia.org/wiki/File:Salesforce_tower_(15096146159).jpg",
+      "credit": "Charles Kremenak from San Francisco, U.S.A.",
+      "license": "CC BY 2.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "123-mission-street",
+      "page": "https://commons.wikimedia.org/wiki/File:123_Mission_Street_corner.jpg",
+      "credit": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "123-mission-street",
+      "page": "https://commons.wikimedia.org/wiki/File:123_Mission_Street_from_Main_Street.jpg",
+      "credit": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "123-mission-street",
+      "page": "https://commons.wikimedia.org/wiki/File:123_Mission_Street,_San_Francisco_2023-07-18.jpg",
+      "credit": "The wub",
+      "license": "CC BY-SA 4.0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "135-main-street",
+      "page": "https://commons.wikimedia.org/wiki/File:135_Main_Street,_San_Francisco_(2026).jpg",
+      "credit": "Aquintero82",
+      "license": "CC0",
+      "heightAGLM": null,
+      "use": "Visual reference only. No photos redistributed."
+    },
+    {
+      "landmarkId": "135-main-street",
+      "page": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79152_500x650.jpg",
+      "credit": "CVU / The Skyscraper Center",
+      "heightAGLM": null,
+      "use": "Visual study only. No reuse of imagery."
+    },
+    {
+      "landmarkId": "the-avery",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Avery_San_Francisco.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Avery_San_Francisco.jpg",
+      "date": "2021-03-13 12:29:20",
+      "observation": "Street-level eastern view shows deep blue glass angled facade, faceted upper mass, white projecting fins and lower dark glass/brick podium.",
+      "cameraView": "Photo date 2021-03-13 12:29:20; coordinates -122.393692, 37.787861. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "one-rincon-hill",
+      "author": "Minesweeper",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:One_Rincon_Hill,_San_Francisco,_South_View,_2015.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/One_Rincon_Hill,_San_Francisco,_South_View,_2015.jpg",
+      "date": "2015-08-23",
+      "observation": "2015 southern view, taller left-hand south tower identified against the visibly shorter north tower; crown cut-back, pale slab bands and narrow turquoise curtain wall.",
+      "cameraView": "Photo date 2015-08-23; coordinates -122.392139, 37.785778. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "the-harrison",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Harrison_2021.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Harrison_2021.jpg",
+      "date": "2021-03-13 16:10:09",
+      "observation": "West-side street view confirms blue glass, pale horizontal slab lines, stacked balcony wells and curved cap.",
+      "cameraView": "Photo date 2021-03-13 16:10:09; coordinates -122.393197, 37.786306. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "the-harrison",
+      "author": "Minesweeper",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:One_Rincon_Hill_North_Tower,_San_Francisco,_East_View,_2015.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/One_Rincon_Hill_North_Tower,_San_Francisco,_East_View,_2015.jpg",
+      "date": "2015-08-23",
+      "observation": "East view confirms rounded end cap, vertical white pilasters and curved blue curtain wall.",
+      "cameraView": "Photo date 2015-08-23; coordinates -122.392010, 37.786360. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "555-mission-street",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:555_Mission_Street_from_Salesforce_Park.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/555_Mission_Street_from_Salesforce_Park.jpg",
+      "date": "2021-04-04 18:43:08",
+      "observation": "Elevated 2021 Salesforce Park photograph confirms angular setback mass, blue-gray glazing and close-spaced vertical fins.",
+      "cameraView": "Photo date 2021-04-04 18:43:08; coordinates -122.398444, 37.787819. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "555-mission-street",
+      "author": "Cheers. Trance addict - Armin van Buuren - Oceanlab",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:555_Mission_Street,_San_Francisco.JPG",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/555_Mission_Street,_San_Francisco.JPG",
+      "date": "2008-01-19",
+      "observation": "January 2008 construction photograph confirms steel floor framing and the tiered crown; temporary crane is excluded.",
+      "cameraView": "Photo date 2008-01-19; coordinates , . Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "340-fremont-street",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:340_Fremont_Street_South_East_2021.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/340_Fremont_Street_South_East_2021.jpg",
+      "date": "2021-03-13 16:12:36",
+      "observation": "Southeast street photograph confirms the cream precast grid face, blue glazing, projecting balconies, flat screen crown.",
+      "cameraView": "Photo date 2021-03-13 16:12:36; coordinates -122.392631, 37.786469. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "340-fremont-street",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:340_Fremont_Street_South_West_2021.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/340_Fremont_Street_South_West_2021.jpg",
+      "date": "2021-03-13 16:09:11",
+      "observation": "Southwest street photograph reveals contrasting curved blue-glass face with a pale punched-window edge and upper roof screen.",
+      "cameraView": "Photo date 2021-03-13 16:09:11; coordinates -122.393592, 37.786553. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "500-folsom",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:500_Folsom.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/500_Folsom.jpg",
+      "date": "2021-03-09 15:36:30",
+      "observation": "Street view shows side loggias, pale thin fins across glazed facade, visible maisonette groups and red brick-toned podium.",
+      "cameraView": "Photo date 2021-03-09 15:36:30; coordinates -122.394494, 37.787231. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "500-folsom",
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:500_Folsom_from_Salesforce_Tower.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/500_Folsom_from_Salesforce_Tower.jpg",
+      "date": "2025-08-04 12:40:36",
+      "observation": "Elevated 2025 Salesforce Tower photograph shows the flat roof deck inside the perimeter screen and grouped four tower masses; camera height above grade is unknown.",
+      "cameraView": "Photo date 2025-08-04 12:40:36; coordinates -122.396739, 37.789767. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "500-folsom",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:500_Folsom_04.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/500_Folsom_04.jpg",
+      "date": "2021-04-24 11:51:23",
+      "observation": "Side street photograph confirms strong vertical slats, horizontal dividing bands and reddish vertical recesses.",
+      "cameraView": "Photo date 2021-04-24 11:51:23; coordinates -122.395456, 37.786431. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "jasper",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Jasper_2021.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jasper_2021.jpg",
+      "date": "2021-04-03 14:40:49",
+      "observation": "2021 northward photo displays light vertical piers on the dark facade, slight roof crown step and basement podium.",
+      "cameraView": "Photo date 2021-04-03 14:40:49; coordinates -122.394858, 37.784486. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "jasper",
+      "author": "Minesweeper",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:45_Lansing_Street,_San_Francisco.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/45_Lansing_Street,_San_Francisco.jpg",
+      "date": "2015-08-23",
+      "observation": "2015 east-side view confirms glazing strips, balconies and dark shaft edge; temporary street construction excluded.",
+      "cameraView": "Photo date 2015-08-23; coordinates -122.393750, 37.785860. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "399-fremont-street",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:399_Fremont_Street.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/399_Fremont_Street.jpg",
+      "date": "2021-03-09 15:38:48",
+      "observation": "Street-level photograph shows round corners, blue glazed bands, narrow vertical balcony recess and clean curve at crown.",
+      "cameraView": "Photo date 2021-03-09 15:38:48; coordinates -122.393350, 37.787553. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "399-fremont-street",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:399_Fremont_Street_from_Harrison_and_1st.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/399_Fremont_Street_from_Harrison_and_1st.jpg",
+      "date": "2021-04-03 14:44:48",
+      "observation": "View from Harrison and First Street confirms asymmetrically curved upper screen and the lower podium mass.",
+      "cameraView": "Photo date 2021-04-03 14:44:48; coordinates -122.393097, 37.785953. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "spera-sf",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:33_Tehama.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/33_Tehama.jpg",
+      "date": "2021-04-24 11:51:05",
+      "observation": "Street view confirms slate-green glass, stacked balconies, central dark strips and pale meander curling around vertical fields.",
+      "cameraView": "Photo date 2021-04-24 11:51:05; coordinates -122.395486, 37.786433. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    },
+    {
+      "landmarkId": "spera-sf",
+      "author": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:33_Tehama_from_Salesforce_Park.jpg",
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/33_Tehama_from_Salesforce_Park.jpg",
+      "date": "2021-04-04 18:45:27",
+      "observation": "Elevated view from Salesforce Park confirms two roof-level volumes, vertical dark bands and white framing that crosses the facade in a squared-off line.",
+      "cameraView": "Photo date 2021-04-04 18:45:27; coordinates -122.397606, 37.788311. Actual AGL unavailable.",
+      "cameraHeightAGLM": null
+    }
+  ]
+}

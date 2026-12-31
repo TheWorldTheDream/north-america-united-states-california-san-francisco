@@ -1,0 +1,700 @@
+{
+  "slug": "russian-hill",
+  "bounds": [
+    -122.4137,
+    37.798,
+    -122.4124,
+    37.7994
+  ],
+  "sourceArchive": "raw-sources/san-francisco/russian-hill/osm/russian-hill.zip",
+  "sha256": "e5a6724354d6259b2fb26465ad924bb5252861581fa26663b08165286093d7bc",
+  "counts": {
+    "building": 37,
+    "road": 4,
+    "water": 0,
+    "channel": 0
+  },
+  "origins": {
+    "osm": 37
+  },
+  "command": "python pipeline/prepare_san_francisco_extensions.py --slug russian-hill",
+  "parentArchive": "raw-sources/san-francisco/metro/osm/metro.zip",
+  "parentSha256": "d28bd83d996136e8eac8001e87fe49c5314129a6dd27325379355b601bf7bdb2",
+  "parentCommand": "python pipeline/prepare_san_francisco_osm.py --fetch --metro",
+  "environment": "osmium 4.4.0, pyarrow 27.0.0, shapely 2.2.0, numpy 2.6.0",
+  "retention": "Use cached source bytes in raw-sources/san-francisco/planning. BBBike and DataSF URLs roll. A changed response requires restoring the matching snapshot or a fresh audit.",
+  "selection": [
+    "WGS84 centroid in [west,east) and [south,north). Keep complete polygons, including tiny and ancillary candidates, without truncating the denominator.",
+    "Use current OSM buildings. Keep distinct components, consolidating identical exterior rings. Ignore part-only, roof-only, underground and explicitly negated records.",
+    "Prefer the direct PBF over Overture's older OSM feed. Add other above-ground Overture footprints, then historic municipal polygons in pilot windows, only when overlap stays below 20% of the smaller footprint against every preceding source.",
+    "The candidate denominator includes uncertain historic records, podiums, floating or temporary structures and bridge parts. Only independently identified physical buildings can earn landmark credit.",
+    "Polygonize the right side of directed OSM coastlines. Include inland waters and subtract piers. Clip surface road centerlines to boundaries and ferry lines to water.",
+    "Exact subset of the frozen metro archive. No municipal additions outside the four initial pilots.",
+    "Use the same full polygons, stable IDs and centroid coordinates as the parent. Clip vector lines and water only."
+  ],
+  "supplementalHeights": {
+    "count": 7,
+    "sha256": "8929449e075e7b9ebf02cd6c01b58faa9bba337dd0bba5738429824ec0f458a6",
+    "method": "Retain the parent height reference where no explicit OSM height is present."
+  },
+  "sources": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    }
+  ],
+  "minimumDistinctLandmarks": 2,
+  "distinctSourceObjects": 37,
+  "geometryHash": "SHA-256 of WGS84 WKB, little endian, before mesh cleaning",
+  "candidates": [
+    {
+      "uid": "way/257026409",
+      "centroid": [
+        -122.41275241970366,
+        37.79868284564569
+      ],
+      "approximateAreaM2": 98.25,
+      "geometrySha256": "49d416bdb4480d71ab631cddf722e8fe14493b9ce4b72abd5619e30a1069139b",
+      "tags": {
+        "building": "yes",
+        "height": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257026412",
+      "centroid": [
+        -122.41256656502289,
+        37.79890989978662
+      ],
+      "approximateAreaM2": 196.62,
+      "geometrySha256": "5380a26ce50467427844127e0c787c265cdcbf88e16ef05a10b3978105b8db6c",
+      "tags": {
+        "addr:housenumber": "1657;1659",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257026413",
+      "centroid": [
+        -122.41356371995187,
+        37.79877728371841
+      ],
+      "approximateAreaM2": 654.59,
+      "geometrySha256": "ef9163a5bb97265e02e0686be963d50c0ed9d4c83cac990e6932a9d3d236b54a",
+      "tags": {
+        "addr:housenumber": "899",
+        "addr:street": "Green Street",
+        "building": "yes",
+        "building:levels": "5",
+        "height": "16"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257026415",
+      "centroid": [
+        -122.4124995708032,
+        37.7988202643305
+      ],
+      "approximateAreaM2": 204.89,
+      "geometrySha256": "4995bae5d4354cc98360d8252ef313e3b65f44dfef746469a89a7451759019dc",
+      "tags": {
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257026417",
+      "centroid": [
+        -122.41307750772157,
+        37.798678558255666
+      ],
+      "approximateAreaM2": 2082.35,
+      "geometrySha256": "2d29e47070c1fe4791c146d7d08acd1fcdf15a3797116d76c043ce0a042ca02b",
+      "tags": {
+        "building": "yes",
+        "building:levels": "30",
+        "height": "100",
+        "name": "Royal Towers"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257026420",
+      "centroid": [
+        -122.4124807,
+        37.79855655
+      ],
+      "approximateAreaM2": 86.84,
+      "geometrySha256": "1035edf05f0fcbc74f9bf0a9eada677a6ee6a5bb193e8ce7de3de65e39fdda76",
+      "tags": {
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257026422",
+      "centroid": [
+        -122.41265755,
+        37.798539399999996
+      ],
+      "approximateAreaM2": 97.55,
+      "geometrySha256": "4415a5e46dae5c69cdb71eeca2ac47d4c5265e65d424724de96992a75b53cfe0",
+      "tags": {
+        "building": "yes",
+        "height": "4"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257026425",
+      "centroid": [
+        -122.41259189907417,
+        37.79828767948123
+      ],
+      "approximateAreaM2": 148.28,
+      "geometrySha256": "3825ab901ce0181bd6aa73c3b38b949483d59cb07ce417e6b9775e30b240a996",
+      "tags": {
+        "addr:street": "Vallejo Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257027394",
+      "centroid": [
+        -122.41292679983597,
+        37.79823476896989
+      ],
+      "approximateAreaM2": 117.49,
+      "geometrySha256": "a2c663fe73e26478872e13ffb0dc2f77c873cb1f4994c0ae7698ab8bcfec6a47",
+      "tags": {
+        "addr:housenumber": "944;946;948",
+        "addr:street": "Vallejo Street",
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257027395",
+      "centroid": [
+        -122.41287321549741,
+        37.79851692235034
+      ],
+      "approximateAreaM2": 79.32,
+      "geometrySha256": "4af6374ae867a726060a286e944476881f82b501a0c06a68f2cd16d4da113cca",
+      "tags": {
+        "building": "yes",
+        "height": "4"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257027396",
+      "centroid": [
+        -122.41286260000001,
+        37.79844525
+      ],
+      "approximateAreaM2": 60.55,
+      "geometrySha256": "999130446241662357d59ec174f112d5a042a1adb38b70153a8b7b86c11caf14",
+      "tags": {
+        "building": "yes",
+        "height": "5"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257027397",
+      "centroid": [
+        -122.41252030455621,
+        37.79845283924306
+      ],
+      "approximateAreaM2": 90.7,
+      "geometrySha256": "9132bd7e7dd932879e4a957580a66a9ae351863bc0cf7b92973f5a6fb940f9c9",
+      "tags": {
+        "addr:street": "Mason Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257027400",
+      "centroid": [
+        -122.41283302402041,
+        37.798260882088904
+      ],
+      "approximateAreaM2": 94.93,
+      "geometrySha256": "50e5e9ff1cddf2aabcc83e9a1f6b9e39315626687a1fc231a684cd146082a284",
+      "tags": {
+        "building": "yes",
+        "height": "5"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257027401",
+      "centroid": [
+        -122.4128493138807,
+        37.79838907575108
+      ],
+      "approximateAreaM2": 55.76,
+      "geometrySha256": "d8f9003a45103daacf10c39a3f3fb562f3ecb638e380faca661ba8b415c9beaf",
+      "tags": {
+        "building": "yes",
+        "height": "5"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/19212872",
+      "centroid": [
+        -122.41246670482462,
+        37.798288084331325
+      ],
+      "approximateAreaM2": 172.61,
+      "geometrySha256": "109165117fa9ae5223cf548a14bd9f539fca4f697becc228d619b690cb609c78",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257029183",
+      "centroid": [
+        -122.4131964427677,
+        37.799198024192776
+      ],
+      "approximateAreaM2": 170.08,
+      "geometrySha256": "2433698395c09e63e9f46606a63a6be2906652a16d8999c435b0bb5a44a8c78b",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257029189",
+      "centroid": [
+        -122.41350388925808,
+        37.79914324154378
+      ],
+      "approximateAreaM2": 193.78,
+      "geometrySha256": "ef3e93b16139651bdd84deae39fdfcbe765b47c2dacf2c319352440b3a0c80c8",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257029194",
+      "centroid": [
+        -122.41340188252804,
+        37.79922758293774
+      ],
+      "approximateAreaM2": 365.97,
+      "geometrySha256": "27154d0e2d83c22ae22817af5db656472c20728df9053a35ee40cf98cb98dece",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257029639",
+      "centroid": [
+        -122.41279195592578,
+        37.79919836423295
+      ],
+      "approximateAreaM2": 89.37,
+      "geometrySha256": "ff760fb1ad16d6a680b26a34ba8b9e71e1363addd192cd725ff3ec867c9656a2",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257029640",
+      "centroid": [
+        -122.41311543103497,
+        37.79918578720184
+      ],
+      "approximateAreaM2": 151.7,
+      "geometrySha256": "5e1374876d17a84656f4983d3b0d5721fa40e9eb28f08ce7ebe715f1af40bea9",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257029641",
+      "centroid": [
+        -122.41296682916011,
+        37.79920839503492
+      ],
+      "approximateAreaM2": 186.6,
+      "geometrySha256": "732ecdc3269abea925910afb91a0a61d1f184477fd9daf71f536908b865287de",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257030480",
+      "centroid": [
+        -122.41264139935214,
+        37.79923814690685
+      ],
+      "approximateAreaM2": 106.56,
+      "geometrySha256": "1556cb30637661aa42d6d985df159bbc945d93b58ff3f5b2025a7bdd45063d38",
+      "tags": {
+        "addr:housenumber": "812;814;816",
+        "addr:street": "Green Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257030481",
+      "centroid": [
+        -122.41251768870295,
+        37.79931753082152
+      ],
+      "approximateAreaM2": 131.98,
+      "geometrySha256": "17e6cf90e0a306339b40365f26928224350c9b8f895bfbfa253f9c2a286f7ae6",
+      "tags": {
+        "addr:housenumber": "1711",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "height": "15"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257030482",
+      "centroid": [
+        -122.41271922263374,
+        37.79922494199654
+      ],
+      "approximateAreaM2": 122.44,
+      "geometrySha256": "4633b60abaf9cdc8b271ca76011f39baf97741d13c4373878734395c083cdf7a",
+      "tags": {
+        "addr:housenumber": "818;820",
+        "addr:street": "Green Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257030483",
+      "centroid": [
+        -122.41251337568504,
+        37.79921728214039
+      ],
+      "approximateAreaM2": 177.57,
+      "geometrySha256": "b995a9d901d56615c49ce9f7c49466c1fadf1efd54dd3107e7c0b5df8e66f5d4",
+      "tags": {
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257030484",
+      "centroid": [
+        -122.41263058033037,
+        37.79939949749557
+      ],
+      "approximateAreaM2": 264.11,
+      "geometrySha256": "609c3712377c5164afde6dded369bea6b1d08a6ac3888ece06c5ea757f1356cb",
+      "tags": {
+        "addr:housenumber": "1717",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/257031712",
+      "centroid": [
+        -122.41330925348194,
+        37.79936922527674
+      ],
+      "approximateAreaM2": 85.2,
+      "geometrySha256": "b1328992e5761f94d848b06f31e8893534d15c36b2afc22526e2bc75a2e9b11b",
+      "tags": {
+        "addr:housenumber": "856;858;860",
+        "addr:street": "Green Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/940055305",
+      "centroid": [
+        -122.41279543800687,
+        37.79890825160756
+      ],
+      "approximateAreaM2": 94.45,
+      "geometrySha256": "80bc9090b980f1665f692261f6646047509d07a90541c0da268b881229b1c8cc",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/940057621",
+      "centroid": [
+        -122.41298465138185,
+        37.79851724326771
+      ],
+      "approximateAreaM2": 46.23,
+      "geometrySha256": "644dcc8ee606cbacada2c9b1229a89169734b3fc0feb47c1108ed53ad0c145b1",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/940057622",
+      "centroid": [
+        -122.41307542194616,
+        37.79846457039563
+      ],
+      "approximateAreaM2": 97.9,
+      "geometrySha256": "94296dee744456ff5d4461746e0d5fe0ad7a64e1c96d819cddb8afe99ceb0b3e",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/940057623",
+      "centroid": [
+        -122.41297891580577,
+        37.79839051840641
+      ],
+      "approximateAreaM2": 72.75,
+      "geometrySha256": "1c5e47a6289b4265c542b98ab588b7ea8e912e1f648767bcee6ffe16964dab9c",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/940057624",
+      "centroid": [
+        -122.41303198939463,
+        37.798232691245865
+      ],
+      "approximateAreaM2": 129.8,
+      "geometrySha256": "2a2e07b7a7b97b35a832cce12920443366787531c2af0d7eb9e4495154af5835",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1392270799",
+      "centroid": [
+        -122.41267853121609,
+        37.7982691886166
+      ],
+      "approximateAreaM2": 131.52,
+      "geometrySha256": "27e728774749a36956b3011d71320fa77c2c5a57c9e2856543e3d032e07ccdef",
+      "tags": {
+        "addr:street": "Vallejo Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1392406731",
+      "centroid": [
+        -122.41326226304076,
+        37.79914177904785
+      ],
+      "approximateAreaM2": 113.85,
+      "geometrySha256": "360a96316bb58304275f1156daadff2baf79714e6d145eba2de40f22bcf60aac",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1392406732",
+      "centroid": [
+        -122.41304159408173,
+        37.79917955060808
+      ],
+      "approximateAreaM2": 89.16,
+      "geometrySha256": "a9bab636e0327b86e2816099f5d98f2b1a3c29f47d3bcbf35dfa274aba1337e0",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1392406733",
+      "centroid": [
+        -122.4128729958064,
+        37.79921323414311
+      ],
+      "approximateAreaM2": 130.12,
+      "geometrySha256": "35a4cc971f8c967ac299ec564cdf36c5bfd4cf52787452a4b419a8ad9a482e0e",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1392406739",
+      "centroid": [
+        -122.41360796968515,
+        37.7991277628934
+      ],
+      "approximateAreaM2": 140.27,
+      "geometrySha256": "a75e90a2afbf6e4b9189141e3130f92199786162ab1dd072d22ac8da7e9a5a44",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    }
+  ]
+}

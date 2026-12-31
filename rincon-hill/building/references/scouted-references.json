@@ -1,0 +1,306 @@
+{
+  "schemaVersion": "theworld.building-references/v1",
+  "regionId": "north-america/united-states/california/san-francisco/rincon-hill",
+  "scoutedAt": "2026-12-31T15:55:17Z",
+  "landmarks": [
+    {
+      "id": "mira",
+      "name": "米拉公寓",
+      "nameEn": "MIRA",
+      "lon": -122.39172313467458,
+      "lat": 37.789967260283575,
+      "wikimediaCommonsPhotos": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Top_of_MIRA_(2023)-L1003548.jpg",
+          "author": "Frank Schulenburg",
+          "license": "CC BY-SA 4.0",
+          "date": "2023-07-11",
+          "observation": "折面凸窗从楼层间交替转向，白色金属压边一直延伸到圆角机房屏。",
+          "viewpoint": "streetUpward",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.789967&lng=-122.391723&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.789967&mlon=-122.391723#map=18/37.789967/-122.391723",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.391723,
+            "camLat": 37.789198,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.392689,
+            "camLat": 37.789967,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.391723,
+            "camLat": 37.790736,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.390757,
+            "camLat": 37.789967,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "infinity-ii",
+      "name": "无限公寓二号塔",
+      "nameEn": "The Infinity II",
+      "lon": -122.39064874917001,
+      "lat": 37.78942271464738,
+      "wikimediaCommonsPhotos": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Infinity_Towers_San_Francisco.jpg",
+          "author": "Dead.rabbit",
+          "license": "CC BY-SA 4.0",
+          "date": "2022-01-22",
+          "observation": "两座绿蓝色四瓣塔楼围绕较低的玻璃公寓翼楼，转角有连续的银色阳台板。",
+          "viewpoint": "street",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.789423&lng=-122.390649&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.789423&mlon=-122.390649#map=18/37.789423/-122.390649",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.390649,
+            "camLat": 37.788654,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.391615,
+            "camLat": 37.789423,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.390649,
+            "camLat": 37.790192,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.389683,
+            "camLat": 37.789423,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "lumina-i",
+      "name": "露米娜公寓一号塔",
+      "nameEn": "LUMINA I",
+      "lon": -122.39185476878679,
+      "lat": 37.78869141547969,
+      "wikimediaCommonsPhotos": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:LUMINA_Tower_1,_San_Francisco,_South_View,_2015.jpg",
+          "author": "Minesweeper",
+          "license": "CC BY-SA 4.0",
+          "date": "2015-08-23",
+          "observation": "高塔浅蓝玻璃随外墙转弯，外挑阳台位于竖向接缝，低翼的白色框架环绕阳台。",
+          "viewpoint": "streetUpward",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+        },
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:LUMINA,_San_Francisco,_North_View,_2015.jpg",
+          "author": "Minesweeper",
+          "license": "CC BY-SA 4.0",
+          "date": "2015-08-14",
+          "observation": "两塔对向布置，竖直金属窗框细密，玻璃屏墙在屋面处一端上扬。",
+          "viewpoint": "streetUpward",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.788691&lng=-122.391855&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.788691&mlon=-122.391855#map=18/37.788691/-122.391855",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.391855,
+            "camLat": 37.787922,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.392821,
+            "camLat": 37.788691,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.391855,
+            "camLat": 37.78946,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.390889,
+            "camLat": 37.788691,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "infinity-i",
+      "name": "无限公寓一号塔",
+      "nameEn": "The Infinity I",
+      "lon": -122.39139078839405,
+      "lat": 37.78938425322266,
+      "wikimediaCommonsPhotos": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:Infinity_Towers_San_Francisco.jpg",
+          "author": "Dead.rabbit",
+          "license": "CC BY-SA 4.0",
+          "date": "2022-01-22",
+          "observation": "两座绿蓝色四瓣塔楼围绕较低的玻璃公寓翼楼，转角有连续的银色阳台板。",
+          "viewpoint": "street",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.789384&lng=-122.391391&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.789384&mlon=-122.391391#map=18/37.789384/-122.391391",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.391391,
+            "camLat": 37.788615,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.392357,
+            "camLat": 37.789384,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.391391,
+            "camLat": 37.790153,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.390425,
+            "camLat": 37.789384,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "lumina-ii",
+      "name": "露米娜公寓二号塔",
+      "nameEn": "LUMINA II",
+      "lon": -122.39149907529665,
+      "lat": 37.78869625543559,
+      "wikimediaCommonsPhotos": [
+        {
+          "source": "https://commons.wikimedia.org/wiki/File:LUMINA,_San_Francisco,_North_View,_2015.jpg",
+          "author": "Minesweeper",
+          "license": "CC BY-SA 4.0",
+          "date": "2015-08-14",
+          "observation": "两塔对向布置，竖直金属窗框细密，玻璃屏墙在屋面处一端上扬。",
+          "viewpoint": "streetUpward",
+          "heightAboveGroundM": null,
+          "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+        }
+      ],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.788696&lng=-122.391499&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.788696&mlon=-122.391499#map=18/37.788696/-122.391499",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.391499,
+            "camLat": 37.787927,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.392465,
+            "camLat": 37.788696,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.391499,
+            "camLat": 37.789465,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.390533,
+            "camLat": 37.788696,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    },
+    {
+      "id": "bridgeview",
+      "name": "桥景公寓",
+      "nameEn": "Bridgeview",
+      "lon": -122.39092706388824,
+      "lat": 37.78693060746858,
+      "wikimediaCommonsPhotos": [],
+      "streetViewScout": {
+        "mapillaryViewerUrl": "https://www.mapillary.com/app/?lat=37.786931&lng=-122.390927&z=17",
+        "osmInspectionUrl": "https://www.openstreetmap.org/?mlat=37.786931&mlon=-122.390927#map=18/37.786931/-122.390927",
+        "recommendedCameraVantages": [
+          {
+            "from": "south_street_looking_north",
+            "camLon": -122.390927,
+            "camLat": 37.786162,
+            "headingDeg": 0
+          },
+          {
+            "from": "west_street_looking_east",
+            "camLon": -122.391893,
+            "camLat": 37.786931,
+            "headingDeg": 90
+          },
+          {
+            "from": "north_street_looking_south",
+            "camLon": -122.390927,
+            "camLat": 37.7877,
+            "headingDeg": 180
+          },
+          {
+            "from": "east_street_looking_west",
+            "camLon": -122.389961,
+            "camLat": 37.786931,
+            "headingDeg": 270
+          }
+        ],
+        "mapillaryApiImages": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "north-america/united-states/california/san-francisco/russian-hill",
+  "adcode": "06075",
+  "name": "旧金山市 · 俄国山格林街",
+  "nameEn": "San Francisco · Russian Hill at Green Street",
+  "updatedAt": "2026-12-31T16:10:48Z",
+  "summary": {
+    "heroLandmarksCount": 2,
+    "batchBuildingsCount": 37
+  },
+  "landmarks": [
+    {
+      "buildingId": "06075-royal-towers",
+      "slug": "royal-towers",
+      "tier": "LoD3-Hero",
+      "name": "皇家公寓大厦",
+      "nameEn": "Royal Towers Apartments",
+      "lon": -122.41307750772157,
+      "lat": 37.798678558255666,
+      "heightM": 100.6,
+      "triangles": 61261,
+      "bytes": 4655372,
+      "sha256": "80c2b0ea44dfb257a657e7110ce836612c010cbea752260c0e81ecec2af7627e",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/royal-towers.json",
+      "glbFile": "landmarks/royal-towers.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-the-cloisters",
+      "slug": "the-cloisters",
+      "tier": "LoD3-Hero",
+      "name": "格林街899号公寓",
+      "nameEn": "The Cloisters, 899 Green Street",
+      "lon": -122.41356371995187,
+      "lat": 37.79877728371841,
+      "heightM": 16.0,
+      "triangles": 38748,
+      "bytes": 2928732,
+      "sha256": "c6d779c587bad1dc93e023d9781129d79bc60ff81336094a2869532dac2ad1c2",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/the-cloisters.json",
+      "glbFile": "landmarks/the-cloisters.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "06075-osm-dsm-urban-buildings",
+      "buildingsCount": 37,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

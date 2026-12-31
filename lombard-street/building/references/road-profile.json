@@ -1,0 +1,2740 @@
+{
+  "source": "OSM way/402111597 vertices aligned to USGS B23 NAVD88 1m terrain. Looking downhill from Hyde to Leavenworth. Side heights sample ground 1.95m to each side, not actual curb measurements. Unclassified LiDAR returns are within each official OSM outline, roof-height candidates can include trees or walls. Treat as cross-checks only. Authored architecture and original photographs take priority.",
+  "lengthM": 195.6324072708562,
+  "straightM": 145.0864159039477,
+  "dropM": 32.82504744226621,
+  "profile": [
+    {
+      "lon": -122.4196302,
+      "lat": 37.8019952,
+      "distanceM": 0,
+      "center": 85.886,
+      "left": 85.881,
+      "right": 85.886
+    },
+    {
+      "lon": -122.4196077,
+      "lat": 37.8019959,
+      "distanceM": 1.983,
+      "center": 85.886,
+      "left": 85.883,
+      "right": 85.884
+    },
+    {
+      "lon": -122.4195397,
+      "lat": 37.8019977,
+      "distanceM": 7.975,
+      "center": 85.642,
+      "left": 85.566,
+      "right": 85.704
+    },
+    {
+      "lon": -122.4195324,
+      "lat": 37.8019983,
+      "distanceM": 8.621,
+      "center": 85.569,
+      "left": 85.514,
+      "right": 85.611
+    },
+    {
+      "lon": -122.4195245,
+      "lat": 37.8019995,
+      "distanceM": 9.33,
+      "center": 85.478,
+      "left": 85.438,
+      "right": 85.503
+    },
+    {
+      "lon": -122.4195162,
+      "lat": 37.8020015,
+      "distanceM": 10.094,
+      "center": 85.369,
+      "left": 85.353,
+      "right": 85.374
+    },
+    {
+      "lon": -122.4195086,
+      "lat": 37.8020041,
+      "distanceM": 10.823,
+      "center": 85.251,
+      "left": 85.267,
+      "right": 85.224
+    },
+    {
+      "lon": -122.4195015,
+      "lat": 37.8020073,
+      "distanceM": 11.542,
+      "center": 85.124,
+      "left": 85.181,
+      "right": 85.046
+    },
+    {
+      "lon": -122.4194949,
+      "lat": 37.8020111,
+      "distanceM": 12.26,
+      "center": 84.981,
+      "left": 85.091,
+      "right": 84.851
+    },
+    {
+      "lon": -122.4194886,
+      "lat": 37.8020157,
+      "distanceM": 13.014,
+      "center": 84.835,
+      "left": 84.994,
+      "right": 84.662
+    },
+    {
+      "lon": -122.4194836,
+      "lat": 37.8020202,
+      "distanceM": 13.68,
+      "center": 84.71,
+      "left": 84.902,
+      "right": 84.511
+    },
+    {
+      "lon": -122.4194241,
+      "lat": 37.8020754,
+      "distanceM": 21.742,
+      "center": 83.134,
+      "left": 83.505,
+      "right": 82.946
+    },
+    {
+      "lon": -122.4194176,
+      "lat": 37.8020809,
+      "distanceM": 22.578,
+      "center": 82.972,
+      "left": 83.35,
+      "right": 82.825
+    },
+    {
+      "lon": -122.4194103,
+      "lat": 37.8020858,
+      "distanceM": 23.421,
+      "center": 82.812,
+      "left": 83.197,
+      "right": 82.708
+    },
+    {
+      "lon": -122.419402,
+      "lat": 37.8020898,
+      "distanceM": 24.276,
+      "center": 82.663,
+      "left": 82.98,
+      "right": 82.592
+    },
+    {
+      "lon": -122.4193933,
+      "lat": 37.8020926,
+      "distanceM": 25.103,
+      "center": 82.523,
+      "left": 82.76,
+      "right": 82.488
+    },
+    {
+      "lon": -122.419383,
+      "lat": 37.8020947,
+      "distanceM": 26.039,
+      "center": 82.372,
+      "left": 82.524,
+      "right": 82.339
+    },
+    {
+      "lon": -122.4193727,
+      "lat": 37.8020953,
+      "distanceM": 26.949,
+      "center": 82.212,
+      "left": 82.298,
+      "right": 82.198
+    },
+    {
+      "lon": -122.4193628,
+      "lat": 37.8020948,
+      "distanceM": 27.822,
+      "center": 82.049,
+      "left": 82.092,
+      "right": 82.039
+    },
+    {
+      "lon": -122.4193534,
+      "lat": 37.8020935,
+      "distanceM": 28.663,
+      "center": 81.895,
+      "left": 81.903,
+      "right": 81.897
+    },
+    {
+      "lon": -122.4193437,
+      "lat": 37.8020908,
+      "distanceM": 29.568,
+      "center": 81.721,
+      "left": 81.721,
+      "right": 81.725
+    },
+    {
+      "lon": -122.4193355,
+      "lat": 37.8020878,
+      "distanceM": 30.363,
+      "center": 81.566,
+      "left": 81.574,
+      "right": 81.589
+    },
+    {
+      "lon": -122.4193263,
+      "lat": 37.8020831,
+      "distanceM": 31.327,
+      "center": 81.381,
+      "left": 81.388,
+      "right": 81.401
+    },
+    {
+      "lon": -122.4193185,
+      "lat": 37.8020784,
+      "distanceM": 32.189,
+      "center": 81.221,
+      "left": 81.231,
+      "right": 81.254
+    },
+    {
+      "lon": -122.4193118,
+      "lat": 37.8020731,
+      "distanceM": 33.023,
+      "center": 81.067,
+      "left": 81.041,
+      "right": 81.142
+    },
+    {
+      "lon": -122.4192561,
+      "lat": 37.8020192,
+      "distanceM": 40.759,
+      "center": 79.621,
+      "left": 79.505,
+      "right": 80.015
+    },
+    {
+      "lon": -122.41925,
+      "lat": 37.8020142,
+      "distanceM": 41.531,
+      "center": 79.477,
+      "left": 79.396,
+      "right": 79.895
+    },
+    {
+      "lon": -122.4192431,
+      "lat": 37.8020096,
+      "distanceM": 42.325,
+      "center": 79.323,
+      "left": 79.265,
+      "right": 79.726
+    },
+    {
+      "lon": -122.4192355,
+      "lat": 37.8020058,
+      "distanceM": 43.116,
+      "center": 79.179,
+      "left": 79.138,
+      "right": 79.451
+    },
+    {
+      "lon": -122.4192272,
+      "lat": 37.8020024,
+      "distanceM": 43.939,
+      "center": 79.027,
+      "left": 78.992,
+      "right": 79.253
+    },
+    {
+      "lon": -122.4192182,
+      "lat": 37.8019997,
+      "distanceM": 44.786,
+      "center": 78.88,
+      "left": 78.849,
+      "right": 79.074
+    },
+    {
+      "lon": -122.4192099,
+      "lat": 37.8019981,
+      "distanceM": 45.539,
+      "center": 78.76,
+      "left": 78.75,
+      "right": 78.895
+    },
+    {
+      "lon": -122.4192019,
+      "lat": 37.801998,
+      "distanceM": 46.243,
+      "center": 78.65,
+      "left": 78.66,
+      "right": 78.727
+    },
+    {
+      "lon": -122.4191938,
+      "lat": 37.8019985,
+      "distanceM": 46.959,
+      "center": 78.53,
+      "left": 78.556,
+      "right": 78.565
+    },
+    {
+      "lon": -122.4191839,
+      "lat": 37.8020005,
+      "distanceM": 47.858,
+      "center": 78.374,
+      "left": 78.422,
+      "right": 78.38
+    },
+    {
+      "lon": -122.4191769,
+      "lat": 37.8020034,
+      "distanceM": 48.554,
+      "center": 78.247,
+      "left": 78.344,
+      "right": 78.217
+    },
+    {
+      "lon": -122.4191708,
+      "lat": 37.8020067,
+      "distanceM": 49.204,
+      "center": 78.126,
+      "left": 78.238,
+      "right": 78.099
+    },
+    {
+      "lon": -122.4191629,
+      "lat": 37.8020116,
+      "distanceM": 50.087,
+      "center": 77.95,
+      "left": 78.053,
+      "right": 77.947
+    },
+    {
+      "lon": -122.4191548,
+      "lat": 37.8020176,
+      "distanceM": 51.063,
+      "center": 77.744,
+      "left": 77.863,
+      "right": 77.761
+    },
+    {
+      "lon": -122.4191499,
+      "lat": 37.8020221,
+      "distanceM": 51.723,
+      "center": 77.608,
+      "left": 77.784,
+      "right": 77.598
+    },
+    {
+      "lon": -122.4191456,
+      "lat": 37.802028,
+      "distanceM": 52.48,
+      "center": 77.446,
+      "left": 77.694,
+      "right": 77.4
+    },
+    {
+      "lon": -122.4191416,
+      "lat": 37.8020358,
+      "distanceM": 53.414,
+      "center": 77.257,
+      "left": 77.587,
+      "right": 77.185
+    },
+    {
+      "lon": -122.4191146,
+      "lat": 37.8021002,
+      "distanceM": 60.947,
+      "center": 75.997,
+      "left": 76.585,
+      "right": 75.8
+    },
+    {
+      "lon": -122.4191098,
+      "lat": 37.8021078,
+      "distanceM": 61.891,
+      "center": 75.833,
+      "left": 76.348,
+      "right": 75.705
+    },
+    {
+      "lon": -122.4191041,
+      "lat": 37.8021135,
+      "distanceM": 62.698,
+      "center": 75.697,
+      "left": 76.162,
+      "right": 75.593
+    },
+    {
+      "lon": -122.4190986,
+      "lat": 37.8021187,
+      "distanceM": 63.452,
+      "center": 75.564,
+      "left": 76.009,
+      "right": 75.483
+    },
+    {
+      "lon": -122.4190909,
+      "lat": 37.8021239,
+      "distanceM": 64.342,
+      "center": 75.407,
+      "left": 75.799,
+      "right": 75.34
+    },
+    {
+      "lon": -122.4190833,
+      "lat": 37.8021282,
+      "distanceM": 65.164,
+      "center": 75.247,
+      "left": 75.595,
+      "right": 75.213
+    },
+    {
+      "lon": -122.4190751,
+      "lat": 37.8021315,
+      "distanceM": 65.974,
+      "center": 75.099,
+      "left": 75.379,
+      "right": 75.083
+    },
+    {
+      "lon": -122.4190664,
+      "lat": 37.8021343,
+      "distanceM": 66.801,
+      "center": 74.945,
+      "left": 75.151,
+      "right": 74.945
+    },
+    {
+      "lon": -122.419056,
+      "lat": 37.8021363,
+      "distanceM": 67.743,
+      "center": 74.773,
+      "left": 74.894,
+      "right": 74.788
+    },
+    {
+      "lon": -122.4190457,
+      "lat": 37.802137,
+      "distanceM": 68.654,
+      "center": 74.611,
+      "left": 74.65,
+      "right": 74.636
+    },
+    {
+      "lon": -122.4190358,
+      "lat": 37.8021365,
+      "distanceM": 69.527,
+      "center": 74.456,
+      "left": 74.471,
+      "right": 74.475
+    },
+    {
+      "lon": -122.4190306,
+      "lat": 37.8021359,
+      "distanceM": 69.99,
+      "center": 74.374,
+      "left": 74.383,
+      "right": 74.4
+    },
+    {
+      "lon": -122.4190263,
+      "lat": 37.8021352,
+      "distanceM": 70.377,
+      "center": 74.306,
+      "left": 74.3,
+      "right": 74.365
+    },
+    {
+      "lon": -122.4190166,
+      "lat": 37.8021325,
+      "distanceM": 71.282,
+      "center": 74.147,
+      "left": 74.161,
+      "right": 74.193
+    },
+    {
+      "lon": -122.419008,
+      "lat": 37.8021292,
+      "distanceM": 72.123,
+      "center": 74.002,
+      "left": 74.023,
+      "right": 74.037
+    },
+    {
+      "lon": -122.419006,
+      "lat": 37.8021282,
+      "distanceM": 72.332,
+      "center": 73.963,
+      "left": 73.973,
+      "right": 74.022
+    },
+    {
+      "lon": -122.418998,
+      "lat": 37.8021244,
+      "distanceM": 73.153,
+      "center": 73.817,
+      "left": 73.837,
+      "right": 73.87
+    },
+    {
+      "lon": -122.4189915,
+      "lat": 37.8021201,
+      "distanceM": 73.898,
+      "center": 73.68,
+      "left": 73.692,
+      "right": 73.749
+    },
+    {
+      "lon": -122.418987,
+      "lat": 37.802117,
+      "distanceM": 74.423,
+      "center": 73.581,
+      "left": 73.578,
+      "right": 73.675
+    },
+    {
+      "lon": -122.4189847,
+      "lat": 37.8021146,
+      "distanceM": 74.758,
+      "center": 73.518,
+      "left": 73.485,
+      "right": 73.644
+    },
+    {
+      "lon": -122.4189284,
+      "lat": 37.8020608,
+      "distanceM": 82.519,
+      "center": 71.955,
+      "left": 71.82,
+      "right": 72.348
+    },
+    {
+      "lon": -122.4189223,
+      "lat": 37.8020559,
+      "distanceM": 83.284,
+      "center": 71.817,
+      "left": 71.716,
+      "right": 72.188
+    },
+    {
+      "lon": -122.4189149,
+      "lat": 37.8020513,
+      "distanceM": 84.111,
+      "center": 71.678,
+      "left": 71.585,
+      "right": 71.989
+    },
+    {
+      "lon": -122.4189073,
+      "lat": 37.8020474,
+      "distanceM": 84.909,
+      "center": 71.537,
+      "left": 71.449,
+      "right": 71.78
+    },
+    {
+      "lon": -122.418899,
+      "lat": 37.802044,
+      "distanceM": 85.731,
+      "center": 71.398,
+      "left": 71.321,
+      "right": 71.56
+    },
+    {
+      "lon": -122.4188913,
+      "lat": 37.8020421,
+      "distanceM": 86.441,
+      "center": 71.273,
+      "left": 71.231,
+      "right": 71.392
+    },
+    {
+      "lon": -122.4188823,
+      "lat": 37.8020409,
+      "distanceM": 87.245,
+      "center": 71.129,
+      "left": 71.094,
+      "right": 71.245
+    },
+    {
+      "lon": -122.4188763,
+      "lat": 37.8020407,
+      "distanceM": 87.774,
+      "center": 71.034,
+      "left": 71.03,
+      "right": 71.111
+    },
+    {
+      "lon": -122.4188724,
+      "lat": 37.802041,
+      "distanceM": 88.119,
+      "center": 70.971,
+      "left": 71.027,
+      "right": 70.964
+    },
+    {
+      "lon": -122.4188668,
+      "lat": 37.8020421,
+      "distanceM": 88.627,
+      "center": 70.878,
+      "left": 70.942,
+      "right": 70.844
+    },
+    {
+      "lon": -122.4188602,
+      "lat": 37.8020435,
+      "distanceM": 89.229,
+      "center": 70.765,
+      "left": 70.82,
+      "right": 70.731
+    },
+    {
+      "lon": -122.4188528,
+      "lat": 37.8020455,
+      "distanceM": 89.917,
+      "center": 70.632,
+      "left": 70.709,
+      "right": 70.598
+    },
+    {
+      "lon": -122.4188458,
+      "lat": 37.8020486,
+      "distanceM": 90.623,
+      "center": 70.49,
+      "left": 70.618,
+      "right": 70.439
+    },
+    {
+      "lon": -122.4188386,
+      "lat": 37.8020531,
+      "distanceM": 91.43,
+      "center": 70.323,
+      "left": 70.501,
+      "right": 70.267
+    },
+    {
+      "lon": -122.4188316,
+      "lat": 37.8020589,
+      "distanceM": 92.322,
+      "center": 70.127,
+      "left": 70.405,
+      "right": 70.051
+    },
+    {
+      "lon": -122.4188263,
+      "lat": 37.8020663,
+      "distanceM": 93.266,
+      "center": 69.936,
+      "left": 70.308,
+      "right": 69.838
+    },
+    {
+      "lon": -122.4188216,
+      "lat": 37.8020739,
+      "distanceM": 94.206,
+      "center": 69.735,
+      "left": 70.188,
+      "right": 69.649
+    },
+    {
+      "lon": -122.4188161,
+      "lat": 37.8020855,
+      "distanceM": 95.582,
+      "center": 69.445,
+      "left": 69.916,
+      "right": 69.375
+    },
+    {
+      "lon": -122.4187888,
+      "lat": 37.8021433,
+      "distanceM": 102.433,
+      "center": 68.365,
+      "left": 69.343,
+      "right": 68.087
+    },
+    {
+      "lon": -122.4187851,
+      "lat": 37.8021517,
+      "distanceM": 103.42,
+      "center": 68.222,
+      "left": 69.284,
+      "right": 67.924
+    },
+    {
+      "lon": -122.4187809,
+      "lat": 37.8021592,
+      "distanceM": 104.331,
+      "center": 68.138,
+      "left": 69.105,
+      "right": 67.821
+    },
+    {
+      "lon": -122.4187736,
+      "lat": 37.8021671,
+      "distanceM": 105.419,
+      "center": 67.903,
+      "left": 68.743,
+      "right": 67.696
+    },
+    {
+      "lon": -122.4187644,
+      "lat": 37.8021729,
+      "distanceM": 106.453,
+      "center": 67.702,
+      "left": 68.437,
+      "right": 67.567
+    },
+    {
+      "lon": -122.418756,
+      "lat": 37.8021766,
+      "distanceM": 107.3,
+      "center": 67.509,
+      "left": 68.119,
+      "right": 67.47
+    },
+    {
+      "lon": -122.4187463,
+      "lat": 37.802179,
+      "distanceM": 108.194,
+      "center": 67.336,
+      "left": 67.795,
+      "right": 67.345
+    },
+    {
+      "lon": -122.4187367,
+      "lat": 37.8021804,
+      "distanceM": 109.054,
+      "center": 67.177,
+      "left": 67.447,
+      "right": 67.206
+    },
+    {
+      "lon": -122.4187265,
+      "lat": 37.802181,
+      "distanceM": 109.955,
+      "center": 67.021,
+      "left": 67.153,
+      "right": 67.057
+    },
+    {
+      "lon": -122.4187166,
+      "lat": 37.8021805,
+      "distanceM": 110.828,
+      "center": 66.87,
+      "left": 66.941,
+      "right": 66.911
+    },
+    {
+      "lon": -122.418707,
+      "lat": 37.8021794,
+      "distanceM": 111.683,
+      "center": 66.73,
+      "left": 66.791,
+      "right": 66.747
+    },
+    {
+      "lon": -122.4187018,
+      "lat": 37.8021787,
+      "distanceM": 112.147,
+      "center": 66.655,
+      "left": 66.716,
+      "right": 66.675
+    },
+    {
+      "lon": -122.4186958,
+      "lat": 37.8021774,
+      "distanceM": 112.695,
+      "center": 66.569,
+      "left": 66.616,
+      "right": 66.605
+    },
+    {
+      "lon": -122.4186864,
+      "lat": 37.8021744,
+      "distanceM": 113.587,
+      "center": 66.422,
+      "left": 66.47,
+      "right": 66.441
+    },
+    {
+      "lon": -122.4186784,
+      "lat": 37.8021714,
+      "distanceM": 114.366,
+      "center": 66.287,
+      "left": 66.301,
+      "right": 66.338
+    },
+    {
+      "lon": -122.4186705,
+      "lat": 37.8021665,
+      "distanceM": 115.249,
+      "center": 66.131,
+      "left": 66.116,
+      "right": 66.225
+    },
+    {
+      "lon": -122.4186629,
+      "lat": 37.8021618,
+      "distanceM": 116.098,
+      "center": 65.972,
+      "left": 65.96,
+      "right": 66.074
+    },
+    {
+      "lon": -122.4186559,
+      "lat": 37.8021564,
+      "distanceM": 116.958,
+      "center": 65.805,
+      "left": 65.785,
+      "right": 65.946
+    },
+    {
+      "lon": -122.418651,
+      "lat": 37.8021525,
+      "distanceM": 117.569,
+      "center": 65.681,
+      "left": 65.642,
+      "right": 65.858
+    },
+    {
+      "lon": -122.4185996,
+      "lat": 37.8021026,
+      "distanceM": 124.722,
+      "center": 64.237,
+      "left": 64.129,
+      "right": 64.377
+    },
+    {
+      "lon": -122.4185934,
+      "lat": 37.8020976,
+      "distanceM": 125.501,
+      "center": 64.091,
+      "left": 64.019,
+      "right": 64.222
+    },
+    {
+      "lon": -122.4185861,
+      "lat": 37.8020929,
+      "distanceM": 126.329,
+      "center": 63.931,
+      "left": 63.879,
+      "right": 64.161
+    },
+    {
+      "lon": -122.4185785,
+      "lat": 37.8020891,
+      "distanceM": 127.12,
+      "center": 63.785,
+      "left": 63.732,
+      "right": 64.027
+    },
+    {
+      "lon": -122.4185702,
+      "lat": 37.8020857,
+      "distanceM": 127.942,
+      "center": 63.63,
+      "left": 63.563,
+      "right": 63.925
+    },
+    {
+      "lon": -122.4185613,
+      "lat": 37.8020831,
+      "distanceM": 128.778,
+      "center": 63.481,
+      "left": 63.414,
+      "right": 63.74
+    },
+    {
+      "lon": -122.418553,
+      "lat": 37.8020814,
+      "distanceM": 129.533,
+      "center": 63.358,
+      "left": 63.292,
+      "right": 63.57
+    },
+    {
+      "lon": -122.418543,
+      "lat": 37.8020804,
+      "distanceM": 130.42,
+      "center": 63.205,
+      "left": 63.185,
+      "right": 63.368
+    },
+    {
+      "lon": -122.4185339,
+      "lat": 37.8020819,
+      "distanceM": 131.239,
+      "center": 63.059,
+      "left": 63.105,
+      "right": 63.147
+    },
+    {
+      "lon": -122.4185263,
+      "lat": 37.802084,
+      "distanceM": 131.947,
+      "center": 62.933,
+      "left": 62.995,
+      "right": 63.002
+    },
+    {
+      "lon": -122.4185182,
+      "lat": 37.8020869,
+      "distanceM": 132.73,
+      "center": 62.79,
+      "left": 62.855,
+      "right": 62.857
+    },
+    {
+      "lon": -122.4185101,
+      "lat": 37.8020904,
+      "distanceM": 133.542,
+      "center": 62.65,
+      "left": 62.746,
+      "right": 62.695
+    },
+    {
+      "lon": -122.4185035,
+      "lat": 37.8020954,
+      "distanceM": 134.346,
+      "center": 62.508,
+      "left": 62.661,
+      "right": 62.534
+    },
+    {
+      "lon": -122.4184977,
+      "lat": 37.8021011,
+      "distanceM": 135.159,
+      "center": 62.365,
+      "left": 62.516,
+      "right": 62.396
+    },
+    {
+      "lon": -122.4184924,
+      "lat": 37.8021063,
+      "distanceM": 135.901,
+      "center": 62.235,
+      "left": 62.342,
+      "right": 62.277
+    },
+    {
+      "lon": -122.4184882,
+      "lat": 37.8021117,
+      "distanceM": 136.606,
+      "center": 62.113,
+      "left": 62.196,
+      "right": 62.137
+    },
+    {
+      "lon": -122.4184841,
+      "lat": 37.8021183,
+      "distanceM": 137.422,
+      "center": 61.96,
+      "left": 62.073,
+      "right": 61.965
+    },
+    {
+      "lon": -122.4184748,
+      "lat": 37.8021395,
+      "distanceM": 139.914,
+      "center": 61.471,
+      "left": 61.657,
+      "right": 61.453
+    },
+    {
+      "lon": -122.4184559,
+      "lat": 37.8021832,
+      "distanceM": 145.042,
+      "center": 60.562,
+      "left": 61.398,
+      "right": 60.427
+    },
+    {
+      "lon": -122.4184519,
+      "lat": 37.8021913,
+      "distanceM": 146.008,
+      "center": 60.429,
+      "left": 61.402,
+      "right": 60.287
+    },
+    {
+      "lon": -122.4184477,
+      "lat": 37.802197,
+      "distanceM": 146.74,
+      "center": 60.297,
+      "left": 61.216,
+      "right": 60.182
+    },
+    {
+      "lon": -122.4184428,
+      "lat": 37.8022035,
+      "distanceM": 147.581,
+      "center": 60.174,
+      "left": 61.0,
+      "right": 60.061
+    },
+    {
+      "lon": -122.4184369,
+      "lat": 37.8022084,
+      "distanceM": 148.333,
+      "center": 60.045,
+      "left": 60.672,
+      "right": 59.99
+    },
+    {
+      "lon": -122.4184299,
+      "lat": 37.8022125,
+      "distanceM": 149.099,
+      "center": 59.922,
+      "left": 60.353,
+      "right": 59.905
+    },
+    {
+      "lon": -122.4184207,
+      "lat": 37.8022165,
+      "distanceM": 150.023,
+      "center": 59.786,
+      "left": 60.031,
+      "right": 59.799
+    },
+    {
+      "lon": -122.4184103,
+      "lat": 37.8022186,
+      "distanceM": 150.968,
+      "center": 59.632,
+      "left": 59.743,
+      "right": 59.676
+    },
+    {
+      "lon": -122.4183992,
+      "lat": 37.8022204,
+      "distanceM": 151.966,
+      "center": 59.466,
+      "left": 59.526,
+      "right": 59.514
+    },
+    {
+      "lon": -122.4183888,
+      "lat": 37.8022204,
+      "distanceM": 152.882,
+      "center": 59.314,
+      "left": 59.34,
+      "right": 59.383
+    },
+    {
+      "lon": -122.4183789,
+      "lat": 37.8022199,
+      "distanceM": 153.756,
+      "center": 59.172,
+      "left": 59.194,
+      "right": 59.23
+    },
+    {
+      "lon": -122.4183694,
+      "lat": 37.8022186,
+      "distanceM": 154.605,
+      "center": 59.035,
+      "left": 59.041,
+      "right": 59.108
+    },
+    {
+      "lon": -122.4183597,
+      "lat": 37.8022159,
+      "distanceM": 155.51,
+      "center": 58.883,
+      "left": 58.875,
+      "right": 58.972
+    },
+    {
+      "lon": -122.4183511,
+      "lat": 37.8022126,
+      "distanceM": 156.351,
+      "center": 58.734,
+      "left": 58.706,
+      "right": 58.842
+    },
+    {
+      "lon": -122.4183425,
+      "lat": 37.8022086,
+      "distanceM": 157.229,
+      "center": 58.567,
+      "left": 58.502,
+      "right": 58.709
+    },
+    {
+      "lon": -122.4183347,
+      "lat": 37.8022033,
+      "distanceM": 158.134,
+      "center": 58.392,
+      "left": 58.285,
+      "right": 58.583
+    },
+    {
+      "lon": -122.4183285,
+      "lat": 37.802198,
+      "distanceM": 158.936,
+      "center": 58.235,
+      "left": 58.114,
+      "right": 58.46
+    },
+    {
+      "lon": -122.4182722,
+      "lat": 37.8021442,
+      "distanceM": 166.698,
+      "center": 56.778,
+      "left": 56.588,
+      "right": 57.254
+    },
+    {
+      "lon": -122.4182662,
+      "lat": 37.8021392,
+      "distanceM": 167.464,
+      "center": 56.635,
+      "left": 56.476,
+      "right": 57.126
+    },
+    {
+      "lon": -122.4182589,
+      "lat": 37.8021345,
+      "distanceM": 168.292,
+      "center": 56.481,
+      "left": 56.338,
+      "right": 56.941
+    },
+    {
+      "lon": -122.4182513,
+      "lat": 37.8021307,
+      "distanceM": 169.083,
+      "center": 56.326,
+      "left": 56.203,
+      "right": 56.774
+    },
+    {
+      "lon": -122.418243,
+      "lat": 37.8021273,
+      "distanceM": 169.906,
+      "center": 56.174,
+      "left": 56.055,
+      "right": 56.529
+    },
+    {
+      "lon": -122.4182341,
+      "lat": 37.8021246,
+      "distanceM": 170.745,
+      "center": 56.02,
+      "left": 55.899,
+      "right": 56.314
+    },
+    {
+      "lon": -122.4182258,
+      "lat": 37.802123,
+      "distanceM": 171.497,
+      "center": 55.877,
+      "left": 55.764,
+      "right": 56.158
+    },
+    {
+      "lon": -122.4182158,
+      "lat": 37.802122,
+      "distanceM": 172.385,
+      "center": 55.704,
+      "left": 55.592,
+      "right": 55.962
+    },
+    {
+      "lon": -122.4182067,
+      "lat": 37.8021222,
+      "distanceM": 173.187,
+      "center": 55.545,
+      "left": 55.474,
+      "right": 55.739
+    },
+    {
+      "lon": -122.4181976,
+      "lat": 37.8021238,
+      "distanceM": 174.007,
+      "center": 55.384,
+      "left": 55.366,
+      "right": 55.514
+    },
+    {
+      "lon": -122.4181887,
+      "lat": 37.8021267,
+      "distanceM": 174.855,
+      "center": 55.218,
+      "left": 55.236,
+      "right": 55.316
+    },
+    {
+      "lon": -122.4181806,
+      "lat": 37.8021302,
+      "distanceM": 175.667,
+      "center": 55.062,
+      "left": 55.107,
+      "right": 55.128
+    },
+    {
+      "lon": -122.4181731,
+      "lat": 37.8021349,
+      "distanceM": 176.509,
+      "center": 54.902,
+      "left": 55.009,
+      "right": 54.948
+    },
+    {
+      "lon": -122.4181664,
+      "lat": 37.8021419,
+      "distanceM": 177.484,
+      "center": 54.713,
+      "left": 54.918,
+      "right": 54.725
+    },
+    {
+      "lon": -122.4181304,
+      "lat": 37.8021921,
+      "distanceM": 183.895,
+      "center": 53.563,
+      "left": 53.865,
+      "right": 53.516
+    },
+    {
+      "lon": -122.4181229,
+      "lat": 37.8021999,
+      "distanceM": 184.984,
+      "center": 53.424,
+      "left": 53.61,
+      "right": 53.411
+    },
+    {
+      "lon": -122.4181136,
+      "lat": 37.8022062,
+      "distanceM": 186.061,
+      "center": 53.305,
+      "left": 53.34,
+      "right": 53.321
+    },
+    {
+      "lon": -122.4181037,
+      "lat": 37.8022102,
+      "distanceM": 187.039,
+      "center": 53.207,
+      "left": 53.161,
+      "right": 53.253
+    },
+    {
+      "lon": -122.4180923,
+      "lat": 37.802213,
+      "distanceM": 188.09,
+      "center": 53.135,
+      "left": 53.061,
+      "right": 53.19
+    },
+    {
+      "lon": -122.4180781,
+      "lat": 37.8022146,
+      "distanceM": 189.353,
+      "center": 53.108,
+      "left": 53.039,
+      "right": 53.14
+    },
+    {
+      "lon": -122.4180519,
+      "lat": 37.8022167,
+      "distanceM": 191.672,
+      "center": 53.093,
+      "left": 53.051,
+      "right": 53.102
+    },
+    {
+      "lon": -122.4180215,
+      "lat": 37.8022181,
+      "distanceM": 194.354,
+      "center": 53.069,
+      "left": 53.048,
+      "right": 53.074
+    },
+    {
+      "lon": -122.418007,
+      "lat": 37.8022186,
+      "distanceM": 195.632,
+      "center": 53.061,
+      "left": 53.042,
+      "right": 53.067
+    }
+  ],
+  "buildings": [
+    {
+      "uid": "way/262548808",
+      "name": null,
+      "address": "1016;1018 Lombard Street",
+      "centroid": [
+        -122.41848340631748,
+        37.802384650345196
+      ],
+      "sourceTag": null,
+      "sourceLevels": null,
+      "centerGround": 64.777,
+      "minGround": 64.4,
+      "maxGround": 65.13,
+      "sampleCount": 131,
+      "class1ZP50P80P95Max": [
+        73.4,
+        74.09,
+        74.24,
+        75.02
+      ],
+      "heightCandidate": 9.31
+    },
+    {
+      "uid": "way/262548809",
+      "name": null,
+      "address": "1010 Lombard Street",
+      "centroid": [
+        -122.41834308355482,
+        37.80238987648104
+      ],
+      "sourceTag": "8",
+      "sourceLevels": null,
+      "centerGround": 62.68,
+      "minGround": 58.12,
+      "maxGround": 64.19,
+      "sampleCount": 151,
+      "class1ZP50P80P95Max": [
+        69.27,
+        71.81,
+        72.02,
+        72.25
+      ],
+      "heightCandidate": 9.13
+    },
+    {
+      "uid": "way/262548810",
+      "name": null,
+      "address": "1028;1030 Lombard Street",
+      "centroid": [
+        -122.41858277058252,
+        37.80235810768074
+      ],
+      "sourceTag": "9",
+      "sourceLevels": null,
+      "centerGround": 65.507,
+      "minGround": 62.66,
+      "maxGround": 66.36,
+      "sampleCount": 161,
+      "class1ZP50P80P95Max": [
+        72.49,
+        74.93,
+        76.69,
+        78.32
+      ],
+      "heightCandidate": 9.42
+    },
+    {
+      "uid": "way/262548811",
+      "name": null,
+      "address": "1040 Lombard Street",
+      "centroid": [
+        -122.41869936329766,
+        37.80230913754968
+      ],
+      "sourceTag": "12",
+      "sourceLevels": null,
+      "centerGround": 66.975,
+      "minGround": 65.71,
+      "maxGround": 69.36,
+      "sampleCount": 187,
+      "class1ZP50P80P95Max": [
+        76.62,
+        79.32,
+        81.51,
+        82.41
+      ],
+      "heightCandidate": 12.34
+    },
+    {
+      "uid": "way/262548812",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.4182908219407,
+        37.80259953874536
+      ],
+      "sourceTag": null,
+      "sourceLevels": null,
+      "centerGround": 61.416,
+      "minGround": 60.13,
+      "maxGround": 62.44,
+      "sampleCount": 43,
+      "class1ZP50P80P95Max": [
+        66.98,
+        68.85,
+        69.58,
+        71.52
+      ],
+      "heightCandidate": 7.43
+    },
+    {
+      "uid": "way/262548813",
+      "name": null,
+      "address": "2335 Leavenworth Street",
+      "centroid": [
+        -122.4183630945987,
+        37.80268125038653
+      ],
+      "sourceTag": "10",
+      "sourceLevels": null,
+      "centerGround": 59.079,
+      "minGround": 53.91,
+      "maxGround": 60.21,
+      "sampleCount": 143,
+      "class1ZP50P80P95Max": [
+        65.92,
+        69.29,
+        69.48,
+        69.58
+      ],
+      "heightCandidate": 10.21
+    },
+    {
+      "uid": "way/262548814",
+      "name": null,
+      "address": "4 Montclair Terrace",
+      "centroid": [
+        -122.41881744495211,
+        37.80230056756335
+      ],
+      "sourceTag": "12",
+      "sourceLevels": null,
+      "centerGround": 70.583,
+      "minGround": 68.4,
+      "maxGround": 70.93,
+      "sampleCount": 171,
+      "class1ZP50P80P95Max": [
+        80.1,
+        81.31,
+        81.5,
+        82.67
+      ],
+      "heightCandidate": 10.73
+    },
+    {
+      "uid": "way/262548815",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41822506254701,
+        37.80248966801299
+      ],
+      "sourceTag": "11",
+      "sourceLevels": null,
+      "centerGround": 57.884,
+      "minGround": 52.61,
+      "maxGround": 62.18,
+      "sampleCount": 183,
+      "class1ZP50P80P95Max": [
+        67.21,
+        70.26,
+        71.53,
+        73.66
+      ],
+      "heightCandidate": 12.38
+    },
+    {
+      "uid": "way/262550696",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41864035646147,
+        37.80289776823567
+      ],
+      "sourceTag": "11",
+      "sourceLevels": null,
+      "centerGround": 54.426,
+      "minGround": 51.59,
+      "maxGround": 59.48,
+      "sampleCount": 311,
+      "class1ZP50P80P95Max": [
+        64.3,
+        68.52,
+        71.16,
+        73.72
+      ],
+      "heightCandidate": 14.09
+    },
+    {
+      "uid": "way/262550697",
+      "name": null,
+      "address": "45 Montclair Terrace",
+      "centroid": [
+        -122.41917839419622,
+        37.802634423375956
+      ],
+      "sourceTag": "10",
+      "sourceLevels": null,
+      "centerGround": 71.379,
+      "minGround": 67.44,
+      "maxGround": 74.07,
+      "sampleCount": 187,
+      "class1ZP50P80P95Max": [
+        78.29,
+        81.79,
+        89.28,
+        94.75
+      ],
+      "heightCandidate": 10.41
+    },
+    {
+      "uid": "way/262550698",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.4194973696382,
+        37.80249287437274
+      ],
+      "sourceTag": null,
+      "sourceLevels": null,
+      "centerGround": 78.911,
+      "minGround": 76.21,
+      "maxGround": 79.66,
+      "sampleCount": 224,
+      "class1ZP50P80P95Max": [
+        88.24,
+        90.07,
+        91.54,
+        94.29
+      ],
+      "heightCandidate": 11.16
+    },
+    {
+      "uid": "way/262550699",
+      "name": null,
+      "address": "2310 Hyde Street",
+      "centroid": [
+        -122.4194203198413,
+        37.802209616149234
+      ],
+      "sourceTag": "14",
+      "sourceLevels": null,
+      "centerGround": 83.162,
+      "minGround": 80.11,
+      "maxGround": 85.62,
+      "sampleCount": 430,
+      "class1ZP50P80P95Max": [
+        94.87,
+        96.66,
+        97.0,
+        100.27
+      ],
+      "heightCandidate": 13.5
+    },
+    {
+      "uid": "way/262550700",
+      "name": null,
+      "address": "65 Montclair Terrace",
+      "centroid": [
+        -122.4191839813362,
+        37.80286868538292
+      ],
+      "sourceTag": "12",
+      "sourceLevels": null,
+      "centerGround": 65.884,
+      "minGround": 60.87,
+      "maxGround": 70.88,
+      "sampleCount": 185,
+      "class1ZP50P80P95Max": [
+        72.01,
+        76.88,
+        77.64,
+        78.31
+      ],
+      "heightCandidate": 11.0
+    },
+    {
+      "uid": "way/262550701",
+      "name": null,
+      "address": "2390 Hyde Street",
+      "centroid": [
+        -122.41956604753047,
+        37.80277446312457
+      ],
+      "sourceTag": "12",
+      "sourceLevels": null,
+      "centerGround": 72.574,
+      "minGround": 68.24,
+      "maxGround": 74.32,
+      "sampleCount": 329,
+      "class1ZP50P80P95Max": [
+        81.17,
+        84.77,
+        86.73,
+        87.74
+      ],
+      "heightCandidate": 12.2
+    },
+    {
+      "uid": "way/262550702",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41908475823995,
+        37.80226413138265
+      ],
+      "sourceTag": null,
+      "sourceLevels": null,
+      "centerGround": 74.633,
+      "minGround": 72.56,
+      "maxGround": 78.64,
+      "sampleCount": 241,
+      "class1ZP50P80P95Max": [
+        84.46,
+        87.41,
+        87.77,
+        99.22
+      ],
+      "heightCandidate": 12.78
+    },
+    {
+      "uid": "way/262550703",
+      "name": null,
+      "address": "2320;2322 Hyde Street",
+      "centroid": [
+        -122.4194716467677,
+        37.80236781483971
+      ],
+      "sourceTag": "13",
+      "sourceLevels": null,
+      "centerGround": 80.469,
+      "minGround": 79.34,
+      "maxGround": 82.04,
+      "sampleCount": 172,
+      "class1ZP50P80P95Max": [
+        90.38,
+        92.85,
+        94.16,
+        96.44
+      ],
+      "heightCandidate": 12.38
+    },
+    {
+      "uid": "way/262550704",
+      "name": null,
+      "address": "66 Montclair Terrace",
+      "centroid": [
+        -122.41885975863089,
+        37.802900444783475
+      ],
+      "sourceTag": "5",
+      "sourceLevels": null,
+      "centerGround": 62.958,
+      "minGround": 54.67,
+      "maxGround": 64.32,
+      "sampleCount": 175,
+      "class1ZP50P80P95Max": [
+        65.32,
+        67.04,
+        68.49,
+        71.8
+      ],
+      "heightCandidate": 4.09
+    },
+    {
+      "uid": "way/262550705",
+      "name": null,
+      "address": "2347 Leavenworth Street",
+      "centroid": [
+        -122.41837879063755,
+        37.80282916661951
+      ],
+      "sourceTag": "14",
+      "sourceLevels": null,
+      "centerGround": 51.288,
+      "minGround": 48.23,
+      "maxGround": 57.04,
+      "sampleCount": 103,
+      "class1ZP50P80P95Max": [
+        61.81,
+        65.07,
+        65.78,
+        73.09
+      ],
+      "heightCandidate": 13.78
+    },
+    {
+      "uid": "way/262550706",
+      "name": null,
+      "address": "50 Montclair Terrace",
+      "centroid": [
+        -122.41883606991317,
+        37.802805068959835
+      ],
+      "sourceTag": "9",
+      "sourceLevels": null,
+      "centerGround": 62.108,
+      "minGround": 58.9,
+      "maxGround": 65.37,
+      "sampleCount": 139,
+      "class1ZP50P80P95Max": [
+        68.93,
+        71.61,
+        71.81,
+        75.06
+      ],
+      "heightCandidate": 9.5
+    },
+    {
+      "uid": "way/262550707",
+      "name": null,
+      "address": "25 Montclair Terrace",
+      "centroid": [
+        -122.41913374086839,
+        37.80240718656654
+      ],
+      "sourceTag": "12",
+      "sourceLevels": null,
+      "centerGround": 73.973,
+      "minGround": 71.76,
+      "maxGround": 76.08,
+      "sampleCount": 107,
+      "class1ZP50P80P95Max": [
+        82.56,
+        85.03,
+        86.87,
+        87.15
+      ],
+      "heightCandidate": 11.05
+    },
+    {
+      "uid": "way/262550708",
+      "name": null,
+      "address": "44 Montclair Terrace",
+      "centroid": [
+        -122.41881220064785,
+        37.802713258575245
+      ],
+      "sourceTag": "9",
+      "sourceLevels": null,
+      "centerGround": 64.065,
+      "minGround": 60.94,
+      "maxGround": 65.9,
+      "sampleCount": 136,
+      "class1ZP50P80P95Max": [
+        70.83,
+        73.66,
+        74.35,
+        76.86
+      ],
+      "heightCandidate": 9.6
+    },
+    {
+      "uid": "way/262550709",
+      "name": null,
+      "address": "40 Montclair Terrace",
+      "centroid": [
+        -122.41880233632723,
+        37.80262210423925
+      ],
+      "sourceTag": "8",
+      "sourceLevels": null,
+      "centerGround": 65.583,
+      "minGround": 62.44,
+      "maxGround": 67.51,
+      "sampleCount": 107,
+      "class1ZP50P80P95Max": [
+        73.67,
+        76.77,
+        76.88,
+        77.85
+      ],
+      "heightCandidate": 11.19
+    },
+    {
+      "uid": "way/262550710",
+      "name": null,
+      "address": "2341 Leavenworth Street",
+      "centroid": [
+        -122.41832736202562,
+        37.80275971165001
+      ],
+      "sourceTag": "8",
+      "sourceLevels": null,
+      "centerGround": 56.452,
+      "minGround": 49.85,
+      "maxGround": 59.81,
+      "sampleCount": 153,
+      "class1ZP50P80P95Max": [
+        62.27,
+        65.82,
+        69.45,
+        71.2
+      ],
+      "heightCandidate": 9.37
+    },
+    {
+      "uid": "way/262550711",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41952283093555,
+        37.80261747172226
+      ],
+      "sourceTag": null,
+      "sourceLevels": null,
+      "centerGround": 75.42,
+      "minGround": 73.82,
+      "maxGround": 76.86,
+      "sampleCount": 212,
+      "class1ZP50P80P95Max": [
+        84.52,
+        87.54,
+        88.35,
+        89.03
+      ],
+      "heightCandidate": 12.12
+    },
+    {
+      "uid": "way/262550712",
+      "name": null,
+      "address": "2355 Leavenworth Street",
+      "centroid": [
+        -122.4184078448908,
+        37.80294618703494
+      ],
+      "sourceTag": "24",
+      "sourceLevels": null,
+      "centerGround": 46.957,
+      "minGround": 45.12,
+      "maxGround": 55.48,
+      "sampleCount": 623,
+      "class1ZP50P80P95Max": [
+        67.2,
+        72.18,
+        74.0,
+        75.42
+      ],
+      "heightCandidate": 25.22
+    },
+    {
+      "uid": "way/262552504",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41818992640064,
+        37.801425960660225
+      ],
+      "sourceTag": "9",
+      "sourceLevels": null,
+      "centerGround": 67.142,
+      "minGround": 63.94,
+      "maxGround": 70.61,
+      "sampleCount": 82,
+      "class1ZP50P80P95Max": [
+        74.74,
+        75.96,
+        76.7,
+        76.99
+      ],
+      "heightCandidate": 8.82
+    },
+    {
+      "uid": "way/262552505",
+      "name": null,
+      "address": "11 Lurmont Terrace",
+      "centroid": [
+        -122.41831427183635,
+        37.80157642967948
+      ],
+      "sourceTag": "7",
+      "sourceLevels": null,
+      "centerGround": 60.949,
+      "minGround": 58.04,
+      "maxGround": 65.02,
+      "sampleCount": 131,
+      "class1ZP50P80P95Max": [
+        67.92,
+        71.92,
+        74.72,
+        76.25
+      ],
+      "heightCandidate": 10.97
+    },
+    {
+      "uid": "way/262552506",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41939550322958,
+        37.801873526962744
+      ],
+      "sourceTag": null,
+      "sourceLevels": null,
+      "centerGround": 84.877,
+      "minGround": 81.76,
+      "maxGround": 86.72,
+      "sampleCount": 321,
+      "class1ZP50P80P95Max": [
+        95.54,
+        99.41,
+        110.33,
+        112.69
+      ],
+      "heightCandidate": 14.53
+    },
+    {
+      "uid": "way/262552507",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41815811444013,
+        37.80133942525075
+      ],
+      "sourceTag": "4",
+      "sourceLevels": null,
+      "centerGround": 69.445,
+      "minGround": 67.98,
+      "maxGround": 70.22,
+      "sampleCount": 16,
+      "class1ZP50P80P95Max": [
+        72.02,
+        74.76,
+        75.61,
+        75.63
+      ],
+      "heightCandidate": 5.31
+    },
+    {
+      "uid": "way/262552508",
+      "name": null,
+      "address": "1132;1134 Greenwich Street",
+      "centroid": [
+        -122.41842107930056,
+        37.80139593985839
+      ],
+      "sourceTag": null,
+      "sourceLevels": null,
+      "centerGround": 70.833,
+      "minGround": 65.38,
+      "maxGround": 76.72,
+      "sampleCount": 172,
+      "class1ZP50P80P95Max": [
+        84.39,
+        86.31,
+        86.94,
+        95.39
+      ],
+      "heightCandidate": 15.47
+    },
+    {
+      "uid": "way/262552510",
+      "name": null,
+      "address": "1079 Lombard Street",
+      "centroid": [
+        -122.41918968753357,
+        37.80186256971727
+      ],
+      "sourceTag": null,
+      "sourceLevels": "2",
+      "centerGround": 79.74,
+      "minGround": 76.48,
+      "maxGround": 82.45,
+      "sampleCount": 358,
+      "class1ZP50P80P95Max": [
+        87.36,
+        89.98,
+        90.31,
+        92.21
+      ],
+      "heightCandidate": 10.24
+    },
+    {
+      "uid": "way/262552512",
+      "name": null,
+      "address": "1120;1122;1124;1126;1128 Greenwich Street",
+      "centroid": [
+        -122.41829404942655,
+        37.801381968026995
+      ],
+      "sourceTag": "14",
+      "sourceLevels": null,
+      "centerGround": 72.405,
+      "minGround": 67.22,
+      "maxGround": 74.64,
+      "sampleCount": 186,
+      "class1ZP50P80P95Max": [
+        82.28,
+        84.54,
+        86.45,
+        92.22
+      ],
+      "heightCandidate": 12.13
+    },
+    {
+      "uid": "way/262552515",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41901695612236,
+        37.80132290080443
+      ],
+      "sourceTag": "11",
+      "sourceLevels": null,
+      "centerGround": 81.661,
+      "minGround": 78.0,
+      "maxGround": 84.86,
+      "sampleCount": 212,
+      "class1ZP50P80P95Max": [
+        91.92,
+        93.32,
+        94.37,
+        94.69
+      ],
+      "heightCandidate": 11.66
+    },
+    {
+      "uid": "way/262552517",
+      "name": null,
+      "address": "1182;1184;1186;1188 Greenwich Street",
+      "centroid": [
+        -122.41918915861733,
+        37.80126215174795
+      ],
+      "sourceTag": "14",
+      "sourceLevels": null,
+      "centerGround": 84.889,
+      "minGround": 82.92,
+      "maxGround": 88.19,
+      "sampleCount": 194,
+      "class1ZP50P80P95Max": [
+        95.91,
+        99.56,
+        104.0,
+        118.38
+      ],
+      "heightCandidate": 14.67
+    },
+    {
+      "uid": "way/262552519",
+      "name": null,
+      "address": "1055;1057 Lombard Street",
+      "centroid": [
+        -122.41882917920246,
+        37.80192527123878
+      ],
+      "sourceTag": "11",
+      "sourceLevels": null,
+      "centerGround": 67.942,
+      "minGround": 64.36,
+      "maxGround": 72.17,
+      "sampleCount": 197,
+      "class1ZP50P80P95Max": [
+        77.3,
+        79.49,
+        80.28,
+        89.76
+      ],
+      "heightCandidate": 11.55
+    },
+    {
+      "uid": "way/262552522",
+      "name": null,
+      "address": "2200;2202;2204;2206;2208;2210 Hyde Street",
+      "centroid": [
+        -122.41930270508743,
+        37.80125271390871
+      ],
+      "sourceTag": "15",
+      "sourceLevels": null,
+      "centerGround": 89.573,
+      "minGround": 85.9,
+      "maxGround": 90.46,
+      "sampleCount": 231,
+      "class1ZP50P80P95Max": [
+        98.17,
+        102.96,
+        103.61,
+        107.04
+      ],
+      "heightCandidate": 13.39
+    },
+    {
+      "uid": "way/262552524",
+      "name": null,
+      "address": "2222 Hyde Street",
+      "centroid": [
+        -122.41928485137859,
+        37.80141334041692
+      ],
+      "sourceTag": "31",
+      "sourceLevels": null,
+      "centerGround": 88.383,
+      "minGround": 81.61,
+      "maxGround": 89.54,
+      "sampleCount": 580,
+      "class1ZP50P80P95Max": [
+        105.68,
+        115.46,
+        118.5,
+        121.1
+      ],
+      "heightCandidate": 27.08
+    },
+    {
+      "uid": "way/262552527",
+      "name": null,
+      "address": "1160 Greenwich Street",
+      "centroid": [
+        -122.41873975833926,
+        37.801412867165396
+      ],
+      "sourceTag": "16",
+      "sourceLevels": null,
+      "centerGround": 72.776,
+      "minGround": 68.69,
+      "maxGround": 77.27,
+      "sampleCount": 188,
+      "class1ZP50P80P95Max": [
+        87.54,
+        89.52,
+        91.01,
+        91.83
+      ],
+      "heightCandidate": 16.74
+    },
+    {
+      "uid": "way/262552529",
+      "name": null,
+      "address": "2250 Hyde Street",
+      "centroid": [
+        -122.41935849703366,
+        37.80175290151732
+      ],
+      "sourceTag": "27",
+      "sourceLevels": null,
+      "centerGround": 86.734,
+      "minGround": 81.41,
+      "maxGround": 87.48,
+      "sampleCount": 377,
+      "class1ZP50P80P95Max": [
+        103.42,
+        113.14,
+        120.78,
+        123.26
+      ],
+      "heightCandidate": 26.41
+    },
+    {
+      "uid": "way/262552531",
+      "name": null,
+      "address": "2215 Leavenworth Street",
+      "centroid": [
+        -122.41802621470434,
+        37.8015664221993
+      ],
+      "sourceTag": "10",
+      "sourceLevels": null,
+      "centerGround": 58.188,
+      "minGround": 0.0,
+      "maxGround": 60.82,
+      "sampleCount": 81,
+      "class1ZP50P80P95Max": [
+        67.55,
+        68.25,
+        68.8,
+        69.66
+      ],
+      "heightCandidate": 10.06
+    },
+    {
+      "uid": "way/262552532",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41893047047704,
+        37.801961569993225
+      ],
+      "sourceTag": null,
+      "sourceLevels": null,
+      "centerGround": 73.016,
+      "minGround": 70.37,
+      "maxGround": 75.05,
+      "sampleCount": 48,
+      "class1ZP50P80P95Max": [
+        78.96,
+        87.05,
+        89.41,
+        89.96
+      ],
+      "heightCandidate": 14.03
+    },
+    {
+      "uid": "way/262552534",
+      "name": null,
+      "address": "1150;1152;1154;1156 Greenwich Street",
+      "centroid": [
+        -122.41863331564544,
+        37.801404906527964
+      ],
+      "sourceTag": "16",
+      "sourceLevels": null,
+      "centerGround": 71.506,
+      "minGround": 67.01,
+      "maxGround": 77.36,
+      "sampleCount": 211,
+      "class1ZP50P80P95Max": [
+        85.7,
+        87.57,
+        88.91,
+        89.86
+      ],
+      "heightCandidate": 16.06
+    },
+    {
+      "uid": "way/262552536",
+      "name": null,
+      "address": "2223;2225;2227 Leavenworth Street",
+      "centroid": [
+        -122.41810062793505,
+        37.80162706629088
+      ],
+      "sourceTag": "11",
+      "sourceLevels": null,
+      "centerGround": 58.544,
+      "minGround": 56.3,
+      "maxGround": 60.53,
+      "sampleCount": 147,
+      "class1ZP50P80P95Max": [
+        66.87,
+        69.22,
+        69.4,
+        70.88
+      ],
+      "heightCandidate": 10.68
+    },
+    {
+      "uid": "way/262552538",
+      "name": null,
+      "address": "1071 Lombard Street",
+      "centroid": [
+        -122.41888355990048,
+        37.80169639268722
+      ],
+      "sourceTag": "8",
+      "sourceLevels": null,
+      "centerGround": 71.408,
+      "minGround": 69.56,
+      "maxGround": 73.35,
+      "sampleCount": 131,
+      "class1ZP50P80P95Max": [
+        78.83,
+        79.18,
+        86.96,
+        87.1
+      ],
+      "heightCandidate": 7.77
+    },
+    {
+      "uid": "way/262552539",
+      "name": null,
+      "address": "1033;1035;1037 Lombard Street",
+      "centroid": [
+        -122.41859566034462,
+        37.801979584506626
+      ],
+      "sourceTag": "11",
+      "sourceLevels": null,
+      "centerGround": 63.945,
+      "minGround": 61.35,
+      "maxGround": 66.39,
+      "sampleCount": 102,
+      "class1ZP50P80P95Max": [
+        74.07,
+        74.76,
+        76.55,
+        78.0
+      ],
+      "heightCandidate": 10.81
+    },
+    {
+      "uid": "way/262552541",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41812106743248,
+        37.80203003209775
+      ],
+      "sourceTag": "12",
+      "sourceLevels": null,
+      "centerGround": 53.414,
+      "minGround": 53.28,
+      "maxGround": 55.86,
+      "sampleCount": 165,
+      "class1ZP50P80P95Max": [
+        64.28,
+        65.85,
+        67.14,
+        68.59
+      ],
+      "heightCandidate": 12.43
+    },
+    {
+      "uid": "way/262552543",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41901242402223,
+        37.801894290350226
+      ],
+      "sourceTag": null,
+      "sourceLevels": null,
+      "centerGround": 74.835,
+      "minGround": 72.8,
+      "maxGround": 75.97,
+      "sampleCount": 81,
+      "class1ZP50P80P95Max": [
+        78.1,
+        84.64,
+        88.6,
+        89.65
+      ],
+      "heightCandidate": 9.8
+    },
+    {
+      "uid": "way/262552545",
+      "name": null,
+      "address": "2238 Hyde Street",
+      "centroid": [
+        -122.41930618308179,
+        37.801528527543326
+      ],
+      "sourceTag": "55",
+      "sourceLevels": null,
+      "centerGround": 87.977,
+      "minGround": 80.34,
+      "maxGround": 88.8,
+      "sampleCount": 329,
+      "class1ZP50P80P95Max": [
+        125.17,
+        137.01,
+        139.35,
+        141.88
+      ],
+      "heightCandidate": 49.03
+    },
+    {
+      "uid": "way/262552547",
+      "name": null,
+      "address": "1140;1142;1144;1146 Greenwich Street",
+      "centroid": [
+        -122.41852452407704,
+        37.8014049791133
+      ],
+      "sourceTag": "17",
+      "sourceLevels": null,
+      "centerGround": 70.044,
+      "minGround": 64.32,
+      "maxGround": 77.02,
+      "sampleCount": 253,
+      "class1ZP50P80P95Max": [
+        85.72,
+        87.8,
+        89.21,
+        89.46
+      ],
+      "heightCandidate": 17.76
+    },
+    {
+      "uid": "way/262552549",
+      "name": null,
+      "address": "1073 Lombard Street",
+      "centroid": [
+        -122.41898660096669,
+        37.8017490127894
+      ],
+      "sourceTag": "13",
+      "sourceLevels": null,
+      "centerGround": 74.414,
+      "minGround": 72.71,
+      "maxGround": 75.86,
+      "sampleCount": 142,
+      "class1ZP50P80P95Max": [
+        84.35,
+        87.12,
+        88.04,
+        90.16
+      ],
+      "heightCandidate": 12.71
+    },
+    {
+      "uid": "way/262552551",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41924538458996,
+        37.801647060675464
+      ],
+      "sourceTag": "35",
+      "sourceLevels": null,
+      "centerGround": 82.86,
+      "minGround": 76.62,
+      "maxGround": 88.21,
+      "sampleCount": 858,
+      "class1ZP50P80P95Max": [
+        106.02,
+        120.17,
+        131.49,
+        142.67
+      ],
+      "heightCandidate": 37.31
+    },
+    {
+      "uid": "way/262552553",
+      "name": null,
+      "address": "1025 Lombard Street",
+      "centroid": [
+        -122.41844834222701,
+        37.80197514460667
+      ],
+      "sourceTag": "13",
+      "sourceLevels": null,
+      "centerGround": 60.0,
+      "minGround": 56.52,
+      "maxGround": 63.62,
+      "sampleCount": 264,
+      "class1ZP50P80P95Max": [
+        69.62,
+        73.02,
+        74.52,
+        75.22
+      ],
+      "heightCandidate": 13.02
+    },
+    {
+      "uid": "way/262552555",
+      "name": null,
+      "address": "1168 Greenwich Street",
+      "centroid": [
+        -122.41883978449793,
+        37.80137609775043
+      ],
+      "sourceTag": "14",
+      "sourceLevels": null,
+      "centerGround": 76.028,
+      "minGround": 71.48,
+      "maxGround": 79.74,
+      "sampleCount": 234,
+      "class1ZP50P80P95Max": [
+        89.38,
+        90.69,
+        92.41,
+        94.56
+      ],
+      "heightCandidate": 14.66
+    },
+    {
+      "uid": "way/262552557",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41829467780846,
+        37.80202460593105
+      ],
+      "sourceTag": "12",
+      "sourceLevels": null,
+      "centerGround": 55.726,
+      "minGround": 54.25,
+      "maxGround": 59.91,
+      "sampleCount": 165,
+      "class1ZP50P80P95Max": [
+        65.15,
+        68.5,
+        68.65,
+        69.52
+      ],
+      "heightCandidate": 12.78
+    },
+    {
+      "uid": "way/262552559",
+      "name": null,
+      "address": "2201;2211 Leavenworth Street",
+      "centroid": [
+        -122.41800704282463,
+        37.80142936195414
+      ],
+      "sourceTag": "10",
+      "sourceLevels": null,
+      "centerGround": 61.045,
+      "minGround": 0.0,
+      "maxGround": 64.12,
+      "sampleCount": 179,
+      "class1ZP50P80P95Max": [
+        69.81,
+        71.13,
+        72.07,
+        72.95
+      ],
+      "heightCandidate": 10.08
+    },
+    {
+      "uid": "way/262552561",
+      "name": null,
+      "address": "1047;1049 Lombard Street",
+      "centroid": [
+        -122.41870141421745,
+        37.80194569669271
+      ],
+      "sourceTag": "10",
+      "sourceLevels": null,
+      "centerGround": 65.012,
+      "minGround": 61.73,
+      "maxGround": 69.05,
+      "sampleCount": 117,
+      "class1ZP50P80P95Max": [
+        75.04,
+        75.29,
+        76.57,
+        77.35
+      ],
+      "heightCandidate": 10.28
+    },
+    {
+      "uid": "way/262552563",
+      "name": null,
+      "address": "1172;1174;1176 Greenwich Street",
+      "centroid": [
+        -122.41892681006007,
+        37.801352354198244
+      ],
+      "sourceTag": "14",
+      "sourceLevels": null,
+      "centerGround": 78.315,
+      "minGround": 75.64,
+      "maxGround": 80.32,
+      "sampleCount": 130,
+      "class1ZP50P80P95Max": [
+        90.0,
+        92.29,
+        92.66,
+        93.53
+      ],
+      "heightCandidate": 13.98
+    },
+    {
+      "uid": "way/262554586",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41810351180882,
+        37.80175684090189
+      ],
+      "sourceTag": "9",
+      "sourceLevels": null,
+      "centerGround": 55.215,
+      "minGround": 54.98,
+      "maxGround": 56.31,
+      "sampleCount": 146,
+      "class1ZP50P80P95Max": [
+        61.28,
+        64.01,
+        64.75,
+        66.35
+      ],
+      "heightCandidate": 8.8
+    },
+    {
+      "uid": "way/262554587",
+      "name": null,
+      "address": "2239;2241;2243 Leavenworth Street",
+      "centroid": [
+        -122.41814747540086,
+        37.80191553226708
+      ],
+      "sourceTag": "12",
+      "sourceLevels": null,
+      "centerGround": 53.961,
+      "minGround": 53.77,
+      "maxGround": 54.5,
+      "sampleCount": 173,
+      "class1ZP50P80P95Max": [
+        62.56,
+        66.25,
+        67.3,
+        69.59
+      ],
+      "heightCandidate": 12.29
+    },
+    {
+      "uid": "way/262554588",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41836706712385,
+        37.80173241694326
+      ],
+      "sourceTag": "5",
+      "sourceLevels": null,
+      "centerGround": 57.929,
+      "minGround": 56.56,
+      "maxGround": 59.01,
+      "sampleCount": 57,
+      "class1ZP50P80P95Max": [
+        62.58,
+        62.74,
+        66.82,
+        68.37
+      ],
+      "heightCandidate": 4.81
+    },
+    {
+      "uid": "way/262554589",
+      "name": null,
+      "address": "44 Lurmont Terrace",
+      "centroid": [
+        -122.41865658144991,
+        37.8017005311796
+      ],
+      "sourceTag": "7",
+      "sourceLevels": null,
+      "centerGround": 63.61,
+      "minGround": 61.25,
+      "maxGround": 65.2,
+      "sampleCount": 83,
+      "class1ZP50P80P95Max": [
+        67.33,
+        70.2,
+        70.88,
+        71.49
+      ],
+      "heightCandidate": 6.59
+    },
+    {
+      "uid": "way/262554590",
+      "name": null,
+      "address": "2233;2235;2237 Leavenworth Street",
+      "centroid": [
+        -122.41813615586666,
+        37.80183965130879
+      ],
+      "sourceTag": "13",
+      "sourceLevels": null,
+      "centerGround": 54.45,
+      "minGround": 54.36,
+      "maxGround": 55.2,
+      "sampleCount": 204,
+      "class1ZP50P80P95Max": [
+        64.32,
+        67.21,
+        68.85,
+        69.68
+      ],
+      "heightCandidate": 12.76
+    },
+    {
+      "uid": "way/288480613",
+      "name": null,
+      "address": "990 Chestnut Street",
+      "centroid": [
+        -122.41954760066568,
+        37.80319015193313
+      ],
+      "sourceTag": "11",
+      "sourceLevels": null,
+      "centerGround": 68.508,
+      "minGround": 0.0,
+      "maxGround": 69.55,
+      "sampleCount": 214,
+      "class1ZP50P80P95Max": [
+        76.95,
+        78.97,
+        79.83,
+        82.55
+      ],
+      "heightCandidate": 10.47
+    },
+    {
+      "uid": "way/940055284",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41923260320284,
+        37.80249685916582
+      ],
+      "sourceTag": null,
+      "sourceLevels": null,
+      "centerGround": 75.223,
+      "minGround": 73.04,
+      "maxGround": 77.89,
+      "sampleCount": 196,
+      "class1ZP50P80P95Max": [
+        85.42,
+        94.24,
+        98.01,
+        99.71
+      ],
+      "heightCandidate": 19.02
+    },
+    {
+      "uid": "way/940055285",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41886885,
+        37.802402150000006
+      ],
+      "sourceTag": null,
+      "sourceLevels": null,
+      "centerGround": 69.824,
+      "minGround": 68.54,
+      "maxGround": 70.93,
+      "sampleCount": 54,
+      "class1ZP50P80P95Max": [
+        74.8,
+        84.52,
+        90.98,
+        93.72
+      ],
+      "heightCandidate": 14.69
+    },
+    {
+      "uid": "way/1263520405",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41903612764864,
+        37.80156800565931
+      ],
+      "sourceTag": null,
+      "sourceLevels": null,
+      "centerGround": 76.838,
+      "minGround": 74.76,
+      "maxGround": 79.78,
+      "sampleCount": 54,
+      "class1ZP50P80P95Max": [
+        82.56,
+        83.22,
+        84.16,
+        84.86
+      ],
+      "heightCandidate": 6.39
+    },
+    {
+      "uid": "gers/f754933e-74f6-4afb-a100-f324483e26b3",
+      "name": null,
+      "address": " ",
+      "centroid": [
+        -122.41898865000002,
+        37.80317265
+      ],
+      "sourceTag": 4.246888160705566,
+      "sourceLevels": null,
+      "centerGround": 58.908,
+      "minGround": 57.34,
+      "maxGround": 61.53,
+      "sampleCount": 18,
+      "class1ZP50P80P95Max": [
+        60.6,
+        63.87,
+        64.71,
+        66.99
+      ],
+      "heightCandidate": 4.97
+    }
+  ]
+}

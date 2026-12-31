@@ -1,0 +1,3901 @@
+{
+  "slug": "union-square",
+  "bounds": [
+    -122.4119,
+    37.7844,
+    -122.4065,
+    37.79
+  ],
+  "sourceArchive": "raw-sources/san-francisco/union-square/osm/union-square.zip",
+  "sha256": "5bf661516767b934d916ced60fc2a298b96973e3fedb36364e6f64c96b0ef425",
+  "counts": {
+    "building": 227,
+    "road": 128,
+    "water": 1,
+    "channel": 0
+  },
+  "origins": {
+    "osm": 227
+  },
+  "command": "python pipeline/prepare_san_francisco_extensions.py --slug union-square",
+  "parentArchive": "raw-sources/san-francisco/metro/osm/metro.zip",
+  "parentSha256": "d28bd83d996136e8eac8001e87fe49c5314129a6dd27325379355b601bf7bdb2",
+  "parentCommand": "python pipeline/prepare_san_francisco_osm.py --fetch --metro",
+  "environment": "osmium 4.4.0, pyarrow 27.0.0, shapely 2.2.0, numpy 2.6.0",
+  "retention": "Use cached source bytes in raw-sources/san-francisco/planning. BBBike and DataSF URLs roll. A changed response requires restoring the matching snapshot or a fresh audit.",
+  "selection": [
+    "WGS84 centroid in [west,east) and [south,north). Keep complete polygons, including tiny and ancillary candidates, without truncating the denominator.",
+    "Use current OSM buildings. Keep distinct components, consolidating identical exterior rings. Ignore part-only, roof-only, underground and explicitly negated records.",
+    "Prefer the direct PBF over Overture's older OSM feed. Add other above-ground Overture footprints, then historic municipal polygons in pilot windows, only when overlap stays below 20% of the smaller footprint against every preceding source.",
+    "The candidate denominator includes uncertain historic records, podiums, floating or temporary structures and bridge parts. Only independently identified physical buildings can earn landmark credit.",
+    "Polygonize the right side of directed OSM coastlines. Include inland waters and subtract piers. Clip surface road centerlines to boundaries and ferry lines to water.",
+    "Exact subset of the frozen metro archive. No municipal additions outside the four initial pilots.",
+    "Use the same full polygons, stable IDs and centroid coordinates as the parent. Clip vector lines and water only."
+  ],
+  "supplementalHeights": {
+    "count": 2,
+    "sha256": "d0c901e85e3b62201b4b48050ff9c5a904280d79fbf354a61ca5460d3dd66c72",
+    "method": "Retain the parent height reference where no explicit OSM height is present."
+  },
+  "sources": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    }
+  ],
+  "minimumDistinctLandmarks": 12,
+  "distinctSourceObjects": 227,
+  "geometryHash": "SHA-256 of WGS84 WKB, little endian, before mesh cleaning",
+  "candidates": [
+    {
+      "uid": "way/32863429",
+      "centroid": [
+        -122.4082693881801,
+        37.788979419615664
+      ],
+      "approximateAreaM2": 1477.45,
+      "geometrySha256": "fc4348706baefb2b998ab1c4dfb134da88d45cc570b49e15623b44374fdcd598",
+      "tags": {
+        "addr:housenumber": "450",
+        "addr:street": "Powell Street",
+        "building": "yes",
+        "building:levels": "22",
+        "height": "62",
+        "name": "Beacon Grand",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32863494",
+      "centroid": [
+        -122.40724035735397,
+        37.78912414338734
+      ],
+      "approximateAreaM2": 1160.09,
+      "geometrySha256": "877e49dc094b7a4554ec1f1c81970cad081cb78e1ed8d10ea4ea3c0c420979df",
+      "tags": {
+        "addr:housenumber": "345",
+        "addr:street": "Stockton Street",
+        "building": "hotel",
+        "building:levels": "36",
+        "height": "94",
+        "name": "Grand Hyatt San Francisco",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32863589",
+      "centroid": [
+        -122.4081063401425,
+        37.788618921398324
+      ],
+      "approximateAreaM2": 2110.27,
+      "geometrySha256": "4b865c3fbc9123983f00b6b425d5f1bc7fe9e07e83fc4adae5f20ef1d5baceaa",
+      "tags": {
+        "addr:housenumber": "384;398",
+        "addr:street": "Post Street",
+        "building": "retail",
+        "height": "27",
+        "name": "Saks Fifth Avenue",
+        "name:zh": "萨克斯第五大道"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32863633",
+      "centroid": [
+        -122.40718571927087,
+        37.78702440795322
+      ],
+      "approximateAreaM2": 8415.34,
+      "geometrySha256": "447806c3a54414f31899178f507bcba4860cc2d025faa3c5f56126c5daf61bea",
+      "tags": {
+        "addr:housenumber": "251-281",
+        "addr:street": "Geary Street",
+        "building": "retail",
+        "building:levels": "8",
+        "height": "45",
+        "name": "Macy's",
+        "start_date": "1910"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/1547963",
+      "centroid": [
+        -122.40742945018532,
+        37.78511784212063
+      ],
+      "approximateAreaM2": 2587.28,
+      "geometrySha256": "64ef6f5f9979d89ac13fd94911cab9bce294158ea1f83e77474f02787e8eaf59",
+      "tags": {
+        "addr:housenumber": "870",
+        "addr:street": "Market Street",
+        "building": "yes",
+        "building:levels": "12",
+        "height": "49",
+        "name": "Flood Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946751",
+      "centroid": [
+        -122.40813487916088,
+        37.784702724859606
+      ],
+      "approximateAreaM2": 1026.93,
+      "geometrySha256": "66ef88956cadf02b4982610e74dda2e8e9713a1d90c79a69d2199afbd9c83ba5",
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:street": "Powell Street",
+        "building": "commercial",
+        "height": "41"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946758",
+      "centroid": [
+        -122.40807846507481,
+        37.78532482175103
+      ],
+      "approximateAreaM2": 347.58,
+      "geometrySha256": "2bbdb35e10856c8bd1bd881cc78b84f07de01866948cc370d30bac62716b9b90",
+      "tags": {
+        "addr:housenumber": "69",
+        "addr:street": "Powell Street",
+        "building": "yes",
+        "height": "22"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946761",
+      "centroid": [
+        -122.4080529077454,
+        37.78519996552667
+      ],
+      "approximateAreaM2": 313.99,
+      "geometrySha256": "6162f508f2fa4d6b26ff89a16cf71a71513050161f5d8c57902b78e709d154e4",
+      "tags": {
+        "addr:housenumber": "45;49",
+        "addr:street": "Powell Street",
+        "building": "yes",
+        "height": "23"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946763",
+      "centroid": [
+        -122.40836813070058,
+        37.78520534277436
+      ],
+      "approximateAreaM2": 982.52,
+      "geometrySha256": "5c39007b6b2d5c54d26ff49407ded6ebdc6a23db128357634fc8623b76400d35",
+      "tags": {
+        "addr:housenumber": "119;125;127;129;139",
+        "addr:street": "Ellis Street",
+        "building": "yes",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946764",
+      "centroid": [
+        -122.40815802225355,
+        37.78561869850937
+      ],
+      "approximateAreaM2": 392.31,
+      "geometrySha256": "8d4812f811133b7f2b49e0a687c50768878426767bf8676b3da5de0282a17570",
+      "tags": {
+        "building": "yes",
+        "height": "25"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946774",
+      "centroid": [
+        -122.40831476192855,
+        37.789462647973764
+      ],
+      "approximateAreaM2": 894.83,
+      "geometrySha256": "89c98b60f73b20541650753c1a9bc69ef4e7e432abbd95b1477c147787cb0a0f",
+      "tags": {
+        "addr:housenumber": "480",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "building:levels": "28",
+        "height": "95",
+        "name": "San Francisco Marriott Union Square",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946780",
+      "centroid": [
+        -122.40724475389807,
+        37.789616610130636
+      ],
+      "approximateAreaM2": 503.94,
+      "geometrySha256": "82f64b9bbeef474198c8acd2fa93c60b604f0f9c625c2b65256c1cdcdd105e6a",
+      "tags": {
+        "addr:housenumber": "400",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "16"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946790",
+      "centroid": [
+        -122.40748445532248,
+        37.789587512139946
+      ],
+      "approximateAreaM2": 641.36,
+      "geometrySha256": "0ac8bbdfd30a3b3155feb6d5cb176204320f7efebe3cca0a3a511373b23400f8",
+      "tags": {
+        "addr:housenumber": "414;418;420;424;428;432",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/32946882",
+      "centroid": [
+        -122.40891637018775,
+        37.789430349758824
+      ],
+      "approximateAreaM2": 721.13,
+      "geometrySha256": "4014800cd7ce4374e209529a8e895c37254029f3703cd789b8ce713ea9c074f4",
+      "tags": {
+        "building": "yes",
+        "height": "33"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/33571523",
+      "centroid": [
+        -122.41034656823193,
+        37.78643786597321
+      ],
+      "approximateAreaM2": 3475.39,
+      "geometrySha256": "d806cb77d1515cb49c07efb065d31f22d290e3b35ac828c33ca4d92549d79d23",
+      "tags": {
+        "addr:housenumber": "325",
+        "addr:street": "Mason Street",
+        "amenity": "parking",
+        "building": "yes",
+        "building:levels": "9",
+        "height": "25",
+        "name": "Mason O'Farrell Garage"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/33617520",
+      "centroid": [
+        -122.40709788861417,
+        37.78604005634617
+      ],
+      "approximateAreaM2": 3173.28,
+      "geometrySha256": "9685de8305db64fba35b18b30a776271c198bcbdd2b12346013de4c5744c44ff",
+      "tags": {
+        "amenity": "parking",
+        "building": "yes",
+        "height": "25",
+        "name": "Ellis O'Farrell Garage"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024337",
+      "centroid": [
+        -122.41188799911686,
+        37.78767215049823
+      ],
+      "approximateAreaM2": 297.39,
+      "geometrySha256": "9cb7911179bd2b1a027f817bc6fb4157b2cef81e01c6dc762f13dfdf5306b4ce",
+      "tags": {
+        "addr:housenumber": "615",
+        "addr:street": "Post Street",
+        "building": "yes",
+        "height": "22",
+        "name": "Emperor Norton Inn",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024340",
+      "centroid": [
+        -122.4118850297292,
+        37.78745829690777
+      ],
+      "approximateAreaM2": 355.54,
+      "geometrySha256": "44edaedfbfa04247981ca03e7e9b094f3bcc9298e0f8d3db6bac40602f5d6f05",
+      "tags": {
+        "addr:housenumber": "535",
+        "addr:street": "Taylor Street",
+        "building": "yes",
+        "height": "22"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024349",
+      "centroid": [
+        -122.41181346565534,
+        37.787183718117824
+      ],
+      "approximateAreaM2": 808.56,
+      "geometrySha256": "2eaff24d999a9300ff545ed3d70223e7d3e853edf23a31a7e8e0bcf78028ecdb",
+      "tags": {
+        "building": "yes",
+        "height": "22"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024361",
+      "centroid": [
+        -122.41135956699537,
+        37.78736602570266
+      ],
+      "approximateAreaM2": 345.07,
+      "geometrySha256": "c580894174c1e639a14b7673b4f6848164d35e0c29a3e64e85a476ee19919e0b",
+      "tags": {
+        "addr:housenumber": "518;520",
+        "addr:street": "Taylor Street",
+        "building": "yes",
+        "height": "22"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024363",
+      "centroid": [
+        -122.41094628294151,
+        37.787701103943824
+      ],
+      "approximateAreaM2": 751.62,
+      "geometrySha256": "064b560429ffd0f5c86d71eacea4a8cc498f506ccadf43c5ca7e712bf0139b5e",
+      "tags": {
+        "addr:housenumber": "555",
+        "addr:street": "Post Street",
+        "building": "yes",
+        "height": "24"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024369",
+      "centroid": [
+        -122.41071237376624,
+        37.78772517491275
+      ],
+      "approximateAreaM2": 678.43,
+      "geometrySha256": "1514041d805556aff9170fe862012ca9481354fa00900586aa13fc550810d604",
+      "tags": {
+        "addr:housenumber": "545",
+        "addr:street": "Post Street",
+        "building": "yes",
+        "building:levels": "8",
+        "name": "Hotel Zeppelin San Francisco",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024370",
+      "centroid": [
+        -122.41038575463135,
+        37.787831735926545
+      ],
+      "approximateAreaM2": 975.24,
+      "geometrySha256": "48250904fa12f7bef96abb38123af123c618dfe7e58ee40a651f2b6abb7f751a",
+      "tags": {
+        "addr:housenumber": "501",
+        "addr:street": "Post Street",
+        "building": "hotel",
+        "height": "45",
+        "name": "The Donatello",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024371",
+      "centroid": [
+        -122.41022588784952,
+        37.7875128774068
+      ],
+      "approximateAreaM2": 429.19,
+      "geometrySha256": "58d85478db6833b513283b086cd3d98938dd3ef5cdb4376dfa8e893abc0422b3",
+      "tags": {
+        "addr:housenumber": "433",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "height": "30",
+        "name": "Spring Valley Water Co. Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024376",
+      "centroid": [
+        -122.41064435956804,
+        37.78734508278055
+      ],
+      "approximateAreaM2": 821.45,
+      "geometrySha256": "b802791ec25d93e3befe0fd2c3609f602abba932f7b8fb05562a0df03fbaae85",
+      "tags": {
+        "addr:housenumber": "436;438;440;442",
+        "addr:street": "Geary Street",
+        "building": "yes",
+        "height": "24",
+        "name": "Hotel Diva",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024377",
+      "centroid": [
+        -122.41039596887506,
+        37.78727653192355
+      ],
+      "approximateAreaM2": 373.07,
+      "geometrySha256": "768c5fe759c61bb75d0ad6f5a8d0649271a58497a9d026d7d54862d3bfb7c331",
+      "tags": {
+        "addr:housenumber": "432",
+        "addr:street": "Geary Street",
+        "building": "yes",
+        "height": "24",
+        "name": "Union Square Plaza Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024380",
+      "centroid": [
+        -122.41016274110115,
+        37.78730541464851
+      ],
+      "approximateAreaM2": 404.47,
+      "geometrySha256": "e1323f587dc5bb03876292f855f9af7187784112cda90a32f655932f540626a5",
+      "tags": {
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024381",
+      "centroid": [
+        -122.40845254967097,
+        37.78668077062279
+      ],
+      "approximateAreaM2": 1829.31,
+      "geometrySha256": "bb35245adf8434980463f0b271d0bf1e8d8349762f85724813bde69a22c56af1",
+      "tags": {
+        "addr:housenumber": "225",
+        "addr:street": "Powell Street",
+        "building": "yes",
+        "height": "30",
+        "name": "The Barnes San Francisco, Tapestry Collection by Hilton",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024383",
+      "centroid": [
+        -122.40877560309312,
+        37.786619340561586
+      ],
+      "approximateAreaM2": 577.22,
+      "geometrySha256": "ab3a1ef6c241cefeca846ecf637d32806c09e163bc514d7e2a926526fa074e79",
+      "tags": {
+        "addr:housenumber": "238;240;242",
+        "addr:street": "O'Farrell Street",
+        "building": "yes",
+        "height": "24",
+        "name": "The Bartlett Hotel and Guesthouse",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024385",
+      "centroid": [
+        -122.40846373875351,
+        37.78712022765264
+      ],
+      "approximateAreaM2": 787.09,
+      "geometrySha256": "9e887d48055e36ab816d3f0ab30cc9268fa5308672ccc608a8a21045d4f4d723",
+      "tags": {
+        "addr:housenumber": "301;323",
+        "addr:street": "Geary Street",
+        "building": "yes",
+        "height": "33",
+        "name": "Elkan Gunst Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024386",
+      "centroid": [
+        -122.40904131351347,
+        37.786990513758255
+      ],
+      "approximateAreaM2": 1836.55,
+      "geometrySha256": "7049d3fc529de868e1f3e55693c9799bdcb988bf5b786a424dddc4310775e936",
+      "tags": {
+        "addr:housenumber": "347;349;351;353;357;373",
+        "addr:street": "Geary Street",
+        "building": "hotel",
+        "height": "26"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024388",
+      "centroid": [
+        -122.40953232812515,
+        37.78651501230133
+      ],
+      "approximateAreaM2": 697.7,
+      "geometrySha256": "a89cea16f2cd679c27163d034d9c2481118c27a3fa2defb25ec8452ab0f071c2",
+      "tags": {
+        "building": "yes",
+        "height": "23"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024390",
+      "centroid": [
+        -122.40833520087101,
+        37.78616814571498
+      ],
+      "approximateAreaM2": 474.84,
+      "geometrySha256": "17db49da52c87dbf72cbfce011bea357f4174f56fac54d1430caffecbddb2f47",
+      "tags": {
+        "addr:housenumber": "151;153;155;157;159;161",
+        "addr:street": "Powell Street",
+        "building": "yes",
+        "height": "25",
+        "name": "Herbert Hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024391",
+      "centroid": [
+        -122.40868441887791,
+        37.786083717835766
+      ],
+      "approximateAreaM2": 590.14,
+      "geometrySha256": "4974dd5a5767f67f3fcecc63ccb88222552b2b3080e10dbb95f22075f970cccc",
+      "tags": {
+        "addr:housenumber": "235;237;239;241;243",
+        "addr:street": "O'Farrell Street",
+        "building": "yes",
+        "height": "20"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024394",
+      "centroid": [
+        -122.40829652140705,
+        37.78601684430725
+      ],
+      "approximateAreaM2": 791.3,
+      "geometrySha256": "baf2270df6c845c2192e12445be52ccf7f70c96ac38db56423324ec8bb1ebdab",
+      "tags": {
+        "addr:housenumber": "135;141;149",
+        "addr:street": "Powell Street",
+        "building": "retail",
+        "building:levels": "2",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024395",
+      "centroid": [
+        -122.40819632502205,
+        37.78580573164385
+      ],
+      "approximateAreaM2": 811.93,
+      "geometrySha256": "7a0923fcdc3ec804ae28e57e1d4ec07b445022d6f8a289201a52c7c2e30fb2e8",
+      "tags": {
+        "addr:housenumber": "111;123;125;129;131;133",
+        "addr:street": "Powell Street",
+        "building": "retail",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35024397",
+      "centroid": [
+        -122.40906786342163,
+        37.78562575201201
+      ],
+      "approximateAreaM2": 548.93,
+      "geometrySha256": "aff7a95179b43ae8ac48d027fd16e9d481795ce1c00d1f59dbcb0489c1dcd21a",
+      "tags": {
+        "addr:housenumber": "154;160;174",
+        "addr:street": "Ellis Street",
+        "building": "yes",
+        "height": "24",
+        "name": "Maria Manor"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35174693",
+      "centroid": [
+        -122.40793897240295,
+        37.78718309234028
+      ],
+      "approximateAreaM2": 597.39,
+      "geometrySha256": "a8bb6602e684a0c045ca97729f690c45e3736e20c31bceba6956b88dc4172154",
+      "tags": {
+        "building": "yes",
+        "height": "27"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35174694",
+      "centroid": [
+        -122.40790213896085,
+        37.78699616696709
+      ],
+      "approximateAreaM2": 338.15,
+      "geometrySha256": "37ff05e5a2360b090dd2994c445a849e87f24b93ff9034a2452ffac2da74b2fa",
+      "tags": {
+        "addr:housenumber": "236;240;242",
+        "addr:street": "Powell Street",
+        "building": "yes",
+        "height": "27",
+        "name": "Hotel Stratford",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35174695",
+      "centroid": [
+        -122.40786743983183,
+        37.78687980673374
+      ],
+      "approximateAreaM2": 279.09,
+      "geometrySha256": "5a2aca647016b3eaf220000a43d4f515f887486ca8fb63ccaf8e8401470b722e",
+      "tags": {
+        "addr:housenumber": "226;228;230",
+        "addr:street": "Powell Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35174696",
+      "centroid": [
+        -122.40784991388742,
+        37.78679544953195
+      ],
+      "approximateAreaM2": 185.28,
+      "geometrySha256": "1995626c89892ad30b83ef493fb868efacceca7225350a15a03644a9e86e568c",
+      "tags": {
+        "addr:housenumber": "222",
+        "addr:street": "Powell Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35174697",
+      "centroid": [
+        -122.40791325000001,
+        37.786649749999995
+      ],
+      "approximateAreaM2": 183.22,
+      "geometrySha256": "c477ead4f2904c5da1c0b52d70788228cce3b2ddc29b54d592667b5fc7d94a2f",
+      "tags": {
+        "addr:housenumber": "200;206;208;214",
+        "addr:street": "Powell Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35174698",
+      "centroid": [
+        -122.4077761754233,
+        37.78666782924754
+      ],
+      "approximateAreaM2": 367.42,
+      "geometrySha256": "85d1ee2ef0992a90db704058afc608a25bc7208bd7e649fabc5de2447586926c",
+      "tags": {
+        "addr:housenumber": "180;184;188;190",
+        "addr:street": "O'Farrell Street",
+        "building": "yes",
+        "height": "23",
+        "name": "St. Moritz Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35174751",
+      "centroid": [
+        -122.40693936020276,
+        37.785380971073316
+      ],
+      "approximateAreaM2": 1029.57,
+      "geometrySha256": "ccf1193e15e8f576040d6c2e09b39f4730c1a0aacc93d704db387a8c49c29baa",
+      "tags": {
+        "building": "yes",
+        "height": "19"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35536720",
+      "centroid": [
+        -122.40669449169683,
+        37.78634387817308
+      ],
+      "approximateAreaM2": 1347.33,
+      "geometrySha256": "babd8ca4c418386afc4f7d5a78b536ba6ec15a0c5301a45ed91b7bbaece015cd",
+      "tags": {
+        "amenity": "college",
+        "building": "retail",
+        "height": "38",
+        "name": "Fashion Institute of Design and Merchandising - San Francisco"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35536771",
+      "centroid": [
+        -122.40654820775991,
+        37.78604323163838
+      ],
+      "approximateAreaM2": 577.8,
+      "geometrySha256": "3b076e8c5ee01d5dca5935fe154d693374b0425d9f84924ea8976d2df12cd353",
+      "tags": {
+        "addr:housenumber": "17;19;21;25",
+        "addr:street": "Stockton Street",
+        "building": "retail",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35536860",
+      "centroid": [
+        -122.40660654314445,
+        37.78916081678196
+      ],
+      "approximateAreaM2": 790.26,
+      "geometrySha256": "4c4e90379e5d4bd1d038db55b18614a31be1cbfa72f062d3e69131f40d3b82cc",
+      "tags": {
+        "addr:housenumber": "340",
+        "addr:street": "Stockton Street",
+        "building": "yes",
+        "height": "33",
+        "name": "Taj Campton Place Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35536960",
+      "centroid": [
+        -122.40668097419595,
+        37.789326722796055
+      ],
+      "approximateAreaM2": 369.94,
+      "geometrySha256": "0991a47a0bb18259a43418a8821f7faf56fbaf0c4399f59cd999d6d33c1f45c1",
+      "tags": {
+        "building": "yes",
+        "height": "34"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35536963",
+      "centroid": [
+        -122.40771047766202,
+        37.78865710210364
+      ],
+      "approximateAreaM2": 765.09,
+      "geometrySha256": "85d0b8b3a5ac7936d52f4fb66ae66cb5124b112a5d90345a00b765af84651d6f",
+      "tags": {
+        "addr:housenumber": "350;360",
+        "addr:street": "Post Street",
+        "building": "yes",
+        "height": "42",
+        "name": "Tiffany & Company"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35536969",
+      "centroid": [
+        -122.40886888089312,
+        37.78899860393652
+      ],
+      "approximateAreaM2": 651.46,
+      "geometrySha256": "eb567fa78d7f7167ddfcfb576067ad6e17fecae8968c046599ce4bc54d3f1992",
+      "tags": {
+        "addr:housenumber": "449;455;457;459;465",
+        "addr:street": "Powell Street",
+        "building": "yes",
+        "height": "19"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35537015",
+      "centroid": [
+        -122.40983222350418,
+        37.788364693618256
+      ],
+      "approximateAreaM2": 1120.93,
+      "geometrySha256": "b14851f0ab0bfc110cbc8865f1169507d0bdd4f34f1a971102302c9c2a7c40f3",
+      "tags": {
+        "addr:housenumber": "490",
+        "addr:street": "Post Street",
+        "building": "commercial",
+        "building:levels": "15",
+        "name": "Medico-Dental Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/35537021",
+      "centroid": [
+        -122.41048426834224,
+        37.788316088352154
+      ],
+      "approximateAreaM2": 1745.26,
+      "geometrySha256": "c8881b6d98063142ee6e8ad9990df3b40e7f5e6cd08732bef2a2b8e24432eb9a",
+      "tags": {
+        "addr:housenumber": "515",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "building:levels": "21",
+        "height": "73",
+        "layer": "2",
+        "name": "JW Marriott",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/48995277",
+      "centroid": [
+        -122.41086744092607,
+        37.78868238204287
+      ],
+      "approximateAreaM2": 512.76,
+      "geometrySha256": "2fdb0a97b5a53e44e7790d2e7015ab6273b881d0237e57b22371a45a0890da3b",
+      "tags": {
+        "addr:housenumber": "635",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "26",
+        "name": "Beresford Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/48995278",
+      "centroid": [
+        -122.41046630518899,
+        37.78869224705827
+      ],
+      "approximateAreaM2": 980.2,
+      "geometrySha256": "e74e32bf9f311d36ece5beea8af2015184d5e3d475b9a9a46f301c3c72fe0eda",
+      "tags": {
+        "building": "yes",
+        "height": "64",
+        "name": "Marines' Memorial Club & Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/48995279",
+      "centroid": [
+        -122.41067381825788,
+        37.78875484889931
+      ],
+      "approximateAreaM2": 533.03,
+      "geometrySha256": "47125709d251a06532a21f286762f1458695cdfafa341d64fc45672ee03dd943",
+      "tags": {
+        "addr:housenumber": "625",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "21",
+        "name": "Academy of Art University - Photo Gallery"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/48995281",
+      "centroid": [
+        -122.41147449933203,
+        37.788244094696346
+      ],
+      "approximateAreaM2": 1780.41,
+      "geometrySha256": "cf340bfae81c745dd08904b8d0e3caa5218e7cbe76ce48cc3f7f38020461e59b",
+      "tags": {
+        "addr:housenumber": "624",
+        "addr:street": "Taylor Street",
+        "building": "yes",
+        "height": "27",
+        "name": "Bohemian Club"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/48995282",
+      "centroid": [
+        -122.41099792890162,
+        37.78825409117936
+      ],
+      "approximateAreaM2": 2056.03,
+      "geometrySha256": "12a0775b238789e3e9d3c243cb3afe0dd240a3bdfed4af0d61de38dffb020eba",
+      "tags": {
+        "addr:housenumber": "524",
+        "addr:street": "Post Street",
+        "building": "yes",
+        "building:levels": "6",
+        "height": "27",
+        "name": "The Olympic Club"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/48995283",
+      "centroid": [
+        -122.41106196612253,
+        37.788661703589554
+      ],
+      "approximateAreaM2": 590.79,
+      "geometrySha256": "07760898aa6cafc6c629b8e348dd1f33de2cdd3c0e2aafde684782325cb5154d",
+      "tags": {
+        "addr:housenumber": "655",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "25",
+        "name": "Howard Brodie Women's Residence Hall"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/48995284",
+      "centroid": [
+        -122.41128496113872,
+        37.78860256896901
+      ],
+      "approximateAreaM2": 955.5,
+      "geometrySha256": "ad6f1a8c972baa91f9196b7b89a3e089e7aa26118911590ff5d784d78254800c",
+      "tags": {
+        "addr:housenumber": "663;665;679",
+        "addr:street": "Sutter Street",
+        "amenity": "parking",
+        "building": "yes",
+        "height": "30"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/48995285",
+      "centroid": [
+        -122.411510472055,
+        37.78866424009583
+      ],
+      "approximateAreaM2": 319.27,
+      "geometrySha256": "8e1b237462350ef79fb54accfbf8a580a58afe5a9b78f5162d80c0209513cee4",
+      "tags": {
+        "addr:housenumber": "683;685",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "15"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/48995286",
+      "centroid": [
+        -122.41166544193544,
+        37.788632148146654
+      ],
+      "approximateAreaM2": 342.56,
+      "geometrySha256": "c8cbf1b9058e6834769a92235780e0932108469c6ef81d957387000d12c809ac",
+      "tags": {
+        "building": "yes",
+        "height": "24"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/50832129",
+      "centroid": [
+        -122.40927637234103,
+        37.78585188249328
+      ],
+      "approximateAreaM2": 2724.02,
+      "geometrySha256": "68fa873b44e4cd303da73095640a4ed9f613d990d86a8bf3e4373a6a7a7de355",
+      "tags": {
+        "addr:housenumber": "222",
+        "addr:street": "Mason Street",
+        "building": "hotel",
+        "height": "90",
+        "name": "Hotel Nikko San Francisco",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/71504436",
+      "centroid": [
+        -122.4100285155624,
+        37.78690592294086
+      ],
+      "approximateAreaM2": 351.52,
+      "geometrySha256": "4993430deaebe29b181bc83e374c8ff6137d25e2ac5ed3e8c720c31bfd5ff615",
+      "tags": {
+        "addr:housenumber": "401;405",
+        "addr:street": "Geary Street",
+        "building": "commercial",
+        "height": "22"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/71504438",
+      "centroid": [
+        -122.41023162911618,
+        37.78681843079103
+      ],
+      "approximateAreaM2": 1385.71,
+      "geometrySha256": "6192874834faaafa505bd61ee0a2d6d3bccbd2399b1f019add8b77a22b3db35b",
+      "tags": {
+        "addr:housenumber": "415",
+        "addr:street": "Geary Street",
+        "amenity": "theatre",
+        "building": "commercial",
+        "height": "23",
+        "historic": "building",
+        "name": "Toni Rembe Theater"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/71504441",
+      "centroid": [
+        -122.41187181956386,
+        37.78632589525322
+      ],
+      "approximateAreaM2": 1223.19,
+      "geometrySha256": "71b829cd3677ff731d5d1c8c795a9f9b4cf5baa6e9b58ecc302b969a24904b0b",
+      "tags": {
+        "addr:housenumber": "405;415",
+        "addr:street": "Taylor Street",
+        "amenity": "parking",
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/71504442",
+      "centroid": [
+        -122.41113415928969,
+        37.786715862093914
+      ],
+      "approximateAreaM2": 1702.06,
+      "geometrySha256": "99c01fae89aa09e961c4c45dfd66eec78247e2c959d2ca04c5dae512f2b2bfee",
+      "tags": {
+        "addr:housenumber": "495",
+        "addr:street": "Geary Street",
+        "building": "hotel",
+        "height": "64",
+        "name": "The Clift Royal Sonesta San Francisco",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/71504443",
+      "centroid": [
+        -122.41105101486252,
+        37.78634890705242
+      ],
+      "approximateAreaM2": 1779.93,
+      "geometrySha256": "3c84b3fbeb592b3d6bc2dcc33abcc5e8eda640e2fd218f8b6f7ebdc3069090d6",
+      "tags": {
+        "addr:housenumber": "400;420",
+        "addr:street": "Taylor Street",
+        "building": "office",
+        "height": "18",
+        "name": "Nextdoor"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/71504445",
+      "centroid": [
+        -122.41084711870613,
+        37.786806555944835
+      ],
+      "approximateAreaM2": 344.83,
+      "geometrySha256": "4612dffcbe831feb659cd3240422b1c8da3595355a3ded5c943cc9dbb72ed11a",
+      "tags": {
+        "addr:housenumber": "459",
+        "addr:street": "Geary Street",
+        "building": "office",
+        "height": "26"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/71504452",
+      "centroid": [
+        -122.41059680798159,
+        37.78678049467992
+      ],
+      "approximateAreaM2": 1180.19,
+      "geometrySha256": "4de552212b7b8edb5e10bee1ba67288e2a8bb6949777dcac696f811124c5a717",
+      "tags": {
+        "addr:housenumber": "445",
+        "addr:street": "Geary Street",
+        "amenity": "theatre",
+        "building": "yes",
+        "height": "21",
+        "name": "Curran Theatre"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/71504453",
+      "centroid": [
+        -122.41183462828722,
+        37.78662864923854
+      ],
+      "approximateAreaM2": 1592.39,
+      "geometrySha256": "819412ae9a23879ac313f5804586958b50d2d8811a74698dcdd36994ab8fde3f",
+      "tags": {
+        "addr:housenumber": "501",
+        "addr:street": "Geary Street",
+        "building": "yes",
+        "height": "28",
+        "name": "The Marker Union Square San Francisco",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/71504455",
+      "centroid": [
+        -122.41136824370095,
+        37.78715221018502
+      ],
+      "approximateAreaM2": 342.73,
+      "geometrySha256": "3e89e00271db97be6d7fc2cd2fabf283906b867b2037126223e1fbe3b8e102ec",
+      "tags": {
+        "addr:housenumber": "490;498",
+        "addr:street": "Geary Street",
+        "building": "hotel",
+        "height": "26",
+        "name": "Warwick San Francisco",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/71504456",
+      "centroid": [
+        -122.41169617147895,
+        37.78614486000926
+      ],
+      "approximateAreaM2": 601.04,
+      "geometrySha256": "028b30674f817900bd401553a84138ab5187be401674b55dd37e3831df645fcc",
+      "tags": {
+        "addr:housenumber": "401;403",
+        "addr:street": "Taylor Street",
+        "building": "yes",
+        "height": "55",
+        "name": "Hotel Spero",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/71504459",
+      "centroid": [
+        -122.41112663982744,
+        37.78718374623573
+      ],
+      "approximateAreaM2": 225.49,
+      "geometrySha256": "b5b221b49f8e223f879b3be8897e36b96a3977968a67ee3f9f99ddb87e796f61",
+      "tags": {
+        "addr:housenumber": "480",
+        "addr:street": "Geary Street",
+        "building": "yes",
+        "height": "25",
+        "name": "The Touchstone Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79375208",
+      "centroid": [
+        -122.40995958332442,
+        37.78864452610719
+      ],
+      "approximateAreaM2": 248.94,
+      "geometrySha256": "3f64919810baf3fcb7b8f8c1f4944d5dfc8e91c91413701103278c77f6df7242",
+      "tags": {
+        "addr:housenumber": "536",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79375211",
+      "centroid": [
+        -122.4093907392127,
+        37.78845704206224
+      ],
+      "approximateAreaM2": 1070.61,
+      "geometrySha256": "949bdb34e52919810f8e291b5efa2eaee112b258f08d3e5e652b05824b6ae54d",
+      "tags": {
+        "addr:housenumber": "450;452;454;456;460",
+        "addr:street": "Post Street",
+        "building": "yes",
+        "building:levels": "14",
+        "height": "54",
+        "name": "Kensington Park Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79375215",
+      "centroid": [
+        -122.40877634611394,
+        37.78866055795045
+      ],
+      "approximateAreaM2": 421.02,
+      "geometrySha256": "52ad9a03730641c86e2087dccb46a24f67ffd722d4fafbfb894fe9f3c47ba598",
+      "tags": {
+        "addr:housenumber": "433",
+        "addr:street": "Powell Street",
+        "building": "yes",
+        "height": "52",
+        "name": "Chancellor Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79375219",
+      "centroid": [
+        -122.4088658018475,
+        37.78849618861692
+      ],
+      "approximateAreaM2": 1332.16,
+      "geometrySha256": "ba358517bee575bb909985c16e969122e239f9529a76eed143aeb6b6a2278761",
+      "tags": {
+        "addr:housenumber": "400",
+        "addr:street": "Powell Street",
+        "building": "yes",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79375227",
+      "centroid": [
+        -122.40954664272115,
+        37.788839756930805
+      ],
+      "approximateAreaM2": 531.46,
+      "geometrySha256": "79dd29c4e86a2611d81f6072ccd541020b67ddbc874734265ffaad72addd309c",
+      "tags": {
+        "addr:housenumber": "559;563;565;567",
+        "addr:street": "Sutter Street",
+        "building": "retail",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79375230",
+      "centroid": [
+        -122.40908554776148,
+        37.7888934112871
+      ],
+      "approximateAreaM2": 497.78,
+      "geometrySha256": "4245c9bf44fecc9eca653d73810dfc9286aef7ca83d7fc7b00a4a8e39b19c8c2",
+      "tags": {
+        "addr:housenumber": "531;533",
+        "addr:street": "Sutter Street",
+        "building": "retail",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79375233",
+      "centroid": [
+        -122.41027776552899,
+        37.78491206992463
+      ],
+      "approximateAreaM2": 1819.94,
+      "geometrySha256": "06493a9fa8cf32ab94ca3e818f6fbbb3d0945db1249138f97f5433e57c932f25",
+      "tags": {
+        "addr:housenumber": "233;237;239;251;261",
+        "addr:street": "Ellis Street",
+        "amenity": "parking",
+        "building": "parking",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79375236",
+      "centroid": [
+        -122.40998037424689,
+        37.78875067277554
+      ],
+      "approximateAreaM2": 215.38,
+      "geometrySha256": "cf07cb209c78c67752fdf51e6a6213258e9a94f9269915ead4e4fa64d5f99f52",
+      "tags": {
+        "addr:housenumber": "542",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "height": "21"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79375238",
+      "centroid": [
+        -122.40973174332515,
+        37.78881577441599
+      ],
+      "approximateAreaM2": 732.42,
+      "geometrySha256": "345060418876dd6a97cc30252999ee6a02e93d07c110b37406f0443285056ae0",
+      "tags": {
+        "addr:housenumber": "575",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79375240",
+      "centroid": [
+        -122.40939236592921,
+        37.78885468910223
+      ],
+      "approximateAreaM2": 538.95,
+      "geometrySha256": "c2cc316a0562f15440d8942d3f03b3938b3ee00d688fc5fec8d4e97528c0e93e",
+      "tags": {
+        "addr:housenumber": "547;551;555",
+        "addr:street": "Sutter Street",
+        "building": "retail",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79375245",
+      "centroid": [
+        -122.4099994301624,
+        37.78887801539985
+      ],
+      "approximateAreaM2": 346.17,
+      "geometrySha256": "f2553daeddc249cd7482c944c347cf304441eb59d5b517df9d9db0a6b6ab96b3",
+      "tags": {
+        "addr:housenumber": "595",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "16",
+        "name": "The Francisca Club"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/79375256",
+      "centroid": [
+        -122.40924105,
+        37.7889062
+      ],
+      "approximateAreaM2": 452.0,
+      "geometrySha256": "4a1c733fad86197051506956853ed06061f9c56236dd61b02de7c19ade68d84a",
+      "tags": {
+        "addr:housenumber": "535;537;539;545",
+        "addr:street": "Sutter Street",
+        "building": "retail",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/115921776",
+      "centroid": [
+        -122.40691526120851,
+        37.78792119111768
+      ],
+      "approximateAreaM2": 39.14,
+      "geometrySha256": "3ebcd959ed76f03923fba58254b9896ba99e04cc27d131769883df1e874af1de",
+      "tags": {
+        "building": "pavilion",
+        "height": "5"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/115921779",
+      "centroid": [
+        -122.40697499508714,
+        37.78809285091547
+      ],
+      "approximateAreaM2": 101.27,
+      "geometrySha256": "d86637812de888b612403c48e5d997ca4c921676f5dbb77272d0198eae9fddcf",
+      "tags": {
+        "addr:housenumber": "225",
+        "addr:street": "Stockton Street",
+        "amenity": "fast_food",
+        "building": "pavilion",
+        "height": "6",
+        "name": "Super Duper Burgers"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/128478751",
+      "centroid": [
+        -122.40811045000001,
+        37.78446965
+      ],
+      "approximateAreaM2": 19.71,
+      "geometrySha256": "b2946beb42781b6f099f37f4484a26d87feaef966069287d5b4a268452ed3697",
+      "tags": {
+        "addr:housenumber": "900",
+        "addr:street": "Market Street",
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "Cable Car Coffee"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135174114",
+      "centroid": [
+        -122.40657533544943,
+        37.788811528261405
+      ],
+      "approximateAreaM2": 986.4,
+      "geometrySha256": "59972fa28e667968dab523aef57395050988f7cfbe46b6dce9cab213a7985d9c",
+      "tags": {
+        "building": "yes",
+        "height": "27"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620194",
+      "centroid": [
+        -122.41090643428586,
+        37.78962875602917
+      ],
+      "approximateAreaM2": 563.06,
+      "geometrySha256": "5a1e9ac841ac96a0c3c4ddb227ef3d6a1d56e4b702cb0b98ebd83296d876b75b",
+      "tags": {
+        "addr:housenumber": "825",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "20"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620195",
+      "centroid": [
+        -122.41063643264631,
+        37.789728268313496
+      ],
+      "approximateAreaM2": 481.9,
+      "geometrySha256": "edd608a156662824d18d9656950b6ee93efa023dfa9a6b03780a0f269d2fe5e0",
+      "tags": {
+        "building": "retail",
+        "building:levels": "5",
+        "building:material": "brick",
+        "height": "19",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620196",
+      "centroid": [
+        -122.41171367447733,
+        37.78897947275679
+      ],
+      "approximateAreaM2": 76.5,
+      "geometrySha256": "3e01cad195bcd391e1aed7db4bd0cea49db7744415d7ce5fc35409a36b3b2704",
+      "tags": {
+        "addr:housenumber": "690;692",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620197",
+      "centroid": [
+        -122.41136402173663,
+        37.789634436912166
+      ],
+      "approximateAreaM2": 186.93,
+      "geometrySha256": "41d7ac76a5b40d9b955da7481eea20690b3d4b68bf1655ca0e3b56bf197c97e5",
+      "tags": {
+        "addr:housenumber": "855",
+        "addr:street": "Bush Street",
+        "amenity": "restaurant",
+        "building": "retail",
+        "height": "7",
+        "name": "Del Popolo"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620200",
+      "centroid": [
+        -122.41108185184407,
+        37.789655658330695
+      ],
+      "approximateAreaM2": 432.08,
+      "geometrySha256": "408d0edba2fedfd369699f3f2bca036f5dbd04c224850edde51b0c00a3d1d4ff",
+      "tags": {
+        "addr:housenumber": "835",
+        "addr:street": "Bush Street",
+        "building": "apartments",
+        "building:colour": "gray;orange",
+        "building:material": "brick",
+        "height": "16"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620201",
+      "centroid": [
+        -122.41174304486091,
+        37.789195034799825
+      ],
+      "approximateAreaM2": 158.26,
+      "geometrySha256": "038ac42ced0cabdfeadade9793e8aa862928714da034f5dc1a60209859712c49",
+      "tags": {
+        "building": "yes",
+        "building:levels": "4",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620203",
+      "centroid": [
+        -122.41161333955088,
+        37.789966996130296
+      ],
+      "approximateAreaM2": 144.4,
+      "geometrySha256": "64849491b0af1c866d14211f1b85b61a3fe87400ec6f79ca87a602d0ce17dec6",
+      "tags": {
+        "addr:housenumber": "870",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "12",
+        "name": "Fire Chief's Residence"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620207",
+      "centroid": [
+        -122.410631,
+        37.789559350000005
+      ],
+      "approximateAreaM2": 171.63,
+      "geometrySha256": "1274e7fadc9c5282ed570b850b7037d74f78bbca9aafb95f5de5d6fab5104a74",
+      "tags": {
+        "addr:housenumber": "643",
+        "addr:street": "Mason Street",
+        "building": "apartments",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620209",
+      "centroid": [
+        -122.41175605105816,
+        37.789259945268974
+      ],
+      "approximateAreaM2": 162.04,
+      "geometrySha256": "35ec93de9c3d5cdd12aa3e3df2c3fa1168638f97a87d54c5e808da50863161c9",
+      "tags": {
+        "building": "yes",
+        "building:levels": "4",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620216",
+      "centroid": [
+        -122.41078675824998,
+        37.789709258775765
+      ],
+      "approximateAreaM2": 185.69,
+      "geometrySha256": "e08bf34f6edf49919b58abdf1d5005809a1129ef0a5824dc8c9d6ebe7d7342c3",
+      "tags": {
+        "addr:housenumber": "815",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "building:colour": "orange",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620217",
+      "centroid": [
+        -122.41051703919331,
+        37.789272605843315
+      ],
+      "approximateAreaM2": 562.84,
+      "geometrySha256": "89df92422ce2692cbbac75bb69fa40bd9bd9e509d8b0a4c1d3d939a94cbd4ea4",
+      "tags": {
+        "addr:housenumber": "611",
+        "addr:street": "Mason Street",
+        "building": "apartments",
+        "height": "23"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620219",
+      "centroid": [
+        -122.41179453558924,
+        37.78958991587687
+      ],
+      "approximateAreaM2": 668.55,
+      "geometrySha256": "53bee0a44b9ddabf269296c9b22f09d4584a2205797187e66b84644e799dd86b",
+      "tags": {
+        "building": "yes",
+        "building:levels": "7",
+        "building:material": "brick",
+        "height": "23"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620221",
+      "centroid": [
+        -122.41123978235898,
+        37.78961829286361
+      ],
+      "approximateAreaM2": 439.06,
+      "geometrySha256": "5e3cadcf4e764d6b4ca1c22849bc70f6f826ac0df59c3da218566669ef5ab5da",
+      "tags": {
+        "addr:housenumber": "845",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "building:colour": "white",
+        "height": "17",
+        "name": "White Swan Inn",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620223",
+      "centroid": [
+        -122.41182281484696,
+        37.78936220570632
+      ],
+      "approximateAreaM2": 259.08,
+      "geometrySha256": "d0c5f9526a577327ad9350d16c3e40d534a76d9d92530de43aa83e69357b4bb3",
+      "tags": {
+        "addr:housenumber": "740",
+        "addr:street": "Taylor Street",
+        "building": "yes",
+        "height": "11",
+        "name": "Academy of Art University - School of Photography"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620225",
+      "centroid": [
+        -122.41142628178407,
+        37.789564964214684
+      ],
+      "approximateAreaM2": 215.21,
+      "geometrySha256": "97e32cb0a352f5f38d9709664539eb556c1eb0eac90653d3bc8b362e4a794e75",
+      "tags": {
+        "addr:housenumber": "863",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "17",
+        "name": "Petite Auberge",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620226",
+      "centroid": [
+        -122.4115612229024,
+        37.78959616469585
+      ],
+      "approximateAreaM2": 352.8,
+      "geometrySha256": "48eb79fe3564927de724d242f2366cf288eab5bdc162063539f2f2037a5b9818",
+      "tags": {
+        "addr:housenumber": "875",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620229",
+      "centroid": [
+        -122.4107512862464,
+        37.789238228646745
+      ],
+      "approximateAreaM2": 1062.14,
+      "geometrySha256": "f7dd310a11bb6c92b420f21f4ab4bcd29394a0d1d67b3f67aa915edc60885779",
+      "tags": {
+        "addr:housenumber": "620",
+        "addr:street": "Sutter Street",
+        "building": "apartments",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620232",
+      "centroid": [
+        -122.41180117082313,
+        37.78902974951269
+      ],
+      "approximateAreaM2": 192.4,
+      "geometrySha256": "8534ed036e692cda8f01fb23a577238452dbe927412021867d71e417e0f0a2c8",
+      "tags": {
+        "addr:housenumber": "700",
+        "addr:street": "Taylor Street",
+        "building": "apartments",
+        "building:levels": "6",
+        "height": "23"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620233",
+      "centroid": [
+        -122.41113749526268,
+        37.789184605064264
+      ],
+      "approximateAreaM2": 1570.46,
+      "geometrySha256": "7be85c44f1792ea5577701f34e8425c3e89e4fcdb546a708b3bbdb986b6bf09d",
+      "tags": {
+        "addr:housenumber": "640;650",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "23",
+        "name": "Metropolitan Club"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620235",
+      "centroid": [
+        -122.41063107975376,
+        37.789485842259744
+      ],
+      "approximateAreaM2": 227.33,
+      "geometrySha256": "36ce5fd55d2fa88fa30b49c06713b4bbf25ecb1c183a925ed8dc76ec046c7572",
+      "tags": {
+        "addr:housenumber": "635;637;639",
+        "addr:street": "Mason Street",
+        "building": "apartments",
+        "height": "13"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/135620236",
+      "centroid": [
+        -122.41161544516959,
+        37.78905080085304
+      ],
+      "approximateAreaM2": 335.0,
+      "geometrySha256": "c5c7933c267cf175d1c2ed086bbb3a517d51fa08fc3ed1d3c2f2c1fec3cf2d5a",
+      "tags": {
+        "addr:housenumber": "680",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "22",
+        "name": "Edgar Degas Apartments"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147689070",
+      "centroid": [
+        -122.40849408507529,
+        37.78572374354725
+      ],
+      "approximateAreaM2": 1109.9,
+      "geometrySha256": "92d18147858ed02c2c7c49b9cd314ea2db150a17bcd542b42f25d325782b34cf",
+      "tags": {
+        "building": "yes",
+        "height": "18",
+        "name": "Hotel Fusion",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147689072",
+      "centroid": [
+        -122.40733409331938,
+        37.786234803320276
+      ],
+      "approximateAreaM2": 379.91,
+      "geometrySha256": "3bf64f29e736114c913e2725a625ab4659c4c0d492dd0d55c77b8c68f879ab2d",
+      "tags": {
+        "addr:housenumber": "165",
+        "addr:street": "O'Farrell Street",
+        "building": "retail",
+        "building:levels": "6",
+        "height": "24",
+        "name": "One65"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147689074",
+      "centroid": [
+        -122.40665780963877,
+        37.78616550309994
+      ],
+      "approximateAreaM2": 307.77,
+      "geometrySha256": "bcb0c10b28b02d45f267a1e024934bb1738f262205cd7ff1bd262e5d051445e7",
+      "tags": {
+        "addr:housenumber": "39",
+        "addr:street": "Stockton Street",
+        "building": "retail",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147689077",
+      "centroid": [
+        -122.40651944623426,
+        37.785858254599155
+      ],
+      "approximateAreaM2": 539.66,
+      "geometrySha256": "68af21a745488e16073adbb9f807fee994be4e042eabfdd354914c5ee3b3a6e5",
+      "tags": {
+        "building": "retail",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147689078",
+      "centroid": [
+        -122.40765929971712,
+        37.78619887858653
+      ],
+      "approximateAreaM2": 1531.74,
+      "geometrySha256": "3269f9bc7fa6f78a4da358a3b966a2dea4182fad7b21054a7bbef8ea3f536ba6",
+      "tags": {
+        "building": "yes",
+        "height": "24",
+        "name": "The Elevated Shops Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147689079",
+      "centroid": [
+        -122.40766453011669,
+        37.785849552522734
+      ],
+      "approximateAreaM2": 944.89,
+      "geometrySha256": "2033a4f3f6f61d45337ab134ca24debd486a43eac1ef5f722c53ca3280d36cb0",
+      "tags": {
+        "building": "yes",
+        "height": "25"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147689080",
+      "centroid": [
+        -122.40865997407896,
+        37.7857336413692
+      ],
+      "approximateAreaM2": 211.16,
+      "geometrySha256": "c9484d5663046ff2516eb17ff6b80a163c22583af5a19d51c85e904b99be0b46",
+      "tags": {
+        "building": "yes",
+        "building:levels": "1"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/147689081",
+      "centroid": [
+        -122.40676520104734,
+        37.785903657257904
+      ],
+      "approximateAreaM2": 492.51,
+      "geometrySha256": "d0333baf240abb4f2ceeeaa990ea70242222c803ce7cad0d4f3957a29ff47387",
+      "tags": {
+        "addr:housenumber": "24;26;34",
+        "addr:street": "Ellis Street",
+        "building": "yes",
+        "height": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148758716",
+      "centroid": [
+        -122.40782581136793,
+        37.78905785276805
+      ],
+      "approximateAreaM2": 525.28,
+      "geometrySha256": "5ba21a2ee1e9dcd7873d701055850c2cfec990565daeb9cfd0e8defe4bfbdf0f",
+      "tags": {
+        "building": "yes",
+        "height": "26"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148758717",
+      "centroid": [
+        -122.40799479896175,
+        37.78903409434359
+      ],
+      "approximateAreaM2": 467.85,
+      "geometrySha256": "0c04cf7afbb64a421aafea6fe07ee4f85d06f498d792853180af9685ad086028",
+      "tags": {
+        "building": "yes",
+        "height": "34"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148758718",
+      "centroid": [
+        -122.40767472681844,
+        37.789068601714945
+      ],
+      "approximateAreaM2": 389.48,
+      "geometrySha256": "c21750d7b337bfd3628bcf14086d1e2776508397e15fc6ca8bf24470d08fee7e",
+      "tags": {
+        "addr:housenumber": "441;443",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148758719",
+      "centroid": [
+        -122.40754518012108,
+        37.78910011676795
+      ],
+      "approximateAreaM2": 516.54,
+      "geometrySha256": "a6f2b610963906e1e5495f11f4c0c0a0d72ebe1acf14375b41c91b9e06f91f7f",
+      "tags": {
+        "addr:housenumber": "419;421;423;425;427;429;431;433;435;437",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/148758720",
+      "centroid": [
+        -122.40750842979422,
+        37.78869987594586
+      ],
+      "approximateAreaM2": 479.74,
+      "geometrySha256": "2d71154153372d49119fed1051fca9f8860886fd23e116687ee10286ce7042ea",
+      "tags": {
+        "addr:housenumber": "340",
+        "addr:street": "Post Street",
+        "building": "commercial",
+        "height": "17",
+        "name": "Williams-Sonoma"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151184973",
+      "centroid": [
+        -122.40942062054144,
+        37.78676679784977
+      ],
+      "approximateAreaM2": 491.77,
+      "geometrySha256": "476ef5a76beddc475269e6f30d3eaa7c8019f21da539a77ae5722a6decce8c34",
+      "tags": {
+        "addr:housenumber": "334",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "height": "32",
+        "name": "King George Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151184974",
+      "centroid": [
+        -122.40924764104247,
+        37.78646876070959
+      ],
+      "approximateAreaM2": 119.68,
+      "geometrySha256": "abada3e19f82d515e1f5cdbdb4f4290ede037724ae56efedfc8220877960d250",
+      "tags": {
+        "addr:housenumber": "272",
+        "addr:street": "O'Farrell Street",
+        "building": "yes",
+        "building:levels": "4",
+        "height": "16"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151184975",
+      "centroid": [
+        -122.4093139910136,
+        37.78645994597534
+      ],
+      "approximateAreaM2": 106.92,
+      "geometrySha256": "55edcaa770477864df13133c37c0f64025d33d75b8121b25e9b0e3b5174cd677",
+      "tags": {
+        "addr:housenumber": "280;282",
+        "addr:street": "O'Farrell Street",
+        "building": "yes",
+        "building:levels": "5",
+        "height": "16"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151184976",
+      "centroid": [
+        -122.40917865415699,
+        37.786477768930894
+      ],
+      "approximateAreaM2": 115.85,
+      "geometrySha256": "6772e0c10200fa7669c0526f6707d084b0c553430db59e25263eb2e531d3f610",
+      "tags": {
+        "addr:housenumber": "268",
+        "addr:street": "O'Farrell Street",
+        "building": "yes",
+        "building:levels": "1",
+        "height": "16"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151184977",
+      "centroid": [
+        -122.4091577484171,
+        37.78668577777201
+      ],
+      "approximateAreaM2": 658.18,
+      "geometrySha256": "1adc413eb6a97f786d8a71d1b2d6235f7caceb5b6fc67c92cafc17c8d8165280",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/151184978",
+      "centroid": [
+        -122.40899722182755,
+        37.786553238685705
+      ],
+      "approximateAreaM2": 795.41,
+      "geometrySha256": "bc1af9ceafb5ac6efd65237de99b812f33b51b1efb10c5b082e8d0114cff9440",
+      "tags": {
+        "building": "yes",
+        "height": "13",
+        "name": "The Handlery Union Square Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/154965834",
+      "centroid": [
+        -122.40815464912932,
+        37.7850454812148
+      ],
+      "approximateAreaM2": 589.65,
+      "geometrySha256": "b0e5a2be8ee130523a92365f657c8b54914ead494f7b7aeaee1c7a43b1578708",
+      "tags": {
+        "addr:housenumber": "39",
+        "addr:street": "Powell Street",
+        "building": "retail",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/225599508",
+      "centroid": [
+        -122.40916662234591,
+        37.784890045166186
+      ],
+      "approximateAreaM2": 544.47,
+      "geometrySha256": "99fa4bbdf45445d572c158f813159b6ba4a3cabef5e230ff38c0d2dbbf34e7ed",
+      "tags": {
+        "addr:housenumber": "140",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "height": "33",
+        "name": "Found",
+        "tourism": "hostel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256037015",
+      "centroid": [
+        -122.40815857891408,
+        37.784895549180284
+      ],
+      "approximateAreaM2": 1105.88,
+      "geometrySha256": "cb8d68cfbddd565f8eb4fcb0c65990c81dc783c029d84a58dabc9f0fca7f405f",
+      "tags": {
+        "building": "yes",
+        "height": "24",
+        "name": "Axiom Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256049899",
+      "centroid": [
+        -122.41092234355743,
+        37.78491597804735
+      ],
+      "approximateAreaM2": 340.25,
+      "geometrySha256": "fdcba1fa45967c46052f1a373c786937ae95c14871ba3a4003cb5b17e6d71f3b",
+      "tags": {
+        "building": "yes",
+        "height": "20"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256049908",
+      "centroid": [
+        -122.41061047734067,
+        37.784902565951114
+      ],
+      "approximateAreaM2": 500.68,
+      "geometrySha256": "82675897f2a182c4f7eba8510aaebd24b4db4ffe220242aab574ba147f5b5e62",
+      "tags": {
+        "addr:housenumber": "275",
+        "addr:street": "Ellis Street",
+        "building": "yes",
+        "height": "8",
+        "name": "Axon Acitve Company"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256049911",
+      "centroid": [
+        -122.41086505177505,
+        37.784769088006726
+      ],
+      "approximateAreaM2": 222.77,
+      "geometrySha256": "661145bbca81f4f360c71602fae7dda4e26e2d391824c42a97c34472b3aba3b3",
+      "tags": {
+        "addr:housenumber": "240;244;248",
+        "addr:street": "Taylor Street",
+        "building": "yes",
+        "height": "21"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256499436",
+      "centroid": [
+        -122.40778792792081,
+        37.7898987014318
+      ],
+      "approximateAreaM2": 201.97,
+      "geometrySha256": "15db0ae59610d5d0b863e51b7340025fe1badc683f57ebe20c74128ccd83742c",
+      "tags": {
+        "building": "yes",
+        "building:levels": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256499440",
+      "centroid": [
+        -122.40741761091014,
+        37.78980114593779
+      ],
+      "approximateAreaM2": 487.79,
+      "geometrySha256": "93e543ed8421a76466a94aaf07ce82f41fdd6399fa820fffd8a6f28929909aea",
+      "tags": {
+        "addr:housenumber": "417",
+        "addr:street": "Stockton Street",
+        "building": "yes",
+        "height": "27",
+        "name": "Palihotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733816",
+      "centroid": [
+        -122.40986965,
+        37.7898288
+      ],
+      "approximateAreaM2": 196.78,
+      "geometrySha256": "f9aed9f89f5771cf4891a6d73ad02399eb3925d856dec132d9f9286be7ba7d6f",
+      "tags": {
+        "addr:housenumber": "767;771",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "7"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733817",
+      "centroid": [
+        -122.408969216689,
+        37.789895567090255
+      ],
+      "approximateAreaM2": 550.22,
+      "geometrySha256": "f59c3f276bf087784485cd86d520eeb8f69016d6b0f3e188075bcb34ebd82ce9",
+      "tags": {
+        "addr:housenumber": "545",
+        "addr:street": "Powell Street",
+        "building": "yes",
+        "building:material": "brick",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733818",
+      "centroid": [
+        -122.40911582964638,
+        37.789887621108505
+      ],
+      "approximateAreaM2": 315.13,
+      "geometrySha256": "0111b1a8fcb71626bf85f500b699ace39aad7b76639191649de212be5e7a3611",
+      "tags": {
+        "addr:housenumber": "715",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "building:colour": "white",
+        "height": "22",
+        "name": "Cornell Hotel de France",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733819",
+      "centroid": [
+        -122.41019997492734,
+        37.789784646451785
+      ],
+      "approximateAreaM2": 433.2,
+      "geometrySha256": "fdb9c846ba643c843d02cbc0cd3df3b8d5dfa0d3ccd68d4ac552728f8bfed31d",
+      "tags": {
+        "building": "yes",
+        "building:colour": "salmon",
+        "building:material": "brick",
+        "height": "19"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733820",
+      "centroid": [
+        -122.41007444881636,
+        37.78945228617751
+      ],
+      "approximateAreaM2": 378.73,
+      "geometrySha256": "52ade098e59f451acacd21e21189cf7cee0718d49d9e4fe39af1acb453be076c",
+      "tags": {
+        "addr:housenumber": "630",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "height": "42"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733821",
+      "centroid": [
+        -122.40930530000003,
+        37.789859650000004
+      ],
+      "approximateAreaM2": 241.76,
+      "geometrySha256": "0523b42d5b9a066de7f88aa5e17d6ee3b36b7edd53e04d2ed9b9fa363dcdd629",
+      "tags": {
+        "addr:housenumber": "729",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "7",
+        "name": "Nob Hill Theatre"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733822",
+      "centroid": [
+        -122.40995305191896,
+        37.78981831998914
+      ],
+      "approximateAreaM2": 164.74,
+      "geometrySha256": "46a1a9381924674d0ba2f3e96f65538d59346fe9ba586771f8211a9b6408c1aa",
+      "tags": {
+        "addr:housenumber": "775",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "building:colour": "yellow",
+        "height": "15",
+        "name": "Golden Gate Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733823",
+      "centroid": [
+        -122.40933698267406,
+        37.78942315339055
+      ],
+      "approximateAreaM2": 532.5,
+      "geometrySha256": "3477deeb97490122fc6b8e61a18388b9c1923742617f97211e126c88f042d4a8",
+      "tags": {
+        "addr:housenumber": "532;536",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733824",
+      "centroid": [
+        -122.40920040442326,
+        37.78944019105694
+      ],
+      "approximateAreaM2": 457.22,
+      "geometrySha256": "8c103d0a41510f8e703d49d1beb731fd64e0b26aaf16a8f61d3389f51d698cae",
+      "tags": {
+        "addr:housenumber": "524",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "building:levels": "8",
+        "height": "27",
+        "name": "Hotel Cartwright",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733825",
+      "centroid": [
+        -122.41012225000003,
+        37.789251150000005
+      ],
+      "approximateAreaM2": 284.72,
+      "geometrySha256": "0e6b3fb3417df150f127bba3cb53d9b34da32ab2246b9932736ba284fb44d499",
+      "tags": {
+        "addr:housenumber": "600,602",
+        "addr:street": "Mason Street",
+        "building": "apartments",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733826",
+      "centroid": [
+        -122.4100282990516,
+        37.78980888713262
+      ],
+      "approximateAreaM2": 161.5,
+      "geometrySha256": "86530925fc1171572c34f95db9c9b440cb8ceb6518a085c0eab89be07bb7a0a1",
+      "tags": {
+        "addr:housenumber": "779",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "building:colour": "#2B2325",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733827",
+      "centroid": [
+        -122.40942715373745,
+        37.789844361435875
+      ],
+      "approximateAreaM2": 476.78,
+      "geometrySha256": "c1d7f2a186039d8d615c547862ffea15f1f7a6ef30f9e0ad62c102c76b7f9923",
+      "tags": {
+        "addr:housenumber": "737",
+        "addr:street": "Bush Street",
+        "building": "apartments",
+        "height": "20"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733828",
+      "centroid": [
+        -122.40974423358006,
+        37.78981985884939
+      ],
+      "approximateAreaM2": 398.43,
+      "geometrySha256": "0bd99d81604c28ebf34975bee4891c3c1ab6794328a5ae4eb7a660f0311fb55a",
+      "tags": {
+        "addr:housenumber": "755",
+        "addr:street": "Bush Street",
+        "building": "apartments",
+        "height": "18"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733829",
+      "centroid": [
+        -122.41007714299998,
+        37.789589641827554
+      ],
+      "approximateAreaM2": 512.68,
+      "geometrySha256": "689dedaa1d1e9248238189f1729d1f625fe0a2f40e9826397a3da9c062c5a016",
+      "tags": {
+        "addr:housenumber": "640",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "height": "25"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733830",
+      "centroid": [
+        -122.4094555513874,
+        37.7894079172891
+      ],
+      "approximateAreaM2": 328.78,
+      "geometrySha256": "a1647cc45aafc4b28f021d8fa6620c8730a39076024eec3b53d716b964a4801e",
+      "tags": {
+        "addr:housenumber": "540",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733831",
+      "centroid": [
+        -122.40958092868202,
+        37.78979390722569
+      ],
+      "approximateAreaM2": 562.18,
+      "geometrySha256": "0da303bc638f7c5c2756c0a2fb6875c4108f7d0df53ad797a73d48c20759d1ba",
+      "tags": {
+        "addr:housenumber": "753",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "20",
+        "name": "The Grant Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733832",
+      "centroid": [
+        -122.40981635452565,
+        37.78936346080764
+      ],
+      "approximateAreaM2": 590.05,
+      "geometrySha256": "fecc84aea38ca0d8383fec19a98b039e49e6b2d5ce4fac9bc2cb874e87797853",
+      "tags": {
+        "addr:housenumber": "562",
+        "addr:street": "Sutter Street",
+        "building": "yes",
+        "height": "22",
+        "name": "Hotel Emblem San Francisco",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733833",
+      "centroid": [
+        -122.40962882289428,
+        37.7894014053149
+      ],
+      "approximateAreaM2": 762.81,
+      "geometrySha256": "24cea547324b125753ef80c1a0a06acdc507e17a8fb3410873b6f574a6bb5eaa",
+      "tags": {
+        "addr:housenumber": "560",
+        "addr:street": "Sutter Street",
+        "building": "commercial",
+        "building:levels": "4",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256733834",
+      "centroid": [
+        -122.40921566721062,
+        37.78986336769821
+      ],
+      "approximateAreaM2": 291.9,
+      "geometrySha256": "a9f131fff4b92ef0b0a3f85dd050f735f056c311b9edfd18f5904a0f6138fc02",
+      "tags": {
+        "addr:housenumber": "721",
+        "addr:street": "Bush Street",
+        "building": "apartments",
+        "building:colour": "#707179",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256917335",
+      "centroid": [
+        -122.40835192042067,
+        37.78964484027402
+      ],
+      "approximateAreaM2": 830.68,
+      "geometrySha256": "09f2a934f945f15d97eb4102b44dfdc2ced44c57338f5ea8fad0a263b87295b2",
+      "tags": {
+        "amenity": "parking",
+        "building": "yes",
+        "building:levels": "4"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/256917340",
+      "centroid": [
+        -122.40838011071541,
+        37.78980235530377
+      ],
+      "approximateAreaM2": 660.91,
+      "geometrySha256": "8eb6136fb129f952d9a6e9662f1b121f119eee02143f714f59d56c491105c5cd",
+      "tags": {
+        "addr:housenumber": "540",
+        "addr:street": "Powell Street",
+        "building": "university",
+        "building:colour": "#9C8472",
+        "height": "20",
+        "name": "Academy of Art University - School of Illustration"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/259928411",
+      "centroid": [
+        -122.41179092292674,
+        37.78999912882066
+      ],
+      "approximateAreaM2": 353.12,
+      "geometrySha256": "ce9e18ea219ccfde45e8d72ec7e17aecf4385cb68f63d3dea00172010e6da7c1",
+      "tags": {
+        "addr:housenumber": "878;880;884",
+        "addr:street": "Bush Street",
+        "building": "yes",
+        "height": "17"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/259990933",
+      "centroid": [
+        -122.41127481198774,
+        37.78451753674078
+      ],
+      "approximateAreaM2": 322.67,
+      "geometrySha256": "07d3bfeeae2ae2673154a0320a75f62f832802da4c072a9b4cde24d7d3b49315",
+      "tags": {
+        "addr:housenumber": "225",
+        "addr:street": "Taylor Street",
+        "building": "yes",
+        "height": "11"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/259990935",
+      "centroid": [
+        -122.41142446548145,
+        37.78478053143014
+      ],
+      "approximateAreaM2": 1676.61,
+      "geometrySha256": "b225a0f9ea8601a3219d4617f7e807a77a73510da54aeffb523c118a2909746d",
+      "tags": {
+        "building": "yes",
+        "height": "17",
+        "name": "Presentation Senior Community"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260126015",
+      "centroid": [
+        -122.41147274105519,
+        37.78542692984754
+      ],
+      "approximateAreaM2": 498.6,
+      "geometrySha256": "cb59f2bcee343e9a10bbc2b4581ebf3ae522e6ef76c1e1115a00d93052e00292",
+      "tags": {
+        "addr:housenumber": "333",
+        "addr:street": "Taylor Street",
+        "building": "yes",
+        "height": "27",
+        "name": "Cecil Williams Glide Community House"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260126024",
+      "centroid": [
+        -122.41171102619488,
+        37.78527776748554
+      ],
+      "approximateAreaM2": 432.22,
+      "geometrySha256": "d3d10e0157fec8acd9dc7d4d8188337614e265bb7697de9bbf6bb28734521ea9",
+      "tags": {
+        "addr:housenumber": "330",
+        "addr:street": "Ellis Street",
+        "building": "yes",
+        "height": "24"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260126025",
+      "centroid": [
+        -122.41146382465132,
+        37.78522688080091
+      ],
+      "approximateAreaM2": 521.66,
+      "geometrySha256": "e36297efeda689d8e18ed5fb1e641d9b8824a3fddda703dafbe1eb98d8238c10",
+      "tags": {
+        "addr:housenumber": "302",
+        "addr:street": "Ellis Street",
+        "building": "yes",
+        "height": "19"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260126026",
+      "centroid": [
+        -122.41154104905391,
+        37.785791319288485
+      ],
+      "approximateAreaM2": 491.28,
+      "geometrySha256": "c794f6ee27a1c95386e6390bd80bf6e9fcc3b9aa6f54b6448583522166cca2f6",
+      "tags": {
+        "building": "yes",
+        "height": "26",
+        "name": "Columbia Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260126027",
+      "centroid": [
+        -122.41159550353164,
+        37.78558292440103
+      ],
+      "approximateAreaM2": 549.35,
+      "geometrySha256": "f0fbd2b9088ad965cfe2c5ac854673696b614889bb19ea5a504310627fbd8733",
+      "tags": {
+        "addr:housenumber": "345;375",
+        "addr:street": "Taylor Street",
+        "building": "yes",
+        "height": "32",
+        "name": "Tilden Hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/3490650",
+      "centroid": [
+        -122.4117866939025,
+        37.78576928714312
+      ],
+      "approximateAreaM2": 409.1,
+      "geometrySha256": "3fbb1b6619d1abd91940bb9b0965cf07f15a7fbb0371ec945b57b0c2a358c098",
+      "tags": {
+        "addr:housenumber": "415;417;419;421",
+        "addr:street": "O'Farrell Street",
+        "building": "yes",
+        "building:levels": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260162805",
+      "centroid": [
+        -122.40974493356308,
+        37.784770476655865
+      ],
+      "approximateAreaM2": 905.58,
+      "geometrySha256": "4f483fd007731e63ed7bcb1d6f499e26d8422a28ed5688e2c6a411b1e96098df",
+      "tags": {
+        "addr:housenumber": "125",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "height": "41",
+        "name": "GEDEC Family Housing"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260162808",
+      "centroid": [
+        -122.40960171211488,
+        37.784489401427194
+      ],
+      "approximateAreaM2": 412.3,
+      "geometrySha256": "b37602a241d9133ab35027d339baed1023d301614b260b3de8aa6249e68246b7",
+      "tags": {
+        "addr:housenumber": "111",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "height": "22",
+        "name": "Hotel Bijou San Francisco",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260162815",
+      "centroid": [
+        -122.40973355637522,
+        37.78513448962826
+      ],
+      "approximateAreaM2": 251.73,
+      "geometrySha256": "fc873df10b67332d62c458f89871c36cbf64adc898caacd6c4aaec9e3bbc0c48",
+      "tags": {
+        "addr:housenumber": "201",
+        "addr:street": "Mason Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260162817",
+      "centroid": [
+        -122.40965864472446,
+        37.78498626046959
+      ],
+      "approximateAreaM2": 443.98,
+      "geometrySha256": "e353b6ce2ab8e4dfae5a60dafdf14444d5be1bd0802b33a4cf29022d0c36ba32",
+      "tags": {
+        "building": "yes",
+        "height": "26"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260162821",
+      "centroid": [
+        -122.4099595842229,
+        37.78503994402641
+      ],
+      "approximateAreaM2": 347.66,
+      "geometrySha256": "02d27f903a5d8d386e1e56696103585250f43eae59fd0171528274e459ff0f36",
+      "tags": {
+        "building": "yes",
+        "height": "15"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260162823",
+      "centroid": [
+        -122.40985159211772,
+        37.784488067985485
+      ],
+      "approximateAreaM2": 350.36,
+      "geometrySha256": "4b7f0bfa6f1ed54f00bb978b7aba731da394296970145e805d27a360ab2eda55",
+      "tags": {
+        "building": "yes",
+        "height": "15"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260162827",
+      "centroid": [
+        -122.41003794084408,
+        37.78454138393741
+      ],
+      "approximateAreaM2": 539.37,
+      "geometrySha256": "c25352f52c0fe9c72f88139386dc47d9ba2e5f4f59650496c5de13ef41e69956",
+      "tags": {
+        "addr:housenumber": "144",
+        "addr:street": "Eddy Street",
+        "building": "yes",
+        "height": "22"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260162828",
+      "centroid": [
+        -122.41076420142049,
+        37.78493781045976
+      ],
+      "approximateAreaM2": 244.34,
+      "geometrySha256": "7d83268738db65d7ff5aaad70e1366d2892dceade8b9f43ae53a136cdf46cb5f",
+      "tags": {
+        "addr:housenumber": "281;285",
+        "addr:street": "Ellis Street",
+        "building": "yes",
+        "height": "12"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260162831",
+      "centroid": [
+        -122.41027186101702,
+        37.784511149916106
+      ],
+      "approximateAreaM2": 1074.56,
+      "geometrySha256": "9844c2c0377fcfe00b38c41d577c09bca9b36fff6bfff7baa3b22006e0aa94fa",
+      "tags": {
+        "addr:housenumber": "156;160;166",
+        "addr:street": "Eddy Street",
+        "building": "yes",
+        "height": "17",
+        "name": "William Penn Hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260162834",
+      "centroid": [
+        -122.40980765068318,
+        37.78498994991109
+      ],
+      "approximateAreaM2": 157.86,
+      "geometrySha256": "f6da205fcdcb62c1d6af102f36f41b67dc9bb61031d6e88c73edf448213e9ca9",
+      "tags": {
+        "building": "yes",
+        "height": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/260162835",
+      "centroid": [
+        -122.40964153986289,
+        37.78460017324748
+      ],
+      "approximateAreaM2": 227.09,
+      "geometrySha256": "7a200f0910c73a2c293676b7ff508447647ee836147f58ab0518749787c22e2c",
+      "tags": {
+        "building": "yes",
+        "height": "5"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/274592034",
+      "centroid": [
+        -122.40959862679594,
+        37.786938412333775
+      ],
+      "approximateAreaM2": 691.88,
+      "geometrySha256": "ea60333b8a68ad2cca015a268a2a4d0259eaa54a91c7fb8c1de1878389decde5",
+      "tags": {
+        "building": "retail",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/274592035",
+      "centroid": [
+        -122.40938122032264,
+        37.78697755254679
+      ],
+      "approximateAreaM2": 254.72,
+      "geometrySha256": "722894782ef35a098b1f0799a5b9410093f90a725cba5b8c5d6a28f57a0d9bf2",
+      "tags": {
+        "addr:housenumber": "377",
+        "addr:street": "Geary Street",
+        "building": "yes",
+        "height": "7"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/274592036",
+      "centroid": [
+        -122.40947610425513,
+        37.787006451484636
+      ],
+      "approximateAreaM2": 172.49,
+      "geometrySha256": "afac103e14b29e73e9cf9da82d45b14018b3913fa2999a2659e18a19ebbab4bd",
+      "tags": {
+        "addr:housenumber": "381;383;389",
+        "addr:street": "Geary Street",
+        "building": "yes",
+        "height": "10"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/288512967",
+      "centroid": [
+        -122.40897483870252,
+        37.78489787012013
+      ],
+      "approximateAreaM2": 3638.37,
+      "geometrySha256": "2ce22df4befdec43b5a56dcaa4fc0f335541928233ccc9c7085f84705a88847b",
+      "tags": {
+        "addr:housenumber": "55",
+        "addr:street": "Cyril Magnin Street",
+        "building": "yes",
+        "height": "125",
+        "name": "Parc 55 San Francisco - a Hilton Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/332223480",
+      "centroid": [
+        -122.40716318204278,
+        37.788672749190916
+      ],
+      "approximateAreaM2": 858.12,
+      "geometrySha256": "634f78d2a94da24569150ca1ee5ae42c497b6e0a10fa00a5ce448bfd809603d8",
+      "tags": {
+        "addr:housenumber": "300",
+        "addr:street": "Post Street",
+        "building": "retail",
+        "building:levels": "2",
+        "height": "15",
+        "name": "Apple Union Square"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/332229773",
+      "centroid": [
+        -122.40896914098421,
+        37.78970555221586
+      ],
+      "approximateAreaM2": 170.97,
+      "geometrySha256": "9cbe884360fe9ecb908e54bbb0f70fc02ce47ba4efa3dd43d00ffbb448038d10",
+      "tags": {
+        "addr:housenumber": "535",
+        "addr:street": "Powell Street",
+        "building": "apartments",
+        "height": "12",
+        "historic": "building",
+        "name": "George Perine House"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/332229903",
+      "centroid": [
+        -122.40893803462218,
+        37.78962415929321
+      ],
+      "approximateAreaM2": 208.98,
+      "geometrySha256": "ad3c891e0586f381e91ad0ae7c3bee7d8c731435c61262a221117f164878e87b",
+      "tags": {
+        "addr:housenumber": "529",
+        "addr:street": "Powell Street",
+        "amenity": "restaurant",
+        "building": "yes",
+        "building:colour": "#584E4A",
+        "height": "5",
+        "name": "Maru Sushi"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/332232592",
+      "centroid": [
+        -122.40909663432461,
+        37.78945075743862
+      ],
+      "approximateAreaM2": 281.88,
+      "geometrySha256": "01428f4c6b9accbaf52f8499e99021e45b2436ce58642b4695042ec79bf4ffe5",
+      "tags": {
+        "addr:housenumber": "518;522",
+        "addr:street": "Sutter Street",
+        "building": "apartments",
+        "height": "14"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/332238072",
+      "centroid": [
+        -122.40650175958932,
+        37.7899914811656
+      ],
+      "approximateAreaM2": 6618.29,
+      "geometrySha256": "073c791be0840c8cf9ef2e36d7077edd27f5b719232c305e333f11cd004b657f",
+      "tags": {
+        "addr:housenumber": "444",
+        "addr:street": "Stockton Street",
+        "amenity": "parking",
+        "building": "yes",
+        "building:levels": "10",
+        "height": "30",
+        "name": "Sutter Stockton Garage",
+        "roof:shape": "flat"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/332374374",
+      "centroid": [
+        -122.40972093640107,
+        37.78784150595845
+      ],
+      "approximateAreaM2": 1296.39,
+      "geometrySha256": "afbc7893e655bd8c30cd559f292d022c6de982bea917e6766eede2fa5c4030d5",
+      "tags": {
+        "addr:housenumber": "491",
+        "addr:street": "Post Street",
+        "building": "university",
+        "height": "18",
+        "name": "Academy of Art University - Liberal Arts",
+        "start_date": "1914"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/332375283",
+      "centroid": [
+        -122.40964544226867,
+        37.787577433077146
+      ],
+      "approximateAreaM2": 819.93,
+      "geometrySha256": "94c747a44e979c8d98a18163e012e8a7c8bca05c7e747affa7691a3a57b4ded8",
+      "tags": {
+        "addr:housenumber": "414",
+        "addr:street": "Mason Street",
+        "building": "commercial",
+        "height": "37",
+        "name": "Native Sons Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/332375981",
+      "centroid": [
+        -122.4096613632349,
+        37.78736881616247
+      ],
+      "approximateAreaM2": 552.86,
+      "geometrySha256": "cb34b51189671e66eeb98cc58bc55d2f4f847b3854f80edcb339756cee6b9624",
+      "tags": {
+        "addr:housenumber": "386",
+        "addr:street": "Geary Street",
+        "building": "yes",
+        "building:levels": "13",
+        "height": "47",
+        "name": "Hotel G",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/332376863",
+      "centroid": [
+        -122.40941205367109,
+        37.78738845572916
+      ],
+      "approximateAreaM2": 232.86,
+      "geometrySha256": "5cb1084ac2ada15009f05373c96cd8e81b0bb70471911719edb660eb9014b266",
+      "tags": {
+        "addr:housenumber": "366",
+        "addr:street": "Geary Street",
+        "building": "yes",
+        "height": "47",
+        "name": "Martin Lawrence Gallery"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/332378158",
+      "centroid": [
+        -122.40894715939109,
+        37.78776196634477
+      ],
+      "approximateAreaM2": 7270.14,
+      "geometrySha256": "01a98b218096ad48ee1a69ee12dc2156ebddc7d2e57145680b4790a91e8cdaf9",
+      "tags": {
+        "addr:housenumber": "335",
+        "addr:street": "Powell Street",
+        "building": "hotel",
+        "building:levels": "13",
+        "height": "60",
+        "name": "The Westin St. Francis",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/332499923",
+      "centroid": [
+        -122.40811295239153,
+        37.787947988507945
+      ],
+      "approximateAreaM2": 26.98,
+      "geometrySha256": "02a19109347ce5924418e17ce3d689bb9fbf3b242b519221256b8681d8547bf5",
+      "tags": {
+        "building": "pavilion",
+        "building:levels": "1",
+        "height": "3",
+        "name": "Park Wide Bike Rentals"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/332500661",
+      "centroid": [
+        -122.40805483656948,
+        37.78777325864468
+      ],
+      "approximateAreaM2": 100.78,
+      "geometrySha256": "ae924787da0e634cf6953348e80f14ea0eba98cfe4a73fafb5d26256cf6a602c",
+      "tags": {
+        "building": "pavilion",
+        "height": "4",
+        "name": "b patisserie"
+      },
+      "review": []
+    },
+    {
+      "uid": "relation/4669301",
+      "centroid": [
+        -122.4066281339052,
+        37.78548045444398
+      ],
+      "approximateAreaM2": 615.36,
+      "geometrySha256": "02576e2c1830009cf3a0ead52cf20338db7982ab84dfca5cc21d1aa3bd5336ba",
+      "tags": {
+        "addr:housenumber": "800;830",
+        "addr:street": "Market Street",
+        "building": "commercial",
+        "building:levels": "9"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/337652876",
+      "centroid": [
+        -122.41094516109705,
+        37.78729034053212
+      ],
+      "approximateAreaM2": 381.58,
+      "geometrySha256": "3726ecefe9d5a2690d898e9a95ae96f14faccf3a6e949f03f861685c24038682",
+      "tags": {
+        "addr:housenumber": "466",
+        "addr:street": "Geary Street",
+        "building": "yes",
+        "height": "22"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/474354572",
+      "centroid": [
+        -122.40997213625458,
+        37.789280252646755
+      ],
+      "approximateAreaM2": 411.0,
+      "geometrySha256": "6bf63cf2ce079ae56da323ecf9c0401cad47d1ed3d8ebdb4ddfd6468585a2773",
+      "tags": {
+        "addr:housenumber": "576;578;580;588",
+        "addr:street": "Sutter Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/474354575",
+      "centroid": [
+        -122.41122906170608,
+        37.78717073193477
+      ],
+      "approximateAreaM2": 110.74,
+      "geometrySha256": "56b13358e14bdf9d944ec2d41da74a1cda4d23fda72d70c696b8324789938325",
+      "tags": {
+        "addr:housenumber": "484;486",
+        "addr:street": "Geary Street",
+        "building": "yes",
+        "height": "27"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/585642018",
+      "centroid": [
+        -122.4086995505237,
+        37.78702665013435
+      ],
+      "approximateAreaM2": 589.41,
+      "geometrySha256": "9bbd9ce2c4892a043a779940c98d9b6786a312838faccc5da135268ead8b2d83",
+      "tags": {
+        "addr:housenumber": "333",
+        "addr:street": "Geary Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/616479968",
+      "centroid": [
+        -122.40708857079738,
+        37.78768727027217
+      ],
+      "approximateAreaM2": 135.33,
+      "geometrySha256": "3df55064021dc17bb6b8ab1ee73733caf6fb2a9605e81626c8ca44b5003418f4",
+      "tags": {
+        "building": "train_station",
+        "building:levels": "1",
+        "name": "Union Square/Market Street Station"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/700791868",
+      "centroid": [
+        -122.41042096118122,
+        37.78565612060592
+      ],
+      "approximateAreaM2": 10424.95,
+      "geometrySha256": "d5246b7eae87f702fd70dbb3b3639d34dde85dbd8dc15431de2e0826d58a2972",
+      "tags": {
+        "addr:housenumber": "333",
+        "addr:street": "O'Farrell Street",
+        "building": "hotel",
+        "name": "Hilton San Francisco Union Square",
+        "name:en": "Hilton San Francisco Union Square",
+        "name:zh": "旧金山联合广场希尔顿酒店",
+        "start_date": "1964-05-25",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/779012330",
+      "centroid": [
+        -122.40741633890372,
+        37.78876986814589
+      ],
+      "approximateAreaM2": 353.25,
+      "geometrySha256": "dd9ea380142b8c4cad71e4334248e73ffcecea2b31fbf430387ab68924cf834d",
+      "tags": {
+        "building": "yes",
+        "building:levels": "3"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/929589610",
+      "centroid": [
+        -122.40912498933609,
+        37.78849008684345
+      ],
+      "approximateAreaM2": 283.23,
+      "geometrySha256": "822048841c619efe4efb2fb145b276cf12937fcea322f56bf51f766359a12578",
+      "tags": {
+        "addr:housenumber": "440",
+        "addr:street": "Post Street",
+        "building": "yes",
+        "building:levels": "6",
+        "name": "The Inn at Union Square San Francisco",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/937963043",
+      "centroid": [
+        -122.41038668365363,
+        37.7875966179275
+      ],
+      "approximateAreaM2": 950.07,
+      "geometrySha256": "db60980ff8cd88d413d4f41f7bf209ac8c0a351f241bcbb736e915b9d2026745",
+      "tags": {
+        "amenity": "parking",
+        "building": "parking",
+        "building:levels": "3"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/937963044",
+      "centroid": [
+        -122.41106359789838,
+        37.787404612374154
+      ],
+      "approximateAreaM2": 103.47,
+      "geometrySha256": "03d99a4f26371b23ce5164903233fd92232691552dd20d549c2cdeb7cd96aa98",
+      "tags": {
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/937963046",
+      "centroid": [
+        -122.41102171713534,
+        37.78719607629785
+      ],
+      "approximateAreaM2": 118.27,
+      "geometrySha256": "970ce96761b40211a22f56416c73d90ff32676d4cfa22ccc04a1db61630d650d",
+      "tags": {
+        "building": "yes",
+        "building:levels": "2"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939463770",
+      "centroid": [
+        -122.40836457501791,
+        37.78625554577464
+      ],
+      "approximateAreaM2": 274.98,
+      "geometrySha256": "011385c6076c60d4b13a2fdd1fa2c9e4bc6e8b446d029f63d1dd05b4de7764a3",
+      "tags": {
+        "building": "yes",
+        "building:levels": "3"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939466401",
+      "centroid": [
+        -122.40652481459071,
+        37.78841414825169
+      ],
+      "approximateAreaM2": 169.74,
+      "geometrySha256": "c2e64fe24ee49c0be89b6d36a488bdf0159605d8d6ac8780aa2b404f9664fc7e",
+      "tags": {
+        "addr:housenumber": "275;299",
+        "addr:street": "Post Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939466402",
+      "centroid": [
+        -122.40650809152426,
+        37.78833031882502
+      ],
+      "approximateAreaM2": 206.29,
+      "geometrySha256": "f2381442c9486340ecd5aa15d47b80b9d0a18d85bd66a5afd8eea199291965d3",
+      "tags": {
+        "addr:housenumber": "250;252;260",
+        "addr:street": "Stockton Street",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939467973",
+      "centroid": [
+        -122.4092003746467,
+        37.78846132820804
+      ],
+      "approximateAreaM2": 249.92,
+      "geometrySha256": "ad2b36caf34e36d6e989ba3793592d80d8ebed429796afdbf4bc2dd9d67986ce",
+      "tags": {
+        "building": "yes",
+        "building:levels": "8"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939467974",
+      "centroid": [
+        -122.40884164767752,
+        37.78887096847971
+      ],
+      "approximateAreaM2": 180.22,
+      "geometrySha256": "1e7cd6619b291a48708c55fa40d19a84c0a5c580db13e30e8a207db6621003f8",
+      "tags": {
+        "addr:housenumber": "445",
+        "addr:street": "Powell Street",
+        "amenity": "bank",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Bank of America"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/939467975",
+      "centroid": [
+        -122.40882433825476,
+        37.788787657832614
+      ],
+      "approximateAreaM2": 363.05,
+      "geometrySha256": "74916df7dd4d4cf905bb29a56572c3822c5e61783b8eaf5f091879cae8917bf7",
+      "tags": {
+        "building": "yes",
+        "building:levels": "6"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/941560577",
+      "centroid": [
+        -122.40842694237875,
+        37.78694078744737
+      ],
+      "approximateAreaM2": 411.79,
+      "geometrySha256": "00140138f113fd478368be2fa42fec38bb9124db710b5e96ecc1e72a7d9ec85f",
+      "tags": {
+        "building": "yes",
+        "building:levels": "7"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/941560578",
+      "centroid": [
+        -122.40747157876271,
+        37.785794413629574
+      ],
+      "approximateAreaM2": 703.52,
+      "geometrySha256": "9e088f1813560bcf2069451e991d6aaa78489ab7d4958bc2d1ad42aeb4069dac",
+      "tags": {
+        "addr:housenumber": "72",
+        "addr:street": "Ellis Street",
+        "building": "yes",
+        "building:levels": "11",
+        "name": "CitizenM Union Square",
+        "tourism": "hotel"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/941560579",
+      "centroid": [
+        -122.40709146833534,
+        37.78527644818218
+      ],
+      "approximateAreaM2": 448.09,
+      "geometrySha256": "c82291543478954edf07f8e4f090ded4e4c3e897b78880ba6679beb3a844d498",
+      "tags": {
+        "building": "yes",
+        "building:levels": "4"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/941560580",
+      "centroid": [
+        -122.40710500460862,
+        37.78515618116429
+      ],
+      "approximateAreaM2": 222.52,
+      "geometrySha256": "caf138ffee2854a1237556bac16323078fd54e94be87e0e91ea5ec90ced2b213",
+      "tags": {
+        "building": "yes",
+        "building:levels": "3"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/941563171",
+      "centroid": [
+        -122.40894556394925,
+        37.78565690586199
+      ],
+      "approximateAreaM2": 412.54,
+      "geometrySha256": "094459e84a071533182dc01aaf74974ad8a8a8293057f7353e3c03ac2dd396e4",
+      "tags": {
+        "building": "yes",
+        "building:levels": "4"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/941563175",
+      "centroid": [
+        -122.41071717822685,
+        37.784467280902774
+      ],
+      "approximateAreaM2": 1418.23,
+      "geometrySha256": "774d88e0020d7a05ac65b0a1300c67b04142d6487533bf68d4cf6b6e7fb1bd26",
+      "tags": {
+        "addr:housenumber": "222",
+        "addr:street": "Taylor Street",
+        "building": "yes",
+        "building:levels": "9",
+        "name": "222 Taylor"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/941564337",
+      "centroid": [
+        -122.40913708300647,
+        37.78473984276466
+      ],
+      "approximateAreaM2": 346.42,
+      "geometrySha256": "a23ca4fac8265ad9eb55918ba3a18ea05bb4b3598cc9720b2ce76514c7ddc27d",
+      "tags": {
+        "building": "yes",
+        "height": "33"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1186086081",
+      "centroid": [
+        -122.40787519624762,
+        37.78963757286261
+      ],
+      "approximateAreaM2": 1966.84,
+      "geometrySha256": "89cb9e76ed8bfe3f88839ab15c4845cd0bbbea0b8ea17fc1f211a46a08475f1d",
+      "tags": {
+        "addr:housenumber": "450",
+        "addr:street": "Sutter Street",
+        "building": "commercial",
+        "building:levels": "29",
+        "height": "105",
+        "name": "Four Fifty Sutter Building"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1186086082",
+      "centroid": [
+        -122.40740632307602,
+        37.78973476839327
+      ],
+      "approximateAreaM2": 148.17,
+      "geometrySha256": "4a05af6e4efa7ffa652a2eeb785b3fad9d5fdbbd465282950a17ffc7d4651529",
+      "tags": {
+        "addr:housenumber": "415",
+        "addr:street": "Stockton Street",
+        "building": "yes",
+        "building:levels": "1"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1259119308",
+      "centroid": [
+        -122.41150284254908,
+        37.785679732386036
+      ],
+      "approximateAreaM2": 56.91,
+      "geometrySha256": "a95b6b9a02a3885dbd08d8b22b9bd2d001c71d0db8139eaacbf01eae536a92e0",
+      "tags": {
+        "building": "yes",
+        "building:levels": "1"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1260649177",
+      "centroid": [
+        -122.40986486383018,
+        37.78632116796268
+      ],
+      "approximateAreaM2": 16.54,
+      "geometrySha256": "fd29eb32c3aa45044bfcd87faebb69185016acea820c6301e72c75b16b0ae10c",
+      "tags": {
+        "building": "kiosk",
+        "building:levels": "1"
+      },
+      "review": [
+        "Small footprint retained"
+      ]
+    },
+    {
+      "uid": "way/1261920374",
+      "centroid": [
+        -122.40969932110161,
+        37.7885000422369
+      ],
+      "approximateAreaM2": 681.17,
+      "geometrySha256": "ff8a4da6827c3f2cd3daf8722d6efcd106f680ffb50451d3befc21817eb43375",
+      "tags": {
+        "addr:housenumber": "490",
+        "addr:street": "Post Street",
+        "amenity": "parking",
+        "building": "yes"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1261984858",
+      "centroid": [
+        -122.41082995474318,
+        37.78730536993757
+      ],
+      "approximateAreaM2": 381.14,
+      "geometrySha256": "8ae7696eefacb56cc287bd9cc3a37c1c9602e9418f56f34d379eb51fc6c622a8",
+      "tags": {
+        "addr:housenumber": "454",
+        "addr:street": "Geary Street",
+        "building": "yes",
+        "height": "22"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1261984860",
+      "centroid": [
+        -122.41123735356926,
+        37.78757263366241
+      ],
+      "approximateAreaM2": 1232.18,
+      "geometrySha256": "5417b3f6c3f4e6c8b6c0db477db6dde0a7bfdd3b22041f30cc2bcc4bbda6a4e1",
+      "tags": {
+        "amenity": "parking",
+        "building": "yes",
+        "name": "Post Taylor Garage"
+      },
+      "review": []
+    },
+    {
+      "uid": "way/1261984861",
+      "centroid": [
+        -122.41141088774323,
+        37.78772007794236
+      ],
+      "approximateAreaM2": 484.16,
+      "geometrySha256": "afcee9619980022d46ebf784da0e8cba49e62562bdfee77ad4596d9f7f97146a",
+      "tags": {
+        "addr:housenumber": "589",
+        "addr:street": "Post Street",
+        "building": "yes",
+        "height": "18",
+        "name": "Post Hotel",
+        "tourism": "hotel"
+      },
+      "review": []
+    }
+  ]
+}

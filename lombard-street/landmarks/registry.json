@@ -1,0 +1,335 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "north-america/united-states/california/san-francisco/lombard-street",
+  "landmarks": [
+    {
+      "id": "1040-lombard",
+      "name": "1040号 玻璃花房住宅",
+      "nameEn": "1040 Lombard Street",
+      "category": "residential",
+      "file": "landmarks/1040-lombard.glb",
+      "lon": -122.41869936329766,
+      "lat": 37.80230913754968,
+      "baseAltM": 66.975,
+      "replacesOsmIds": [
+        262548811
+      ],
+      "countsTowardBuildingCoverage": true,
+      "heightM": 12.34,
+      "floors": 4,
+      "yawDeg": 0,
+      "scale": 1,
+      "extentRadiusM": 11.93,
+      "focusYawDeg": 360,
+      "focusPitchDeg": 18,
+      "focusDistanceM": 29,
+      "description": "原位照片清晰显示深色钢框架和突出的多层玻璃花房、对角撑及紫红三角梅。；OSM轮廓和NAIP影像确认狭长平屋面及街侧玻璃构件位置。",
+      "author": "TheWorld Contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_san_francisco_lombard.py",
+      "stats": {
+        "vertices": 33229,
+        "triangles": 27373,
+        "primitives": 9,
+        "textures": 7,
+        "bytes": 1771712
+      }
+    },
+    {
+      "id": "1033-1037-lombard",
+      "name": "1033–1037号 Anchorage Place",
+      "nameEn": "1033–1037 Lombard Street / Anchorage Place",
+      "category": "residential",
+      "file": "landmarks/1033-1037-lombard.glb",
+      "lon": -122.41859566034462,
+      "lat": 37.801979584506626,
+      "baseAltM": 63.945,
+      "replacesOsmIds": [
+        262552539
+      ],
+      "countsTowardBuildingCoverage": true,
+      "heightM": 10.81,
+      "floors": 3,
+      "yawDeg": 0,
+      "scale": 1,
+      "extentRadiusM": 10.69,
+      "focusYawDeg": 180,
+      "focusPitchDeg": 18,
+      "focusDistanceM": 29,
+      "description": "1941年Albert Ward设计的三层现代式住宅，1991年改建西班牙式曼萨尔瓦屋檐、三组凸窗、砖花箱、拱形窗及铁艺入口。；低空俯拍和正射影像确认独立屋面露台、楼体轮廓及在街南侧的位置。",
+      "author": "TheWorld Contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_san_francisco_lombard.py",
+      "stats": {
+        "vertices": 54558,
+        "triangles": 30572,
+        "primitives": 11,
+        "textures": 10,
+        "bytes": 2692588
+      }
+    },
+    {
+      "id": "1025-lombard",
+      "name": "1025号 约翰·博尔斯住宅",
+      "nameEn": "1025 Lombard Street",
+      "category": "residential",
+      "file": "landmarks/1025-lombard.glb",
+      "lon": -122.41844834222701,
+      "lat": 37.80197514460667,
+      "baseAltM": 60.0,
+      "replacesOsmIds": [
+        262552553
+      ],
+      "countsTowardBuildingCoverage": true,
+      "heightM": 13.02,
+      "floors": 4,
+      "yawDeg": 0,
+      "scale": 1,
+      "extentRadiusM": 13.8,
+      "focusYawDeg": 180,
+      "focusPitchDeg": 18,
+      "focusDistanceM": 29,
+      "description": "旧金山文化资源名录确认John Savage Bolles在1950年设计的现代式公寓。；原位低空影像确认平屋顶分段体量、灰色屋面、南侧相连庭院和面向街道悬挑部分；结合街道立面连续照片复原现代式水平线条。",
+      "author": "TheWorld Contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_san_francisco_lombard.py",
+      "stats": {
+        "vertices": 26872,
+        "triangles": 13708,
+        "primitives": 9,
+        "textures": 7,
+        "bytes": 1314840
+      }
+    },
+    {
+      "id": "1001-1011-lombard",
+      "name": "1001–1011号 路口住宅",
+      "nameEn": "1001–1011 Lombard Street",
+      "category": "residential",
+      "file": "landmarks/1001-1011-lombard.glb",
+      "lon": -122.41812106743248,
+      "lat": 37.80203003209775,
+      "baseAltM": 53.414,
+      "replacesOsmIds": [
+        262552541
+      ],
+      "countsTowardBuildingCoverage": true,
+      "heightM": 12.43,
+      "floors": 4,
+      "yawDeg": 0,
+      "scale": 1,
+      "extentRadiusM": 10.23,
+      "focusYawDeg": 270,
+      "focusPitchDeg": 18,
+      "focusDistanceM": 29,
+      "description": "SFCTA 2018现场采集计划确认Lombard与Leavenworth交叉口西南角住宅地址1001–1011。；路口照片可辨淡鼠尾草绿墙面、白边窗、叠层悬挑露台、窄金属栏杆及首层宽车库门。",
+      "author": "TheWorld Contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_san_francisco_lombard.py",
+      "stats": {
+        "vertices": 26400,
+        "triangles": 13474,
+        "primitives": 9,
+        "textures": 7,
+        "bytes": 1226480
+      }
+    },
+    {
+      "id": "lombard-crooked-street",
+      "name": "九曲花街 · 公共花坛及阶梯",
+      "nameEn": "Lombard Street Garden and Stairs",
+      "category": "street",
+      "countsTowardBuildingCoverage": false,
+      "replacesOsmIds": [],
+      "cutoutRadiusM": 0,
+      "lon": -122.418818,
+      "lat": 37.802107,
+      "baseAltM": 69.0,
+      "heightM": 37.525047442266214,
+      "extentRadiusM": 140,
+      "file": "landmarks/lombard-crooked-street.glb",
+      "yawDeg": 0,
+      "scale": 1,
+      "focusYawDeg": 95,
+      "focusPitchDeg": 38,
+      "focusDistanceM": 136,
+      "description": "实际八弯车道、地形贴合公共花坛、绣球花、两侧阶梯和扶手；红砖车道编入 roads 层。",
+      "author": "TheWorld Contributors (Codex)",
+      "generator": "pipeline/build_san_francisco_lombard.py",
+      "license": "CC-BY-4.0",
+      "stats": {
+        "vertices": 121406,
+        "triangles": 133742,
+        "primitives": 8,
+        "textures": 3,
+        "bytes": 6644720
+      }
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "USGS 3DEP San Francisco B23 point cloud",
+      "url": "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
+      "license": "Public Domain (USGS)"
+    },
+    {
+      "name": "USDA / USGS NAIP orthorectified aerial photography",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image",
+      "license": "Public Domain (US Government)"
+    },
+    {
+      "name": "TheWorld Contributors (Codex)",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "CC-BY-4.0",
+      "notes": "Original geometry; street images used only to verify factual architecture."
+    }
+  ]
+}

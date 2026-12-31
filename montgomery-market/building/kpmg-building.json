@@ -1,0 +1,486 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-kpmg-building",
+  "slug": "kpmg-building",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "adcode": "06075",
+  "name": "毕马威大厦",
+  "nameEn": "KPMG Building",
+  "category": "office",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40033358157602,
+    "lat": 37.788814571024794,
+    "baseAltM": 8.084,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      79377189
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "毕马威大厦",
+    "officialNameEn": "KPMG Building",
+    "tallBuildingRank": 96,
+    "architect": "Heller Manus Architects",
+    "yearCompleted": 2002,
+    "architecturalHeightM": 100.6,
+    "modelMaximumY": 100.6,
+    "heightNote": "Published ranked architectural height and CTBUH reference. The source OSM height/levels may differ; 3DEP exterior returns include unclassified roof structures and are useful independent cross-checks, not an architectural definition.",
+    "floors": "Ranked data 25 stories; OSM tag 26. 2002 25-storey office tower, granite, green-tinted glazing and aluminum framing; stepped upper structure and historic adjoining lobby/solarium.",
+    "structuralSystem": "2002 25-storey office tower, granite, green-tinted glazing and aluminum framing; stepped upper structure and historic adjoining lobby/solarium.",
+    "realDimensions": "Mapped oriented footprint 50.47 × 36.58 m, area 1831.9 m²; published architectural height 100.6m.",
+    "keyFeaturesVerified": [
+      "Distinct green-blue rectangular windows in stone grid, broad lower façade and a much narrower taller center wing with repeated vertical fins and asymmetric setbacks; chamfered high crown.",
+      "Exact independent OSM parent footprint",
+      "Geometric windows, recessed panes and architectural façade articulation"
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_stone_travertine_warm"
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/55-second-street/13995",
+      "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "https://www.openstreetmap.org/way/79377189",
+      "https://www.hines.com/news/kpmg-building-receives-leed-gold-certification",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://commons.wikimedia.org/wiki/File:KPMG_Building_from_the_street_level.jpg"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:KPMG Building from the street level.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:KPMG_Building_from_the_street_level.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/KPMG_Building_from_the_street_level.jpg/250px-KPMG_Building_from_the_street_level.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+        "license": "CC BY-SA 4.0",
+        "date": "2022-01-22 13:08:11",
+        "observation": "Distinct green-blue rectangular windows in stone grid, broad lower façade and a much narrower taller center wing with repeated vertical fins and asymmetric setbacks; chamfered high crown.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
+    ],
+    "nightLighting": {
+      "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/79377189",
+      "pivotWGS84": [
+        -122.40033358157602,
+        37.788814571024794
+      ],
+      "baseAltM": 8.084,
+      "groundDatum": "NAVD88",
+      "centroidGroundM": 8.124,
+      "perimeterGroundM": {
+        "min": 7.164,
+        "max": 8.529
+      },
+      "bakedYawDeg": 44.235258,
+      "lowestLocalY": -3.42,
+      "method": "Median of 1m USGS bare-earth footprint-perimeter samples. Foundation side bottoms below sampled ground."
+    },
+    "heightEvidence": {
+      "sourceInventoryRank": 96,
+      "publishedArchitecturalHeightM": 100.6,
+      "osmRawHeight": "100",
+      "osmRawLevels": "26",
+      "sourceReferences": [
+        "https://www.skyscrapercenter.com/building/55-second-street/13995"
+      ],
+      "lidar": {
+        "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+        "sourceArchiveSHA256": "5ca7ada1e0a1d464636d6ec633b654d7f533a3e912fb5c1438df6e0cc19d4305",
+        "class": 1,
+        "percentiles": [
+          50,
+          90,
+          95,
+          98,
+          99,
+          99.5,
+          100
+        ],
+        "nearHeightM": [
+          69.46,
+          105.5,
+          107.32,
+          110.31,
+          110.48,
+          111.77,
+          115.4
+        ],
+        "nearReturnCount": 906,
+        "footprintReturnCount": 1530,
+        "referenceGroundNAVD88M": 8.04,
+        "referenceLonLat": [
+          -122.400352,
+          37.788742
+        ],
+        "note": "Near return samples within 23 m of verified reference; tall returns may be antennas or roof equipment. Lower quantiles include exterior side-wall returns."
+      }
+    },
+    "focusCameraAudit": {
+      "yaw": 10,
+      "pitch": 22,
+      "distance": 170,
+      "focusAltM": 64.42,
+      "blockers": 0
+    },
+    "modelMassTiers": [
+      {
+        "baseM": 0.18,
+        "topM": 8.5,
+        "floorCount": 2,
+        "areaM2": 1831.88,
+        "outlineLocalXZ": [
+          [
+            [
+              -25.27,
+              18.3
+            ],
+            [
+              25.08,
+              18.3
+            ],
+            [
+              25.13,
+              5.59
+            ],
+            [
+              24.18,
+              5.6
+            ],
+            [
+              24.19,
+              1.76
+            ],
+            [
+              25.14,
+              1.76
+            ],
+            [
+              25.2,
+              -18.28
+            ],
+            [
+              -25.16,
+              -18.27
+            ],
+            [
+              -25.21,
+              -1.3
+            ],
+            [
+              -24.04,
+              -1.3
+            ],
+            [
+              -24.06,
+              4.03
+            ],
+            [
+              -25.22,
+              4.03
+            ],
+            [
+              -25.27,
+              18.3
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 8.5,
+        "topM": 31.186,
+        "floorCount": 6,
+        "areaM2": 1831.88,
+        "outlineLocalXZ": [
+          [
+            [
+              -25.27,
+              18.3
+            ],
+            [
+              25.08,
+              18.3
+            ],
+            [
+              25.13,
+              5.59
+            ],
+            [
+              24.18,
+              5.6
+            ],
+            [
+              24.19,
+              1.76
+            ],
+            [
+              25.14,
+              1.76
+            ],
+            [
+              25.2,
+              -18.28
+            ],
+            [
+              -25.16,
+              -18.27
+            ],
+            [
+              -25.21,
+              -1.3
+            ],
+            [
+              -24.04,
+              -1.3
+            ],
+            [
+              -24.06,
+              4.03
+            ],
+            [
+              -25.22,
+              4.03
+            ],
+            [
+              -25.27,
+              18.3
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 31.186,
+        "topM": 68.408,
+        "floorCount": 9,
+        "areaM2": 1465.14,
+        "outlineLocalXZ": [
+          [
+            [
+              -22.31,
+              16.64
+            ],
+            [
+              24.53,
+              16.64
+            ],
+            [
+              24.56,
+              5.71
+            ],
+            [
+              23.69,
+              5.71
+            ],
+            [
+              23.7,
+              2.42
+            ],
+            [
+              24.57,
+              2.41
+            ],
+            [
+              24.63,
+              -14.82
+            ],
+            [
+              -22.2,
+              -14.81
+            ],
+            [
+              -22.25,
+              -0.22
+            ],
+            [
+              -21.16,
+              -0.21
+            ],
+            [
+              -21.18,
+              4.37
+            ],
+            [
+              -22.26,
+              4.37
+            ],
+            [
+              -22.31,
+              16.64
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 68.408,
+        "topM": 93.6,
+        "floorCount": 6,
+        "areaM2": 1114.33,
+        "outlineLocalXZ": [
+          [
+            [
+              -18.67,
+              16.29
+            ],
+            [
+              21.11,
+              16.29
+            ],
+            [
+              21.14,
+              6.51
+            ],
+            [
+              20.4,
+              6.51
+            ],
+            [
+              20.41,
+              3.56
+            ],
+            [
+              21.15,
+              3.55
+            ],
+            [
+              21.2,
+              -11.87
+            ],
+            [
+              -18.58,
+              -11.87
+            ],
+            [
+              -18.63,
+              1.2
+            ],
+            [
+              -17.7,
+              1.2
+            ],
+            [
+              -17.71,
+              5.31
+            ],
+            [
+              -18.63,
+              5.31
+            ],
+            [
+              -18.67,
+              16.29
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 93.6,
+        "topM": 100.6,
+        "floorCount": 0,
+        "areaM2": 521.51,
+        "outlineLocalXZ": [
+          [
+            [
+              -11.69,
+              12.35
+            ],
+            [
+              14.16,
+              12.35
+            ],
+            [
+              14.18,
+              5.3
+            ],
+            [
+              13.7,
+              5.31
+            ],
+            [
+              13.71,
+              3.18
+            ],
+            [
+              14.19,
+              3.18
+            ],
+            [
+              14.22,
+              -7.93
+            ],
+            [
+              -11.64,
+              -7.92
+            ],
+            [
+              -11.67,
+              1.48
+            ],
+            [
+              -11.06,
+              1.48
+            ],
+            [
+              -11.07,
+              4.44
+            ],
+            [
+              -11.67,
+              4.44
+            ],
+            [
+              -11.69,
+              12.35
+            ]
+          ]
+        ]
+      }
+    ],
+    "sourceBuildingParts": [],
+    "modelAssumptions": [
+      "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
+      "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
+      "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
+      "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/kpmg-building.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/montgomery-market/landmarks/kpmg-building.glb",
+    "sha256": "c6fda1d955f792ef8d040c3db55262e357620f91fdc5a357be4895f69c80f964",
+    "bytes": 1343020,
+    "vertices": 35104,
+    "triangles": 17594,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

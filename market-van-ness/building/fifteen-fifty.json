@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-fifteen-fifty",
+  "slug": "fifteen-fifty",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/market-van-ness",
+  "adcode": "06075",
+  "name": "使命街1550号",
+  "nameEn": "Fifteen Fifty",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.41824887611817,
+    "lat": 37.77393114394896,
+    "baseAltM": 13.356,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      693627612
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "使命街1550号",
+    "officialNameEn": "Fifteen Fifty",
+    "architect": "SOM with HKS",
+    "architecturalHeightM": 128.6,
+    "heightNote": "The architect lists 382 ft and 39 stories. The high-rise index gives 422 ft and 37 floors. B23 upper returns support an outer screen near 128.6 m. The occupied mass and the screen are distinguished here. The exact floor counting convention is unresolved.",
+    "floors": 39,
+    "structuralSystem": "Concrete residential tower with a white masonry grid and recessed curtain glazing.",
+    "keyFeaturesVerified": [
+      "White punched masonry grids frame a much darker, folded blue glass recess. The projecting side screens continue past the occupied roof. The ground floor has tall glazing.",
+      "The pale grid rounds the western corner while the opposite edge extends as a thin screen above the faceted curtain wall.",
+      "Stone portals, vertical bronze grilles, a projecting canopy and two planters articulate the lobby."
+    ],
+    "materialIds": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural",
+      "glass_shadow_reveal",
+      "dark_anodized",
+      "pale_enamel",
+      "occupied_suites",
+      "entrance_lighting",
+      "mat_foliage_canopy_lush"
+    ],
+    "referenceSources": [
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://www.openstreetmap.org/way/693627612",
+      "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "https://www.skyscrapercenter.com/building/fifteen-fifty/41760",
+      "https://commons.wikimedia.org/wiki/File:Fifteen_Fifty_San_Francisco.jpg",
+      "https://www.som.com/projects/1550-mission/"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:Fifteen Fifty San Francisco.jpg",
+        "date": "2021-04-11",
+        "source": "https://commons.wikimedia.org/wiki/File:Fifteen_Fifty_San_Francisco.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Fifteen_Fifty_San_Francisco.jpg",
+        "author": "Dead.rabbit",
+        "artistHtml": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "observation": "White punched masonry grids frame a much darker, folded blue glass recess. The projecting side screens continue past the occupied roof. The ground floor has tall glazing.",
+        "viewpoint": "Street level looking up",
+        "cameraHeightAGLM": null,
+        "heightEvidence": "No measured camera height above ground."
+      },
+      {
+        "source": "https://www.som.com/projects/1550-mission/",
+        "descriptionUrl": "https://www.som.com/projects/1550-mission/",
+        "author": "Jason O’Rear / SOM",
+        "artistHtml": "Jason O’Rear / SOM",
+        "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+        "viewpoint": "High oblique view of the crown",
+        "observation": "The pale grid rounds the western corner while the opposite edge extends as a thin screen above the faceted curtain wall.",
+        "date": null,
+        "cameraHeightAGLM": null,
+        "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+      },
+      {
+        "source": "https://www.som.com/projects/1550-mission/",
+        "descriptionUrl": "https://www.som.com/projects/1550-mission/",
+        "author": "Jason O’Rear / SOM",
+        "artistHtml": "Jason O’Rear / SOM",
+        "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+        "viewpoint": "Pavement at number 1550",
+        "observation": "Stone portals, vertical bronze grilles, a projecting canopy and two planters articulate the lobby.",
+        "date": null,
+        "cameraHeightAGLM": null,
+        "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+      }
+    ],
+    "lidarEvidence": {
+      "sampleLocation": [
+        -122.418341,
+        37.773755
+      ],
+      "groundM": 12.427,
+      "points": 1409,
+      "zNAVD88P90P95P99P995MaxM": [
+        134.72,
+        137.346,
+        139.94,
+        140.885,
+        142.25
+      ],
+      "method": "USGS 3DEP B23 Class 1 returns in footprint within 23 m of the reference point. Returns can include antennas, plant and vegetation. Absolute elevations differ from architectural height."
+    },
+    "nightLighting": {
+      "signature": "Warm recessed entrance light and dispersed occupied units. No claim of an illuminated exterior grid.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/693627612",
+      "pivotWGS84": [
+        -122.41824887611817,
+        37.77393114394896
+      ],
+      "baseAltM": 13.356,
+      "groundDatum": "NAVD88",
+      "perimeterGroundM": {
+        "min": 12.273,
+        "max": 14.102
+      },
+      "method": "Median USGS 1 m terrain height at perimeter. Foundation follows the ground at every mapped vertex with a skirt extending at least 2.6 m below grade."
+    },
+    "modelAssumptions": [
+      "Facade module spacing, rooftop plant, lighting and entrance landscaping are estimates from the cited views. Rear openings are inferred where hidden.",
+      "Original geometry. Source images remain at their respective publishers."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/fifteen-fifty.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/market-van-ness/landmarks/fifteen-fifty.glb",
+    "sha256": "dcef79a90703426ce79c09437414254d1beece83e4682eaa3e2d8b2c69dfc0c8",
+    "bytes": 4151916,
+    "vertices": 108516,
+    "triangles": 55263,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural",
+      "glass_shadow_reveal",
+      "dark_anodized",
+      "pale_enamel",
+      "occupied_suites",
+      "entrance_lighting",
+      "mat_foliage_canopy_lush"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors",
+    "generator": "pipeline/build_sf_market_van_ness.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

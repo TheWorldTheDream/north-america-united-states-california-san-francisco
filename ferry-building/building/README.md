@@ -13,6 +13,14 @@
 - [`101-california.json`](./101-california.json) — **加利福尼亚街101号**（183.0m · 50,694 tris · `CC-BY-4.0`）
 - [`southern-pacific-building.json`](./southern-pacific-building.json) — **南太平洋铁路大楼**（60.05m · 17,114 tris · `CC-BY-4.0`）
 - [`audiffred-building.json`](./audiffred-building.json) — **奥迪弗雷德历史建筑**（13.5m · 6,210 tris · `CC-BY-4.0`）
+- [`spear-tower.json`](./spear-tower.json) — **斯皮尔塔楼**（172.0m · 91,114 tris · `CC-BY-4.0`）
+- [`steuart-tower.json`](./steuart-tower.json) — **斯图尔特塔楼**（111.0m · 48,294 tris · `CC-BY-4.0`）
+- [`50-california-street.json`](./50-california-street.json) — **加利福尼亚街50号**（148.4m · 36,165 tris · `CC-BY-4.0`）
+- [`100-pine-center.json`](./100-pine-center.json) — **派恩街100号中心**（145.1m · 77,598 tris · `CC-BY-4.0`）
+- [`one-california.json`](./one-california.json) — **加利福尼亚街1号**（133.5m · 62,572 tris · `CC-BY-4.0`）
+- [`one-maritime-plaza.json`](./one-maritime-plaza.json) — **海事广场一号塔**（121.3m · 73,452 tris · `CC-BY-4.0`）
+- [`388-market-street.json`](./388-market-street.json) — **市场街388号**（114.3m · 85,457 tris · `CC-BY-4.0`）
+- [`150-california-street.json`](./150-california-street.json) — **加利福尼亚街150号**（100.6m · 55,010 tris · `CC-BY-4.0`）
 - [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 130 栋 OSM+DSM 批量三维化建筑溯源档案
 
 全局规范详见仓库 [`docs/BUILDING_PROVENANCE.md`](../../../../../../docs/BUILDING_PROVENANCE.md)。

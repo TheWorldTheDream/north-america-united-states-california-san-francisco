@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-580-california",
+  "slug": "580-california",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/transamerica",
+  "adcode": "06075",
+  "name": "加利福尼亚街580号",
+  "nameEn": "580 California Street",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40415200000001,
+    "lat": 37.79298435,
+    "baseAltM": 12.601,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      148741786
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "580 California Street",
+    "architect": "Johnson/Burgee Architects",
+    "architecturalHeightM": 107.0,
+    "floors": 23,
+    "structuralSystem": "Granite cladding with stacked semicircular glazed projecting oriels and a dark mansard.",
+    "keyFeaturesVerified": [
+      "Pale piers flank four curving central window groups with three small figurative ornaments in front of a dark inclined roof.",
+      "The entrance is through tall masonry arches. The close view shows curved glazing and contrasting light spandrels."
+    ],
+    "modelAssumptions": [
+      "Published CVU architectural height and floors supersede generic OSM labels. Point-cloud elevations are cross-checks only, not surveyed roof datums.",
+      "Panel spacing, individual interior lights, site furniture and landscaping are representative exterior reconstructions. No image pixels are embedded.",
+      "The rooftop figures are original, schematic silhouettes only."
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/580-california-street/17640",
+      "https://www.openstreetmap.org/way/148741786",
+      "https://www.hines.com/properties/580-california-san-francisco",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    ],
+    "nightLighting": {
+      "signature": "Interpreted office and lobby light, selective warm room occupancy and restrained architectural edge highlights. Exact circuitry not verified.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural"
+      ]
+    },
+    "photoReferences": [
+      {
+        "title": "580 California Street",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/580-california-street/17640",
+        "artistHtml": "© Nathaniel Lindsey",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79133_500x650.jpg",
+        "license": "Reference only. Photographer rights retained. No image redistributed.",
+        "discoveryMode": "visualReview",
+        "cameraHeightAGLM": null,
+        "observation": "Pale piers flank four curving central window groups with three small figurative ornaments in front of a dark inclined roof.",
+        "cameraView": "Exterior architectural photograph. Camera AGL not established."
+      },
+      {
+        "title": "580 California Street",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/580-california-street/17640",
+        "artistHtml": "© Nathaniel Lindsey",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/33850_500x650.jpg",
+        "license": "Reference only. Photographer rights retained. No image redistributed.",
+        "discoveryMode": "visualReview",
+        "cameraHeightAGLM": null,
+        "observation": "The entrance is through tall masonry arches. The close view shows curved glazing and contrasting light spandrels.",
+        "cameraView": "Exterior architectural photograph. Camera AGL not established."
+      },
+      {
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:580_California_Street%2C_2016.jpg",
+        "artistHtml": "Dllu",
+        "license": "CC BY-SA 4.0",
+        "observation": "Ground-level corner: warm gray stone facade with rectangular windows arranged in groups of three, subtly bowed vertical bays separated by rounded stone columns, very tall street arcade with large round arches, cornice and dark mansard roof at top. Roof statues indicated by official Hines/property sources; individual sculptural details not visible from this ground view.",
+        "cameraView": "ground-level street photograph, visually inspected from downloaded 500px thumbnail",
+        "cameraHeightAGLM": null,
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/580_California_Street%2C_2016.jpg/500px-580_California_Street%2C_2016.jpg",
+        "title": "File:580 California Street, 2016.jpg"
+      }
+    ],
+    "surveyCheck": {
+      "count": 1001,
+      "navd88BaseM": 12.601,
+      "heightPercentiles": [
+        50.96,
+        97.72,
+        99.65,
+        102.59,
+        102.65,
+        102.67,
+        103.12
+      ],
+      "sourceTagHeightM": "98",
+      "tagLevels": "15",
+      "method": "USGS 3DEP CA San Francisco B23. Vertical NAVD88, Class 1 unclassified LiDAR returns within the full OSM outline minus local DEM at centroid. Percentiles 50/90/95/98/99/99.5/100. Can include plant and adjacent objects."
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/580-california.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/transamerica/landmarks/580-california.glb",
+    "sha256": "9a91b644c2d31d9b962e4f88c387da0dcb345ea74ab47f8147cb03962becfa9d",
+    "bytes": 3517732,
+    "vertices": 91288,
+    "triangles": 48384,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_led_accent_secondary",
+      "mat_stone_granite_plaza",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_transamerica.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

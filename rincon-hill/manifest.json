@@ -1,0 +1,304 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v5-79a3ef237666",
+  "id": "north-america/united-states/california/san-francisco/rincon-hill",
+  "adcode": "06075",
+  "name": "旧金山市 · 林康山（斯皮尔街与比尔街）",
+  "nameEn": "San Francisco, California — Rincon Hill",
+  "description": "林康山北段与东侧住宅街区，沿福尔瑟姆街、斯皮尔街和比尔街展开。保留全城快照划入本区的全部38个建筑轮廓，分别精建米拉、无限双塔、露米娜双塔和桥景公寓。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "NAVD88 orthometric"
+  },
+  "origin": {
+    "lon": -122.3905,
+    "lat": 37.788,
+    "altM": 0.0
+  },
+  "bounds": [
+    -122.392,
+    37.785,
+    -122.389,
+    37.791
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "从西北眺望林康山公寓群",
+      "lon": -122.3952,
+      "lat": 37.7911,
+      "altM": 258,
+      "headingDeg": 130,
+      "pitchDeg": -22,
+      "distanceM": 520
+    },
+    "drone": {
+      "name": "沿斯皮尔街俯瞰无限公寓",
+      "lon": -122.38965,
+      "lat": 37.78897,
+      "altM": 135,
+      "headingDeg": 316,
+      "pitchDeg": -24,
+      "endLon": -122.39124,
+      "endLat": 37.79032,
+      "endAltM": 131
+    },
+    "drive": {
+      "name": "斯皮尔街南行",
+      "lon": -122.390952,
+      "lat": 37.790061,
+      "altM": 3.77,
+      "headingDeg": 135,
+      "pitchDeg": -2,
+      "endLon": -122.3895,
+      "endLat": 37.788844,
+      "endAltM": 4.627
+    },
+    "walk": {
+      "name": "福尔瑟姆街向海湾步行",
+      "lon": -122.391605,
+      "lat": 37.78963,
+      "altM": 4.788,
+      "headingDeg": 43,
+      "pitchDeg": 3,
+      "endLon": -122.391051,
+      "endLat": 37.790036,
+      "endAltM": 3.699
+    }
+  },
+  "stats": {
+    "buildingsCount": 38,
+    "buildingsMidCount": 32,
+    "landmarkCutouts": 6,
+    "landmarksCount": 6,
+    "landmarkBuildingsCount": 6,
+    "heightSources": {
+      "osm": 0,
+      "dsm": 0,
+      "typology": 0,
+      "reference": 38
+    },
+    "buildingArchetypes": {
+      "residential_balcony_tower": 13,
+      "modern_curtain_tower": 5,
+      "tech_headquarters": 1,
+      "industrial_depot": 12,
+      "civic_arena_hub": 1
+    },
+    "maxBuildingHeightM": 130.0,
+    "elevationRangeM": [
+      -7.94,
+      36.188
+    ],
+    "bytes": {
+      "terrainLow": 279628,
+      "terrainMid": 1328508,
+      "water": 1308,
+      "roads": 86884,
+      "buildingsLow": 159644,
+      "buildingsMid": 198116
+    },
+    "triangles": {
+      "terrainLow": 7124,
+      "terrainMid": 36596,
+      "water": 1,
+      "roads": 836,
+      "buildingsLow": 1792,
+      "buildingsMid": 2547
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "USGS 3DEP CA San Francisco 1 B23 airborne lidar",
+      "license": "Public domain",
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    },
+    {
+      "name": "USDA NAIP via USGS The National Map",
+      "license": "Public domain",
+      "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.3927,37.7862,-122.3899,37.7907&bboxSR=4326&imageSR=4326&size=820,1667&format=jpg&adjustAspectRatio=false&f=image"
+    }
+  ],
+  "waterLevelM": 0.969,
+  "minimumBuildingAreaM2": 0.1,
+  "lighting": {
+    "glassGain": 0.058,
+    "facadeGain": 0.68,
+    "roadGain": 0.32
+  }
+}

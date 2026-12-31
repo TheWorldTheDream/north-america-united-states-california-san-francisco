@@ -31,6 +31,56 @@
       "altitudeEvidence": "Unknown above-ground camera height",
       "observation": "Warm amber deck light line and amber tower floods, red aviation lights; north and south towers visible."
     },
+    "bridge_rivets": {
+      "source": "https://commons.wikimedia.org/wiki/File:Rivets_on_the_Golden_Gate_bridge_in_San_Francisco_106.jpg",
+      "title": "File:Rivets on the Golden Gate bridge in San Francisco 106.jpg",
+      "author": "Guillaume Paumier",
+      "license": "CC BY-3.0",
+      "date": "2010-09-25",
+      "viewpoint": "East sidewalk close-up of southern tower",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Rounded rivet heads rise from orange painted overlapping steel plates; visible bands and vertical seams."
+    },
+    "bridge_cables": {
+      "source": "https://commons.wikimedia.org/wiki/File:Cables_of_the_Golden_Gate_bridge_in_San_Francisco_125.jpg",
+      "title": "File:Cables of the Golden Gate bridge in San Francisco 125.jpg",
+      "author": "Guillaume Paumier",
+      "license": "CC BY-3.0",
+      "date": "2010-09-25",
+      "viewpoint": "East sidewalk detail of suspender cables",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Paired red-orange wire ropes and rectangular connector plate with two large rounded bolt heads."
+    },
+    "bridge_tower_pillar": {
+      "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_bridge_pillar.jpg",
+      "title": "File:Golden Gate bridge pillar.jpg",
+      "author": "Calibas",
+      "license": "CC BY-SA 4.0",
+      "date": "2007-11-25",
+      "viewpoint": "Deck-level viewpoint looking up tower",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "International Orange box columns, repeated raised chevrons, three stepped portal knees, vertical plate seams and narrow service ledges."
+    },
+    "bridge_tower_detail": {
+      "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge%2C_detail_South_tower.jpg",
+      "title": "File:Golden Gate Bridge, detail South tower.jpg",
+      "author": "Louis H. G.",
+      "license": "CC BY-SA 4.0",
+      "date": "2018-07-20",
+      "viewpoint": "Upward close-up of southern tower steelwork",
+      "altitudeEvidence": "Unknown above-ground camera height",
+      "observation": "Overlapping riveted plate splices and deep chevron panel and bracket relief."
+    },
+    "bridge_deck_high": {
+      "source": "https://commons.wikimedia.org/wiki/File:Line2003_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "title": "File:Line2003 - Flickr - NOAA Photo Library.jpg",
+      "author": "NOAA Photo Library",
+      "license": "Public domain, U.S. Government",
+      "date": "Date not recorded",
+      "viewpoint": "View down from top of southern tower",
+      "altitudeEvidence": "Elevated tower viewpoint; approximately the 227m tower elevation over water, AGL not established.",
+      "observation": "Six road lanes, twin separate concrete pedestrian walkways, substantial outer railings and circular protective fender."
+    },
     "fort_aerial": {
       "source": "https://commons.wikimedia.org/wiki/File:Fort_Point_Aerial2.jpg",
       "title": "File:Fort Point Aerial2.jpg",
@@ -192,7 +242,12 @@
       "bridge_aerial",
       "bridge_east",
       "bridge_night",
-      "fort_aerial"
+      "fort_aerial",
+      "bridge_rivets",
+      "bridge_cables",
+      "bridge_deck_high",
+      "bridge_tower_pillar",
+      "bridge_tower_detail"
     ]
   },
   "overrides": {}

@@ -11,7 +11,7 @@
 - [`bridge-cafe.json`](./bridge-cafe.json) — **桥边咖啡馆**（4.37m · 7,432 tris · `CC-BY-4.0`）
 - [`golden-gate-administration.json`](./golden-gate-administration.json) — **金门大桥管理大楼**（7.28m · 26,197 tris · `CC-BY-4.0`）
 - [`warming-hut.json`](./warming-hut.json) — **暖屋咖啡书屋**（7.27m · 9,313 tris · `CC-BY-4.0`）
-- [`golden-gate-bridge.json`](./golden-gate-bridge.json) — **金门大桥**（227.8m · 83,822 tris · `CC-BY-4.0`）
+- [`golden-gate-bridge.json`](./golden-gate-bridge.json) — **金门大桥**（227.8m · 125,162 tris · `CC-BY-4.0`）
 - [`batch-lod2-buildings.json`](./batch-lod2-buildings.json) — 本区块 112 栋 OSM+DSM 批量三维化建筑溯源档案
 
 全局规范详见仓库 [`docs/BUILDING_PROVENANCE.md`](../../../../../../docs/BUILDING_PROVENANCE.md)。

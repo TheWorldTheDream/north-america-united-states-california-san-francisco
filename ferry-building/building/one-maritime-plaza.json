@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-one-maritime-plaza",
+  "slug": "one-maritime-plaza",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/ferry-building",
+  "adcode": "06075",
+  "name": "海事广场一号塔",
+  "nameEn": "One Maritime Plaza",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39924939403522,
+    "lat": 37.795618110243936,
+    "baseAltM": 3.503,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      28240176
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "One Maritime Plaza",
+    "architect": "Skidmore, Owings & Merrill (Myron Goldsmith)",
+    "architecturalHeightM": 121.3,
+    "floors": 25,
+    "structuralSystem": "SOM describes the diagonal external steel bracing offset from the curtain wall and the elevated public plaza over a parking garage.",
+    "tallBuildingRank": 62,
+    "keyFeaturesVerified": [
+      "SOM describes the diagonal external steel bracing offset from the curtain wall and the elevated public plaza over a parking garage.",
+      "Professional oblique and elevated photos show multistorey X-braces in separate vertical bays, corner columns, dark olive-bronze glass, upper ventilation-screen band and flat top."
+    ],
+    "modelAssumptions": [
+      "Roof slab, bay spacing, glass recess dimensions, service rooftop equipment and floor-to-floor divisions are exterior approximations derived from the observed details. Architectural total uses CVU source height; actual interior/engineering dimensions are not represented.",
+      "Exact OSM mapped building parts provide horizontal massing, in NAVD88 ground sample coordinates. Original geometric façades use shared PBR surfaces, not image textures.",
+      "No source confirms the exact luminaire positions or capture AGL; warm internal and entrance lighting is a controllable original approximation.",
+      "Official SOM description confirms a raised two-storey plaza over garages and external X braces. The 8 m visual lobby elevation, brace bay dimensions and grade-to-crown interpretation are estimated; the exact lobby core footprint is OSM level-2 part 1391009947."
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/one-maritime-plaza/12805",
+      "https://www.openstreetmap.org/way/28240176",
+      "https://www.som.com/projects/one-maritime-plaza/",
+      "https://www.onemaritimeplaza.com/building"
+    ],
+    "photoReferences": [
+      {
+        "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+        "observation": "Actual street-level external diagonal beams and inset dark glass are visible.",
+        "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+        "cameraHeightAGLM": null,
+        "url": "https://www.skyscrapercenter.com/building/one-maritime-plaza/12805",
+        "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/8331_500x650.jpg",
+        "author": "Nathaniel Lindsey / Council on Vertical Urbanism",
+        "usage": " Architectural observation only; no photograph pixels reused."
+      },
+      {
+        "license": "Reference-only; photographer rights retained, no texture or image redistribution",
+        "observation": "Higher viewpoint clearly shows the louvered top band, four-sided exterior cross-bracing and roof.",
+        "cameraView": "Actual professional architectural photo; camera altitude and capture date unpublished.",
+        "cameraHeightAGLM": null,
+        "url": "https://www.skyscrapercenter.com/building/one-maritime-plaza/12805",
+        "imageUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/1226_500x650.jpg",
+        "author": "Nathaniel Lindsey / Council on Vertical Urbanism",
+        "usage": " Architectural observation only; no photograph pixels reused."
+      }
+    ],
+    "nightLighting": {
+      "signature": "Warm controllable interior-window and entrance lighting, individual fixture positions estimated.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
+      ]
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/one-maritime-plaza.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/ferry-building/landmarks/one-maritime-plaza.glb",
+    "sha256": "63b8c769ecec56d11c0c46bdf8561f6926a4797e0946290b58d07e87b5cb0c5c",
+    "bytes": 5592096,
+    "vertices": 146910,
+    "triangles": 73452,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary",
+      "mat_metal_anodized_silver"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_ferry_towers.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

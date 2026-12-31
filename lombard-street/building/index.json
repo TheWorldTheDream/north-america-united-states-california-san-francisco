@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "theworld.building-index/v1",
+  "regionId": "north-america/united-states/california/san-francisco/lombard-street",
+  "adcode": "06075",
+  "name": "美国旧金山市（俄罗斯山 · 九曲花街）",
+  "nameEn": "San Francisco — Russian Hill / Lombard Street",
+  "updatedAt": "2026-12-31T16:10:48Z",
+  "summary": {
+    "heroLandmarksCount": 5,
+    "batchBuildingsCount": 67
+  },
+  "landmarks": [
+    {
+      "buildingId": "06075-1040-lombard",
+      "slug": "1040-lombard",
+      "tier": "LoD3-Hero",
+      "name": "1040号 玻璃花房住宅",
+      "nameEn": "1040 Lombard Street",
+      "lon": -122.41869936329766,
+      "lat": 37.80230913754968,
+      "heightM": 12.34,
+      "triangles": 27373,
+      "bytes": 1771712,
+      "sha256": "1a88475d0b335e43a2e1ecc69859f869d5fd84b198251651902dd1f9f61020fa",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/1040-lombard.json",
+      "glbFile": "landmarks/1040-lombard.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-1033-1037-lombard",
+      "slug": "1033-1037-lombard",
+      "tier": "LoD3-Hero",
+      "name": "1033–1037号 Anchorage Place",
+      "nameEn": "1033–1037 Lombard Street / Anchorage Place",
+      "lon": -122.41859566034462,
+      "lat": 37.801979584506626,
+      "heightM": 10.81,
+      "triangles": 30572,
+      "bytes": 2692588,
+      "sha256": "6e3fb010349d9578c2c670d835781bac3d340bd649f36dca7ee4b4755c63cbe0",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/1033-1037-lombard.json",
+      "glbFile": "landmarks/1033-1037-lombard.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-1025-lombard",
+      "slug": "1025-lombard",
+      "tier": "LoD3-Hero",
+      "name": "1025号 约翰·博尔斯住宅",
+      "nameEn": "1025 Lombard Street",
+      "lon": -122.41844834222701,
+      "lat": 37.80197514460667,
+      "heightM": 13.02,
+      "triangles": 13708,
+      "bytes": 1314840,
+      "sha256": "45904bbe79f51ade644faa4570783b243296c924d437387c3dc833f9f9a92001",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/1025-lombard.json",
+      "glbFile": "landmarks/1025-lombard.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-1001-1011-lombard",
+      "slug": "1001-1011-lombard",
+      "tier": "LoD3-Hero",
+      "name": "1001–1011号 路口住宅",
+      "nameEn": "1001–1011 Lombard Street",
+      "lon": -122.41812106743248,
+      "lat": 37.80203003209775,
+      "heightM": 12.43,
+      "triangles": 13474,
+      "bytes": 1226480,
+      "sha256": "43627839ecedbaa62efb296661dfa1464297be2c20609edd69ed47aa8134fd10",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/1001-1011-lombard.json",
+      "glbFile": "landmarks/1001-1011-lombard.glb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "buildingId": "06075-lombard-crooked-street",
+      "slug": "lombard-crooked-street",
+      "tier": "LoD3-Hero",
+      "name": "九曲花街 · 公共花坛及阶梯",
+      "nameEn": "Lombard Street Garden and Stairs",
+      "lon": -122.418818,
+      "lat": 37.802107,
+      "heightM": 37.525047442266214,
+      "triangles": 133742,
+      "bytes": 6644720,
+      "sha256": "0890f9d398dcabd90653badd72cc10ce6b21d7e6336a87872beb82da1abd480c",
+      "nightModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "recordFile": "building/lombard-crooked-street.json",
+      "glbFile": "landmarks/lombard-crooked-street.glb",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "batches": [
+    {
+      "batchId": "06075-osm-dsm-urban-buildings",
+      "buildingsCount": 67,
+      "recordFile": "building/batch-lod2-buildings.json"
+    }
+  ]
+}

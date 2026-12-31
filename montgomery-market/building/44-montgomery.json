@@ -1,0 +1,447 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-44-montgomery",
+  "slug": "44-montgomery",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "adcode": "06075",
+  "name": "蒙哥马利街44号",
+  "nameEn": "44 Montgomery Street",
+  "category": "office",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40183270376026,
+    "lat": 37.78970160520611,
+    "baseAltM": 10.699,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      32963370
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "蒙哥马利街44号",
+    "officialNameEn": "44 Montgomery Street",
+    "tallBuildingRank": 15,
+    "architect": "John Graham & Company",
+    "yearCompleted": 1967,
+    "architecturalHeightM": 172.3,
+    "modelMaximumY": 172.3,
+    "heightNote": "Published ranked architectural height and CTBUH reference. The source OSM height/levels may differ; 3DEP exterior returns include unclassified roof structures and are useful independent cross-checks, not an architectural definition.",
+    "floors": "Ranked data 43 stories; OSM tag 43. Modern office tower with strong repetitive vertical framing. The owner identifies John Graham and 42 stories; OSM and tower inventory identify 43.",
+    "structuralSystem": "Modern office tower with strong repetitive vertical framing. The owner identifies John Graham and 42 stories; OSM and tower inventory identify 43.",
+    "realDimensions": "Mapped oriented footprint 56.60 × 82.25 m, area 2440.7 m²; published architectural height 172.3m.",
+    "keyFeaturesVerified": [
+      "Slender broad-faced International-style tower, dense silver-white vertical mullions, dark blue narrow recessed window strips and a continuous horizontal roof rim. Large low podium follows actual source parts.",
+      "Exact independent OSM parent footprint",
+      "Geometric windows, recessed panes and architectural façade articulation"
+    ],
+    "materialIds": [
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_led_accent_secondary",
+      "mat_stone_travertine_warm"
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/44-montgomery/2624",
+      "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "https://www.openstreetmap.org/way/32963370",
+      "https://beaconcapital.com/property/44-montgomery",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://commons.wikimedia.org/wiki/File:44_Montgomery.jpg"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:44 Montgomery.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:44_Montgomery.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/44_Montgomery.jpg/250px-44_Montgomery.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+        "license": "CC BY-SA 4.0",
+        "date": "2021-04-19 17:43:11",
+        "observation": "Slender broad-faced International-style tower, dense silver-white vertical mullions, dark blue narrow recessed window strips and a continuous horizontal roof rim. Large low podium follows actual source parts.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
+    ],
+    "nightLighting": {
+      "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/32963370",
+      "pivotWGS84": [
+        -122.40183270376026,
+        37.78970160520611
+      ],
+      "baseAltM": 10.699,
+      "groundDatum": "NAVD88",
+      "centroidGroundM": 10.497,
+      "perimeterGroundM": {
+        "min": 9.403,
+        "max": 10.828
+      },
+      "bakedYawDeg": -9.181685,
+      "lowestLocalY": -3.796,
+      "method": "Median of 1m USGS bare-earth footprint-perimeter samples. Foundation side bottoms below sampled ground."
+    },
+    "heightEvidence": {
+      "sourceInventoryRank": 15,
+      "publishedArchitecturalHeightM": 172.3,
+      "osmRawHeight": "172",
+      "osmRawLevels": "43",
+      "sourceReferences": [
+        "https://www.skyscrapercenter.com/building/44-montgomery/2624"
+      ],
+      "lidar": {
+        "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+        "sourceArchiveSHA256": "5ca7ada1e0a1d464636d6ec633b654d7f533a3e912fb5c1438df6e0cc19d4305",
+        "class": 1,
+        "percentiles": [
+          50,
+          90,
+          95,
+          98,
+          99,
+          99.5,
+          100
+        ],
+        "nearHeightM": [
+          82.69,
+          167.24,
+          170.98,
+          171.79,
+          175.1,
+          178.1,
+          179.63
+        ],
+        "nearReturnCount": 1496,
+        "footprintReturnCount": 2996,
+        "referenceGroundNAVD88M": 10.41,
+        "referenceLonLat": [
+          -122.401877,
+          37.789848
+        ],
+        "note": "Near return samples within 23 m of verified reference; tall returns may be antennas or roof equipment. Lower quantiles include exterior side-wall returns."
+      }
+    },
+    "focusCameraAudit": {
+      "yaw": 45,
+      "pitch": 22,
+      "distance": 267.06,
+      "focusAltM": 107.19,
+      "blockers": 0
+    },
+    "modelMassTiers": [
+      {
+        "baseM": 0.18,
+        "topM": 8.9,
+        "floorCount": 2,
+        "areaM2": 2442.73,
+        "outlineLocalXZ": [
+          [
+            [
+              31.61,
+              -10.92
+            ],
+            [
+              36.06,
+              -10.93
+            ],
+            [
+              35.98,
+              -31.42
+            ],
+            [
+              -18.12,
+              -31.42
+            ],
+            [
+              -18.13,
+              -11.02
+            ],
+            [
+              -20.54,
+              -11.03
+            ],
+            [
+              -20.54,
+              -4.09
+            ],
+            [
+              -18.12,
+              -4.09
+            ],
+            [
+              -18.12,
+              -3.82
+            ],
+            [
+              -18.16,
+              25.39
+            ],
+            [
+              -18.18,
+              50.64
+            ],
+            [
+              0.48,
+              50.83
+            ],
+            [
+              0.86,
+              17.7
+            ],
+            [
+              6.09,
+              17.7
+            ],
+            [
+              6.09,
+              -10.88
+            ],
+            [
+              31.61,
+              -10.92
+            ],
+            [
+              31.61,
+              -10.92
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 8.9,
+        "topM": 12.021,
+        "floorCount": 1,
+        "areaM2": 2310.44,
+        "outlineLocalXZ": [
+          [
+            [
+              -15.14,
+              17.68
+            ],
+            [
+              -15.14,
+              25.38
+            ],
+            [
+              -18.16,
+              25.39
+            ],
+            [
+              -18.18,
+              50.64
+            ],
+            [
+              0.48,
+              50.83
+            ],
+            [
+              0.86,
+              17.7
+            ],
+            [
+              6.09,
+              17.7
+            ],
+            [
+              6.09,
+              -10.88
+            ],
+            [
+              0.87,
+              -10.9
+            ],
+            [
+              31.61,
+              -10.92
+            ],
+            [
+              31.62,
+              -31.36
+            ],
+            [
+              -18.12,
+              -31.42
+            ],
+            [
+              -18.13,
+              17.67
+            ],
+            [
+              -15.14,
+              17.68
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 12.021,
+        "topM": 17.0,
+        "floorCount": 1,
+        "areaM2": 2161.18,
+        "outlineLocalXZ": [
+          [
+            [
+              -15.14,
+              17.68
+            ],
+            [
+              -15.14,
+              25.38
+            ],
+            [
+              -18.16,
+              25.39
+            ],
+            [
+              -18.18,
+              50.64
+            ],
+            [
+              0.48,
+              50.83
+            ],
+            [
+              0.86,
+              17.7
+            ],
+            [
+              0.87,
+              -10.9
+            ],
+            [
+              31.61,
+              -10.92
+            ],
+            [
+              31.62,
+              -31.36
+            ],
+            [
+              -18.12,
+              -31.42
+            ],
+            [
+              -18.13,
+              17.67
+            ],
+            [
+              -15.14,
+              17.68
+            ]
+          ]
+        ]
+      },
+      {
+        "baseM": 17.0,
+        "topM": 172.3,
+        "floorCount": 39,
+        "areaM2": 1561.78,
+        "outlineLocalXZ": [
+          [
+            [
+              -18.13,
+              17.67
+            ],
+            [
+              0.86,
+              17.7
+            ],
+            [
+              0.87,
+              -10.9
+            ],
+            [
+              31.61,
+              -10.92
+            ],
+            [
+              31.62,
+              -31.36
+            ],
+            [
+              -18.12,
+              -31.42
+            ],
+            [
+              -18.13,
+              17.67
+            ]
+          ]
+        ]
+      }
+    ],
+    "sourceBuildingParts": [
+      {
+        "uid": "way/148710871",
+        "sourceHeightM": "17",
+        "sourceLevels": "3",
+        "modeledTopM": 17.0
+      },
+      {
+        "uid": "way/690644020",
+        "sourceHeightM": null,
+        "sourceLevels": "2",
+        "modeledTopM": 8.014
+      },
+      {
+        "uid": "way/690644021",
+        "sourceHeightM": null,
+        "sourceLevels": "3",
+        "modeledTopM": 12.021
+      },
+      {
+        "uid": "way/690644022",
+        "sourceHeightM": null,
+        "sourceLevels": "2",
+        "modeledTopM": 8.014
+      },
+      {
+        "uid": "way/690644023",
+        "sourceHeightM": "172",
+        "sourceLevels": "43",
+        "modeledTopM": 172.0
+      }
+    ],
+    "modelAssumptions": [
+      "Exterior-only 3D geometry. Apertures, glazing, recessed reveals and trim are physically built; spacing and material tint are photo-based approximations, not a manufacturing survey.",
+      "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
+      "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
+      "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/44-montgomery.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/montgomery-market/landmarks/44-montgomery.glb",
+    "sha256": "e88f03613a7f46e16b3975e1a64154478edcdd0ba918d68c7cf4ce27de9098aa",
+    "bytes": 3351220,
+    "vertices": 87960,
+    "triangles": 43988,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_montgomery_market_landmarks.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

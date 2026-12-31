@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-1025-lombard",
+  "slug": "1025-lombard",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/lombard-street",
+  "adcode": "06075",
+  "name": "1025号 约翰·博尔斯住宅",
+  "nameEn": "1025 Lombard Street",
+  "category": "residential",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.41844834222701,
+    "lat": 37.80197514460667,
+    "baseAltM": 60.0,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      262552553
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "1025号 约翰·博尔斯住宅",
+    "officialNameEn": "1025 Lombard Street",
+    "architecturalHeightM": 13.02,
+    "floors": 4,
+    "structuralSystem": "20世纪中叶现代公寓，水平窗带和露台结构；实际内部承重结构未实测。",
+    "keyFeaturesVerified": [
+      "旧金山文化资源名录确认John Savage Bolles在1950年设计的现代式公寓。",
+      "原位低空影像确认平屋顶分段体量、灰色屋面、南侧相连庭院和面向街道悬挑部分；结合街道立面连续照片复原现代式水平线条。",
+      "2023年USGS 3DEP点云候选屋面P80=73.02m NAVD88；基准地面=60.00m；实际OSM ID 262552553。高度是地理数据估计。"
+    ],
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/262552553",
+      "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
+      "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image",
+      "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+      "https://www.sfculturalheritage.org/report/f9a6b7b0-4a02-42bb-9c3f-89f6b1512e43",
+      "https://ohp.parks.ca.gov/pages/1067/files/CA%20San%20Francisco%20St.%20Lukes%20Church%20DRAFT.pdf#page=23",
+      "https://commons.wikimedia.org/wiki/File:Lombard_Street%2C_San_Francisco%2C_2022_7.jpg"
+    ],
+    "photoReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+        "author": "DroneEddie",
+        "license": "CC BY-SA 4.0",
+        "date": "2016-05-29 19:01:39",
+        "viewpoint": "lowAltitudeDrone",
+        "cameraLonLat": [
+          -122.419005,
+          37.802232
+        ],
+        "heightAboveGroundM": 59.2,
+        "altitudeEvidence": "DJI FC350 EXIF海拔131.635m；USGS 1m DTM摄影点73.409m NAVD88；NOAA当地MSL到NAVD88换算+0.969m，名义AGL约59.2m。非直接测量，EXIF及垂直基准未校准。",
+        "observation": "地理配准识别该栋完整轮廓、屋面色彩、道路相邻关系与实际建筑体量。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2026-12-31",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射影像未提供本次摄影飞行高度。",
+        "observation": "地理配准识别该栋完整轮廓、屋面色彩、道路相邻关系与实际建筑体量。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Lombard_Street%2C_San_Francisco%2C_2022_7.jpg",
+        "author": "dconvertini",
+        "license": "CC BY-SA 2.0",
+        "date": "Taken on 8 May 2022",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "公开照片未记录经校准的摄影离地高度。",
+        "observation": "从Leavenworth路口看街南侧一列现代住宅的浅色体量与层层玻璃阳台，明确连续街景。"
+      }
+    ],
+    "visualReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
+        "author": "DroneEddie",
+        "license": "CC BY-SA 4.0",
+        "date": "2016-05-29 19:01:39",
+        "viewpoint": "lowAltitudeDrone",
+        "cameraLonLat": [
+          -122.419005,
+          37.802232
+        ],
+        "heightAboveGroundM": 59.2,
+        "altitudeEvidence": "DJI FC350 EXIF海拔131.635m；USGS 1m DTM摄影点73.409m NAVD88；NOAA当地MSL到NAVD88换算+0.969m，名义AGL约59.2m。非直接测量，EXIF及垂直基准未校准。",
+        "observation": "地理配准识别该栋完整轮廓、屋面色彩、道路相邻关系与实际建筑体量。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.41975,37.8012,-122.418,37.8032&bboxSR=4326&imageSR=4326&size=1000,1400&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2026-12-31",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射影像未提供本次摄影飞行高度。",
+        "observation": "地理配准识别该栋完整轮廓、屋面色彩、道路相邻关系与实际建筑体量。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Lombard_Street%2C_San_Francisco%2C_2022_7.jpg",
+        "author": "dconvertini",
+        "license": "CC BY-SA 2.0",
+        "date": "Taken on 8 May 2022",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "公开照片未记录经校准的摄影离地高度。",
+        "observation": "从Leavenworth路口看街南侧一列现代住宅的浅色体量与层层玻璃阳台，明确连续街景。"
+      }
+    ],
+    "nightLighting": {
+      "signature": "低强度暖色住宅灯光模拟，实际灯具与夜色未测绘。",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "modelingNotes": "屋顶、外部体量与OSM坐标按开放照片及航空数据；未拍摄的立面、窗门细部、景观及灯光为审慎重建，未主张测绘级精度。完整轮廓基底延伸到实际最低地面以下至少2.4m。"
+  },
+  "modelArtifact": {
+    "file": "landmarks/1025-lombard.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/lombard-street/landmarks/1025-lombard.glb",
+    "sha256": "45904bbe79f51ade644faa4570783b243296c924d437387c3dc833f9f9a92001",
+    "bytes": 1314840,
+    "vertices": 26872,
+    "triangles": 13708,
+    "primitives": 9,
+    "materialSlots": [
+      "sf_painted_clapboard",
+      "sf_painted_timber_trim",
+      "mat_glass_clear_structural",
+      "sf_roof_shingle_and_membrane",
+      "sf_dark_painted_steel",
+      "mat_metal_anodized_silver",
+      "sf_shrub_foliage",
+      "sf_flowering_bracts",
+      "LED_warm_residential"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_lombard.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

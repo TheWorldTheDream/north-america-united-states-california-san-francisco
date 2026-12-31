@@ -1,0 +1,1553 @@
+{
+  "overrides": {
+    "136104345": {
+      "heightM": 12.3,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/136104345",
+      "gersId": "gers/b5439e72-363b-4c37-89ba-44fc372cde89",
+      "osmRecord": "w136104345@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "136104346": {
+      "heightM": 22.1,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/136104346",
+      "gersId": "gers/1566bdff-53fc-463f-82ae-4a938abbcd02",
+      "osmRecord": "w136104346@2",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148710885": {
+      "heightM": 13.3,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/148710885",
+      "gersId": "gers/ef63b00d-bdf8-43e9-af6e-8c7fe30ded2e",
+      "osmRecord": "w148710885@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256062991": {
+      "heightM": 5.8,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/256062991",
+      "gersId": "gers/f3a873e6-eefa-4a01-a270-a372557d6105",
+      "osmRecord": "w256062991@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "320721969": {
+      "heightM": 21.612102508544922,
+      "heightSource": "Overture Maps 2026-12-16.0 / Microsoft ML Buildings",
+      "uid": "way/320721969",
+      "gersId": "gers/e65b2c8d-c40a-466b-b9c2-72be3ff16eb1",
+      "osmRecord": "w320721969@8",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "Microsoft ML Buildings",
+        "license": "ODbL-1.0",
+        "record_id": null,
+        "update_time": null,
+        "confidence": 0.9684000015258789,
+        "between": null,
+        "provider": "microsoft",
+        "resource": "ml_buildings",
+        "version": "2026-12-04"
+      },
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "939497443": {
+      "heightM": 21.8,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/939497443",
+      "gersId": "gers/98cc7d82-6940-4eb2-bf84-267484778f77",
+      "osmRecord": "w939497443@1",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "939497444": {
+      "heightM": 7.5,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/939497444",
+      "gersId": "gers/319db309-27b0-4a6a-9609-72f8125ba5bf",
+      "osmRecord": "w939497444@2",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "941650784": {
+      "heightM": 10.1,
+      "heightSource": "Overture Maps 2026-12-16.0 / USGS Lidar",
+      "uid": "way/941650784",
+      "gersId": "gers/501fff86-6388-41b9-962b-b0278fd02bcb",
+      "osmRecord": "w941650784@3",
+      "osmSnapshot": "2026-11-29T00:00:00.000Z",
+      "intersectionOverUnion": 1.0,
+      "source": {
+        "property": "/properties/height",
+        "dataset": "USGS Lidar",
+        "license": "LicenseRef-Public-Domain-US",
+        "record_id": null,
+        "update_time": null,
+        "confidence": null,
+        "between": null,
+        "provider": "usgs",
+        "resource": "lidar",
+        "version": null
+      },
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "431972186": {
+      "heightM": 326.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/salesforce-tower/290",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "reference": "https://www.skyscrapercenter.com/building/salesforce-tower/290",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "445566153": {
+      "heightM": 246.9,
+      "heightSource": "https://www.skyscrapercenter.com/building/181-fremont/664",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "reference": "https://www.skyscrapercenter.com/building/181-fremont/664",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "542375290": {
+      "heightM": 30.0,
+      "heightSource": "Architectural source and OSM; see LoD3 dossier",
+      "archetype": "civic_arena_hub",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "includeAboveGround": true,
+      "reference": "https://pcparch.com/work/salesforce-transit-center",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "32862406": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "32862919": {
+      "reference": "https://www.skyscrapercenter.com/building/providian-financial-building/12799",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 127.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/providian-financial-building/12799"
+    },
+    "32946526": {
+      "reference": "https://www.skyscrapercenter.com/building/425-market-street/3391",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 159.7,
+      "heightSource": "https://www.skyscrapercenter.com/building/425-market-street/3391"
+    },
+    "32946535": {
+      "reference": "https://www.skyscrapercenter.com/building/45-fremont-center/12690",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 145.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/45-fremont-center/12690"
+    },
+    "32946570": {
+      "reference": "https://www.skyscrapercenter.com/building/first-market-tower/3255",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 161.2,
+      "heightSource": "https://www.skyscrapercenter.com/building/first-market-tower/3255"
+    },
+    "72963089": {
+      "reference": "https://www.skyscrapercenter.com/building/millennium-tower/1801",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 196.6,
+      "heightSource": "https://www.skyscrapercenter.com/building/millennium-tower/1801"
+    },
+    "73348851": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "79377152": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "79377182": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "79377194": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "79377216": {
+      "reference": "https://www.skyscrapercenter.com/building/jpmorgan-chase-building/12797",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 128.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/jpmorgan-chase-building/12797"
+    },
+    "79377218": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "79377222": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "79377227": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "80214913": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "80214914": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "80214915": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "80296706": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "80296709": {
+      "reference": "https://www.hines.com/properties/101-second-street-san-francisco",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 99.1,
+      "heightSource": "USGS 3DEP lidar actual component envelope and Hines four-storey atrium description"
+    },
+    "80296710": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "80296716": {
+      "reference": "https://www.hines.com/properties/101-second-street-san-francisco",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 99.1,
+      "heightSource": "USGS 3DEP lidar actual component envelope and Hines four-storey atrium description"
+    },
+    "80296717": {
+      "reference": "https://www.skyscrapercenter.com/building/222-second-street/17459",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 112.8,
+      "heightSource": "https://www.skyscrapercenter.com/building/222-second-street/17459"
+    },
+    "80296721": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "80296724": {
+      "reference": "https://www.hines.com/properties/101-second-street-san-francisco",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 20.3,
+      "heightSource": "USGS 3DEP lidar actual component envelope and Hines four-storey atrium description"
+    },
+    "80296730": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "80296735": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "80296740": {
+      "reference": "https://www.skyscrapercenter.com/building/101-second-street/16102",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 108.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/101-second-street/16102"
+    },
+    "80296743": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "80296751": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "80296753": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "80296761": {
+      "reference": "https://www.skyscrapercenter.com/building/555-mission-street/9085",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 148.4,
+      "heightSource": "https://www.skyscrapercenter.com/building/555-mission-street/9085"
+    },
+    "91626348": {
+      "reference": "https://www.skyscrapercenter.com/building/100-first-plaza/12780",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 136.2,
+      "heightSource": "https://www.skyscrapercenter.com/building/100-first-plaza/12780"
+    },
+    "112774489": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "112774492": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "112774496": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "112934097": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "112934098": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "112934103": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "112994905": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "112994906": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "113096845": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "113096847": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "113347423": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "113347425": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "113347426": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "113347427": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "113505811": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "114709397": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "114709398": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "114709401": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "118229927": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "118229928": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "118229930": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "127460048": {
+      "reference": "https://www.skyscrapercenter.com/building/535-mission-street/18048",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 115.4,
+      "heightSource": "https://www.skyscrapercenter.com/building/535-mission-street/18048"
+    },
+    "136104348": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "136104349": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "136694409": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148285585": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148285589": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148288762": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148288770": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148288771": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148288772": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148288773": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148288774": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148288775": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148288776": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148288777": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148288778": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148288779": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148710877": {
+      "reference": "https://www.skyscrapercenter.com/building/shaklee-terrace-building/3125",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 164.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/shaklee-terrace-building/3125"
+    },
+    "148710881": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "148710884": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "149606032": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "149837256": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "149837280": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "149837286": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "154217696": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "159280390": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "159280391": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "159280393": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "159280395": {
+      "reference": "https://www.skyscrapercenter.com/building/central-plaza/24155",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 96.9,
+      "heightSource": "CVU / The Skyscraper Center, architectural height",
+      "sourceIds": [
+        "way/159280395",
+        "way/1410934053"
+      ]
+    },
+    "165097695": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "181368882": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "189138938": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "192026932": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "192026933": {
+      "reference": "https://www.skyscrapercenter.com/building/123-mission-building/12812",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 124.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/123-mission-building/12812"
+    },
+    "192026934": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "192026935": {
+      "reference": "https://www.skyscrapercenter.com/building/135-main-street/17643",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 103.6,
+      "heightSource": "https://www.skyscrapercenter.com/building/135-main-street/17643"
+    },
+    "192026937": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "192026939": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "192305907": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "192305909": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "192883909": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "192883910": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "192883913": {
+      "reference": "https://www.skyscrapercenter.com/building/199-fremont-street/17633",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 111.3,
+      "heightSource": "https://www.skyscrapercenter.com/building/199-fremont-street/17633"
+    },
+    "192883914": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "192883918": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "192883920": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "192883977": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "226514310": {
+      "reference": "https://www.skyscrapercenter.com/building/350-mission-street/2929",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 125.9,
+      "heightSource": "https://www.skyscrapercenter.com/building/350-mission-street/2929"
+    },
+    "227689990": {
+      "reference": "https://www.skyscrapercenter.com/building/jasper/15456",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 131.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/jasper/15456"
+    },
+    "242940296": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "251587650": {
+      "reference": "https://www.skyscrapercenter.com/building/399-fremont/17439",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 134.1,
+      "heightSource": "https://www.skyscrapercenter.com/building/399-fremont/17439"
+    },
+    "256062978": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256062979": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256062981": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256062988": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256062990": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256062992": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256062994": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256062999": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256063000": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256063001": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256065251": {
+      "reference": "https://www.skyscrapercenter.com/building/bechtel-building/18829",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 100.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/bechtel-building/18829"
+    },
+    "256969671": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256969673": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256972183": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256972184": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256972185": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256973654": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "256974932": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "260291405": {
+      "reference": "https://www.skyscrapercenter.com/building/pacific-gas-electric-building/4049",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 150.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/pacific-gas-electric-building/4049"
+    },
+    "260298022": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "260298023": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "3492945": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "260318171": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "260318173": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "260318174": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "260318175": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "260318176": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "260320982": {
+      "reference": "https://www.skyscrapercenter.com/building/one-rincon-hill-north-tower/3047",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 184.4,
+      "heightSource": "https://www.skyscrapercenter.com/building/one-rincon-hill-north-tower/3047"
+    },
+    "260320985": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "260323189": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "260323191": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "260323193": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "260323196": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "260323197": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "288505729": {
+      "reference": "https://www.skyscrapercenter.com/building/333-market-building/12691",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 144.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/333-market-building/12691"
+    },
+    "288645261": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "288645264": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "288645265": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "288647263": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "288647264": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "288647267": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "288714525": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "288716396": {
+      "reference": "https://www.skyscrapercenter.com/building/50-fremont-center/2217",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 183.0,
+      "heightSource": "https://www.skyscrapercenter.com/building/50-fremont-center/2217"
+    },
+    "320721968": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "324914570": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "359267373": {
+      "reference": "https://www.skyscrapercenter.com/building/340-fremont-street/17150",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 134.1,
+      "heightSource": "https://www.skyscrapercenter.com/building/340-fremont-street/17150"
+    },
+    "363213099": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "363233146": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "363233148": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "425425754": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "436484312": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "438098525": {
+      "reference": "https://www.skyscrapercenter.com/building/500-folsom/16460",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 132.6,
+      "heightSource": "https://www.skyscrapercenter.com/building/500-folsom/16460"
+    },
+    "441638842": {
+      "reference": "https://www.skyscrapercenter.com/building/33-tehama/20613",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 115.8,
+      "heightSource": "https://www.skyscrapercenter.com/building/33-tehama/20613"
+    },
+    "474354576": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "611390934": {
+      "reference": "https://www.skyscrapercenter.com/building/park-tower-at-transbay/20058",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 184.5,
+      "heightSource": "https://www.skyscrapercenter.com/building/park-tower-at-transbay/20058"
+    },
+    "616385883": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "693629257": {
+      "reference": "https://www.skyscrapercenter.com/building/the-avery/17392",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 188.4,
+      "heightSource": "https://www.skyscrapercenter.com/building/the-avery/17392"
+    },
+    "939460954": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "939497446": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "945194181": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "945361247": {
+      "reference": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "archetype": "residential_balcony_tower",
+      "facadeMaterial": "mat_facade_residential_modern",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural",
+      "heightM": 85,
+      "heightSource": "OpenStreetMap building:part 260318167 and parent height, scale supported by 3DEP roof returns.",
+      "sourceIds": [
+        "way/945361247",
+        "way/288647269"
+      ]
+    },
+    "1154710859": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "industrial_depot",
+      "facadeMaterial": "mat_facade_industrial_metal",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "1249795795": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "1271258671": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "1279483248": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "1309156961": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "1309156963": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "1309156966": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "1313339504": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_glass_curtain_sky",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "1389914425": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "1389915136": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "1410037752": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "modern_curtain_tower",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    },
+    "fbc4aed5-d0d2-4a2a-bbf6-4fe495afca14": {
+      "reference": "San Francisco General Plan urban design; Commons Salesforce and Millennium towers, San Francisco 2023-07-18; Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "archetype": "commercial_mall",
+      "facadeMaterial": "mat_facade_office_stone",
+      "roofShape": "flat",
+      "roofMaterial": "mat_concrete_architectural"
+    }
+  }
+}

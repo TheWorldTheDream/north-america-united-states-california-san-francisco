@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-transamerica-pyramid",
+  "slug": "transamerica-pyramid",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/transamerica",
+  "adcode": "06075",
+  "name": "泛美金字塔",
+  "nameEn": "Transamerica Pyramid",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40278580290332,
+    "lat": 37.795166309954254,
+    "baseAltM": 5.414,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      24222973
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "Transamerica Pyramid",
+    "architect": "William Pereira and Associates. Lobby and park renewal by Foster + Partners.",
+    "architecturalHeightM": 260,
+    "floors": 48,
+    "structuralSystem": "Steel moment frame with a perimeter diagonal truss at the base, quartz-studded precast cladding, and a metal-clad pyramidal spire.",
+    "keyFeaturesVerified": [
+      "853 ft architectural top. Square 145 ft fifth floor and approximately 45 ft upper occupied floor.",
+      "NASA figure 2-3 describes a 212 ft spire, 40 ft base and 2 ft square corner members.",
+      "East and west service wings project from the taper near the 29th floor. Way 136615987 constrains their combined 27.2 by 6.5 m plan.",
+      "The entrance truss, folded reveals, recessed glazing, corner ribs, spire grilles and service decks are visible from multiple directions."
+    ],
+    "modelAssumptions": [
+      "OSM way 24222973 is the actual plan of the wider base. Taper stations interpolate between published dimensions, allowing for cladding thickness. Individual bays follow photographic rhythms and do not claim an exact count of every operable sash.",
+      "USGS B23 indicates wing tops near 201–202 m, adopted instead of the OSM 215 m aggregate. Visible spire cladding begins just above this junction. The centreline shift of 0.8 m and 0.3 m in street coordinates follows measured high returns.",
+      "Spire illumination is represented as grouped emissive panels behind silver ribs. The lights and seasonal colours are an interpretation.",
+      "Panel spacing, individual interior lights, site furniture and landscaping are representative exterior reconstructions. No image pixels are embedded."
+    ],
+    "referenceSources": [
+      "https://legacy.seaonc.org/structure/transamerica-pyramid/",
+      "https://www.asce.org/publications-and-news/civil-engineering-source/article/2024/10/28/san-franciscos-iconic-transamerica-pyramid-completes-massive-renovation/",
+      "https://ntrs.nasa.gov/api/citations/19730005703/downloads/19730005703.pdf#page=18",
+      "https://sfstandard.com/2023/05/29/how-a-once-hated-corporate-emblem-became-a-beloved-san-francisco-landmark/",
+      "https://lobsintl.com/project/transamerica-pyramid-center/",
+      "https://www.openstreetmap.org/way/24222973",
+      "https://www.openstreetmap.org/way/136615987",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    ],
+    "nightLighting": {
+      "signature": "L’Observatoire International’s 2024 redesign lit the spire internally. Grouped LED panels, red aviation beacon, recessed rooms and warm four-lamp clusters at the diagonal arcade represent the documented zones.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural"
+      ]
+    },
+    "photoReferences": [
+      {
+        "title": "Transamerica Pyramid, San Francisco, United States (Unsplash).jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid,_San_Francisco,_United_States_(Unsplash).jpg",
+        "artistHtml": "Chris Leipelt cleipelt",
+        "license": "CC0",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Transamerica_Pyramid%2C_San_Francisco%2C_United_States_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "observation": "Aerial oblique shows the square pyramid, narrow shoulder roofs, cross-braced base, and orientation to Montgomery Street.",
+        "cameraView": "Aerial view. Neither flight platform nor verified AGL recorded.",
+        "cameraHeightAGLM": null,
+        "discoveryMode": "visualReview"
+      },
+      {
+        "title": "View from 555 California Street in San Francisco - panoramio (2).jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:View_from_555_California_Street_in_San_Francisco_-_panoramio_(2).jpg",
+        "artistHtml": "Eduardo Manchon",
+        "license": "CC BY-SA 3.0",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/View_from_555_California_Street_in_San_Francisco_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "observation": "From the upper floors opposite, the bright pyramid cap is enclosed by pale corner beams. The east and west service wings finish in dark, flat equipment decks.",
+        "cameraView": "Elevated building view from 555 California Street. No AGL measurement.",
+        "cameraHeightAGLM": null,
+        "discoveryMode": "visualReview"
+      },
+      {
+        "title": "Transamerica Pyramid top.JPG",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid_top.JPG",
+        "artistHtml": "BrokenSphere",
+        "license": "CC BY-SA 4.0",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Transamerica_Pyramid_top.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "observation": "Fine silver spire ribs and lateral joints, approximately eight narrow windows per side just below the cap, individual joints in the wing panels.",
+        "cameraView": "Public street view. No AGL measurement.",
+        "cameraHeightAGLM": null,
+        "discoveryMode": "visualReview"
+      },
+      {
+        "title": "Transamerica Pyramid windows.JPG",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid_windows.JPG",
+        "artistHtml": "BrokenSphere",
+        "license": "CC BY-SA 4.0",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Transamerica_Pyramid_windows.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "observation": "Repeated, deeply set rectangular glazing with dark upper transoms and bevelled precast sills. Triangular folds bridge adjacent modules.",
+        "cameraView": "Public street view. No AGL measurement.",
+        "cameraHeightAGLM": null,
+        "discoveryMode": "visualReview"
+      },
+      {
+        "title": "Transamerica Pyramid base architecture 1.JPG",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid_base_architecture_1.JPG",
+        "artistHtml": "BrokenSphere",
+        "license": "CC BY-SA 4.0",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Transamerica_Pyramid_base_architecture_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "observation": "The street-facing truss has faceted concrete diagonal legs and an inset second tier, framing recessed lobby glazing.",
+        "cameraView": "Public street view. No AGL measurement.",
+        "cameraHeightAGLM": null,
+        "discoveryMode": "visualReview"
+      },
+      {
+        "title": "Transamerica Pyramid base walkway.JPG",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid_base_walkway.JPG",
+        "artistHtml": "BrokenSphere",
+        "license": "CC BY-SA 4.0",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Transamerica_Pyramid_base_walkway.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "observation": "The underside of the arcade has crossing beams, tapered piers and clusters of downlights at the joints.",
+        "cameraView": "Public street view. No AGL measurement.",
+        "cameraHeightAGLM": null,
+        "discoveryMode": "visualReview"
+      },
+      {
+        "title": "Transamerica Pyramid base.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid_base.jpg",
+        "artistHtml": "tian2992",
+        "license": "CC BY-SA 2.0",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Transamerica_Pyramid_base.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "observation": "Warm downlights in groups of four under the exposed X-braced lobby canopy.",
+        "cameraView": "Ground-level night photograph. No AGL measurement.",
+        "cameraHeightAGLM": null,
+        "discoveryMode": "visualReview"
+      },
+      {
+        "title": "Transamerica Redwood Park Dusk.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Redwood_Park_Dusk.jpg",
+        "artistHtml": "Mrbeastmodeallday",
+        "license": "CC BY-SA 4.0",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Transamerica_Redwood_Park_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "observation": "A raised entrance terrace, steps, benches and mature redwood grove are visible alongside the east side.",
+        "cameraView": "Park at dusk. Phone GPS altitude is not a measurement of AGL.",
+        "cameraHeightAGLM": null,
+        "discoveryMode": "visualReview"
+      },
+      {
+        "title": "View of the Transamerica Pyramid and Coit Tower.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_Transamerica_Pyramid_and_Coit_Tower.jpg",
+        "artistHtml": "Jiuguang Wang",
+        "license": "CC BY-SA 2.0",
+        "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/View_of_the_Transamerica_Pyramid_and_Coit_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "observation": "Warm floor lights at irregular intervals and a small red obstruction light on the pyramid tip.",
+        "cameraView": "Elevated night photograph, no reliable AGL. Not used as evidence of the current lighting sequence.",
+        "cameraHeightAGLM": null,
+        "discoveryMode": "visualReview"
+      }
+    ],
+    "surveyCheck": {
+      "count": 31622,
+      "navd88BaseM": 5.414,
+      "heightPercentiles": [
+        216.7,
+        247.79,
+        255.63,
+        258.43,
+        258.83,
+        259.09,
+        259.66
+      ],
+      "sourceTagHeightM": "260",
+      "tagLevels": "48",
+      "method": "USGS 3DEP CA San Francisco B23. Vertical NAVD88, Class 1 unclassified LiDAR returns within the full OSM outline minus local DEM at centroid. Percentiles 50/90/95/98/99/99.5/100. Can include plant and adjacent objects."
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/transamerica-pyramid.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/transamerica/landmarks/transamerica-pyramid.glb",
+    "sha256": "8b4de7cd8c8befdd24e9c5428db7839e4c85c68a9253be0a8b720caa19169670",
+    "bytes": 7759976,
+    "vertices": 202898,
+    "triangles": 104118,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "mat_led_accent_secondary",
+      "mat_stone_granite_plaza",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_transamerica.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

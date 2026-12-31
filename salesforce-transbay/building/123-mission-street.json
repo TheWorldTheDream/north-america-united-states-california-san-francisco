@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-123-mission-street",
+  "slug": "123-mission-street",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
+  "adcode": "06075",
+  "name": "米慎街 123 号",
+  "nameEn": "123 Mission Street",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.39445620565314,
+    "lat": 37.7918304390073,
+    "baseAltM": 3.269,
+    "yawDeg": -44.57,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      192026933
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "123 Mission Street",
+    "yearBuilt": 1986,
+    "architecturalHeightM": 124.0,
+    "floors": 29,
+    "structuralSystem": "Primary structure not specified in the reviewed height entry",
+    "dimensionStatus": "Architectural top, above-grade floor count and completion year per CVU.",
+    "keyFeaturesVerified": [
+      "Square dark windows puncture the pale tower. Tall lower openings and a central portal sit under a shallow stepped cap.",
+      "浅色墙体上密布深色方窗，低层窗洞加高，中央门廊略向内收，楼顶有低矮的退台。"
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/123-mission-building/12812",
+      "https://www.openstreetmap.org/way/192026933"
+    ],
+    "photoReferences": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:123_Mission_Street_corner.jpg",
+        "credit": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:123_Mission_Street_from_Main_Street.jpg",
+        "credit": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:123_Mission_Street,_San_Francisco_2023-07-18.jpg",
+        "credit": "The wub",
+        "license": "CC BY-SA 4.0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      }
+    ],
+    "heightCrossCheck": {
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "credit": "USGS 3DEP, public domain. San Francisco B23, EPT levels 2–5.",
+      "sampleSha256": "db95934964d408f8702fd48c095e4cfa2da46df2cee52139e2092cdf864139b2",
+      "points": 1222,
+      "p90M": 116.5,
+      "p95M": 120.1,
+      "p99M": 125.8,
+      "method": "WGS84 returns inside the OSM footprint less centroid NAVD88 terrain. Excludes noise classes 7/18 and returns more than 1 m below grade. The sample includes walls, aerials and plant. Quantiles provide a check on massing, not an architectural height."
+    },
+    "nightLighting": {
+      "signature": "Entrance lighting and selective office lights below the lower cornice.",
+      "status": "Interpretation of visible daytime openings and soffits. No measured photometry or night program.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "modelAssumptions": [
+      "Side return and back service core use the additional width mapped on the east. Portal and rooftop proportions are estimated.",
+      "Recess depth, unseen elevations, ground-level fixtures, services and exact bay counts are approximations. The frame system is not modelled internally."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/123-mission-street.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/salesforce-transbay/landmarks/123-mission-street.glb",
+    "sha256": "f727fda0c953edd79ad435c8c23e158fb2ac4c2e9e5c6ff2718265369c472e75",
+    "bytes": 3335012,
+    "vertices": 87160,
+    "triangles": 43968,
+    "primitives": 14,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_stone_travertine_warm",
+      "mat_stone_granite_plaza",
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_metal_anodized_silver",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "aircraft_warning_lights",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_sf_transbay_north.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

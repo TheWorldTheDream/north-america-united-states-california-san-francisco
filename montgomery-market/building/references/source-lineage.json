@@ -1,0 +1,909 @@
+{
+  "vector": {
+    "slug": "montgomery-market",
+    "bounds": [
+      -122.4055,
+      37.7875,
+      -122.3995,
+      37.792
+    ],
+    "sourceArchive": "raw-sources/san-francisco/montgomery-market/osm/montgomery-market.zip",
+    "sha256": "19f0b798ca12f2fc564ca9da11ce2cc0b80fae441339b613125da892dead18cf",
+    "counts": {
+      "building": 195,
+      "road": 143,
+      "water": 0,
+      "channel": 0
+    },
+    "origins": {
+      "osm": 195
+    },
+    "command": "python pipeline/prepare_san_francisco_extensions.py --slug montgomery-market",
+    "parentArchive": "raw-sources/san-francisco/metro/osm/metro.zip",
+    "parentSha256": "d28bd83d996136e8eac8001e87fe49c5314129a6dd27325379355b601bf7bdb2",
+    "parentCommand": "python pipeline/prepare_san_francisco_osm.py --fetch --metro",
+    "environment": "osmium 4.4.0, pyarrow 27.0.0, shapely 2.2.0, numpy 2.6.0",
+    "retention": "Use cached source bytes in raw-sources/san-francisco/planning. BBBike and DataSF URLs roll. A changed response requires restoring the matching snapshot or a fresh audit.",
+    "selection": [
+      "WGS84 centroid in [west,east) and [south,north). Keep complete polygons, including tiny and ancillary candidates, without truncating the denominator.",
+      "Use current OSM buildings. Keep distinct components, consolidating identical exterior rings. Ignore part-only, roof-only, underground and explicitly negated records.",
+      "Prefer the direct PBF over Overture's older OSM feed. Add other above-ground Overture footprints, then historic municipal polygons in pilot windows, only when overlap stays below 20% of the smaller footprint against every preceding source.",
+      "The candidate denominator includes uncertain historic records, podiums, floating or temporary structures and bridge parts. Only independently identified physical buildings can earn landmark credit.",
+      "Polygonize the right side of directed OSM coastlines. Include inland waters and subtract piers. Clip surface road centerlines to boundaries and ferry lines to water.",
+      "Exact subset of the frozen metro archive. No municipal additions outside the four initial pilots.",
+      "Use the same full polygons, stable IDs and centroid coordinates as the parent. Clip vector lines and water only."
+    ],
+    "supplementalHeights": {
+      "count": 14,
+      "sha256": "495ea72b1272581421eb71f27da07fc49b4c5d2e584fc227cdcd7ba2944f9a4f",
+      "method": "Retain the parent height reference where no explicit OSM height is present."
+    },
+    "sources": [
+      {
+        "name": "© OpenStreetMap contributors via BBBike",
+        "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+        "license": "ODbL-1.0",
+        "attribution": "https://www.openstreetmap.org/copyright",
+        "timestamp": "2026-12-26T00:00:00Z",
+        "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+      },
+      {
+        "name": "Overture Maps Foundation Buildings",
+        "release": "2026-12-16.0",
+        "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+        "license": "ODbL-1.0",
+        "attribution": "https://docs.overturemaps.org/attribution/",
+        "groups": [
+          {
+            "part": 32,
+            "rowGroup": 168,
+            "byteRangeInclusive": [
+              450549672,
+              454210848
+            ],
+            "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+          },
+          {
+            "part": 32,
+            "rowGroup": 169,
+            "byteRangeInclusive": [
+              454210963,
+              457271414
+            ],
+            "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+          },
+          {
+            "part": 32,
+            "rowGroup": 171,
+            "byteRangeInclusive": [
+              459774910,
+              464591049
+            ],
+            "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+          },
+          {
+            "part": 33,
+            "rowGroup": 1,
+            "byteRangeInclusive": [
+              2823955,
+              7852655
+            ],
+            "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+          },
+          {
+            "part": 33,
+            "rowGroup": 3,
+            "byteRangeInclusive": [
+              10687806,
+              13618157
+            ],
+            "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+          },
+          {
+            "part": 33,
+            "rowGroup": 4,
+            "byteRangeInclusive": [
+              13618269,
+              17772757
+            ],
+            "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+          },
+          {
+            "part": 33,
+            "rowGroup": 5,
+            "byteRangeInclusive": [
+              17772869,
+              22226074
+            ],
+            "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+          },
+          {
+            "part": 33,
+            "rowGroup": 6,
+            "byteRangeInclusive": [
+              22226186,
+              24241536
+            ],
+            "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+          },
+          {
+            "part": 33,
+            "rowGroup": 7,
+            "byteRangeInclusive": [
+              24241648,
+              26713319
+            ],
+            "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+          },
+          {
+            "part": 33,
+            "rowGroup": 9,
+            "byteRangeInclusive": [
+              29365658,
+              31922605
+            ],
+            "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+          },
+          {
+            "part": 33,
+            "rowGroup": 12,
+            "byteRangeInclusive": [
+              38834989,
+              41957112
+            ],
+            "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+          }
+        ],
+        "providers": [
+          {
+            "name": "Microsoft ML Buildings",
+            "version": "2026-12-04",
+            "license": "ODbL-1.0",
+            "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+          },
+          {
+            "name": "Esri Community Maps",
+            "version": "2026-09-29",
+            "license": "CC-BY-4.0",
+            "coverage": "Only in city context",
+            "url": "https://docs.overturemaps.org/attribution/"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceArchiveSHA256": "19f0b798ca12f2fc564ca9da11ce2cc0b80fae441339b613125da892dead18cf",
+  "heightInventory": {
+    "slug": "montgomery-market",
+    "bounds": [
+      -122.4055,
+      37.7875,
+      -122.3995,
+      37.792
+    ],
+    "count": 195,
+    "minimum": 10,
+    "tallCount": 17,
+    "sha256": "19f0b798ca12f2fc564ca9da11ce2cc0b80fae441339b613125da892dead18cf",
+    "buildings": [
+      {
+        "name": "575 Market Street",
+        "rank": 12,
+        "heightM": 174.7,
+        "uid": "way/32963382",
+        "ref": [
+          -122.40038,
+          37.78957
+        ],
+        "parts": [],
+        "sourceIds": [
+          "way/32963382"
+        ],
+        "osmHeight": "175",
+        "levels": "40",
+        "osmUrl": "https://www.openstreetmap.org/way/32963382",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/575-market-street/2552"
+        ],
+        "referenceFloors": 40
+      },
+      {
+        "name": "44 Montgomery Street",
+        "rank": 15,
+        "heightM": 172.3,
+        "uid": "way/32963370",
+        "ref": [
+          -122.401877,
+          37.789848
+        ],
+        "parts": [
+          "way/690644023"
+        ],
+        "sourceIds": [
+          "way/32963370"
+        ],
+        "osmHeight": "172",
+        "levels": "43",
+        "osmUrl": "https://www.openstreetmap.org/way/32963370",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/44-montgomery/2624"
+        ],
+        "referenceFloors": 43
+      },
+      {
+        "name": "One Sansome Street",
+        "rank": 17,
+        "heightM": 168.0,
+        "uid": "way/32963344",
+        "ref": [
+          -122.401278,
+          37.790422
+        ],
+        "parts": [
+          "way/942665599"
+        ],
+        "sourceIds": [
+          "way/32963344"
+        ],
+        "osmHeight": "171",
+        "levels": null,
+        "osmUrl": "https://www.openstreetmap.org/way/32963344",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/one-sansome-street/2915"
+        ],
+        "referenceFloors": 43
+      },
+      {
+        "name": "McKesson Plaza",
+        "rank": 20,
+        "heightM": 161.2,
+        "uid": "way/32946671",
+        "ref": [
+          -122.402673,
+          37.7887828
+        ],
+        "parts": [],
+        "sourceIds": [
+          "way/32946671"
+        ],
+        "osmHeight": "161",
+        "levels": "38",
+        "osmUrl": "https://www.openstreetmap.org/way/32946671",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/mckesson-plaza/3256"
+        ],
+        "referenceFloors": 38
+      },
+      {
+        "name": "One Montgomery Tower",
+        "rank": 24,
+        "heightM": 152.4,
+        "uid": "way/148716020",
+        "ref": [
+          -122.4033186,
+          37.789216
+        ],
+        "parts": [],
+        "sourceIds": [
+          "way/148716020"
+        ],
+        "osmHeight": "152",
+        "levels": "38",
+        "osmUrl": "https://www.openstreetmap.org/way/148716020",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/telesis-tower/3847"
+        ],
+        "referenceFloors": 38
+      },
+      {
+        "name": "333 Bush Street",
+        "rank": 25,
+        "heightM": 150.9,
+        "uid": "way/132125167",
+        "ref": [
+          -122.40309,
+          37.79061
+        ],
+        "parts": [
+          "way/1112133711"
+        ],
+        "sourceIds": [
+          "way/132125167"
+        ],
+        "osmHeight": "151",
+        "levels": "43",
+        "osmUrl": "https://www.openstreetmap.org/way/132125167",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/333-bush-street/3923"
+        ],
+        "referenceFloors": 43
+      },
+      {
+        "name": "Russ Building",
+        "rank": 40,
+        "heightM": 132.6,
+        "uid": "way/129142347",
+        "ref": [
+          -122.402733,
+          37.791426
+        ],
+        "parts": [
+          "way/1091964672"
+        ],
+        "sourceIds": [
+          "way/129142347"
+        ],
+        "osmHeight": "132.6",
+        "levels": "32",
+        "osmUrl": "https://www.openstreetmap.org/way/129142347",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/russ-building/12795"
+        ],
+        "referenceFloors": 32
+      },
+      {
+        "name": "595 Market Street",
+        "rank": 54,
+        "heightM": 125.0,
+        "uid": "way/941649701",
+        "ref": [
+          -122.400812,
+          37.789252
+        ],
+        "parts": [
+          "way/32946637"
+        ],
+        "sourceIds": [
+          "way/941649701"
+        ],
+        "osmHeight": "125",
+        "levels": "28",
+        "osmUrl": "https://www.openstreetmap.org/way/941649701",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/595-market-street/12811"
+        ],
+        "referenceFloors": 30
+      },
+      {
+        "name": "101 Montgomery",
+        "rank": 56,
+        "heightM": 123.0,
+        "uid": "way/132125159",
+        "ref": [
+          -122.402517,
+          37.790443
+        ],
+        "parts": [],
+        "sourceIds": [
+          "way/132125159"
+        ],
+        "osmHeight": "123",
+        "levels": "28",
+        "osmUrl": "https://www.openstreetmap.org/way/132125159",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/101-montgomery-street/12813"
+        ],
+        "referenceFloors": 28
+      },
+      {
+        "name": "33 New Montgomery",
+        "rank": 65,
+        "heightM": 116.5,
+        "uid": "way/79377223",
+        "ref": [
+          -122.40141,
+          37.78858
+        ],
+        "parts": [],
+        "sourceIds": [
+          "way/79377223"
+        ],
+        "osmHeight": "80",
+        "levels": "20",
+        "osmUrl": "https://www.openstreetmap.org/way/79377223",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/33-new-montgomery/26570"
+        ],
+        "referenceFloors": 21
+      },
+      {
+        "name": "Shell Building",
+        "rank": 68,
+        "heightM": 115.2,
+        "uid": "way/260282390",
+        "ref": [
+          -122.39991,
+          37.791481
+        ],
+        "parts": [
+          "way/1258748458"
+        ],
+        "sourceIds": [
+          "way/260282390"
+        ],
+        "osmHeight": "115.22",
+        "levels": "28",
+        "osmUrl": "https://www.openstreetmap.org/way/260282390",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/shell-building/16088"
+        ],
+        "referenceFloors": 29
+      },
+      {
+        "name": "88 Kearny Street",
+        "rank": 76,
+        "heightM": 110.6,
+        "uid": "relation/3492880",
+        "ref": [
+          -122.40337,
+          37.788688
+        ],
+        "parts": [],
+        "sourceIds": [
+          "relation/3492880"
+        ],
+        "osmHeight": "97",
+        "levels": null,
+        "osmUrl": "https://www.openstreetmap.org/relation/3492880",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/88-kearny-street/32347"
+        ],
+        "referenceFloors": 22
+      },
+      {
+        "name": "180 Montgomery Street",
+        "rank": 78,
+        "heightM": 109.8,
+        "uid": "way/132125163",
+        "ref": [
+          -122.40208,
+          37.7907923
+        ],
+        "parts": [
+          "way/942665596"
+        ],
+        "sourceIds": [
+          "way/132125163"
+        ],
+        "osmHeight": "104",
+        "levels": null,
+        "osmUrl": "https://www.openstreetmap.org/way/132125163",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/180-montgomery-street/39286"
+        ],
+        "referenceFloors": 25
+      },
+      {
+        "name": "100 Montgomery Street",
+        "rank": 80,
+        "heightM": 108.5,
+        "uid": "way/132125166",
+        "ref": [
+          -122.40188,
+          37.7903143
+        ],
+        "parts": [],
+        "sourceIds": [
+          "way/132125166"
+        ],
+        "osmHeight": "108",
+        "levels": "25",
+        "osmUrl": "https://www.openstreetmap.org/way/132125166",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/100-montgomery-street/17638"
+        ],
+        "referenceFloors": 25
+      },
+      {
+        "name": "71 Stevenson Street",
+        "rank": 93,
+        "heightM": 103.0,
+        "uid": "way/149840694",
+        "ref": [
+          -122.399673,
+          37.789349
+        ],
+        "parts": [],
+        "sourceIds": [
+          "way/149840694"
+        ],
+        "osmHeight": "103",
+        "levels": null,
+        "osmUrl": "https://www.openstreetmap.org/way/149840694",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/71-stevenson-street/17645"
+        ],
+        "referenceFloors": 26
+      },
+      {
+        "name": "KPMG Building",
+        "rank": 96,
+        "heightM": 100.6,
+        "uid": "way/79377189",
+        "ref": [
+          -122.400352,
+          37.788742
+        ],
+        "parts": [],
+        "sourceIds": [
+          "way/79377189"
+        ],
+        "osmHeight": "100",
+        "levels": "26",
+        "osmUrl": "https://www.openstreetmap.org/way/79377189",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/55-second-street/13995"
+        ],
+        "referenceFloors": 25
+      },
+      {
+        "name": "225 Bush Street",
+        "rank": 99,
+        "heightM": 100.0,
+        "uid": "way/942665601",
+        "ref": [
+          -122.401344,
+          37.790871
+        ],
+        "parts": [
+          "way/260288933"
+        ],
+        "sourceIds": [
+          "way/942665601"
+        ],
+        "osmHeight": "100",
+        "levels": "22",
+        "osmUrl": "https://www.openstreetmap.org/way/942665601",
+        "index": "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+        "references": [
+          "https://www.skyscrapercenter.com/building/225-bush-street/20780"
+        ],
+        "referenceFloors": 22
+      }
+    ]
+  },
+  "sourcePartsSHA256": "57743d240bc89ba05c7fd109916132f7d81ba2484d9a04d40a578a4efbf7e420",
+  "raster": {
+    "nativeBlockSha256": {
+      "USGS_1M_10_x55y419_CA_SanFrancisco_B23-2048-6656.npy": "cd4cbbb99728ec706e95153f2fe74e6d4d87aea4cc62877023d6ee50fab839a4",
+      "USGS_1M_10_x55y419_CA_SanFrancisco_B23-2048-7168.npy": "210d3e41b0bd0c1a0af64f6682f079177edb1f5eede3fe23340e399f6b4b98fd",
+      "USGS_1M_10_x55y419_CA_SanFrancisco_B23-2560-6656.npy": "6f95b4ea65e73543736caaf9dad2ba5f7f6bee63cd0448ffd82f9e457b3a9269",
+      "USGS_1M_10_x55y419_CA_SanFrancisco_B23-2560-7168.npy": "2ccc6a90eefbfb44bf07c950a03e18fee168b9b4306094a25b0cf550e13a3529",
+      "ESA_WorldCover_10m_2021_v200_N36W123_Map.npy": "31762d7a08043ba5c2c24cb82cf7a8ed7233d7a8e88e9105bf2902c5df00d877"
+    },
+    "outputs": {
+      "dem.json": "714d5b18795f2b7e86f48aa9c5341034d95cfe2edb673626d7baaeb4a1db3f66",
+      "ground.json": "59dcd8931a5d60cd1139cfc57de284781e23df6ab49363ec59817212da2aa919",
+      "landcover.json": "8b85109850c24605bfca67caa861a9baef89829d77dafffc06b04246b291aed9"
+    },
+    "piersSha256": "b3049ad7a1062091e169bd352424d59721a26b8b6229942aef26d11b0c6a96e1"
+  },
+  "roofPointCloud": {
+    "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+    "license": "USGS public domain",
+    "bounds": [
+      -122.40625,
+      37.786750000000005,
+      -122.39875,
+      37.79275
+    ],
+    "levels": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "manifestSha256": "85c7c5879cef7ef65155776c41c583acd1c6d3bb450041732dbf00877c6a5c29",
+    "hierarchySha256": "205862c82516034a2d469e68d3e7cf6eb700a68926a55e743fc940f58294d9f9",
+    "sourceNodes": {
+      "2-2-2-1.laz": {
+        "sha256": "339008b168890717e7ffa4de21c1d7c220f9a6369f2913b423bab963c92e4ed3",
+        "points": 1448,
+        "classes": [
+          1,
+          2,
+          7,
+          18
+        ]
+      },
+      "2-2-2-2.laz": {
+        "sha256": "a925f35c625858df4378c151cb37a5851c2c53424512f3f7d9dfd65372dbb282",
+        "points": 33,
+        "classes": [
+          1,
+          18
+        ]
+      },
+      "3-4-5-3.laz": {
+        "sha256": "c1348769357a7fc8539a060955416f1eba21bec26adf1ed84358aa6009da987b",
+        "points": 7620,
+        "classes": [
+          1,
+          2,
+          7,
+          18
+        ]
+      },
+      "3-4-5-4.laz": {
+        "sha256": "14734ec5d0063dd488ce807ea027b5e9c5bb8def83ae45d966df7044d22458f1",
+        "points": 118,
+        "classes": [
+          1,
+          18
+        ]
+      },
+      "4-9-10-7.laz": {
+        "sha256": "9cd712df44c4b7a6b3cf1f81ccc89e5362f58edee47c08d4be4cc76767d70526",
+        "points": 36296,
+        "classes": [
+          1,
+          2,
+          7,
+          18
+        ]
+      },
+      "4-9-10-8.laz": {
+        "sha256": "3e74e87f206202acd6a5ffed5b652f93fbf4805a2cebc96b7a84ea996c86d36c",
+        "points": 3090,
+        "classes": [
+          1,
+          18
+        ]
+      },
+      "5-18-20-15.laz": {
+        "sha256": "ebd146b34983d212dd7addbf946274e8cd592774fa6551ee9689c45403b11ecd",
+        "points": 22484,
+        "classes": [
+          1,
+          2,
+          7,
+          18
+        ]
+      },
+      "5-18-21-15.laz": {
+        "sha256": "985396108e82620ec786c02291c819812c82134f59f1b60a047a383f748b3874",
+        "points": 17017,
+        "classes": [
+          1,
+          2,
+          7,
+          18
+        ]
+      },
+      "5-18-21-16.laz": {
+        "sha256": "393ecc5880c0600cd573308176a66582ddfda4f98581d13f8d8fb75c64d90813",
+        "points": 1173,
+        "classes": [
+          1,
+          18
+        ]
+      },
+      "5-19-20-15.laz": {
+        "sha256": "040b46ff341e15004f297fc0627d4bccf9feff4a97349ea5e69e91f803926ca6",
+        "points": 75865,
+        "classes": [
+          1,
+          2,
+          7,
+          18
+        ]
+      },
+      "5-19-21-15.laz": {
+        "sha256": "73a44e655b2cf3f9ea252bd40b4de14803f086cd9102dc5bf5a6f6bcf366cac3",
+        "points": 43022,
+        "classes": [
+          1,
+          2,
+          7,
+          18
+        ]
+      },
+      "5-19-21-16.laz": {
+        "sha256": "1a481ee7aee4767a45b94540353880752db91edc66973334c8b233d29d6c3d2b",
+        "points": 1385,
+        "classes": [
+          1,
+          18
+        ]
+      }
+    },
+    "outputSha256": "5ca7ada1e0a1d464636d6ec633b654d7f533a3e912fb5c1438df6e0cc19d4305",
+    "geometry": "WGS84 longitude x, latitude y, NAVD88 metres z, LAS classification c. Sparse USGS 3DEP B23 returns. Exclude noise classes 7 and 18. Class 1 returns alone cannot establish building height."
+  },
+  "roofPointCloudArchiveSHA256": "5ca7ada1e0a1d464636d6ec633b654d7f533a3e912fb5c1438df6e0cc19d4305",
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "USGS 3DEP CA San Francisco 1 B23 EPT",
+      "license": "Public Domain (USGS)",
+      "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "notes": "Class 1 exterior point returns; roof validation only. Classes 7/18 excluded."
+    },
+    {
+      "name": "TheWorld contributors (Codex)",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Original architectural geometry from measured and photo-reviewed sources."
+    }
+  ],
+  "coverage": "195 exact distinct physical OSM parent footprints, 143 roads, no water. 17 independently verified ranked >=100m buildings retained as independent LoD3 assets. Exact 106 original part features for 9 parents are source records, not extra buildings.",
+  "routeClearance": "Projected minimum distance from source polygons 16.23m drone, 7.06m drive, 12.45m walk.",
+  "cameraEvidence": "Russ Building and McKesson Plaza elevated Commons photos; CTBUH elevated roof photo of 71 Stevenson. Camera AGL uncalibrated, not claimed as verified <=100m.",
+  "reviewedBackgroundHeights": {
+    "sourceTable": "raw-sources/san-francisco/metro/osm/reviewed-height-overrides.json",
+    "sourceTableSHA256": "d38da2fbf811106d05b2d296af7c8b137568d08e7019a3b51197548f38ceb9f7",
+    "overrides": {
+      "32946577": {
+        "heightM": 94.8,
+        "heightSource": "CVU / The Skyscraper Center, architectural height",
+        "sourceIds": [
+          "way/32946577"
+        ],
+        "source": "https://www.skyscrapercenter.com/building/555-market-street/32341"
+      }
+    }
+  }
+}

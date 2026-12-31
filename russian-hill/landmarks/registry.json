@@ -1,0 +1,263 @@
+{
+  "schemaVersion": "theworld.landmarks/v1",
+  "regionId": "north-america/united-states/california/san-francisco/russian-hill",
+  "landmarks": [
+    {
+      "id": "royal-towers",
+      "name": "皇家公寓大厦",
+      "nameEn": "Royal Towers Apartments",
+      "category": "tower",
+      "file": "landmarks/royal-towers.glb",
+      "lon": -122.41307750772157,
+      "lat": 37.798678558255666,
+      "baseAltM": 63.784,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 100.6,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        257026417
+      ],
+      "focusDistanceM": 239,
+      "focusYawDeg": 138,
+      "focusPitchDeg": 20,
+      "description": "Twin offset glazed wings of one residential high-rise joined at a narrow vertical core above a hillside parking podium.",
+      "descriptionEn": "Twin offset glazed wings of one residential high-rise joined at a narrow vertical core above a hillside parking podium.",
+      "author": "TheWorld contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_russian_hill.py",
+      "stats": {
+        "sha256": "80c2b0ea44dfb257a657e7110ce836612c010cbea752260c0e81ecec2af7627e",
+        "bytes": 4655372,
+        "vertices": 122097,
+        "triangles": 61261,
+        "primitives": 10,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_stone_granite_plaza",
+          "mat_glass_clear_structural",
+          "glass_shadow_reveal",
+          "dark_anodized",
+          "pale_enamel",
+          "occupied_suites",
+          "entrance_lighting"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      },
+      "tallBuildingRank": 95,
+      "towerPartId": "way/940057617"
+    },
+    {
+      "id": "the-cloisters",
+      "name": "格林街899号公寓",
+      "nameEn": "The Cloisters, 899 Green Street",
+      "category": "civic",
+      "file": "landmarks/the-cloisters.glb",
+      "lon": -122.41356371995187,
+      "lat": 37.79877728371841,
+      "baseAltM": 72.909,
+      "yawDeg": 0,
+      "scale": 1,
+      "heightM": 16.0,
+      "cutoutRadiusM": 0,
+      "replacesOsmIds": [
+        257026413
+      ],
+      "focusDistanceM": 88,
+      "focusYawDeg": 196,
+      "focusPitchDeg": 13,
+      "description": "Low-rise apartment house with tall street-level arches, framed bay, projecting cornice and external steel escape stairs. Concealed structural framing is unverified.",
+      "descriptionEn": "Low-rise apartment house with tall street-level arches, framed bay, projecting cornice and external steel escape stairs. Concealed structural framing is unverified.",
+      "author": "TheWorld contributors",
+      "license": "CC-BY-4.0",
+      "generator": "pipeline/build_sf_russian_hill.py",
+      "stats": {
+        "sha256": "c6d779c587bad1dc93e023d9781129d79bc60ff81336094a2869532dac2ad1c2",
+        "bytes": 2928732,
+        "vertices": 76484,
+        "triangles": 38748,
+        "primitives": 12,
+        "materialSlots": [
+          "mat_stone_travertine_warm",
+          "mat_concrete_architectural",
+          "mat_metal_anodized_silver",
+          "mat_metal_champagne_bronze",
+          "mat_stone_granite_plaza",
+          "mat_glass_clear_structural",
+          "glass_shadow_reveal",
+          "dark_anodized",
+          "pale_enamel",
+          "occupied_suites",
+          "entrance_lighting",
+          "mat_foliage_canopy_lush"
+        ],
+        "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+      }
+    }
+  ],
+  "attribution": [
+    {
+      "name": "© OpenStreetMap contributors via BBBike",
+      "url": "https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf",
+      "license": "ODbL-1.0",
+      "attribution": "https://www.openstreetmap.org/copyright",
+      "timestamp": "2026-12-26T00:00:00Z",
+      "sha256": "a6ba5f921ff87542eaca87cc3b676e374aaf9c67bbbd88e82895a94c6d03db7e"
+    },
+    {
+      "name": "Overture Maps Foundation Buildings",
+      "release": "2026-12-16.0",
+      "url": "https://stac.overturemaps.org/2026-12-16.0/buildings/building/collection.json",
+      "license": "ODbL-1.0",
+      "attribution": "https://docs.overturemaps.org/attribution/",
+      "groups": [
+        {
+          "part": 32,
+          "rowGroup": 168,
+          "byteRangeInclusive": [
+            450549672,
+            454210848
+          ],
+          "sha256": "8d1f3adc01002c02a4cebb1b1eb6310c5aacf21b322a0cf0b86f642016cf522b"
+        },
+        {
+          "part": 32,
+          "rowGroup": 169,
+          "byteRangeInclusive": [
+            454210963,
+            457271414
+          ],
+          "sha256": "72097173a430ed6c3d874aaa05b3005168ef9c6238798370af252d91bb1cc500"
+        },
+        {
+          "part": 32,
+          "rowGroup": 171,
+          "byteRangeInclusive": [
+            459774910,
+            464591049
+          ],
+          "sha256": "479d89474951d9c6573d56b98aa3a21f069491866768fdd35953006a1574c3c6"
+        },
+        {
+          "part": 33,
+          "rowGroup": 1,
+          "byteRangeInclusive": [
+            2823955,
+            7852655
+          ],
+          "sha256": "8f996b51325e585c6913b2af2be272d00bd85f1e5f77206686cbeccc0096be20"
+        },
+        {
+          "part": 33,
+          "rowGroup": 3,
+          "byteRangeInclusive": [
+            10687806,
+            13618157
+          ],
+          "sha256": "d35111f0aed2266b7fec08c19a1dc214af32f9b441c48136d25b94f37070c591"
+        },
+        {
+          "part": 33,
+          "rowGroup": 4,
+          "byteRangeInclusive": [
+            13618269,
+            17772757
+          ],
+          "sha256": "2e48958ab8cb6a6dc054d59050ef78530a1a9ed34983acbe92f14246a9d3d70e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 5,
+          "byteRangeInclusive": [
+            17772869,
+            22226074
+          ],
+          "sha256": "c42a126a84197fda68aa3432ae867e6c6fc090c2d9667cc1f9ffc34f9ea5468e"
+        },
+        {
+          "part": 33,
+          "rowGroup": 6,
+          "byteRangeInclusive": [
+            22226186,
+            24241536
+          ],
+          "sha256": "59e133e680fa3ea1302302432f728943da030fec313fd6b10488c06564c0039f"
+        },
+        {
+          "part": 33,
+          "rowGroup": 7,
+          "byteRangeInclusive": [
+            24241648,
+            26713319
+          ],
+          "sha256": "66768d1dc2671803218b504fa03a949d4a1976c8769c87bfd83cdcd184e140c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 9,
+          "byteRangeInclusive": [
+            29365658,
+            31922605
+          ],
+          "sha256": "833c793e8f129f5da6e03aa2b4b9e3204c849cefcdfc28dfeeff8744960f85c1"
+        },
+        {
+          "part": 33,
+          "rowGroup": 12,
+          "byteRangeInclusive": [
+            38834989,
+            41957112
+          ],
+          "sha256": "0b9d04d9d170d5a2b1bf446c7a942a8c22f977e8ea0057406b9b4b64858b1bce"
+        }
+      ],
+      "providers": [
+        {
+          "name": "Microsoft ML Buildings",
+          "version": "2026-12-04",
+          "license": "ODbL-1.0",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        },
+        {
+          "name": "Esri Community Maps",
+          "version": "2026-09-29",
+          "license": "CC-BY-4.0",
+          "coverage": "Only in city context",
+          "url": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "name": "USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif",
+      "sourceTiles": [
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif"
+      ],
+      "notes": "NAD83 UTM zone 10N to WGS84. NAVD88 metres. CA_SanFrancisco_B23 first, 2018 USGS lidar and 1/3 arc-second 3DEP only for gaps. Bare earth, no building height inference. Open-water pixels are not measured depth."
+    },
+    {
+      "name": "ESA WorldCover 2021 v200 (Zanaga et al., 2022)",
+      "license": "CC-BY-4.0",
+      "source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N36W123_Map.tif",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "notes": "© ESA WorldCover project 2021. Nearest original 10 m class at each grid post."
+    },
+    {
+      "name": "USGS 3DEP CA San Francisco 1 B23 point cloud",
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "license": "Public Domain (USGS)",
+      "notes": "2023 lidar. Class 1 samples within mapped outlines were checked for roof and setback estimates."
+    },
+    {
+      "name": "TheWorld contributors",
+      "license": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Original architecture in metres. Photo observations only. No reference photographs embedded."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-two-transamerica-plaza",
+  "slug": "two-transamerica-plaza",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/transamerica",
+  "adcode": "06075",
+  "name": "泛美中心二号楼",
+  "nameEn": "Two Transamerica Plaza",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.40183098088572,
+    "lat": 37.795075724361595,
+    "baseAltM": 4.581,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      32859283
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "Two Transamerica Plaza",
+    "architect": "William Pereira & Associates",
+    "architecturalHeightM": 110.3,
+    "floors": 20,
+    "structuralSystem": "White faceted precast bay panels with recessed dark punched windows and a double-height lobby band.",
+    "keyFeaturesVerified": [
+      "A closely spaced ripple of shallow faceted panels wraps both elevations. The outside corners have distinct stacked panes.",
+      "Near-vertical view identifies three facets to each projecting apron, deeply inset window surrounds and a band of rails over the entrance."
+    ],
+    "modelAssumptions": [
+      "Published CVU architectural height and floors supersede generic OSM labels. Point-cloud elevations are cross-checks only, not surveyed roof datums.",
+      "Panel spacing, individual interior lights, site furniture and landscaping are representative exterior reconstructions. No image pixels are embedded.",
+      "The published height differs materially from the highest unclassified USGS 2023 returns in this footprint. Photographs support the bay layout, not an independent survey of building height. The difference is unresolved."
+    ],
+    "referenceSources": [
+      "https://www.skyscrapercenter.com/building/two-transamerica-plaza/32343",
+      "https://www.openstreetmap.org/way/32859283",
+      "https://www.shvo.com/portfolio/transamerica-pyramid-center/",
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
+    ],
+    "nightLighting": {
+      "signature": "Interpreted office and lobby light, selective warm room occupancy and restrained architectural edge highlights. Exact circuitry not verified.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_led_accent_primary",
+        "mat_led_accent_secondary",
+        "mat_glass_clear_structural"
+      ]
+    },
+    "photoReferences": [
+      {
+        "title": "Two Transamerica Plaza",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/two-transamerica-plaza/32343",
+        "artistHtml": "© Nathaniel Lindsey",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/87252_500x650.jpg",
+        "license": "Reference only. Photographer rights retained. No image redistributed.",
+        "discoveryMode": "visualReview",
+        "cameraHeightAGLM": null,
+        "observation": "A closely spaced ripple of shallow faceted panels wraps both elevations. The outside corners have distinct stacked panes.",
+        "cameraView": "Exterior architectural photograph. Camera AGL not established."
+      },
+      {
+        "title": "Two Transamerica Plaza",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/two-transamerica-plaza/32343",
+        "artistHtml": "© Nathaniel Lindsey",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/87253_500x650.jpg",
+        "license": "Reference only. Photographer rights retained. No image redistributed.",
+        "discoveryMode": "visualReview",
+        "cameraHeightAGLM": null,
+        "observation": "Near-vertical view identifies three facets to each projecting apron, deeply inset window surrounds and a band of rails over the entrance.",
+        "cameraView": "Exterior architectural photograph. Camera AGL not established."
+      }
+    ],
+    "surveyCheck": {
+      "count": 390,
+      "navd88BaseM": 4.581,
+      "heightPercentiles": [
+        48.26,
+        76.72,
+        78.54,
+        79.15,
+        79.44,
+        79.5,
+        79.9
+      ],
+      "sourceTagHeightM": "74",
+      "tagLevels": "19",
+      "method": "USGS 3DEP CA San Francisco B23. Vertical NAVD88, Class 1 unclassified LiDAR returns within the full OSM outline minus local DEM at centroid. Percentiles 50/90/95/98/99/99.5/100. Can include plant and adjacent objects."
+    }
+  },
+  "modelArtifact": {
+    "file": "landmarks/two-transamerica-plaza.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/transamerica/landmarks/two-transamerica-plaza.glb",
+    "sha256": "510393aeaf531e806aef67913b08c497e515afb69c0a4765b49259dde0f44798",
+    "bytes": 7212096,
+    "vertices": 189095,
+    "triangles": 95349,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_stone_travertine_warm",
+      "mat_metal_anodized_silver",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "mat_stone_granite_plaza",
+      "mat_metal_champagne_bronze",
+      "mat_foliage_canopy_lush"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors (Codex)",
+    "generator": "pipeline/build_san_francisco_transamerica.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

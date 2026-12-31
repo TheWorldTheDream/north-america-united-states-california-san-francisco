@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "06075-fox-plaza",
+  "slug": "fox-plaza",
+  "tier": "LoD3-Hero",
+  "regionId": "north-america/united-states/california/san-francisco/market-van-ness",
+  "adcode": "06075",
+  "name": "福克斯广场大厦",
+  "nameEn": "Fox Plaza",
+  "category": "tower",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": -122.41767642052123,
+    "lat": 37.77711522197267,
+    "baseAltM": 17.588,
+    "yawDeg": 0,
+    "cutoutRadiusM": 0,
+    "replacesOsmIds": [
+      33790323
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "福克斯广场大厦",
+    "officialNameEn": "Fox Plaza",
+    "architect": "Victor Gruen Associates",
+    "architecturalHeightM": 107.9,
+    "heightNote": "The architectural index gives 107.9 m. Measured broad upper returns agree. The higher OSM value of 126 m resembles the roof elevation above datum.",
+    "floors": 29,
+    "structuralSystem": "Steel moment frame over basement parking, with a lower office stack and upper residential balconies.",
+    "keyFeaturesVerified": [
+      "Twilight view shows stacked open balconies above framed office strips, a recessed blue transfer level and pink-violet light down the return beside the narrow end tower.",
+      "Regular structural columns separate eight broad bays on the long elevation. Inverted V bracing sits just inside low office windows above the planted curb."
+    ],
+    "materialIds": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural",
+      "glass_shadow_reveal",
+      "dark_anodized",
+      "occupied_suites",
+      "entrance_lighting",
+      "led_rose",
+      "led_violet",
+      "mat_foliage_canopy_lush"
+    ],
+    "referenceSources": [
+      "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "https://www.openstreetmap.org/way/33790323",
+      "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
+      "https://www.skyscrapercenter.com/building/fox-plaza/17635",
+      "https://commons.wikimedia.org/wiki/File:Fox_Plaza_San_Francisco.jpg",
+      "https://www.saifulbouquet.com/portfolio/fox-plaza-tower/",
+      "https://www.usmodernist.org/AF/AF-1966-10.pdf#page=73"
+    ],
+    "photoReferences": [
+      {
+        "title": "File:Fox Plaza San Francisco.jpg",
+        "date": "2021-06-17",
+        "source": "https://commons.wikimedia.org/wiki/File:Fox_Plaza_San_Francisco.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Fox_Plaza_San_Francisco.jpg",
+        "author": "Dead.rabbit",
+        "artistHtml": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "observation": "Twilight view shows stacked open balconies above framed office strips, a recessed blue transfer level and pink-violet light down the return beside the narrow end tower.",
+        "viewpoint": "Street level looking up",
+        "cameraHeightAGLM": null,
+        "heightEvidence": "No measured camera height above ground."
+      },
+      {
+        "source": "https://www.saifulbouquet.com/portfolio/fox-plaza-tower/",
+        "descriptionUrl": "https://www.saifulbouquet.com/portfolio/fox-plaza-tower/",
+        "author": "Saiful Bouquet Structural Engineers",
+        "artistHtml": "Saiful Bouquet Structural Engineers",
+        "license": "Reference only. Copyright retained by the source. No pixels redistributed.",
+        "viewpoint": "Street and close views of the lower bays",
+        "observation": "Regular structural columns separate eight broad bays on the long elevation. Inverted V bracing sits just inside low office windows above the planted curb.",
+        "date": null,
+        "cameraHeightAGLM": null,
+        "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
+      }
+    ],
+    "lidarEvidence": {
+      "sampleLocation": [
+        -122.417679,
+        37.77705
+      ],
+      "groundM": 17.972,
+      "points": 463,
+      "zNAVD88P90P95P99P995MaxM": [
+        122.958,
+        125.164,
+        128.42,
+        128.527,
+        128.68
+      ],
+      "method": "USGS 3DEP B23 Class 1 returns in footprint within 23 m of the reference point. Returns can include antennas, plant and vegetation. Absolute elevations differ from architectural height."
+    },
+    "nightLighting": {
+      "signature": "Pink and violet light washes beside the end stair and warm entrance lamps reproduce the June 2021 dusk observation. Timing and colours of other displays are unknown.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/33790323",
+      "pivotWGS84": [
+        -122.41767642052123,
+        37.77711522197267
+      ],
+      "baseAltM": 17.588,
+      "groundDatum": "NAVD88",
+      "perimeterGroundM": {
+        "min": 17.036,
+        "max": 18.135
+      },
+      "method": "Median USGS 1 m terrain height at perimeter. Foundation follows the ground at every mapped vertex with a skirt extending at least 2.6 m below grade."
+    },
+    "modelAssumptions": [
+      "Facade module spacing, rooftop plant, lighting and entrance landscaping are estimates from the cited views. Rear openings are inferred where hidden.",
+      "Original geometry. Source images remain at their respective publishers."
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/fox-plaza.glb",
+    "regionPath": "north-america/united-states/california/san-francisco/market-van-ness/landmarks/fox-plaza.glb",
+    "sha256": "6f2dfe1234db8c5a15fb051326a4d2da8aa558c8885aafbee328df32d3fb46df",
+    "bytes": 4049936,
+    "vertices": 105569,
+    "triangles": 54545,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_stone_travertine_warm",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_stone_granite_plaza",
+      "mat_glass_clear_structural",
+      "glass_shadow_reveal",
+      "dark_anodized",
+      "occupied_suites",
+      "entrance_lighting",
+      "led_rose",
+      "led_violet",
+      "mat_foliage_canopy_lush"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld contributors",
+    "generator": "pipeline/build_sf_market_van_ness.py",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "CC-BY-4.0",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T16:10:48Z"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
+  "references": [
+    {
+      "title": "Salesforce Tower Roof",
+      "artistHtml": "InvadingInvader",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Salesforce_Tower_Roof.jpg",
+      "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salesforce_Tower_Roof.jpg",
+      "observation": "实际冠顶为收分圆角方形外屏，内部有低于外缘的机械设备与屋顶平台；相邻空中公园和金融塔群为真实方位。",
+      "cameraView": "2022-08-30 DJI Mavic Air 2，文件标注37.789760,-122.396941。EXIF 377.7m above sea level；基准不详，不认定为≤100m AGL。",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    {
+      "title": "Salesforce Tower from Salesforce Park",
+      "artistHtml": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Salesforce_Tower_from_Salesforce_Park.jpg",
+      "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salesforce_Tower_from_Salesforce_Park.jpg",
+      "observation": "从公园仰拍看清弧形蓝灰玻璃、连续白银色水平遮阳翼以及垂直格栅，上端渐缩而冠部近乎平顶。",
+      "cameraView": "2021-04-04 空中公园37.788375,-122.397561 heading14.96°。公园70ft高于街面为建筑师公开数据，实际相机AGL未测。",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    {
+      "title": "Salesforce Tower alongside 181 Fremont",
+      "artistHtml": "Yair92002",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Salesforce_Tower_alongside_181_Fremont.jpg",
+      "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salesforce_Tower_alongside_181_Fremont.jpg",
+      "observation": "2018年高处远摄显示Salesforce连续收分平滑冠与181 Fremont的晶体斜撑体量及湾桥，181仍有施工吊机因此未将施工设备作为常设结构。",
+      "cameraView": "2018-02-19 Twin Peaks 高位照片，实际相机AGL未公布。",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    {
+      "title": "Salesforce Tower nighttime park",
+      "artistHtml": "Jason O’Rear / Pelli Clarke & Partners",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "descriptionUrl": "https://pcparch.com/work/salesforce-tower",
+      "thumbUrl": "https://pcparch.com/media/pages/work/salesforce-tower/5e0c6a52d1-1737998014/salesforce-tower-nighttime-park.jpg",
+      "observation": "高位夜照显示顶部发光帽、办公室零散暖白窗及沿空中公园走道的照明。光色分区原创重建。",
+      "cameraView": "高位暮夜，拍摄高度未公布。",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    {
+      "title": "181 Fremont from Salesforce Park",
+      "artistHtml": "Dead.rabbit",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:181_Fremont_from_Salesforce_Park.jpg",
+      "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/181_Fremont_from_Salesforce_Park.jpg",
+      "observation": "由空中公园仰拍的实际外立面呈灰银巨型斜撑、尖顶坡面、横向转换带与深蓝绿玻璃，结构连接侧面为三角形。",
+      "cameraView": "2021-04-04 公园37.788914,-122.396928 heading81.24°。相机实际AGL未测。",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    {
+      "title": "181 Fremont Tower crown",
+      "artistHtml": "Jay Paul Company / Arup",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "descriptionUrl": "https://www.arup.com/en-us/projects/181-fremont-tower/",
+      "thumbUrl": "https://www.arup.com/globalassets/images/projects/1/181-freemont-tower/181-freemont-tower-header.webp",
+      "observation": "湾桥前高位夜景显露西侧斜尖塔冠、斜向外露钢梁、亮白灯带及三角形玻璃冠部，对比立面转折。",
+      "cameraView": "高位冠部实景照，时间及AGL未公布。",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    {
+      "title": "181 Fremont architecture project",
+      "artistHtml": "Heller Manus Architects / project photographer",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "descriptionUrl": "https://www.hellermanus.com/181-fremont",
+      "thumbUrl": "https://www.hellermanus.com/181-fremont",
+      "observation": "项目照片中上段晶体冠部斜坡、斜向巨撑、横向三角带及分层玻璃外立面清晰。",
+      "cameraView": "高位专业建筑摄影实景，AGL未公布。",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    {
+      "title": "Salesforce Park and bus bridge, seen from Salesforce Tower",
+      "artistHtml": "Fullmetal2887",
+      "license": "CC BY-SA 4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Salesforce_Park_and_bus_bridge%2C_seen_from_Salesforce_Tower.jpg",
+      "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salesforce_Park_and_bus_bridge%2C_seen_from_Salesforce_Tower.jpg",
+      "observation": "从塔楼向下看，公园实际长形草地、两侧曲线步行道、绿植及玻璃采光设施，屋面随街网延伸；交通匝道桥另属真实设施。",
+      "cameraView": "2018-08-17 Salesforce Tower 37.789836,-122.396881 heading212.15°，楼层和AGL未公布。",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    {
+      "title": "Salesforce Transit Center drone aerial",
+      "artistHtml": "Jason O’Rear, Tim Griffith, Vittoria Zupicich / Pelli Clarke & Partners",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "descriptionUrl": "https://pcparch.com/work/salesforce-transit-center",
+      "thumbUrl": "https://pcparch.com/media/pages/work/salesforce-transit-center/d64ad5617c-1737998025/salesforce-transit-center-drone-aerial.jpg",
+      "observation": "垂直俯拍清晰显示曲折双侧环道、椭圆玻璃采光顶、条形景观铺装、草坪与植物分区。",
+      "cameraView": "实际无人机高位俯拍，AGL未公开。",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    {
+      "title": "Salesforce Transit Center street level",
+      "artistHtml": "Jason O’Rear, Tim Griffith, Vittoria Zupicich / Pelli Clarke & Partners",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "descriptionUrl": "https://pcparch.com/work/salesforce-transit-center",
+      "thumbUrl": "https://pcparch.com/media/pages/work/salesforce-transit-center/3166d2beb4-1737998039/salesforce-transit-center-street-level-pedestrian.jpg",
+      "observation": "道路穿过底层而白色波曲孔板在高层跨街，首层有向外展开的斜撑混凝土柱。",
+      "cameraView": "街面实景，拍摄高度未公开。",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    },
+    {
+      "title": "Salesforce Transit Center perforated aluminium screen",
+      "artistHtml": "Jason O’Rear, Tim Griffith, Vittoria Zupicich / Pelli Clarke & Partners",
+      "license": "Reference-only; photographer rights retained, no image redistribution",
+      "descriptionUrl": "https://pcparch.com/work/salesforce-transit-center",
+      "thumbUrl": "https://pcparch.com/media/pages/work/salesforce-transit-center/e0350a9cfa-1737998038/salesforce-transit-center-sir-roger-penrose2.jpg",
+      "observation": "白色不规则几何孔板形成近似织物的半透明立面屏，后方有钢结构与玻璃围护。孔板由原创建模的真实孔洞表示。",
+      "cameraView": "近地实景，拍摄高度未公开。",
+      "cameraHeightAGLM": null,
+      "discoveryMode": "visualReview"
+    }
+  ]
+}

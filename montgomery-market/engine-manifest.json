@@ -1,0 +1,1144 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
+  "name": "旧金山 · 蒙哥马利街与市场街金融区",
+  "nameEn": "San Francisco · Montgomery–Market Financial District",
+  "wgs84Origin": {
+    "lon": -122.4025,
+    "lat": 37.78975,
+    "altM": 0.0
+  },
+  "bounds": [
+    -122.4055,
+    37.7875,
+    -122.3995,
+    37.792
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "575-market-street",
+      "name": "市场街575号（Market Center）",
+      "nameEn": "575 Market Street",
+      "file": "landmarks/575-market-street.glb",
+      "wgs84": {
+        "lon": -122.4003788423307,
+        "lat": 37.78954527242663,
+        "baseAltM": 8.422
+      },
+      "threejs": {
+        "positionM": [
+          186.837,
+          8.422,
+          22.723
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -186.837,
+          8.422,
+          22.723
+        ],
+        "worldEnuPositionM": [
+          186.837,
+          8.422,
+          -22.723
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -2272.32,
+          18683.73,
+          842.2
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "44-montgomery",
+      "name": "蒙哥马利街44号",
+      "nameEn": "44 Montgomery Street",
+      "file": "landmarks/44-montgomery.glb",
+      "wgs84": {
+        "lon": -122.40183270376026,
+        "lat": 37.78970160520611,
+        "baseAltM": 10.699
+      },
+      "threejs": {
+        "positionM": [
+          58.777,
+          10.699,
+          5.371
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -58.777,
+          10.699,
+          5.371
+        ],
+        "worldEnuPositionM": [
+          58.777,
+          10.699,
+          -5.371
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -537.15,
+          5877.73,
+          1069.9
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "one-sansome-street",
+      "name": "桑索姆街1号",
+      "nameEn": "One Sansome Street",
+      "file": "landmarks/one-sansome-street.glb",
+      "wgs84": {
+        "lon": -122.4011425464332,
+        "lat": 37.79044905298138,
+        "baseAltM": 8.328
+      },
+      "threejs": {
+        "positionM": [
+          119.568,
+          8.328,
+          -77.59
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -119.568,
+          8.328,
+          -77.59
+        ],
+        "worldEnuPositionM": [
+          119.568,
+          8.328,
+          77.59
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          7758.96,
+          11956.82,
+          832.8
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "mckesson-plaza",
+      "name": "麦克森广场",
+      "nameEn": "McKesson Plaza",
+      "file": "landmarks/mckesson-plaza.glb",
+      "wgs84": {
+        "lon": -122.40265974117139,
+        "lat": 37.788781577077316,
+        "baseAltM": 12.294
+      },
+      "threejs": {
+        "positionM": [
+          -14.07,
+          12.294,
+          107.488
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          14.07,
+          12.294,
+          107.488
+        ],
+        "worldEnuPositionM": [
+          -14.07,
+          12.294,
+          -107.488
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -10748.77,
+          -1407.04,
+          1229.4
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "one-montgomery-tower",
+      "name": "蒙哥马利一号塔楼",
+      "nameEn": "One Montgomery Tower",
+      "file": "landmarks/one-montgomery-tower.glb",
+      "wgs84": {
+        "lon": -122.40333696166377,
+        "lat": 37.789191696907615,
+        "baseAltM": 15.297
+      },
+      "threejs": {
+        "positionM": [
+          -73.722,
+          15.297,
+          61.967
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          73.722,
+          15.297,
+          61.967
+        ],
+        "worldEnuPositionM": [
+          -73.722,
+          15.297,
+          -61.967
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -6196.74,
+          -7372.19,
+          1529.7
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "333-bush-street",
+      "name": "布什街333号",
+      "nameEn": "333 Bush Street",
+      "file": "landmarks/333-bush-street.glb",
+      "wgs84": {
+        "lon": -122.40305471756058,
+        "lat": 37.790594930151165,
+        "baseAltM": 12.018
+      },
+      "threejs": {
+        "positionM": [
+          -48.861,
+          12.018,
+          -93.781
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          48.861,
+          12.018,
+          -93.781
+        ],
+        "worldEnuPositionM": [
+          -48.861,
+          12.018,
+          93.781
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          9378.09,
+          -4886.1,
+          1201.8
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "russ-building",
+      "name": "拉斯大厦",
+      "nameEn": "Russ Building",
+      "file": "landmarks/russ-building.glb",
+      "wgs84": {
+        "lon": -122.40286242494768,
+        "lat": 37.79141915225075,
+        "baseAltM": 10.103
+      },
+      "threejs": {
+        "positionM": [
+          -31.923,
+          10.103,
+          -185.263
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          31.923,
+          10.103,
+          -185.263
+        ],
+        "worldEnuPositionM": [
+          -31.923,
+          10.103,
+          185.263
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          18526.33,
+          -3192.34,
+          1010.3
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "595-market-street",
+      "name": "市场街595号",
+      "nameEn": "595 Market Street",
+      "file": "landmarks/595-market-street.glb",
+      "wgs84": {
+        "lon": -122.40079162938233,
+        "lat": 37.789229154677265,
+        "baseAltM": 9.031
+      },
+      "threejs": {
+        "positionM": [
+          150.478,
+          9.031,
+          57.81
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -150.478,
+          9.031,
+          57.81
+        ],
+        "worldEnuPositionM": [
+          150.478,
+          9.031,
+          -57.81
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -5780.99,
+          15047.79,
+          903.1
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "101-montgomery",
+      "name": "蒙哥马利街101号",
+      "nameEn": "101 Montgomery",
+      "file": "landmarks/101-montgomery.glb",
+      "wgs84": {
+        "lon": -122.40249046549494,
+        "lat": 37.79036477888792,
+        "baseAltM": 10.799
+      },
+      "threejs": {
+        "positionM": [
+          0.84,
+          10.799,
+          -68.236
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -0.84,
+          10.799,
+          -68.236
+        ],
+        "worldEnuPositionM": [
+          0.84,
+          10.799,
+          68.236
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          6823.58,
+          83.98,
+          1079.9
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "33-new-montgomery",
+      "name": "新蒙哥马利街33号",
+      "nameEn": "33 New Montgomery",
+      "file": "landmarks/33-new-montgomery.glb",
+      "wgs84": {
+        "lon": -122.40147263125063,
+        "lat": 37.78864668354355,
+        "baseAltM": 9.644
+      },
+      "threejs": {
+        "positionM": [
+          90.493,
+          9.644,
+          122.46
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -90.493,
+          9.644,
+          122.46
+        ],
+        "worldEnuPositionM": [
+          90.493,
+          9.644,
+          -122.46
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -12245.98,
+          9049.34,
+          964.4
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "shell-building",
+      "name": "壳牌大厦",
+      "nameEn": "Shell Building",
+      "file": "landmarks/shell-building.glb",
+      "wgs84": {
+        "lon": -122.39998015105797,
+        "lat": 37.79157150307181,
+        "baseAltM": 5.173
+      },
+      "threejs": {
+        "positionM": [
+          221.955,
+          5.173,
+          -202.173
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -221.955,
+          5.173,
+          -202.173
+        ],
+        "worldEnuPositionM": [
+          221.955,
+          5.173,
+          202.173
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          20217.31,
+          22195.51,
+          517.3
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "88-kearny-street",
+      "name": "卡尼街88号",
+      "nameEn": "88 Kearny Street",
+      "file": "landmarks/88-kearny-street.glb",
+      "wgs84": {
+        "lon": -122.40334734048876,
+        "lat": 37.788687759982736,
+        "baseAltM": 15.295
+      },
+      "threejs": {
+        "positionM": [
+          -74.636,
+          15.295,
+          117.901
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          74.636,
+          15.295,
+          117.901
+        ],
+        "worldEnuPositionM": [
+          -74.636,
+          15.295,
+          -117.901
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -11790.06,
+          -7463.61,
+          1529.5
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "180-montgomery-street",
+      "name": "蒙哥马利街180号",
+      "nameEn": "180 Montgomery Street",
+      "file": "landmarks/180-montgomery-street.glb",
+      "wgs84": {
+        "lon": -122.40201552219531,
+        "lat": 37.790747742102006,
+        "baseAltM": 9.116
+      },
+      "threejs": {
+        "positionM": [
+          42.674,
+          9.116,
+          -110.742
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -42.674,
+          9.116,
+          -110.742
+        ],
+        "worldEnuPositionM": [
+          42.674,
+          9.116,
+          110.742
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          11074.19,
+          4267.41,
+          911.6
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "100-montgomery-street",
+      "name": "蒙哥马利街100号",
+      "nameEn": "100 Montgomery Street",
+      "file": "landmarks/100-montgomery-street.glb",
+      "wgs84": {
+        "lon": -122.40187009749164,
+        "lat": 37.790343341661504,
+        "baseAltM": 9.439
+      },
+      "threejs": {
+        "positionM": [
+          55.484,
+          9.439,
+          -65.856
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -55.484,
+          9.439,
+          -65.856
+        ],
+        "worldEnuPositionM": [
+          55.484,
+          9.439,
+          65.856
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          6585.65,
+          5548.35,
+          943.9
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "71-stevenson-street",
+      "name": "史蒂文森街71号（Stevenson Place）",
+      "nameEn": "71 Stevenson Street",
+      "file": "landmarks/71-stevenson-street.glb",
+      "wgs84": {
+        "lon": -122.39973460962547,
+        "lat": 37.78934362012119,
+        "baseAltM": 7.021
+      },
+      "threejs": {
+        "positionM": [
+          243.583,
+          7.021,
+          45.105
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -243.583,
+          7.021,
+          45.105
+        ],
+        "worldEnuPositionM": [
+          243.583,
+          7.021,
+          -45.105
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -4510.51,
+          24358.31,
+          702.1
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "kpmg-building",
+      "name": "毕马威大厦",
+      "nameEn": "KPMG Building",
+      "file": "landmarks/kpmg-building.glb",
+      "wgs84": {
+        "lon": -122.40033358157602,
+        "lat": 37.788814571024794,
+        "baseAltM": 8.084
+      },
+      "threejs": {
+        "positionM": [
+          190.824,
+          8.084,
+          103.826
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -190.824,
+          8.084,
+          103.826
+        ],
+        "worldEnuPositionM": [
+          190.824,
+          8.084,
+          -103.826
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -10382.56,
+          19082.4,
+          808.4
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "225-bush-street",
+      "name": "布什街225号",
+      "nameEn": "225 Bush Street",
+      "file": "landmarks/225-bush-street.glb",
+      "wgs84": {
+        "lon": -122.40130938805632,
+        "lat": 37.79083710122505,
+        "baseAltM": 8.641
+      },
+      "threejs": {
+        "positionM": [
+          104.872,
+          8.641,
+          -120.66
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -104.872,
+          8.641,
+          -120.66
+        ],
+        "worldEnuPositionM": [
+          104.872,
+          8.641,
+          120.66
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          12066.01,
+          10487.23,
+          864.1
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}
