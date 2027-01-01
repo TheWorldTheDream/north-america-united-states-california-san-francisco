@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-first-market-tower",
   "slug": "first-market-tower",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "市场街 525 号",
@@ -34,22 +35,7 @@
       "https://www.skyscrapercenter.com/building/first-market-tower/3255",
       "https://www.openstreetmap.org/way/32946570"
     ],
-    "photoReferences": [
-      {
-        "page": "https://commons.wikimedia.org/wiki/File:First_Market_Tower.jpg",
-        "credit": "Dead.rabbit",
-        "license": "CC BY-SA 4.0",
-        "heightAGLM": null,
-        "use": "Visual reference only. No photos redistributed."
-      },
-      {
-        "page": "https://commons.wikimedia.org/wiki/File:Looking_up,_525_Market,_SF.jpg",
-        "credit": "Gianluca Cogoli",
-        "license": "CC BY 3.0",
-        "heightAGLM": null,
-        "use": "Visual reference only. No photos redistributed."
-      }
-    ],
+    "photoReferences": [],
     "heightCrossCheck": {
       "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "credit": "USGS 3DEP, public domain. San Francisco B23, EPT levels 2–5.",
@@ -73,6 +59,23 @@
     "modelAssumptions": [
       "CVU counts 38 floors against 39 in OSM. Floor divisions, pier spacing and roof equipment are simplified.",
       "Recess depth, unseen elevations, ground-level fixtures, services and exact bay counts are approximations. The frame system is not modelled internally."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:First_Market_Tower.jpg",
+        "credit": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Looking_up,_525_Market,_SF.jpg",
+        "credit": "Gianluca Cogoli",
+        "license": "CC BY 3.0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      }
     ]
   },
   "modelArtifact": {

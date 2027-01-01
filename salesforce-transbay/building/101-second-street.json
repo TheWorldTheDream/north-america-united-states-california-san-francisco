@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-101-second-street",
   "slug": "101-second-street",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "Second街101号",
@@ -46,7 +47,22 @@
       "https://www.hines.com/properties/101-second-street-san-francisco",
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "nightLighting": {
+      "signature": "Individual warm interior window light subsets and architectural envelope lights; approximate original patterns.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
+      ]
+    },
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "author": "Terri Meyer Boake / CVU",
         "license": "Reference-only; photographer rights retained, no image redistribution",
@@ -73,20 +89,7 @@
         "cameraView": "2021-04-04 park 37.787978,-122.398322 heading225.34°; actual AGL unrecorded.",
         "cameraHeightAGLM": null
       }
-    ],
-    "nightLighting": {
-      "signature": "Individual warm interior window light subsets and architectural envelope lights; approximate original patterns.",
-      "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_glass_clear_structural",
-        "mat_led_accent_secondary"
-      ]
-    }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/101-second-street.glb",

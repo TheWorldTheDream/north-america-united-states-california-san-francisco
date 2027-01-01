@@ -4,7 +4,7 @@
   "name": "旧金山市",
   "nameEn": "San Francisco, California, USA",
   "adcode": "06075",
-  "updatedAt": "2026-12-31T16:11:28.427Z",
+  "updatedAt": "2027-01-01T02:09:25.749Z",
   "districts": [
     {
       "id": "north-america/united-states/california/san-francisco/civic-plaza",
@@ -29,7 +29,7 @@
       "origin": {
         "lon": -122.41815,
         "lat": 37.7799,
-        "altM": 0.0
+        "altM": 0
       },
       "lods": [
         "low",
@@ -54,7 +54,7 @@
           "academic_campus": 3,
           "residential_balcony_tower": 5
         },
-        "maxBuildingHeightM": 73.0,
+        "maxBuildingHeightM": 73,
         "elevationRangeM": [
           12.574,
           28.681
@@ -74,7 +74,11 @@
           "roads": 1026,
           "buildingsLow": 2605,
           "buildingsMid": 3469
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 7,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -108,7 +112,7 @@
       "origin": {
         "lon": -122.39375,
         "lat": 37.7953,
-        "altM": 0.0
+        "altM": 0
       },
       "lods": [
         "low",
@@ -137,7 +141,7 @@
           "academic_campus": 9,
           "jiangnan_heritage": 17
         },
-        "maxBuildingHeightM": 183.0,
+        "maxBuildingHeightM": 183,
         "elevationRangeM": [
           -2.4,
           8.208
@@ -157,7 +161,11 @@
           "roads": 1774,
           "buildingsLow": 4463,
           "buildingsMid": 8401
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 16,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -191,7 +199,7 @@
       "origin": {
         "lon": -122.47569999999999,
         "lat": 37.808499999999995,
-        "altM": 0.0
+        "altM": 0
       },
       "lods": [
         "low",
@@ -215,7 +223,7 @@
           "residential_balcony_tower": 81,
           "academic_campus": 6
         },
-        "maxBuildingHeightM": 15.0,
+        "maxBuildingHeightM": 15,
         "elevationRangeM": [
           -1.6,
           68.213
@@ -235,7 +243,11 @@
           "roads": 1880,
           "buildingsLow": 2768,
           "buildingsMid": 4634
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 7,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -269,7 +281,7 @@
       "origin": {
         "lon": -122.418875,
         "lat": 37.8022,
-        "altM": 0.0
+        "altM": 0
       },
       "lods": [
         "low",
@@ -292,7 +304,7 @@
         "buildingArchetypes": {
           "residential_balcony_tower": 63
         },
-        "maxBuildingHeightM": 55.0,
+        "maxBuildingHeightM": 55,
         "elevationRangeM": [
           43.404,
           99.065
@@ -312,7 +324,11 @@
           "roads": 1750,
           "buildingsLow": 1984,
           "buildingsMid": 202374
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 5,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -346,7 +362,7 @@
       "origin": {
         "lon": -122.4183,
         "lat": 37.7755,
-        "altM": 0.0
+        "altM": 0
       },
       "lods": [
         "low",
@@ -393,7 +409,11 @@
           "roads": 990,
           "buildingsLow": 1663,
           "buildingsMid": 4367
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 5,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -427,7 +447,7 @@
       "origin": {
         "lon": -122.4025,
         "lat": 37.78975,
-        "altM": 0.0
+        "altM": 0
       },
       "lods": [
         "low",
@@ -471,7 +491,11 @@
           "roads": 1270,
           "buildingsLow": 3885,
           "buildingsMid": 12883
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 17,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -505,7 +529,7 @@
       "origin": {
         "lon": -122.411,
         "lat": 37.8095,
-        "altM": 0.0
+        "altM": 0
       },
       "lods": [
         "low",
@@ -551,7 +575,11 @@
           "roads": 538,
           "buildingsLow": 1688,
           "buildingsMid": 2746
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 3,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -585,7 +613,7 @@
       "origin": {
         "lon": -122.3905,
         "lat": 37.788,
-        "altM": 0.0
+        "altM": 0
       },
       "lods": [
         "low",
@@ -611,7 +639,7 @@
           "industrial_depot": 12,
           "civic_arena_hub": 1
         },
-        "maxBuildingHeightM": 130.0,
+        "maxBuildingHeightM": 130,
         "elevationRangeM": [
           -7.94,
           36.188
@@ -631,7 +659,11 @@
           "roads": 836,
           "buildingsLow": 1792,
           "buildingsMid": 2547
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 6,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -665,7 +697,7 @@
       "origin": {
         "lon": -122.41305,
         "lat": 37.7987,
-        "altM": 0.0
+        "altM": 0
       },
       "lods": [
         "low",
@@ -708,7 +740,11 @@
           "roads": 44,
           "buildingsLow": 1420,
           "buildingsMid": 92941
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 2,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -742,7 +778,7 @@
       "origin": {
         "lon": -122.39575,
         "lat": 37.7885,
-        "altM": 0.0
+        "altM": 0
       },
       "lods": [
         "low",
@@ -768,7 +804,7 @@
           "residential_balcony_tower": 7,
           "industrial_depot": 2
         },
-        "maxBuildingHeightM": 326.0,
+        "maxBuildingHeightM": 326,
         "elevationRangeM": [
           -1.371,
           36.223
@@ -788,7 +824,11 @@
           "roads": 2348,
           "buildingsLow": 5804,
           "buildingsMid": 12495
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 32,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -822,7 +862,7 @@
       "origin": {
         "lon": -122.4025,
         "lat": 37.79415,
-        "altM": 0.0
+        "altM": 0
       },
       "lods": [
         "low",
@@ -850,7 +890,7 @@
           "tech_headquarters": 1,
           "jiangnan_heritage": 1
         },
-        "maxBuildingHeightM": 260.0,
+        "maxBuildingHeightM": 260,
         "elevationRangeM": [
           2.999,
           31.229
@@ -870,7 +910,11 @@
           "roads": 1180,
           "buildingsLow": 4253,
           "buildingsMid": 14212
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 13,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -904,7 +948,7 @@
       "origin": {
         "lon": -122.4092,
         "lat": 37.7872,
-        "altM": 0.0
+        "altM": 0
       },
       "lods": [
         "low",
@@ -952,7 +996,11 @@
           "roads": 1158,
           "buildingsLow": 5445,
           "buildingsMid": 15809
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 13,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",
@@ -986,7 +1034,7 @@
       "origin": {
         "lon": -122.403,
         "lat": 37.7841,
-        "altM": 0.0
+        "altM": 0
       },
       "lods": [
         "low",
@@ -1033,7 +1081,11 @@
           "roads": 1950,
           "buildingsLow": 6257,
           "buildingsMid": 13682
-        }
+        },
+        "recentPhotoVerifiedLandmarksCount": 0,
+        "recentPhotoVerifiedBuildingCount": 0,
+        "legacyPhotoAuditPendingCount": 9,
+        "proceduralLandmarksCount": 0
       },
       "tags": [
         "threejs",

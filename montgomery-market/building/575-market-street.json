@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-575-market-street",
   "slug": "575-market-street",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
   "adcode": "06075",
   "name": "市场街575号（Market Center）",
@@ -52,20 +53,7 @@
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "https://commons.wikimedia.org/wiki/File:Market_Center_San_Francisco_2021.jpg"
     ],
-    "photoReferences": [
-      {
-        "title": "File:Market Center San Francisco 2021.jpg",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Market_Center_San_Francisco_2021.jpg",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Market_Center_San_Francisco_2021.jpg/250px-Market_Center_San_Francisco_2021.jpg",
-        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
-        "license": "CC BY-SA 4.0",
-        "date": "2021-04-02 17:26:40",
-        "observation": "Light cream repetitive square recessed windows, exceptionally regular broad slab with narrow side, elongated uninterrupted mass and stepped small entrance podium.",
-        "usage": "Visual reference only; no pixels embedded in GLB.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
       "supportedModes": [
@@ -262,6 +250,21 @@
       "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
       "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
       "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "File:Market Center San Francisco 2021.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Market_Center_San_Francisco_2021.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Market_Center_San_Francisco_2021.jpg/250px-Market_Center_San_Francisco_2021.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+        "license": "CC BY-SA 4.0",
+        "date": "2021-04-02 17:26:40",
+        "observation": "Light cream repetitive square recessed windows, exceptionally regular broad slab with narrow side, elongated uninterrupted mass and stepped small entrance podium.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
     ]
   },
   "modelArtifact": {

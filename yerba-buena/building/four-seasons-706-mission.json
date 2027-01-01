@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-four-seasons-706-mission",
   "slug": "four-seasons-706-mission",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/yerba-buena",
   "adcode": "06075",
   "name": "四季私人公寓·教会街706",
@@ -52,7 +53,33 @@
       "https://commons.wikimedia.org/wiki/File:706_Mission_Street_2021_03.jpg",
       "https://www.openstreetmap.org/way/693632325"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "nightLighting": {
+      "signature": "Sparse warm windows and individually modeled glazing or crown trim; four mode palettes.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "parentUid": "way/693632325",
+      "towerPartIds": [],
+      "pivotWGS84": [
+        -122.40281625128117,
+        37.78604172081541
+      ],
+      "baseAltM": 9.454,
+      "groundDatum": "NAVD88 orthometric",
+      "method": "USGS 1m bare-earth centroid sample; complete source parent outline, separate actual tower plan when mapped; foundation >2.8m below local minimum ground. Baked 45° street-grid axis."
+    },
+    "modelAssumptions": [
+      "Tall new tower only; separately mapped heritage Aronson building remains independent. Panel dimensions and roof service placement are approximate.",
+      "Source heights are exact inputs; individual facade bay widths, construction details and floor divisions reconstructed as approximations. Photos for factual reference only."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "File:706 Mission Street 2021 02.jpg",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/File:706_Mission_Street_2021_02.jpg",
@@ -77,30 +104,6 @@
         "observation": "Completed tower from a second street corner showing contrasting stone and blue glass vertical bays; low dark podium mesh.",
         "usage": "Factual architectural visual inspection only; no photographs copied into model."
       }
-    ],
-    "nightLighting": {
-      "signature": "Sparse warm windows and individually modeled glazing or crown trim; four mode palettes.",
-      "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ]
-    },
-    "coordinateAudit": {
-      "parentUid": "way/693632325",
-      "towerPartIds": [],
-      "pivotWGS84": [
-        -122.40281625128117,
-        37.78604172081541
-      ],
-      "baseAltM": 9.454,
-      "groundDatum": "NAVD88 orthometric",
-      "method": "USGS 1m bare-earth centroid sample; complete source parent outline, separate actual tower plan when mapped; foundation >2.8m below local minimum ground. Baked 45° street-grid axis."
-    },
-    "modelAssumptions": [
-      "Tall new tower only; separately mapped heritage Aronson building remains independent. Panel dimensions and roof service placement are approximate.",
-      "Source heights are exact inputs; individual facade bay widths, construction details and floor divisions reconstructed as approximations. Photos for factual reference only."
     ]
   },
   "modelArtifact": {
@@ -129,6 +132,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

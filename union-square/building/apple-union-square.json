@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-apple-union-square",
   "slug": "apple-union-square",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/union-square",
   "adcode": "06075",
   "name": "苹果联合广场店",
@@ -43,58 +44,7 @@
       "https://commons.wikimedia.org/wiki/File:Apple_Store_San_Francisco_Union_Square_Store_Interior_201605.jpg",
       "https://commons.wikimedia.org/wiki/File:Apple_Store%2C_San_Francisco_1_2017-01-16.jpg"
     ],
-    "photoReferences": [
-      {
-        "source": "https://commons.wikimedia.org/wiki/File:Back_entrance_of_Apple_Store%2C_San_Francisco_%282018%29_zoomed.jpg",
-        "author": "Another Believer",
-        "license": "CC BY-SA 4.0",
-        "date": "Taken on 27 September 2018, 21:51:05",
-        "viewpoint": "elevatedStreet",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
-        "observation": "2018背面真实高透玻璃、细竖缝、大尺度灰色钢门、金属边壳和广场台阶。"
-      },
-      {
-        "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_%282018%29_-_003.jpg",
-        "author": "Another Believer",
-        "license": "CC BY-SA 4.0",
-        "date": "Taken on 27 September 2018, 21:51:17",
-        "viewpoint": "elevatedStreet",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
-        "observation": "2018高位背面图，灰色金属屋面及玻璃立面，与原位相邻建筑吻合。"
-      },
-      {
-        "source": "https://commons.wikimedia.org/wiki/File:Apple_Store_San_Francisco_Union_Square_Store_Interior_201605.jpg",
-        "author": "Mark Hogan from San Francisco, USA",
-        "license": "CC BY-SA 2.0",
-        "date": "2016-05-22 16:17",
-        "viewpoint": "streetLevel",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
-        "observation": "2016实拍上层树池、木台、无柱玻璃及大白色分区发光顶棚。"
-      },
-      {
-        "source": "https://commons.wikimedia.org/wiki/File:Apple_Store%2C_San_Francisco_1_2017-01-16.jpg",
-        "author": "FASTILY",
-        "license": "CC BY-SA 4.0",
-        "date": "2017-01-12 04:14:43",
-        "viewpoint": "streetLevel",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
-        "observation": "2017实拍入口大厅原位，浅色水磨石、玻璃楼梯、矩形木桌和大面积LED顶棚。"
-      },
-      {
-        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
-        "author": "USDA Farm Service Agency / USGS The National Map",
-        "license": "Public Domain (US Government)",
-        "date": "accessed 2027-01-01",
-        "viewpoint": "orthorectifiedAerial",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "正射图未公布本次航空摄影相机高度。",
-        "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
-      }
-    ],
+    "photoReferences": [],
     "visualReferences": [
       {
         "source": "https://commons.wikimedia.org/wiki/File:Back_entrance_of_Apple_Store%2C_San_Francisco_%282018%29_zoomed.jpg",
@@ -156,7 +106,60 @@
         "cyber_pulse"
       ]
     },
-    "modelingNotes": "原始照片仅作事实视觉核查；几何与材质独立制作。未测的背立面细节、屋面设备、室内和灯光为近似。真实完整OSM轮廓，基底裙边伸入最低实际地面2.55m。"
+    "modelingNotes": "原始照片仅作事实视觉核查；几何与材质独立制作。未测的背立面细节、屋面设备、室内和灯光为近似。真实完整OSM轮廓，基底裙边伸入最低实际地面2.55m。",
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Back_entrance_of_Apple_Store%2C_San_Francisco_%282018%29_zoomed.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "date": "Taken on 27 September 2018, 21:51:05",
+        "viewpoint": "elevatedStreet",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2018背面真实高透玻璃、细竖缝、大尺度灰色钢门、金属边壳和广场台阶。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_%282018%29_-_003.jpg",
+        "author": "Another Believer",
+        "license": "CC BY-SA 4.0",
+        "date": "Taken on 27 September 2018, 21:51:17",
+        "viewpoint": "elevatedStreet",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2018高位背面图，灰色金属屋面及玻璃立面，与原位相邻建筑吻合。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Apple_Store_San_Francisco_Union_Square_Store_Interior_201605.jpg",
+        "author": "Mark Hogan from San Francisco, USA",
+        "license": "CC BY-SA 2.0",
+        "date": "2016-05-22 16:17",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2016实拍上层树池、木台、无柱玻璃及大白色分区发光顶棚。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Apple_Store%2C_San_Francisco_1_2017-01-16.jpg",
+        "author": "FASTILY",
+        "license": "CC BY-SA 4.0",
+        "date": "2017-01-12 04:14:43",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2017实拍入口大厅原位，浅色水磨石、玻璃楼梯、矩形木桌和大面积LED顶棚。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2027-01-01",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射图未公布本次航空摄影相机高度。",
+        "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
+      }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/apple-union-square.glb",
@@ -183,6 +186,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:12:25Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

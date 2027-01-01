@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-jpmorgan-chase-building",
   "slug": "jpmorgan-chase-building",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "摩根大通大楼",
@@ -43,7 +44,22 @@
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "https://www.hines.com/properties/jpmorgan-chase-building-san-francisco"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "nightLighting": {
+      "signature": "Individual warm interior window light subsets and architectural envelope lights; approximate original patterns.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
+      ]
+    },
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "author": "Nathaniel Lindsey / CVU",
         "license": "Reference-only; photographer rights retained, no image redistribution",
@@ -82,20 +98,7 @@
         "cameraView": "2021-04-04 roof park 37.787900,-122.398383 heading286°; actual AGL not measured.",
         "cameraHeightAGLM": null
       }
-    ],
-    "nightLighting": {
-      "signature": "Individual warm interior window light subsets and architectural envelope lights; approximate original patterns.",
-      "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_glass_clear_structural",
-        "mat_led_accent_secondary"
-      ]
-    }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/jpmorgan-chase-building.glb",

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-shell-building",
   "slug": "shell-building",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
   "adcode": "06075",
   "name": "壳牌大厦",
@@ -51,20 +52,7 @@
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "https://commons.wikimedia.org/wiki/File:Shell_Building,_San_Francisco_2023-07-18.jpg"
     ],
-    "photoReferences": [
-      {
-        "title": "File:Shell Building, San Francisco 2023-07-18.jpg",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shell_Building,_San_Francisco_2023-07-18.jpg",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Shell_Building%2C_San_Francisco_2023-07-18.jpg/250px-Shell_Building%2C_San_Francisco_2023-07-18.jpg",
-        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:The_wub\" title=\"User:The wub\">The wub</a>",
-        "license": "CC BY-SA 4.0",
-        "date": "2023-07-18 17:58:13",
-        "observation": "Tall restrained Art Deco vertical fins and narrow recessed slots, shoulder setbacks and faceted tapering upper crown. Lower ten-storey portion is mapped separately in OSM.",
-        "usage": "Visual reference only; no pixels embedded in GLB.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
       "supportedModes": [
@@ -308,6 +296,21 @@
       "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
       "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
       "Mapped 10- and 28-storey components locate tower and rear wing; narrow crenellated/setback Art Deco crown from photo and LiDAR cross-section."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "File:Shell Building, San Francisco 2023-07-18.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shell_Building,_San_Francisco_2023-07-18.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Shell_Building%2C_San_Francisco_2023-07-18.jpg/250px-Shell_Building%2C_San_Francisco_2023-07-18.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:The_wub\" title=\"User:The wub\">The wub</a>",
+        "license": "CC BY-SA 4.0",
+        "date": "2023-07-18 17:58:13",
+        "observation": "Tall restrained Art Deco vertical fins and narrow recessed slots, shoulder setbacks and faceted tapering upper crown. Lower ten-storey portion is mapped separately in OSM.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
     ]
   },
   "modelArtifact": {

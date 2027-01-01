@@ -4,16 +4,25 @@
   "adcode": "06075",
   "name": "旧金山市 · Salesforce与Transbay金融区",
   "nameEn": "San Francisco, California — Salesforce · Transbay",
-  "updatedAt": "2026-12-31T16:54:51Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 32,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 32,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 32,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 188
   },
   "landmarks": [
     {
       "buildingId": "06075-salesforce-tower",
       "slug": "salesforce-tower",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "Salesforce大厦",
       "nameEn": "Salesforce Tower",
       "lon": -122.3969270504316,
@@ -35,7 +44,8 @@
     {
       "buildingId": "06075-181-fremont",
       "slug": "181-fremont",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "弗里蒙特街181号",
       "nameEn": "181 Fremont",
       "lon": -122.39533256572132,
@@ -57,7 +67,8 @@
     {
       "buildingId": "06075-salesforce-transit-center",
       "slug": "salesforce-transit-center",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "Salesforce交通中心与空中公园",
       "nameEn": "Salesforce Transit Center & Park",
       "lon": -122.39688840223543,
@@ -79,7 +90,8 @@
     {
       "buildingId": "06075-millennium-tower",
       "slug": "millennium-tower",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "千禧大厦",
       "nameEn": "Millennium Tower",
       "lon": -122.39618963070376,
@@ -101,7 +113,8 @@
     {
       "buildingId": "06075-park-tower-transbay",
       "slug": "park-tower-transbay",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "Transbay公园塔楼",
       "nameEn": "Park Tower at Transbay",
       "lon": -122.39429069579528,
@@ -123,7 +136,8 @@
     {
       "buildingId": "06075-jpmorgan-chase-building",
       "slug": "jpmorgan-chase-building",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "摩根大通大楼",
       "nameEn": "JPMorgan Chase Building",
       "lon": -122.3994814936119,
@@ -145,7 +159,8 @@
     {
       "buildingId": "06075-535-mission-street",
       "slug": "535-mission-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "Mission街535号",
       "nameEn": "535 Mission Street",
       "lon": -122.39815961215784,
@@ -167,7 +182,8 @@
     {
       "buildingId": "06075-222-second-street",
       "slug": "222-second-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "Second街222号",
       "nameEn": "222 Second Street",
       "lon": -122.39824843554304,
@@ -189,7 +205,8 @@
     {
       "buildingId": "06075-199-fremont-street",
       "slug": "199-fremont-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "Fremont街199号",
       "nameEn": "199 Fremont Street",
       "lon": -122.39486546767431,
@@ -211,7 +228,8 @@
     {
       "buildingId": "06075-101-second-street",
       "slug": "101-second-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "Second街101号",
       "nameEn": "101 Second Street",
       "lon": -122.3990571960457,
@@ -233,7 +251,8 @@
     {
       "buildingId": "06075-50-beale-street",
       "slug": "50-beale-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "Beale街50号",
       "nameEn": "50 Beale Street",
       "lon": -122.39648627565283,
@@ -255,7 +274,8 @@
     {
       "buildingId": "06075-salesforce-west",
       "slug": "salesforce-west",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "Salesforce 西楼",
       "nameEn": "Salesforce West",
       "lon": -122.39724160226932,
@@ -277,7 +297,8 @@
     {
       "buildingId": "06075-one-front-street",
       "slug": "one-front-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "前街 1 号",
       "nameEn": "One Front Street",
       "lon": -122.39885192863831,
@@ -299,7 +320,8 @@
     {
       "buildingId": "06075-first-market-tower",
       "slug": "first-market-tower",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "市场街 525 号",
       "nameEn": "First Market Tower",
       "lon": -122.39915812963217,
@@ -321,7 +343,8 @@
     {
       "buildingId": "06075-425-market-street",
       "slug": "425-market-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "市场街 425 号",
       "nameEn": "425 Market Street",
       "lon": -122.398153,
@@ -343,7 +366,8 @@
     {
       "buildingId": "06075-pacific-gas-electric-building",
       "slug": "pacific-gas-electric-building",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "太平洋天然气与电力公司大楼",
       "nameEn": "Pacific Gas & Electric Building",
       "lon": -122.39575491518961,
@@ -365,7 +389,8 @@
     {
       "buildingId": "06075-45-fremont-center",
       "slug": "45-fremont-center",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "弗里蒙特街 45 号",
       "nameEn": "45 Fremont Street",
       "lon": -122.39714909050578,
@@ -387,7 +412,8 @@
     {
       "buildingId": "06075-333-market-street",
       "slug": "333-market-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "市场街 333 号",
       "nameEn": "333 Market Street",
       "lon": -122.39740330950475,
@@ -409,7 +435,8 @@
     {
       "buildingId": "06075-100-first-plaza",
       "slug": "100-first-plaza",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "第一街 100 号广场",
       "nameEn": "100 First Plaza",
       "lon": -122.3977061896585,
@@ -431,7 +458,8 @@
     {
       "buildingId": "06075-providian-financial-building",
       "slug": "providian-financial-building",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "普罗维登金融大楼",
       "nameEn": "Providian Financial Building",
       "lon": -122.39492894256514,
@@ -453,7 +481,8 @@
     {
       "buildingId": "06075-350-mission-street",
       "slug": "350-mission-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "米慎街 350 号",
       "nameEn": "350 Mission Street",
       "lon": -122.39672036188318,
@@ -475,7 +504,8 @@
     {
       "buildingId": "06075-123-mission-street",
       "slug": "123-mission-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "米慎街 123 号",
       "nameEn": "123 Mission Street",
       "lon": -122.39445620565314,
@@ -497,7 +527,8 @@
     {
       "buildingId": "06075-135-main-street",
       "slug": "135-main-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "主街 135 号",
       "nameEn": "135 Main Street",
       "lon": -122.39413244730169,
@@ -519,7 +550,8 @@
     {
       "buildingId": "06075-the-avery",
       "slug": "the-avery",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "艾弗里公寓",
       "nameEn": "The Avery",
       "lon": -122.3945643204219,
@@ -541,7 +573,8 @@
     {
       "buildingId": "06075-one-rincon-hill",
       "slug": "one-rincon-hill",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "林肯山一号南塔",
       "nameEn": "One Rincon Hill South Tower",
       "lon": -122.39215297402906,
@@ -563,7 +596,8 @@
     {
       "buildingId": "06075-the-harrison",
       "slug": "the-harrison",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "哈里森公寓北塔",
       "nameEn": "The Harrison",
       "lon": -122.39205449937076,
@@ -585,7 +619,8 @@
     {
       "buildingId": "06075-555-mission-street",
       "slug": "555-mission-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "使命街555号",
       "nameEn": "555 Mission Street",
       "lon": -122.39855667874566,
@@ -607,7 +642,8 @@
     {
       "buildingId": "06075-340-fremont-street",
       "slug": "340-fremont-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "弗里蒙特街340号",
       "nameEn": "340 Fremont Street",
       "lon": -122.39280292086264,
@@ -629,7 +665,8 @@
     {
       "buildingId": "06075-500-folsom",
       "slug": "500-folsom",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "福尔瑟姆街500号",
       "nameEn": "500 Folsom",
       "lon": -122.39507675190491,
@@ -651,7 +688,8 @@
     {
       "buildingId": "06075-jasper",
       "slug": "jasper",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "贾斯珀公寓",
       "nameEn": "Jasper",
       "lon": -122.39376962154427,
@@ -673,7 +711,8 @@
     {
       "buildingId": "06075-399-fremont-street",
       "slug": "399-fremont-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "弗里蒙特街399号",
       "nameEn": "399 Fremont Street",
       "lon": -122.39209769884039,
@@ -695,7 +734,8 @@
     {
       "buildingId": "06075-spera-sf",
       "slug": "spera-sf",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "斯佩拉公寓",
       "nameEn": "Spera SF (33 Tehama)",
       "lon": -122.3962907456062,

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-505-montgomery",
   "slug": "505-montgomery",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/transamerica",
   "adcode": "06075",
   "name": "蒙哥马利街505号",
@@ -55,7 +56,25 @@
         "mat_glass_clear_structural"
       ]
     },
-    "photoReferences": [
+    "photoReferences": [],
+    "surveyCheck": {
+      "count": 1127,
+      "navd88BaseM": 6.514,
+      "heightPercentiles": [
+        46.96,
+        92.75,
+        98.03,
+        102.26,
+        107.99,
+        117.8,
+        127.37
+      ],
+      "sourceTagHeightM": "134 m",
+      "tagLevels": "24",
+      "method": "USGS 3DEP CA San Francisco B23. Vertical NAVD88, Class 1 unclassified LiDAR returns within the full OSM outline minus local DEM at centroid. Percentiles 50/90/95/98/99/99.5/100. Can include plant and adjacent objects."
+    },
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "505 Montgomery Street",
         "descriptionUrl": "https://www.skyscrapercenter.com/building/505-montgomery/20781",
@@ -88,23 +107,7 @@
         "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/505_Montgomery_Street.jpg/500px-505_Montgomery_Street.jpg",
         "title": "File:505 Montgomery Street.jpg"
       }
-    ],
-    "surveyCheck": {
-      "count": 1127,
-      "navd88BaseM": 6.514,
-      "heightPercentiles": [
-        46.96,
-        92.75,
-        98.03,
-        102.26,
-        107.99,
-        117.8,
-        127.37
-      ],
-      "sourceTagHeightM": "134 m",
-      "tagLevels": "24",
-      "method": "USGS 3DEP CA San Francisco B23. Vertical NAVD88, Class 1 unclassified LiDAR returns within the full OSM outline minus local DEM at centroid. Percentiles 50/90/95/98/99/99.5/100. Can include plant and adjacent objects."
-    }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/505-montgomery.glb",
@@ -137,6 +140,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

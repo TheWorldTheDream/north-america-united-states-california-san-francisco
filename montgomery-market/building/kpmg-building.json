@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-kpmg-building",
   "slug": "kpmg-building",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
   "adcode": "06075",
   "name": "毕马威大厦",
@@ -52,20 +53,7 @@
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "https://commons.wikimedia.org/wiki/File:KPMG_Building_from_the_street_level.jpg"
     ],
-    "photoReferences": [
-      {
-        "title": "File:KPMG Building from the street level.jpg",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:KPMG_Building_from_the_street_level.jpg",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/KPMG_Building_from_the_street_level.jpg/250px-KPMG_Building_from_the_street_level.jpg",
-        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
-        "license": "CC BY-SA 4.0",
-        "date": "2022-01-22 13:08:11",
-        "observation": "Distinct green-blue rectangular windows in stone grid, broad lower façade and a much narrower taller center wing with repeated vertical fins and asymmetric setbacks; chamfered high crown.",
-        "usage": "Visual reference only; no pixels embedded in GLB.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
       "supportedModes": [
@@ -458,6 +446,21 @@
       "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
       "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
       "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "File:KPMG Building from the street level.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:KPMG_Building_from_the_street_level.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/KPMG_Building_from_the_street_level.jpg/250px-KPMG_Building_from_the_street_level.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+        "license": "CC BY-SA 4.0",
+        "date": "2022-01-22 13:08:11",
+        "observation": "Distinct green-blue rectangular windows in stone grid, broad lower façade and a much narrower taller center wing with repeated vertical fins and asymmetric setbacks; chamfered high crown.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
     ]
   },
   "modelArtifact": {

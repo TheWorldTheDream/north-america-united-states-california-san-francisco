@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-hilton-financial-district",
   "slug": "hilton-financial-district",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/transamerica",
   "adcode": "06075",
   "name": "金融区希尔顿酒店",
@@ -55,7 +56,25 @@
         "mat_glass_clear_structural"
       ]
     },
-    "photoReferences": [
+    "photoReferences": [],
+    "surveyCheck": {
+      "count": 1090,
+      "navd88BaseM": 9.573,
+      "heightPercentiles": [
+        42.51,
+        86.9,
+        89.1,
+        91.82,
+        94.58,
+        95.22,
+        95.29
+      ],
+      "sourceTagHeightM": "111",
+      "tagLevels": "32",
+      "method": "USGS 3DEP CA San Francisco B23. Vertical NAVD88, Class 1 unclassified LiDAR returns within the full OSM outline minus local DEM at centroid. Percentiles 50/90/95/98/99/99.5/100. Can include plant and adjacent objects."
+    },
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "San Francisco Hilton Hotel Financial District",
         "descriptionUrl": "https://www.skyscrapercenter.com/building/san-francisco-hilton-hotel-financial-district/17634",
@@ -78,23 +97,7 @@
         "observation": "The capital projects above recessed bands, with a roof-level gallery split by widely spaced piers.",
         "cameraView": "Exterior architectural photograph. Camera AGL not established."
       }
-    ],
-    "surveyCheck": {
-      "count": 1090,
-      "navd88BaseM": 9.573,
-      "heightPercentiles": [
-        42.51,
-        86.9,
-        89.1,
-        91.82,
-        94.58,
-        95.22,
-        95.29
-      ],
-      "sourceTagHeightM": "111",
-      "tagLevels": "32",
-      "method": "USGS 3DEP CA San Francisco B23. Vertical NAVD88, Class 1 unclassified LiDAR returns within the full OSM outline minus local DEM at centroid. Percentiles 50/90/95/98/99/99.5/100. Can include plant and adjacent objects."
-    }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/hilton-financial-district.glb",
@@ -125,6 +128,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

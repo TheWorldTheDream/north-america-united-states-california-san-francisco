@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-88-kearny-street",
   "slug": "88-kearny-street",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
   "adcode": "06075",
   "name": "卡尼街88号",
@@ -53,20 +54,7 @@
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "https://commons.wikimedia.org/wiki/File:88_Kearny_Street.jpg"
     ],
-    "photoReferences": [
-      {
-        "title": "File:88 Kearny Street.jpg",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:88_Kearny_Street.jpg",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/88_Kearny_Street.jpg/250px-88_Kearny_Street.jpg",
-        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
-        "license": "CC BY-SA 4.0",
-        "date": "2021-05-21 19:21:07",
-        "observation": "Distinct cream masonry and horizontal dark green-blue ribbons on the rounded multistory street corner; two long gridded flanks, flattened parapet and set-back roof volume.",
-        "usage": "Visual reference only; no pixels embedded in GLB.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
       "supportedModes": [
@@ -1027,6 +1015,21 @@
       "Photographed rounded corner and source outline retained; main mass height lower than verified 110.6m cap. Near-return roof percentile suggests approximately 97–101m main roof; upper narrow cap estimated.",
       "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates.",
       "The highest round-corner 3DEP return and visible corner profile inform the position of the projecting upper lobe; its circle radius and parapet details are photographic estimates."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "File:88 Kearny Street.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:88_Kearny_Street.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/88_Kearny_Street.jpg/250px-88_Kearny_Street.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+        "license": "CC BY-SA 4.0",
+        "date": "2021-05-21 19:21:07",
+        "observation": "Distinct cream masonry and horizontal dark green-blue ribbons on the rounded multistory street corner; two long gridded flanks, flattened parapet and set-back roof volume.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
     ]
   },
   "modelArtifact": {

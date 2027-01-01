@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-101-california",
   "slug": "101-california",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/ferry-building",
   "adcode": "06075",
   "name": "加利福尼亚街101号",
@@ -53,7 +54,10 @@
         "architectural_luminaire"
       ]
     },
-    "photoReferences": [
+    "photoReferences": [],
+    "tallBuildingRank": 10,
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "license": "Reference-only; photographer rights retained, no texture or image redistribution",
         "observation": "圆弧蓝灰玻璃墙面，外嵌窄花岗岩竖条和银灰水平边框；楼体屋顶轮廓圆整。",
@@ -81,8 +85,7 @@
         "author": "Terri Meyer Boake / Council on Vertical Urbanism",
         "usage": "Architectural observation only, no original image pixel reused."
       }
-    ],
-    "tallBuildingRank": 10
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/101-california.glb",
@@ -108,6 +111,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

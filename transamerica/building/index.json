@@ -4,16 +4,25 @@
   "adcode": "06075",
   "name": "旧金山 · 泛美金字塔与北金融区",
   "nameEn": "San Francisco · Transamerica and the Northern Financial District",
-  "updatedAt": "2026-12-31T16:10:48Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 13,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 13,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 13,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 205
   },
   "landmarks": [
     {
       "buildingId": "06075-transamerica-pyramid",
       "slug": "transamerica-pyramid",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "泛美金字塔",
       "nameEn": "Transamerica Pyramid",
       "lon": -122.40278580290332,
@@ -35,7 +44,8 @@
     {
       "buildingId": "06075-555-california",
       "slug": "555-california",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "加利福尼亚街555号",
       "nameEn": "555 California Street",
       "lon": -122.40371221396701,
@@ -57,7 +67,8 @@
     {
       "buildingId": "06075-345-california",
       "slug": "345-california",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "加利福尼亚中心",
       "nameEn": "345 California Center",
       "lon": -122.40045639446559,
@@ -79,7 +90,8 @@
     {
       "buildingId": "06075-one-embarcadero-center",
       "slug": "one-embarcadero-center",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "内河码头中心一号楼",
       "nameEn": "One Embarcadero Center",
       "lon": -122.39963690420072,
@@ -101,7 +113,8 @@
     {
       "buildingId": "06075-650-california",
       "slug": "650-california",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "加利福尼亚街650号",
       "nameEn": "650 California Street",
       "lon": -122.4052191429915,
@@ -123,7 +136,8 @@
     {
       "buildingId": "06075-505-montgomery",
       "slug": "505-montgomery",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "蒙哥马利街505号",
       "nameEn": "505 Montgomery Street",
       "lon": -122.40335963928729,
@@ -145,7 +159,8 @@
     {
       "buildingId": "06075-embarcadero-center-west",
       "slug": "embarcadero-center-west",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "内河码头中心西楼",
       "nameEn": "Embarcadero Center West, 275 Battery Street",
       "lon": -122.40046742696761,
@@ -167,7 +182,8 @@
     {
       "buildingId": "06075-456-montgomery",
       "slug": "456-montgomery",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "蒙哥马利街456号",
       "nameEn": "456 Montgomery Street",
       "lon": -122.4026319958769,
@@ -189,7 +205,8 @@
     {
       "buildingId": "06075-hilton-financial-district",
       "slug": "hilton-financial-district",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "金融区希尔顿酒店",
       "nameEn": "San Francisco Hilton Hotel Financial District",
       "lon": -122.4042707914673,
@@ -211,7 +228,8 @@
     {
       "buildingId": "06075-two-transamerica-plaza",
       "slug": "two-transamerica-plaza",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "泛美中心二号楼",
       "nameEn": "Two Transamerica Plaza",
       "lon": -122.40183098088572,
@@ -233,7 +251,8 @@
     {
       "buildingId": "06075-425-california",
       "slug": "425-california",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "加利福尼亚街425号",
       "nameEn": "425 California Street",
       "lon": -122.40137287259628,
@@ -255,7 +274,8 @@
     {
       "buildingId": "06075-580-california",
       "slug": "580-california",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "加利福尼亚街580号",
       "nameEn": "580 California Street",
       "lon": -122.40415200000001,
@@ -277,7 +297,8 @@
     {
       "buildingId": "06075-601-california",
       "slug": "601-california",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "加利福尼亚街601号",
       "nameEn": "601 California Street",
       "lon": -122.40479917533293,

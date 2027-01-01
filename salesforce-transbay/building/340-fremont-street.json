@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-340-fremont-street",
   "slug": "340-fremont-street",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "弗里蒙特街340号",
@@ -45,7 +46,22 @@
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "https://www.openstreetmap.org/way/945361243"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "nightLighting": {
+      "signature": "Scenario-based selective window occupancy glow, warm entrance lighting. Actual lighting program unknown.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
+      ]
+    },
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "author": "Dead.rabbit",
         "license": "CC BY-SA 4.0",
@@ -66,20 +82,7 @@
         "cameraView": "Photo date 2021-03-13 16:09:11; coordinates -122.393592, 37.786553. Actual AGL unavailable.",
         "cameraHeightAGLM": null
       }
-    ],
-    "nightLighting": {
-      "signature": "Scenario-based selective window occupancy glow, warm entrance lighting. Actual lighting program unknown.",
-      "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_glass_clear_structural",
-        "mat_led_accent_secondary"
-      ]
-    }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/340-fremont-street.glb",

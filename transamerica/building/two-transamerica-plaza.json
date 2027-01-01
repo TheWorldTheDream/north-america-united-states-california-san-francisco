@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-two-transamerica-plaza",
   "slug": "two-transamerica-plaza",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/transamerica",
   "adcode": "06075",
   "name": "泛美中心二号楼",
@@ -54,7 +55,25 @@
         "mat_glass_clear_structural"
       ]
     },
-    "photoReferences": [
+    "photoReferences": [],
+    "surveyCheck": {
+      "count": 390,
+      "navd88BaseM": 4.581,
+      "heightPercentiles": [
+        48.26,
+        76.72,
+        78.54,
+        79.15,
+        79.44,
+        79.5,
+        79.9
+      ],
+      "sourceTagHeightM": "74",
+      "tagLevels": "19",
+      "method": "USGS 3DEP CA San Francisco B23. Vertical NAVD88, Class 1 unclassified LiDAR returns within the full OSM outline minus local DEM at centroid. Percentiles 50/90/95/98/99/99.5/100. Can include plant and adjacent objects."
+    },
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "Two Transamerica Plaza",
         "descriptionUrl": "https://www.skyscrapercenter.com/building/two-transamerica-plaza/32343",
@@ -77,23 +96,7 @@
         "observation": "Near-vertical view identifies three facets to each projecting apron, deeply inset window surrounds and a band of rails over the entrance.",
         "cameraView": "Exterior architectural photograph. Camera AGL not established."
       }
-    ],
-    "surveyCheck": {
-      "count": 390,
-      "navd88BaseM": 4.581,
-      "heightPercentiles": [
-        48.26,
-        76.72,
-        78.54,
-        79.15,
-        79.44,
-        79.5,
-        79.9
-      ],
-      "sourceTagHeightM": "74",
-      "tagLevels": "19",
-      "method": "USGS 3DEP CA San Francisco B23. Vertical NAVD88, Class 1 unclassified LiDAR returns within the full OSM outline minus local DEM at centroid. Percentiles 50/90/95/98/99/99.5/100. Can include plant and adjacent objects."
-    }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/two-transamerica-plaza.glb",
@@ -125,6 +128,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

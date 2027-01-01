@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-199-fremont-street",
   "slug": "199-fremont-street",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "Fremont街199号",
@@ -42,7 +43,22 @@
       "https://www.openstreetmap.org/way/192883913",
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "nightLighting": {
+      "signature": "Individual warm interior window light subsets and architectural envelope lights; approximate original patterns.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
+      ]
+    },
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "author": "Nathaniel Lindsey / CVU",
         "license": "Reference-only; photographer rights retained, no image redistribution",
@@ -81,20 +97,7 @@
         "cameraView": "2021-05-09 37.789647,-122.394906 heading352.77° ground perspective, AGL unknown.",
         "cameraHeightAGLM": null
       }
-    ],
-    "nightLighting": {
-      "signature": "Individual warm interior window light subsets and architectural envelope lights; approximate original patterns.",
-      "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_glass_clear_structural",
-        "mat_led_accent_secondary"
-      ]
-    }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/199-fremont-street.glb",

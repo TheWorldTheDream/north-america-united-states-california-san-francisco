@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-71-stevenson-street",
   "slug": "71-stevenson-street",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
   "adcode": "06075",
   "name": "史蒂文森街71号（Stevenson Place）",
@@ -53,56 +54,7 @@
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "https://archives.sfplanning.org/documents/4039-Final%20Transit%20Center.pdf#page=51"
     ],
-    "photoReferences": [
-      {
-        "title": "71 Stevenson Street — stevenson0.jpg",
-        "descriptionUrl": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
-        "originalUrl": "https://images.skyscrapercenter.com/building/71-stevenson-street_nathaniel-lindsey2.jpg",
-        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47531_500x650.jpg",
-        "artistHtml": "Nathaniel Lindsey",
-        "license": "Copyright retained by photographer; reference only, no redistribution",
-        "observation": "White/tan bands, slender projecting vertical stone ribs and deep window recesses, upper tier setbacks and central gabled rooftop.",
-        "usage": "Source photograph viewed as research; no image included or used for textures.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
-      },
-      {
-        "title": "71 Stevenson Street — stevenson1.jpg",
-        "descriptionUrl": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
-        "originalUrl": "https://images.skyscrapercenter.com/building/71-stevenson-street_nathaniel-lindsey1.jpg",
-        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47530_500x650.jpg",
-        "artistHtml": "Nathaniel Lindsey",
-        "license": "Copyright retained by photographer; reference only, no redistribution",
-        "observation": "White/tan bands, slender projecting vertical stone ribs and deep window recesses, upper tier setbacks and central gabled rooftop.",
-        "usage": "Source photograph viewed as research; no image included or used for textures.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
-      },
-      {
-        "title": "71 Stevenson Street — stevenson2.jpg",
-        "descriptionUrl": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
-        "originalUrl": "https://images.skyscrapercenter.com/building/nathaniel-lindsey_9105.jpg",
-        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79180_500x650.jpg",
-        "artistHtml": "Nathaniel Lindsey",
-        "license": "Copyright retained by photographer; reference only, no redistribution",
-        "observation": "White/tan bands, slender projecting vertical stone ribs and deep window recesses, upper tier setbacks and central gabled rooftop.",
-        "usage": "Source photograph viewed as research; no image included or used for textures.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Oblique elevated photograph shows pitched rooftop and tiered side wings. Exact camera altitude unavailable."
-      },
-      {
-        "title": "71 Stevenson Street — stevenson3.jpg",
-        "descriptionUrl": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
-        "originalUrl": "https://images.skyscrapercenter.com/building/nathaniel-lindsey_8379.jpg",
-        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79181_500x650.jpg",
-        "artistHtml": "Nathaniel Lindsey",
-        "license": "Copyright retained by photographer; reference only, no redistribution",
-        "observation": "White/tan bands, slender projecting vertical stone ribs and deep window recesses, upper tier setbacks and central gabled rooftop.",
-        "usage": "Source photograph viewed as research; no image included or used for textures.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
       "supportedModes": [
@@ -370,6 +322,57 @@
       "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
       "Published architectural height 103m; elevated CTBUH photograph shows pitched gable over set-back upper tier. LiDAR high returns extend above the listed height and may include structures/neighboring façade returns; source target retained.",
       "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "71 Stevenson Street — stevenson0.jpg",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
+        "originalUrl": "https://images.skyscrapercenter.com/building/71-stevenson-street_nathaniel-lindsey2.jpg",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47531_500x650.jpg",
+        "artistHtml": "Nathaniel Lindsey",
+        "license": "Copyright retained by photographer; reference only, no redistribution",
+        "observation": "White/tan bands, slender projecting vertical stone ribs and deep window recesses, upper tier setbacks and central gabled rooftop.",
+        "usage": "Source photograph viewed as research; no image included or used for textures.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
+      },
+      {
+        "title": "71 Stevenson Street — stevenson1.jpg",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
+        "originalUrl": "https://images.skyscrapercenter.com/building/71-stevenson-street_nathaniel-lindsey1.jpg",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/47530_500x650.jpg",
+        "artistHtml": "Nathaniel Lindsey",
+        "license": "Copyright retained by photographer; reference only, no redistribution",
+        "observation": "White/tan bands, slender projecting vertical stone ribs and deep window recesses, upper tier setbacks and central gabled rooftop.",
+        "usage": "Source photograph viewed as research; no image included or used for textures.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
+      },
+      {
+        "title": "71 Stevenson Street — stevenson2.jpg",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
+        "originalUrl": "https://images.skyscrapercenter.com/building/nathaniel-lindsey_9105.jpg",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79180_500x650.jpg",
+        "artistHtml": "Nathaniel Lindsey",
+        "license": "Copyright retained by photographer; reference only, no redistribution",
+        "observation": "White/tan bands, slender projecting vertical stone ribs and deep window recesses, upper tier setbacks and central gabled rooftop.",
+        "usage": "Source photograph viewed as research; no image included or used for textures.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Oblique elevated photograph shows pitched rooftop and tiered side wings. Exact camera altitude unavailable."
+      },
+      {
+        "title": "71 Stevenson Street — stevenson3.jpg",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
+        "originalUrl": "https://images.skyscrapercenter.com/building/nathaniel-lindsey_8379.jpg",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79181_500x650.jpg",
+        "artistHtml": "Nathaniel Lindsey",
+        "license": "Copyright retained by photographer; reference only, no redistribution",
+        "observation": "White/tan bands, slender projecting vertical stone ribs and deep window recesses, upper tier setbacks and central gabled rooftop.",
+        "usage": "Source photograph viewed as research; no image included or used for textures.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
+      }
     ]
   },
   "modelArtifact": {

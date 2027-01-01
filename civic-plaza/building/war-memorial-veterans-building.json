@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-war-memorial-veterans-building",
   "slug": "war-memorial-veterans-building",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/civic-plaza",
   "adcode": "06075",
   "name": "战争纪念退伍军人楼（赫布斯特剧院）",
@@ -53,7 +54,38 @@
       "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
       "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Beaux_Arts_Civic_Center_of_SF.jpg"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "nightLighting": {
+      "signature": "Warm window and lamp illumination matching public evening photographs.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/32865757",
+      "pivotWGS84": [
+        -122.42102073487453,
+        37.779545779360554
+      ],
+      "baseAltM": 20.707,
+      "groundDatum": "NAVD88",
+      "centroidGroundM": 20.656,
+      "perimeterGroundM": {
+        "min": 20.444,
+        "max": 21.265
+      },
+      "method": "Median available USGS 1m bare-earth samples at actual mapped footprint perimeter; baked -9° street-grid orientation. Foundation extends 2.8 m below base."
+    },
+    "modelAssumptions": [
+      "Photo-determined window divisions, ridge and plant geometry are approximate.",
+      "Facade openings and ornaments are independently modeled; photos are references only.",
+      "Centroid-in-box selection preserves full source outlines at geographical boundary."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "File:War Memorial Veterans Building.jpg",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/File:War_Memorial_Veterans_Building.jpg",
@@ -92,35 +124,6 @@
         ],
         "date": "2016-12-17"
       }
-    ],
-    "nightLighting": {
-      "signature": "Warm window and lamp illumination matching public evening photographs.",
-      "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ]
-    },
-    "coordinateAudit": {
-      "osmUid": "way/32865757",
-      "pivotWGS84": [
-        -122.42102073487453,
-        37.779545779360554
-      ],
-      "baseAltM": 20.707,
-      "groundDatum": "NAVD88",
-      "centroidGroundM": 20.656,
-      "perimeterGroundM": {
-        "min": 20.444,
-        "max": 21.265
-      },
-      "method": "Median available USGS 1m bare-earth samples at actual mapped footprint perimeter; baked -9° street-grid orientation. Foundation extends 2.8 m below base."
-    },
-    "modelAssumptions": [
-      "Photo-determined window divisions, ridge and plant geometry are approximate.",
-      "Facade openings and ornaments are independently modeled; photos are references only.",
-      "Centroid-in-box selection preserves full source outlines at geographical boundary."
     ]
   },
   "modelArtifact": {
@@ -149,6 +152,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

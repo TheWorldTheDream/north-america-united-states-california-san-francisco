@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-pier39-building-m",
   "slug": "pier39-building-m",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/pier-39",
   "adcode": "06075",
   "name": "39号码头 M 栋",
@@ -57,38 +58,7 @@
       "https://commons.wikimedia.org/wiki/File:Cloudy_Pier_39.jpg",
       "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.414,37.807,-122.408,37.812&bboxSR=4326&imageSR=4326&size=1320,1390&format=jpg&adjustAspectRatio=false&f=image"
     ],
-    "photoReferences": [
-      {
-        "source": "https://www.flickr.com/photos/prayitnophotography/4705621712/",
-        "author": "Thank You (25 Millions) views / prayitnophotography",
-        "license": "CC BY 2.0",
-        "date": "2010-05-15",
-        "viewpoint": "pierPromenade",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "摄影点离地高度无测量值。",
-        "observation": "Building M 以前的 Players 与 Bubba Gump 外立面，灰色竖向压型金属、弧顶阶梯式女儿墙、蓝遮檐、红色下层挑檐及招牌光源。"
-      },
-      {
-        "source": "https://commons.wikimedia.org/wiki/File:Cloudy_Pier_39.jpg",
-        "author": "Busition",
-        "license": "CC BY 4.0",
-        "date": "2023-05-28",
-        "viewpoint": "elevatedDeckWalk",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "位于码头二层步行空间，测量高度未知。",
-        "observation": "二层行人通廊、木栏杆、暖光窗与店面、码头灯具，作为街区环境模拟照明依据。"
-      },
-      {
-        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.414,37.807,-122.408,37.812&bboxSR=4326&imageSR=4326&size=1320,1390&format=jpg&adjustAspectRatio=false&f=image",
-        "author": "USDA Farm Service Agency / USGS The National Map",
-        "license": "Public Domain (US Government)",
-        "date": "accessed 2026-12-31",
-        "viewpoint": "orthorectifiedAerial",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "正射摄影数据集未提供本次瓦片飞行离地高度，未作低空无人机高度认定。",
-        "observation": "实际航空正射图像，观察屋面分段、颜色、机械设备、码头边界及建筑邻接。"
-      }
-    ],
+    "photoReferences": [],
     "visualReferences": [
       {
         "source": "https://www.flickr.com/photos/prayitnophotography/4705621712/",
@@ -121,7 +91,40 @@
         "observation": "实际航空正射图像，观察屋面分段、颜色、机械设备、码头边界及建筑邻接。"
       }
     ],
-    "modelingNotes": "2026官方目录确认为独立 M 栋，同一建筑的商户不分别计数。模型采用实际轮廓、灰色屋面和凹形临海布局。底层商铺布局与2026租户可能更新，未复制商标图像或电影视觉资产。"
+    "modelingNotes": "2026官方目录确认为独立 M 栋，同一建筑的商户不分别计数。模型采用实际轮廓、灰色屋面和凹形临海布局。底层商铺布局与2026租户可能更新，未复制商标图像或电影视觉资产。",
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "source": "https://www.flickr.com/photos/prayitnophotography/4705621712/",
+        "author": "Thank You (25 Millions) views / prayitnophotography",
+        "license": "CC BY 2.0",
+        "date": "2010-05-15",
+        "viewpoint": "pierPromenade",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "摄影点离地高度无测量值。",
+        "observation": "Building M 以前的 Players 与 Bubba Gump 外立面，灰色竖向压型金属、弧顶阶梯式女儿墙、蓝遮檐、红色下层挑檐及招牌光源。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Cloudy_Pier_39.jpg",
+        "author": "Busition",
+        "license": "CC BY 4.0",
+        "date": "2023-05-28",
+        "viewpoint": "elevatedDeckWalk",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "位于码头二层步行空间，测量高度未知。",
+        "observation": "二层行人通廊、木栏杆、暖光窗与店面、码头灯具，作为街区环境模拟照明依据。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.414,37.807,-122.408,37.812&bboxSR=4326&imageSR=4326&size=1320,1390&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2026-12-31",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射摄影数据集未提供本次瓦片飞行离地高度，未作低空无人机高度认定。",
+        "observation": "实际航空正射图像，观察屋面分段、颜色、机械设备、码头边界及建筑邻接。"
+      }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/pier39-building-m.glb",
@@ -153,6 +156,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

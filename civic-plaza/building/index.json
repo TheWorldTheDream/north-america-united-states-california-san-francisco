@@ -4,16 +4,25 @@
   "adcode": "06075",
   "name": "旧金山市 · 市政广场（Civic Center Plaza）",
   "nameEn": "San Francisco, California — Civic Center Plaza",
-  "updatedAt": "2026-12-31T16:10:48Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 7,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 7,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 7,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 54
   },
   "landmarks": [
     {
       "buildingId": "06075-san-francisco-city-hall",
       "slug": "san-francisco-city-hall",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "旧金山市政厅",
       "nameEn": "San Francisco City Hall",
       "lon": -122.41923927072455,
@@ -35,7 +44,8 @@
     {
       "buildingId": "06075-war-memorial-opera-house",
       "slug": "war-memorial-opera-house",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "战争纪念歌剧院",
       "nameEn": "War Memorial Opera House",
       "lon": -122.42090460519178,
@@ -57,7 +67,8 @@
     {
       "buildingId": "06075-war-memorial-veterans-building",
       "slug": "war-memorial-veterans-building",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "战争纪念退伍军人楼（赫布斯特剧院）",
       "nameEn": "War Memorial Veterans Building / Herbst Theatre",
       "lon": -122.42102073487453,
@@ -79,7 +90,8 @@
     {
       "buildingId": "06075-asian-art-museum",
       "slug": "asian-art-museum",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "旧金山亚洲艺术博物馆（旧中央图书馆）",
       "nameEn": "Asian Art Museum of San Francisco",
       "lon": -122.41604412408441,
@@ -101,7 +113,8 @@
     {
       "buildingId": "06075-san-francisco-main-library",
       "slug": "san-francisco-main-library",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "旧金山中央图书馆",
       "nameEn": "San Francisco Public Library — Main Library",
       "lon": -122.4157711683656,
@@ -123,7 +136,8 @@
     {
       "buildingId": "06075-bill-graham-civic-auditorium",
       "slug": "bill-graham-civic-auditorium",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "比尔·格雷厄姆市政礼堂",
       "nameEn": "Bill Graham Civic Auditorium",
       "lon": -122.4173274548541,
@@ -145,7 +159,8 @@
     {
       "buildingId": "06075-earl-warren-building",
       "slug": "earl-warren-building",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "厄尔·沃伦大厦（加州最高法院）",
       "nameEn": "Earl Warren Building / California Supreme Court",
       "lon": -122.41783733724779,

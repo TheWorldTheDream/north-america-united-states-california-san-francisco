@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-salesforce-transit-center",
   "slug": "salesforce-transit-center",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "Salesforce交通中心与空中公园",
@@ -42,7 +43,23 @@
       "https://www.openstreetmap.org/way/616385872",
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "nightLighting": {
+      "signature": "Original restrained window illumination and documented exterior crown, walkway and entrance luminaires.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary",
+        "architectural_luminaire"
+      ]
+    },
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "author": "Fullmetal2887",
         "license": "CC BY-SA 4.0",
@@ -79,21 +96,7 @@
         "cameraView": "近地实景，拍摄高度未公开。",
         "cameraHeightAGLM": null
       }
-    ],
-    "nightLighting": {
-      "signature": "Original restrained window illumination and documented exterior crown, walkway and entrance luminaires.",
-      "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_glass_clear_structural",
-        "mat_led_accent_secondary",
-        "architectural_luminaire"
-      ]
-    }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/salesforce-transit-center.glb",

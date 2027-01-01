@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-100-first-plaza",
   "slug": "100-first-plaza",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "第一街 100 号广场",
@@ -35,7 +36,33 @@
       "https://www.openstreetmap.org/way/91626348",
       "https://www.openstreetmap.org/way/1410929341"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "heightCrossCheck": {
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+      "credit": "USGS 3DEP, public domain. San Francisco B23, EPT levels 2–5.",
+      "sampleSha256": "db95934964d408f8702fd48c095e4cfa2da46df2cee52139e2092cdf864139b2",
+      "points": 1965,
+      "p90M": 104.0,
+      "p95M": 112.9,
+      "p99M": 117.3,
+      "method": "WGS84 returns inside the OSM footprint less centroid NAVD88 terrain. Excludes noise classes 7/18 and returns more than 1 m below grade. The sample includes walls, aerials and plant. Quantiles provide a check on massing, not an architectural height."
+    },
+    "nightLighting": {
+      "signature": "Small warm ledge lights, office lamps and a red point on the finial.",
+      "status": "Interpretation of visible daytime openings and soffits. No measured photometry or night program.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "modelAssumptions": [
+      "The 3-storey OSM tag describes the base. Upper setbacks fit part 1410929341 and the LiDAR bands near 73 and 103 m. The needle axis was sampled near local (17.8, 2.3) m. Decorative buttresses are simplified.",
+      "Recess depth, unseen elevations, ground-level fixtures, services and exact bay counts are approximations. The frame system is not modelled internally."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "page": "https://commons.wikimedia.org/wiki/File:100_First_Plaza_from_Salesforce_Park_02.jpg",
         "credit": "Dead.rabbit",
@@ -70,30 +97,6 @@
         "heightAGLM": null,
         "use": "Visual study only. No reuse of imagery."
       }
-    ],
-    "heightCrossCheck": {
-      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
-      "credit": "USGS 3DEP, public domain. San Francisco B23, EPT levels 2–5.",
-      "sampleSha256": "db95934964d408f8702fd48c095e4cfa2da46df2cee52139e2092cdf864139b2",
-      "points": 1965,
-      "p90M": 104.0,
-      "p95M": 112.9,
-      "p99M": 117.3,
-      "method": "WGS84 returns inside the OSM footprint less centroid NAVD88 terrain. Excludes noise classes 7/18 and returns more than 1 m below grade. The sample includes walls, aerials and plant. Quantiles provide a check on massing, not an architectural height."
-    },
-    "nightLighting": {
-      "signature": "Small warm ledge lights, office lamps and a red point on the finial.",
-      "status": "Interpretation of visible daytime openings and soffits. No measured photometry or night program.",
-      "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ]
-    },
-    "modelAssumptions": [
-      "The 3-storey OSM tag describes the base. Upper setbacks fit part 1410929341 and the LiDAR bands near 73 and 103 m. The needle axis was sampled near local (17.8, 2.3) m. Decorative buttresses are simplified.",
-      "Recess depth, unseen elevations, ground-level fixtures, services and exact bay counts are approximations. The frame system is not modelled internally."
     ]
   },
   "modelArtifact": {

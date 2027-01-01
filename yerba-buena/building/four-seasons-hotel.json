@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-four-seasons-hotel",
   "slug": "four-seasons-hotel",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/yerba-buena",
   "adcode": "06075",
   "name": "旧金山四季酒店及公寓",
@@ -51,32 +52,7 @@
       "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_San_Francisco_May_2021.jpg",
       "https://www.openstreetmap.org/way/149332498"
     ],
-    "photoReferences": [
-      {
-        "title": "File:Four Seasons Hotel San Francisco from Mission Street.jpg",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_San_Francisco_from_Mission_Street.jpg",
-        "artistHtml": "Dead.rabbit",
-        "date": "2021-04-02",
-        "license": "CC BY-SA 4.0",
-        "discoveryMode": "visualReview",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Four_Seasons_Hotel_San_Francisco_from_Mission_Street.jpg/500px-Four_Seasons_Hotel_San_Francisco_from_Mission_Street.jpg",
-        "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
-        "observation": "Large blue-green glass/pale concrete matrix, projecting shallow glazed spine, flat stepped roof and low street frontage.",
-        "usage": "Factual architectural visual inspection only; no photographs copied into model."
-      },
-      {
-        "title": "File:Four Seasons Hotel San Francisco May 2021.jpg",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_San_Francisco_May_2021.jpg",
-        "artistHtml": "Dead.rabbit",
-        "date": "2021-05-02",
-        "license": "CC BY-SA 4.0",
-        "discoveryMode": "visualReview",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Four_Seasons_Hotel_San_Francisco_May_2021.jpg/500px-Four_Seasons_Hotel_San_Francisco_May_2021.jpg",
-        "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
-        "observation": "Wider opposite view verifies asymmetrical slab and recessed panel zones.",
-        "usage": "Factual architectural visual inspection only; no photographs copied into model."
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "Sparse warm windows and individually modeled glazing or crown trim; four mode palettes.",
       "supportedModes": [
@@ -102,6 +78,33 @@
     "modelAssumptions": [
       "Actual mapped plan retained, floor divisions and upper mechanical enclosure approximate.",
       "Source heights are exact inputs; individual facade bay widths, construction details and floor divisions reconstructed as approximations. Photos for factual reference only."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "File:Four Seasons Hotel San Francisco from Mission Street.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_San_Francisco_from_Mission_Street.jpg",
+        "artistHtml": "Dead.rabbit",
+        "date": "2021-04-02",
+        "license": "CC BY-SA 4.0",
+        "discoveryMode": "visualReview",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Four_Seasons_Hotel_San_Francisco_from_Mission_Street.jpg/500px-Four_Seasons_Hotel_San_Francisco_from_Mission_Street.jpg",
+        "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+        "observation": "Large blue-green glass/pale concrete matrix, projecting shallow glazed spine, flat stepped roof and low street frontage.",
+        "usage": "Factual architectural visual inspection only; no photographs copied into model."
+      },
+      {
+        "title": "File:Four Seasons Hotel San Francisco May 2021.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_San_Francisco_May_2021.jpg",
+        "artistHtml": "Dead.rabbit",
+        "date": "2021-05-02",
+        "license": "CC BY-SA 4.0",
+        "discoveryMode": "visualReview",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Four_Seasons_Hotel_San_Francisco_May_2021.jpg/500px-Four_Seasons_Hotel_San_Francisco_May_2021.jpg",
+        "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+        "observation": "Wider opposite view verifies asymmetrical slab and recessed panel zones.",
+        "usage": "Factual architectural visual inspection only; no photographs copied into model."
+      }
     ]
   },
   "modelArtifact": {
@@ -130,6 +133,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

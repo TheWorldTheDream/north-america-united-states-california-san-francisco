@@ -4,16 +4,25 @@
   "adcode": "06075",
   "name": "美国旧金山市（联合广场 · 剧院街）",
   "nameEn": "San Francisco — Union Square & Theatre District",
-  "updatedAt": "2026-12-31T16:12:25Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 13,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 13,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 13,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 227
   },
   "landmarks": [
     {
       "buildingId": "06075-beacon-grand",
       "slug": "beacon-grand",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "Beacon Grand 历史酒店",
       "nameEn": "Beacon Grand Hotel (Sir Francis Drake)",
       "lon": -122.4082693881801,
@@ -35,7 +44,8 @@
     {
       "buildingId": "06075-flood-building",
       "slug": "flood-building",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "弗拉德大楼",
       "nameEn": "Flood Building",
       "lon": -122.40742945018532,
@@ -57,7 +67,8 @@
     {
       "buildingId": "06075-curran-theatre",
       "slug": "curran-theatre",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "柯伦剧院",
       "nameEn": "Curran Theatre",
       "lon": -122.41059680798159,
@@ -79,7 +90,8 @@
     {
       "buildingId": "06075-toni-rembe-theater",
       "slug": "toni-rembe-theater",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "托尼·伦比剧院（盖瑞剧院）",
       "nameEn": "Toni Rembe Theater (Geary Theater)",
       "lon": -122.41023162911618,
@@ -101,7 +113,8 @@
     {
       "buildingId": "06075-apple-union-square",
       "slug": "apple-union-square",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "苹果联合广场店",
       "nameEn": "Apple Union Square",
       "lon": -122.40716318204278,
@@ -123,7 +136,8 @@
     {
       "buildingId": "06075-hilton-union-square-tower-i",
       "slug": "hilton-union-square-tower-i",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "联合广场希尔顿一期塔楼",
       "nameEn": "Hilton San Francisco Union Square",
       "lon": -122.41042096118122,
@@ -145,7 +159,8 @@
     {
       "buildingId": "06075-westin-st-francis-tower",
       "slug": "westin-st-francis-tower",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "圣弗朗西斯威斯汀酒店塔楼",
       "nameEn": "Westin-St. Francis Hotel Tower",
       "lon": -122.40894715939109,
@@ -167,7 +182,8 @@
     {
       "buildingId": "06075-grand-hyatt-san-francisco",
       "slug": "grand-hyatt-san-francisco",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "旧金山君悦酒店",
       "nameEn": "Grand Hyatt San Francisco",
       "lon": -122.40724035735397,
@@ -189,7 +205,8 @@
     {
       "buildingId": "06075-450-sutter-street",
       "slug": "450-sutter-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "萨特街450号医疗大楼",
       "nameEn": "450 Sutter Street",
       "lon": -122.40787519624762,
@@ -211,7 +228,8 @@
     {
       "buildingId": "06075-parc-55-san-francisco",
       "slug": "parc-55-san-francisco",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "旧金山帕克55酒店",
       "nameEn": "Parc 55 San Francisco",
       "lon": -122.40897483870252,
@@ -233,7 +251,8 @@
     {
       "buildingId": "06075-hilton-union-square-tower-ii",
       "slug": "hilton-union-square-tower-ii",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "联合广场希尔顿二期塔楼",
       "nameEn": "Hilton San Francisco Union Square Tower II",
       "lon": -122.4108817187137,
@@ -255,7 +274,8 @@
     {
       "buildingId": "06075-marriott-union-square",
       "slug": "marriott-union-square",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "旧金山联合广场万豪酒店",
       "nameEn": "San Francisco Marriott Union Square",
       "lon": -122.40831476192855,
@@ -277,7 +297,8 @@
     {
       "buildingId": "06075-union-square-plaza",
       "slug": "union-square-plaza",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "联合广场和德威纪念柱",
       "nameEn": "Union Square and Dewey Monument",
       "lon": -122.407526,

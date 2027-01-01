@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-33-new-montgomery",
   "slug": "33-new-montgomery",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
   "adcode": "06075",
   "name": "新蒙哥马利街33号",
@@ -55,66 +56,7 @@
       "https://www.33newmontgomery.com/highlights.html",
       "https://waremalcomb.com/projects/33-new-montgomery/"
     ],
-    "photoReferences": [
-      {
-        "title": "33 New Montgomery — montgomery0.jpg",
-        "descriptionUrl": "https://www.skyscrapercenter.com/building/33-new-montgomery/26570",
-        "originalUrl": "https://images.skyscrapercenter.com/building/33-new-montgomery_terri-meyer-boake2.jpg",
-        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/32104_500x650.jpg",
-        "artistHtml": "Terri Meyer Boake",
-        "license": "Copyright retained by photographer; reference only, no redistribution",
-        "observation": "L-shaped stone grid tower, dark glass vertical band, setbacks, and pale arched clock crown; entry photo identifies the address.",
-        "usage": "Source photograph viewed as research; no image included or used for textures.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
-      },
-      {
-        "title": "33 New Montgomery — montgomery1.jpg",
-        "descriptionUrl": "https://www.skyscrapercenter.com/building/33-new-montgomery/26570",
-        "originalUrl": "https://images.skyscrapercenter.com/building/33-new-montgomery_terri-meyer-boake4.jpg",
-        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/19704_500x650.jpg",
-        "artistHtml": "Terri Meyer Boake",
-        "license": "Copyright retained by photographer; reference only, no redistribution",
-        "observation": "L-shaped stone grid tower, dark glass vertical band, setbacks, and pale arched clock crown; entry photo identifies the address.",
-        "usage": "Source photograph viewed as research; no image included or used for textures.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
-      },
-      {
-        "title": "33 New Montgomery — montgomery2.jpg",
-        "descriptionUrl": "https://www.skyscrapercenter.com/building/33-new-montgomery/26570",
-        "originalUrl": "https://images.skyscrapercenter.com/building/33-new-montgomery_terri-meyer-boake1.jpg",
-        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/38257_500x650.jpg",
-        "artistHtml": "Terri Meyer Boake",
-        "license": "Copyright retained by photographer; reference only, no redistribution",
-        "observation": "L-shaped stone grid tower, dark glass vertical band, setbacks, and pale arched clock crown; entry photo identifies the address.",
-        "usage": "Source photograph viewed as research; no image included or used for textures.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
-      },
-      {
-        "title": "33 New Montgomery — montgomery3.jpg",
-        "descriptionUrl": "https://www.skyscrapercenter.com/building/33-new-montgomery/26570",
-        "originalUrl": "https://images.skyscrapercenter.com/building/33-new-montgomery_terri-meyer-boake3.jpg",
-        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/33297_500x650.jpg",
-        "artistHtml": "Terri Meyer Boake",
-        "license": "Copyright retained by photographer; reference only, no redistribution",
-        "observation": "L-shaped stone grid tower, dark glass vertical band, setbacks, and pale arched clock crown; entry photo identifies the address.",
-        "usage": "Source photograph viewed as research; no image included or used for textures.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
-      },
-      {
-        "title": "33 New Montgomery leasing brochure, page 1",
-        "descriptionUrl": "https://s3images.coroflot.com/user_files/individual_files/450728_Y9SfErCx5XllOY2FIu8q0lWvI.pdf#page=1",
-        "artistHtml": "Grubb & Ellis / Glenborough brochure; photographer not credited",
-        "license": "Copyright retained; reference only",
-        "discoveryMode": "visualReview",
-        "observation": "Street photograph of the pale stone grid, dark glazing, setbacks, curved upward coping and converging pale ribs.",
-        "usage": "Reference-only independent observation, no image redistribution.",
-        "viewHeightEvidence": "Street view; exact AGL unknown."
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
       "supportedModes": [
@@ -320,6 +262,67 @@
       "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
       "SEC investor release specifies 45ft (13.716m) clock tower atop L-shaped main body. Narrow high roof point returns and actual four photo views locate its distinct arched cap and finial.",
       "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "33 New Montgomery — montgomery0.jpg",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/33-new-montgomery/26570",
+        "originalUrl": "https://images.skyscrapercenter.com/building/33-new-montgomery_terri-meyer-boake2.jpg",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/32104_500x650.jpg",
+        "artistHtml": "Terri Meyer Boake",
+        "license": "Copyright retained by photographer; reference only, no redistribution",
+        "observation": "L-shaped stone grid tower, dark glass vertical band, setbacks, and pale arched clock crown; entry photo identifies the address.",
+        "usage": "Source photograph viewed as research; no image included or used for textures.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
+      },
+      {
+        "title": "33 New Montgomery — montgomery1.jpg",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/33-new-montgomery/26570",
+        "originalUrl": "https://images.skyscrapercenter.com/building/33-new-montgomery_terri-meyer-boake4.jpg",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/19704_500x650.jpg",
+        "artistHtml": "Terri Meyer Boake",
+        "license": "Copyright retained by photographer; reference only, no redistribution",
+        "observation": "L-shaped stone grid tower, dark glass vertical band, setbacks, and pale arched clock crown; entry photo identifies the address.",
+        "usage": "Source photograph viewed as research; no image included or used for textures.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
+      },
+      {
+        "title": "33 New Montgomery — montgomery2.jpg",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/33-new-montgomery/26570",
+        "originalUrl": "https://images.skyscrapercenter.com/building/33-new-montgomery_terri-meyer-boake1.jpg",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/38257_500x650.jpg",
+        "artistHtml": "Terri Meyer Boake",
+        "license": "Copyright retained by photographer; reference only, no redistribution",
+        "observation": "L-shaped stone grid tower, dark glass vertical band, setbacks, and pale arched clock crown; entry photo identifies the address.",
+        "usage": "Source photograph viewed as research; no image included or used for textures.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
+      },
+      {
+        "title": "33 New Montgomery — montgomery3.jpg",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/33-new-montgomery/26570",
+        "originalUrl": "https://images.skyscrapercenter.com/building/33-new-montgomery_terri-meyer-boake3.jpg",
+        "thumbUrl": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/33297_500x650.jpg",
+        "artistHtml": "Terri Meyer Boake",
+        "license": "Copyright retained by photographer; reference only, no redistribution",
+        "observation": "L-shaped stone grid tower, dark glass vertical band, setbacks, and pale arched clock crown; entry photo identifies the address.",
+        "usage": "Source photograph viewed as research; no image included or used for textures.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
+      },
+      {
+        "title": "33 New Montgomery leasing brochure, page 1",
+        "descriptionUrl": "https://s3images.coroflot.com/user_files/individual_files/450728_Y9SfErCx5XllOY2FIu8q0lWvI.pdf#page=1",
+        "artistHtml": "Grubb & Ellis / Glenborough brochure; photographer not credited",
+        "license": "Copyright retained; reference only",
+        "discoveryMode": "visualReview",
+        "observation": "Street photograph of the pale stone grid, dark glazing, setbacks, curved upward coping and converging pale ribs.",
+        "usage": "Reference-only independent observation, no image redistribution.",
+        "viewHeightEvidence": "Street view; exact AGL unknown."
+      }
     ]
   },
   "modelArtifact": {

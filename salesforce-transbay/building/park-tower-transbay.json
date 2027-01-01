@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-park-tower-transbay",
   "slug": "park-tower-transbay",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "Transbay公园塔楼",
@@ -46,7 +47,22 @@
       "https://sfyimby.com/2021/10/number-12-park-tower-at-transbay-250-howard-street-soma-san-francisco.html",
       "https://www.pmainc.com/project/park-tower-at-transbay/"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "nightLighting": {
+      "signature": "Individual warm interior window light subsets and architectural envelope lights; approximate original patterns.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary"
+      ]
+    },
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "author": "Lester Ali / CVU",
         "license": "Reference-only; photographer rights retained, no image redistribution",
@@ -105,20 +121,7 @@
         "cameraView": "Street view. Height unknown.",
         "cameraHeightAGLM": null
       }
-    ],
-    "nightLighting": {
-      "signature": "Individual warm interior window light subsets and architectural envelope lights; approximate original patterns.",
-      "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_glass_clear_structural",
-        "mat_led_accent_secondary"
-      ]
-    }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/park-tower-transbay.glb",

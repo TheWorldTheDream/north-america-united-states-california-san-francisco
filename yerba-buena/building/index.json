@@ -4,16 +4,25 @@
   "adcode": "06075",
   "name": "旧金山 · 芳草地（Yerba Buena）",
   "nameEn": "San Francisco — Yerba Buena",
-  "updatedAt": "2026-12-31T16:10:48Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 9,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 9,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 9,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 171
   },
   "landmarks": [
     {
       "buildingId": "06075-four-seasons-706-mission",
       "slug": "four-seasons-706-mission",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "四季私人公寓·教会街706",
       "nameEn": "Four Seasons Private Residences at 706 Mission Street",
       "lon": -122.40281625128117,
@@ -35,7 +44,8 @@
     {
       "buildingId": "06075-st-regis-museum-tower",
       "slug": "st-regis-museum-tower",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "瑞吉博物馆大厦",
       "nameEn": "St. Regis Museum Tower",
       "lon": -122.40137639879461,
@@ -57,7 +67,8 @@
     {
       "buildingId": "06075-marriott-marquis",
       "slug": "marriott-marquis",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "旧金山万豪侯爵酒店",
       "nameEn": "San Francisco Marriott Marquis",
       "lon": -122.4044492320635,
@@ -79,7 +90,8 @@
     {
       "buildingId": "06075-140-new-montgomery",
       "slug": "140-new-montgomery",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "新蒙哥马利街140号·太平洋电话大楼",
       "nameEn": "140 New Montgomery",
       "lon": -122.40000986841852,
@@ -101,7 +113,8 @@
     {
       "buildingId": "06075-415-natoma",
       "slug": "415-natoma",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "纳托马街415号办公楼",
       "nameEn": "415 Natoma Street",
       "lon": -122.40569479950483,
@@ -123,7 +136,8 @@
     {
       "buildingId": "06075-the-paramount",
       "slug": "the-paramount",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "派拉蒙公寓大厦",
       "nameEn": "The Paramount",
       "lon": -122.40202308326015,
@@ -145,7 +159,8 @@
     {
       "buildingId": "06075-four-seasons-hotel",
       "slug": "four-seasons-hotel",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "旧金山四季酒店及公寓",
       "nameEn": "Four Seasons Hotel & Residences",
       "lon": -122.40429022925868,
@@ -167,7 +182,8 @@
     {
       "buildingId": "06075-hyatt-regency-downtown-soma",
       "slug": "hyatt-regency-downtown-soma",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "旧金山市中心索玛凯悦酒店",
       "nameEn": "Hyatt Regency San Francisco Downtown SOMA",
       "lon": -122.40309770089756,
@@ -189,7 +205,8 @@
     {
       "buildingId": "06075-intercontinental-san-francisco",
       "slug": "intercontinental-san-francisco",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "旧金山洲际酒店",
       "nameEn": "The InterContinental San Francisco",
       "lon": -122.40477898257569,

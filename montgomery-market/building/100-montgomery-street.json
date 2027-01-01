@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-100-montgomery-street",
   "slug": "100-montgomery-street",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
   "adcode": "06075",
   "name": "蒙哥马利街100号",
@@ -51,20 +52,7 @@
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "https://commons.wikimedia.org/wiki/File:100_Montgomery_Street.jpg"
     ],
-    "photoReferences": [
-      {
-        "title": "File:100 Montgomery Street.jpg",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:100_Montgomery_Street.jpg",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/100_Montgomery_Street.jpg/250px-100_Montgomery_Street.jpg",
-        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
-        "license": "CC BY-SA 4.0",
-        "date": "2021-05-21 19:12:17",
-        "observation": "Slender champagne metal vertical fins alternate with integral stone and reflective pale gold-blue strips; thin roof rim, darker ground-floor recessed glass plate.",
-        "usage": "Visual reference only; no pixels embedded in GLB.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
       "supportedModes": [
@@ -237,6 +225,21 @@
       "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
       "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
       "Visible sash, coping, and architectural relief refinements follow independently inspected photos. Exact profile depths, individual narrow mullion dimensions and roof component details are proportional estimates."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "File:100 Montgomery Street.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:100_Montgomery_Street.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/100_Montgomery_Street.jpg/250px-100_Montgomery_Street.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+        "license": "CC BY-SA 4.0",
+        "date": "2021-05-21 19:12:17",
+        "observation": "Slender champagne metal vertical fins alternate with integral stone and reflective pale gold-blue strips; thin roof rim, darker ground-floor recessed glass plate.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
     ]
   },
   "modelArtifact": {

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-mira",
   "slug": "mira",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/rincon-hill",
   "adcode": "06075",
   "name": "米拉公寓",
@@ -59,48 +60,7 @@
       "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/92010_500x650.jpg",
       "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/92003_500x650.jpg"
     ],
-    "photoReferences": [
-      {
-        "source": "https://commons.wikimedia.org/wiki/File:Top_of_MIRA_(2023)-L1003548.jpg",
-        "author": "Frank Schulenburg",
-        "license": "CC BY-SA 4.0",
-        "date": "2023-07-11",
-        "observation": "折面凸窗从楼层间交替转向，白色金属压边一直延伸到圆角机房屏。",
-        "viewpoint": "streetUpward",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
-      },
-      {
-        "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/92010_500x650.jpg",
-        "author": "Tom Harris",
-        "license": "Copyright retained. Visual reference only.",
-        "date": "Undated, inspected 2026-12-31",
-        "observation": "近景可见三角悬挑板底、凹入阳台、玻璃栏板及蓝色玻璃之间白色竖向窗框。",
-        "viewpoint": "street",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
-      },
-      {
-        "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/92003_500x650.jpg",
-        "author": "Jason O’Rear",
-        "license": "Copyright retained. Visual reference only.",
-        "date": "Undated, inspected 2026-12-31",
-        "observation": "正面整塔可见连续斜向凸窗和内凹阳台，顶部机房退入弧形围屏。",
-        "viewpoint": "street",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
-      },
-      {
-        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.3927,37.7862,-122.3899,37.7907&bboxSR=4326&imageSR=4326&size=820,1667&format=jpg&adjustAspectRatio=false&f=image",
-        "author": "USDA NAIP / USGS The National Map",
-        "license": "US Government public domain",
-        "date": "Retrieved 2026-12-31",
-        "observation": "正射影像可见米拉的矩形屋面和西侧低翼、两座四瓣塔顶及圆形内屏、两座屋面方向相互垂直的弧形塔楼，以及桥景公寓沿坡收分的屋顶。",
-        "viewpoint": "orthorectifiedAerial",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
-      }
-    ],
+    "photoReferences": [],
     "visualReferences": [
       {
         "source": "https://commons.wikimedia.org/wiki/File:Top_of_MIRA_(2023)-L1003548.jpg",
@@ -143,7 +103,50 @@
         "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
       }
     ],
-    "modelingNotes": "OSM 939499092 与内部 693630796 表示同一栋米拉公寓。点云显示东北塔身延伸到约 136.7 米 NAVD88，向西是较低的庭院翼楼。凸窗按约十一层的节奏重复，局部转角为近似值。 窗扇划分、隐蔽侧立面、栏杆截面和设备尺寸为参照照片与点云推估。仅使用原创几何和共享材质，未使用照片贴图。"
+    "modelingNotes": "OSM 939499092 与内部 693630796 表示同一栋米拉公寓。点云显示东北塔身延伸到约 136.7 米 NAVD88，向西是较低的庭院翼楼。凸窗按约十一层的节奏重复，局部转角为近似值。 窗扇划分、隐蔽侧立面、栏杆截面和设备尺寸为参照照片与点云推估。仅使用原创几何和共享材质，未使用照片贴图。",
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Top_of_MIRA_(2023)-L1003548.jpg",
+        "author": "Frank Schulenburg",
+        "license": "CC BY-SA 4.0",
+        "date": "2023-07-11",
+        "observation": "折面凸窗从楼层间交替转向，白色金属压边一直延伸到圆角机房屏。",
+        "viewpoint": "streetUpward",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+      },
+      {
+        "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/92010_500x650.jpg",
+        "author": "Tom Harris",
+        "license": "Copyright retained. Visual reference only.",
+        "date": "Undated, inspected 2026-12-31",
+        "observation": "近景可见三角悬挑板底、凹入阳台、玻璃栏板及蓝色玻璃之间白色竖向窗框。",
+        "viewpoint": "street",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+      },
+      {
+        "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/92003_500x650.jpg",
+        "author": "Jason O’Rear",
+        "license": "Copyright retained. Visual reference only.",
+        "date": "Undated, inspected 2026-12-31",
+        "observation": "正面整塔可见连续斜向凸窗和内凹阳台，顶部机房退入弧形围屏。",
+        "viewpoint": "street",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.3927,37.7862,-122.3899,37.7907&bboxSR=4326&imageSR=4326&size=820,1667&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA NAIP / USGS The National Map",
+        "license": "US Government public domain",
+        "date": "Retrieved 2026-12-31",
+        "observation": "正射影像可见米拉的矩形屋面和西侧低翼、两座四瓣塔顶及圆形内屏、两座屋面方向相互垂直的弧形塔楼，以及桥景公寓沿坡收分的屋顶。",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+      }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/mira.glb",
@@ -174,6 +177,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

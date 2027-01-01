@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-marriott-marquis",
   "slug": "marriott-marquis",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/yerba-buena",
   "adcode": "06075",
   "name": "旧金山万豪侯爵酒店",
@@ -52,32 +53,7 @@
       "https://commons.wikimedia.org/wiki/File:2017_Marriott_Marquis_San_Francisco_from_Market_Street_top.jpg",
       "https://www.openstreetmap.org/relation/6483285"
     ],
-    "photoReferences": [
-      {
-        "title": "File:San Francisco Marriott Marquis 2021.jpg",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_Marriott_Marquis_2021.jpg",
-        "artistHtml": "Dead.rabbit",
-        "date": "2021-04-02",
-        "license": "CC BY-SA 4.0",
-        "discoveryMode": "visualReview",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/San_Francisco_Marriott_Marquis_2021.jpg/500px-San_Francisco_Marriott_Marquis_2021.jpg",
-        "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
-        "observation": "Pyramid of stepped beige wings and tall sculpted center, glazed half-rounded jukebox crown and vertical stone stripes.",
-        "usage": "Factual architectural visual inspection only; no photographs copied into model."
-      },
-      {
-        "title": "File:2017 Marriott Marquis San Francisco from Market Street top.jpg",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2017_Marriott_Marquis_San_Francisco_from_Market_Street_top.jpg",
-        "artistHtml": "Beyond My Ken",
-        "date": "2017-04-22",
-        "license": "CC BY-SA 4.0",
-        "discoveryMode": "visualReview",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2017_Marriott_Marquis_San_Francisco_from_Market_Street_top.jpg/500px-2017_Marriott_Marquis_San_Francisco_from_Market_Street_top.jpg",
-        "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
-        "observation": "Upward view of the unmistakable curved gridded glass barrel crown and smaller rounded shoulder volumes.",
-        "usage": "Factual architectural visual inspection only; no photographs copied into model."
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "Sparse warm windows and individually modeled glazing or crown trim; four mode palettes.",
       "supportedModes": [
@@ -103,6 +79,33 @@
     "modelAssumptions": [
       "Curved segments based on verified photographs, exact radii and terrace boundaries not surveyed.",
       "Source heights are exact inputs; individual facade bay widths, construction details and floor divisions reconstructed as approximations. Photos for factual reference only."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "File:San Francisco Marriott Marquis 2021.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_Marriott_Marquis_2021.jpg",
+        "artistHtml": "Dead.rabbit",
+        "date": "2021-04-02",
+        "license": "CC BY-SA 4.0",
+        "discoveryMode": "visualReview",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/San_Francisco_Marriott_Marquis_2021.jpg/500px-San_Francisco_Marriott_Marquis_2021.jpg",
+        "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+        "observation": "Pyramid of stepped beige wings and tall sculpted center, glazed half-rounded jukebox crown and vertical stone stripes.",
+        "usage": "Factual architectural visual inspection only; no photographs copied into model."
+      },
+      {
+        "title": "File:2017 Marriott Marquis San Francisco from Market Street top.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2017_Marriott_Marquis_San_Francisco_from_Market_Street_top.jpg",
+        "artistHtml": "Beyond My Ken",
+        "date": "2017-04-22",
+        "license": "CC BY-SA 4.0",
+        "discoveryMode": "visualReview",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2017_Marriott_Marquis_San_Francisco_from_Market_Street_top.jpg/500px-2017_Marriott_Marquis_San_Francisco_from_Market_Street_top.jpg",
+        "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+        "observation": "Upward view of the unmistakable curved gridded glass barrel crown and smaller rounded shoulder volumes.",
+        "usage": "Factual architectural visual inspection only; no photographs copied into model."
+      }
     ]
   },
   "modelArtifact": {
@@ -130,6 +133,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

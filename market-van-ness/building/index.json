@@ -4,16 +4,25 @@
   "adcode": "06075",
   "name": "旧金山市 · 市场街与范尼斯大道",
   "nameEn": "San Francisco · Market and Van Ness",
-  "updatedAt": "2026-12-31T16:10:48Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 5,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 5,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 5,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 70
   },
   "landmarks": [
     {
       "buildingId": "06075-fifteen-fifty",
       "slug": "fifteen-fifty",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "使命街1550号",
       "nameEn": "Fifteen Fifty",
       "lon": -122.41824887611817,
@@ -35,7 +44,8 @@
     {
       "buildingId": "06075-100-van-ness",
       "slug": "100-van-ness",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "范尼斯大道100号",
       "nameEn": "100 Van Ness Avenue",
       "lon": -122.41919811140671,
@@ -57,7 +67,8 @@
     {
       "buildingId": "06075-nema-north-tower",
       "slug": "nema-north-tower",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "NEMA 北塔",
       "nameEn": "NEMA North Tower",
       "lon": -122.41749541344889,
@@ -79,7 +90,8 @@
     {
       "buildingId": "06075-fox-plaza",
       "slug": "fox-plaza",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "福克斯广场大厦",
       "nameEn": "Fox Plaza",
       "lon": -122.41767642052123,
@@ -101,7 +113,8 @@
     {
       "buildingId": "06075-1455-market-street",
       "slug": "1455-market-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "市场街1455号",
       "nameEn": "1455 Market Street",
       "lon": -122.41752254344404,

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-one-front-street",
   "slug": "one-front-street",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "前街 1 号",
@@ -34,21 +35,7 @@
       "https://www.skyscrapercenter.com/building/shaklee-terrace-building/3125",
       "https://www.openstreetmap.org/way/148710877"
     ],
-    "photoReferences": [
-      {
-        "page": "https://commons.wikimedia.org/wiki/File:Shaklee_Terraces.jpg",
-        "credit": "Eric Hunt",
-        "license": "CC BY-SA 4.0",
-        "heightAGLM": null,
-        "use": "Visual reference only. No photos redistributed."
-      },
-      {
-        "page": "https://images.skyscrapercenter.com/building/nathaniel-lindsey_4727.jpg",
-        "credit": "CVU / The Skyscraper Center",
-        "heightAGLM": null,
-        "use": "Visual study only. No reuse of imagery."
-      }
-    ],
+    "photoReferences": [],
     "heightCrossCheck": {
       "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "credit": "USGS 3DEP, public domain. San Francisco B23, EPT levels 2–5.",
@@ -72,6 +59,22 @@
     "modelAssumptions": [
       "The serrated outline comes from the footprint. The curved corner radii and the five roof steps are fitted to the photograph and LiDAR profile.",
       "Recess depth, unseen elevations, ground-level fixtures, services and exact bay counts are approximations. The frame system is not modelled internally."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Shaklee_Terraces.jpg",
+        "credit": "Eric Hunt",
+        "license": "CC BY-SA 4.0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      },
+      {
+        "page": "https://images.skyscrapercenter.com/building/nathaniel-lindsey_4727.jpg",
+        "credit": "CVU / The Skyscraper Center",
+        "heightAGLM": null,
+        "use": "Visual study only. No reuse of imagery."
+      }
     ]
   },
   "modelArtifact": {

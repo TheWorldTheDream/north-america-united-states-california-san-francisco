@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-russ-building",
   "slug": "russ-building",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
   "adcode": "06075",
   "name": "拉斯大厦",
@@ -51,20 +52,7 @@
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "https://commons.wikimedia.org/wiki/File:Russ_Building_San_Francisco_May_2014.jpg"
     ],
-    "photoReferences": [
-      {
-        "title": "File:Russ Building San Francisco May 2014.jpg",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Russ_Building_San_Francisco_May_2014.jpg",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Russ_Building_San_Francisco_May_2014.jpg/250px-Russ_Building_San_Francisco_May_2014.jpg",
-        "artistHtml": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Grizzlehizzle&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Grizzlehizzle (page does not exist)\">grizzlehizzle</a>",
-        "license": "CC BY-SA 3.0",
-        "date": "2014-05-14 15:19:57",
-        "observation": "Neo-Gothic tan tower, Gothic upper crown, deep lancet-like window bands and stepped U-shaped lower west wings; actual OSM tier polygons record 16, 22, 24, 27 and 32 storeys and highest crown.",
-        "usage": "Visual reference only; no pixels embedded in GLB.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Elevated urban photograph shows upper roof/crown; precise location, camera height and AGL unavailable."
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
       "supportedModes": [
@@ -846,6 +834,21 @@
       "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
       "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
       "Source component geometry supplies multiple 16/22/24/27/32-storey wings and 132.6m crown. Model uses layer union to retain stepped silhouette."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "File:Russ Building San Francisco May 2014.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Russ_Building_San_Francisco_May_2014.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Russ_Building_San_Francisco_May_2014.jpg/250px-Russ_Building_San_Francisco_May_2014.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Grizzlehizzle&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Grizzlehizzle (page does not exist)\">grizzlehizzle</a>",
+        "license": "CC BY-SA 3.0",
+        "date": "2014-05-14 15:19:57",
+        "observation": "Neo-Gothic tan tower, Gothic upper crown, deep lancet-like window bands and stepped U-shaped lower west wings; actual OSM tier polygons record 16, 22, 24, 27 and 32 storeys and highest crown.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Elevated urban photograph shows upper roof/crown; precise location, camera height and AGL unavailable."
+      }
     ]
   },
   "modelArtifact": {

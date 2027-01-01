@@ -4,16 +4,25 @@
   "adcode": "06075",
   "name": "美国旧金山市（俄罗斯山 · 九曲花街）",
   "nameEn": "San Francisco — Russian Hill / Lombard Street",
-  "updatedAt": "2026-12-31T16:10:48Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 5,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 5,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 5,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 67
   },
   "landmarks": [
     {
       "buildingId": "06075-1040-lombard",
       "slug": "1040-lombard",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "1040号 玻璃花房住宅",
       "nameEn": "1040 Lombard Street",
       "lon": -122.41869936329766,
@@ -35,7 +44,8 @@
     {
       "buildingId": "06075-1033-1037-lombard",
       "slug": "1033-1037-lombard",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "1033–1037号 Anchorage Place",
       "nameEn": "1033–1037 Lombard Street / Anchorage Place",
       "lon": -122.41859566034462,
@@ -57,7 +67,8 @@
     {
       "buildingId": "06075-1025-lombard",
       "slug": "1025-lombard",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "1025号 约翰·博尔斯住宅",
       "nameEn": "1025 Lombard Street",
       "lon": -122.41844834222701,
@@ -79,7 +90,8 @@
     {
       "buildingId": "06075-1001-1011-lombard",
       "slug": "1001-1011-lombard",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "1001–1011号 路口住宅",
       "nameEn": "1001–1011 Lombard Street",
       "lon": -122.41812106743248,
@@ -101,7 +113,8 @@
     {
       "buildingId": "06075-lombard-crooked-street",
       "slug": "lombard-crooked-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "九曲花街 · 公共花坛及阶梯",
       "nameEn": "Lombard Street Garden and Stairs",
       "lon": -122.418818,

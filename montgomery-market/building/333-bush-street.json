@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-333-bush-street",
   "slug": "333-bush-street",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
   "adcode": "06075",
   "name": "布什街333号",
@@ -51,20 +52,7 @@
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "https://commons.wikimedia.org/wiki/File:333_Bush_Street_from_California_and_Grant.jpg"
     ],
-    "photoReferences": [
-      {
-        "title": "File:333 Bush Street from California and Grant.jpg",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:333_Bush_Street_from_California_and_Grant.jpg",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/333_Bush_Street_from_California_and_Grant.jpg/250px-333_Bush_Street_from_California_and_Grant.jpg",
-        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
-        "license": "CC BY-SA 4.0",
-        "date": "2021-04-11 19:04:36",
-        "observation": "Warm pale beige articulated stone grid with major center and side bays, distinct repeated stepbacks forming a sculpted tower crown. OSM contains dozens of individually height-tagged projections.",
-        "usage": "Visual reference only; no pixels embedded in GLB.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
       "supportedModes": [
@@ -1794,6 +1782,21 @@
       "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
       "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting.",
       "Dozens of mapped component heights define actual stepped shoulders and projecting top tiers; source geometric union used."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "File:333 Bush Street from California and Grant.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:333_Bush_Street_from_California_and_Grant.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/333_Bush_Street_from_California_and_Grant.jpg/250px-333_Bush_Street_from_California_and_Grant.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Dead.rabbit\" title=\"User:Dead.rabbit\">Dead.rabbit</a>",
+        "license": "CC BY-SA 4.0",
+        "date": "2021-04-11 19:04:36",
+        "observation": "Warm pale beige articulated stone grid with major center and side bays, distinct repeated stepbacks forming a sculpted tower crown. OSM contains dozens of individually height-tagged projections.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
     ]
   },
   "modelArtifact": {

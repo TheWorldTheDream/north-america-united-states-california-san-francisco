@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-333-market-street",
   "slug": "333-market-street",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "市场街 333 号",
@@ -34,22 +35,7 @@
       "https://www.skyscrapercenter.com/building/333-market-building/12691",
       "https://www.openstreetmap.org/way/288505729"
     ],
-    "photoReferences": [
-      {
-        "page": "https://commons.wikimedia.org/wiki/File:333_Market_Street_2021.jpg",
-        "credit": "Dead.rabbit",
-        "license": "CC BY-SA 4.0",
-        "heightAGLM": null,
-        "use": "Visual reference only. No photos redistributed."
-      },
-      {
-        "page": "https://commons.wikimedia.org/wiki/File:333_Market_Street.JPG",
-        "credit": "Minesweeper",
-        "license": "CC BY-SA 3.0",
-        "heightAGLM": null,
-        "use": "Visual reference only. No photos redistributed."
-      }
-    ],
+    "photoReferences": [],
     "heightCrossCheck": {
       "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "credit": "USGS 3DEP, public domain. San Francisco B23, EPT levels 2–5.",
@@ -73,6 +59,23 @@
     "modelAssumptions": [
       "OSM traces the corner returns and the four-sided rhythm of 10 and 8 bays. Small trim sections follow the street photos.",
       "Recess depth, unseen elevations, ground-level fixtures, services and exact bay counts are approximations. The frame system is not modelled internally."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:333_Market_Street_2021.jpg",
+        "credit": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:333_Market_Street.JPG",
+        "credit": "Minesweeper",
+        "license": "CC BY-SA 3.0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      }
     ]
   },
   "modelArtifact": {

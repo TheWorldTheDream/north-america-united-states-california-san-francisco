@@ -117,7 +117,11 @@
       "roads": 44,
       "buildingsLow": 1420,
       "buildingsMid": 92941
-    }
+    },
+    "recentPhotoVerifiedLandmarksCount": 0,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "legacyPhotoAuditPendingCount": 2,
+    "proceduralLandmarksCount": 0
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant; ODbL-1.0 §4.3 Produced Work)",
   "attribution": [

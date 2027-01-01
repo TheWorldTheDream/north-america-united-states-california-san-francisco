@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-135-main-street",
   "slug": "135-main-street",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "主街 135 号",
@@ -34,21 +35,7 @@
       "https://www.skyscrapercenter.com/building/135-main-street/17643",
       "https://www.openstreetmap.org/way/192026935"
     ],
-    "photoReferences": [
-      {
-        "page": "https://commons.wikimedia.org/wiki/File:135_Main_Street,_San_Francisco_(2026).jpg",
-        "credit": "Aquintero82",
-        "license": "CC0",
-        "heightAGLM": null,
-        "use": "Visual reference only. No photos redistributed."
-      },
-      {
-        "page": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79152_500x650.jpg",
-        "credit": "CVU / The Skyscraper Center",
-        "heightAGLM": null,
-        "use": "Visual study only. No reuse of imagery."
-      }
-    ],
+    "photoReferences": [],
     "heightCrossCheck": {
       "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "credit": "USGS 3DEP, public domain. San Francisco B23, EPT levels 2–5.",
@@ -72,6 +59,22 @@
     "modelAssumptions": [
       "The 2026 street photograph records the front. The upper enclosure and unseen sides are estimates from the distant CVU view and LiDAR roof returns.",
       "Recess depth, unseen elevations, ground-level fixtures, services and exact bay counts are approximations. The frame system is not modelled internally."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:135_Main_Street,_San_Francisco_(2026).jpg",
+        "credit": "Aquintero82",
+        "license": "CC0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      },
+      {
+        "page": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/79152_500x650.jpg",
+        "credit": "CVU / The Skyscraper Center",
+        "heightAGLM": null,
+        "use": "Visual study only. No reuse of imagery."
+      }
     ]
   },
   "modelArtifact": {

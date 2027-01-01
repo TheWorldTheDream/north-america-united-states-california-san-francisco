@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-450-sutter-street",
   "slug": "450-sutter-street",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/union-square",
   "adcode": "06075",
   "name": "萨特街450号医疗大楼",
@@ -37,38 +38,7 @@
       "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/09001118_text",
       "https://www.openstreetmap.org/way/32946778"
     ],
-    "photoReferences": [
-      {
-        "author": "BrokenSphere",
-        "license": "CC BY 3.0",
-        "url": "https://commons.wikimedia.org/wiki/File:450_Sutter_St._front_1.JPG",
-        "use": "Visual reference only. No pixels distributed. Camera height unknown."
-      },
-      {
-        "author": "The wub",
-        "license": "CC BY-SA 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File:450_Sutter_Street,_San_Francisco_2023-07-20_(1).jpg",
-        "use": "Visual reference only. No pixels distributed. Camera height unknown."
-      },
-      {
-        "author": "Dead.rabbit",
-        "license": "CC BY-SA 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File:450_Sutter_Street.jpg",
-        "use": "Visual reference only. No pixels distributed. Camera height unknown."
-      },
-      {
-        "author": "BriefEdits",
-        "license": "CC BY-SA 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File:450_Sutter_Street,_architectural_detail,_San_Francisco_(April_2023).jpg",
-        "use": "Visual reference only. No pixels distributed. Camera height unknown."
-      },
-      {
-        "title": "San Francisco Area Art Deco & Streamline Moderne Buildings | RoadsideArchitecture.com",
-        "url": "https://www.roadarch.com/deco/casf4.html",
-        "image": "https://www.roadarch.com/22/4/4503.jpg",
-        "use": "Visual reference only. No pixels distributed. Camera height unknown."
-      }
-    ],
+    "photoReferences": [],
     "heightCrossCheck": {
       "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "credit": "USGS 3DEP, public domain. San Francisco B23.",
@@ -99,6 +69,39 @@
     "modelAssumptions": [
       "CVU 26 storeys versus 29 in OSM. South entrance grade controls the base on a steep lot. Geometric relief simplifies the original Mayan motifs. Two seven-level garage wings follow mapped parts.",
       "Bay counts, relief depths, inaccessible roofs and mechanical details estimated."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "author": "BrokenSphere",
+        "license": "CC BY 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:450_Sutter_St._front_1.JPG",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "author": "The wub",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:450_Sutter_Street,_San_Francisco_2023-07-20_(1).jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:450_Sutter_Street.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "author": "BriefEdits",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:450_Sutter_Street,_architectural_detail,_San_Francisco_(April_2023).jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "San Francisco Area Art Deco & Streamline Moderne Buildings | RoadsideArchitecture.com",
+        "url": "https://www.roadarch.com/deco/casf4.html",
+        "image": "https://www.roadarch.com/22/4/4503.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      }
     ]
   },
   "modelArtifact": {
@@ -129,6 +132,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:12:25Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

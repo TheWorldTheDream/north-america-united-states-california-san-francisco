@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-two-embarcadero-center",
   "slug": "two-embarcadero-center",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/ferry-building",
   "adcode": "06075",
   "name": "内河码头中心二号楼",
@@ -58,7 +59,10 @@
         "architectural_luminaire"
       ]
     },
-    "photoReferences": [
+    "photoReferences": [],
+    "tallBuildingRank": 51,
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "license": "Reference-only; photographer rights retained, no texture or image redistribution",
         "observation": "外部白灰色竖向细柱和深色窗槽，31层中段连续方格，端部台阶形退台。",
@@ -85,8 +89,7 @@
         "url": "https://commons.wikimedia.org/wiki/File:Ferry_Building_and_The_Embarcadero_from_the_Bay_Bridge,_August_2021.jpg",
         "author": "Pi.1415926535"
       }
-    ],
-    "tallBuildingRank": 51
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/two-embarcadero-center.glb",
@@ -112,6 +115,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

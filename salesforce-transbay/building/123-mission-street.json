@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-123-mission-street",
   "slug": "123-mission-street",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "米慎街 123 号",
@@ -34,29 +35,7 @@
       "https://www.skyscrapercenter.com/building/123-mission-building/12812",
       "https://www.openstreetmap.org/way/192026933"
     ],
-    "photoReferences": [
-      {
-        "page": "https://commons.wikimedia.org/wiki/File:123_Mission_Street_corner.jpg",
-        "credit": "Dead.rabbit",
-        "license": "CC BY-SA 4.0",
-        "heightAGLM": null,
-        "use": "Visual reference only. No photos redistributed."
-      },
-      {
-        "page": "https://commons.wikimedia.org/wiki/File:123_Mission_Street_from_Main_Street.jpg",
-        "credit": "Dead.rabbit",
-        "license": "CC BY-SA 4.0",
-        "heightAGLM": null,
-        "use": "Visual reference only. No photos redistributed."
-      },
-      {
-        "page": "https://commons.wikimedia.org/wiki/File:123_Mission_Street,_San_Francisco_2023-07-18.jpg",
-        "credit": "The wub",
-        "license": "CC BY-SA 4.0",
-        "heightAGLM": null,
-        "use": "Visual reference only. No photos redistributed."
-      }
-    ],
+    "photoReferences": [],
     "heightCrossCheck": {
       "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "credit": "USGS 3DEP, public domain. San Francisco B23, EPT levels 2–5.",
@@ -80,6 +59,30 @@
     "modelAssumptions": [
       "Side return and back service core use the additional width mapped on the east. Portal and rooftop proportions are estimated.",
       "Recess depth, unseen elevations, ground-level fixtures, services and exact bay counts are approximations. The frame system is not modelled internally."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:123_Mission_Street_corner.jpg",
+        "credit": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:123_Mission_Street_from_Main_Street.jpg",
+        "credit": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:123_Mission_Street,_San_Francisco_2023-07-18.jpg",
+        "credit": "The wub",
+        "license": "CC BY-SA 4.0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      }
     ]
   },
   "modelArtifact": {

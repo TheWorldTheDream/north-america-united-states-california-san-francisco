@@ -4,16 +4,25 @@
   "adcode": "06075",
   "name": "旧金山市 · 林康山（斯皮尔街与比尔街）",
   "nameEn": "San Francisco, California — Rincon Hill",
-  "updatedAt": "2026-12-31T16:10:48Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 6,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 6,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 6,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 38
   },
   "landmarks": [
     {
       "buildingId": "06075-mira",
       "slug": "mira",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "米拉公寓",
       "nameEn": "MIRA",
       "lon": -122.39172313467458,
@@ -35,7 +44,8 @@
     {
       "buildingId": "06075-infinity-ii",
       "slug": "infinity-ii",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "无限公寓二号塔",
       "nameEn": "The Infinity II",
       "lon": -122.39064874917001,
@@ -57,7 +67,8 @@
     {
       "buildingId": "06075-lumina-i",
       "slug": "lumina-i",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "露米娜公寓一号塔",
       "nameEn": "LUMINA I",
       "lon": -122.39185476878679,
@@ -79,7 +90,8 @@
     {
       "buildingId": "06075-infinity-i",
       "slug": "infinity-i",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "无限公寓一号塔",
       "nameEn": "The Infinity I",
       "lon": -122.39139078839405,
@@ -101,7 +113,8 @@
     {
       "buildingId": "06075-lumina-ii",
       "slug": "lumina-ii",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "露米娜公寓二号塔",
       "nameEn": "LUMINA II",
       "lon": -122.39149907529665,
@@ -123,7 +136,8 @@
     {
       "buildingId": "06075-bridgeview",
       "slug": "bridgeview",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "桥景公寓",
       "nameEn": "Bridgeview",
       "lon": -122.39092706388824,

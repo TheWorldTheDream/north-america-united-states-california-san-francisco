@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-181-fremont",
   "slug": "181-fremont",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "弗里蒙特街181号",
@@ -42,7 +43,23 @@
       "https://www.openstreetmap.org/way/445566153",
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "nightLighting": {
+      "signature": "Original restrained window illumination and documented exterior crown, walkway and entrance luminaires.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ],
+      "emissiveMaterials": [
+        "mat_glass_clear_structural",
+        "mat_led_accent_secondary",
+        "architectural_luminaire"
+      ]
+    },
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "author": "Dead.rabbit",
         "license": "CC BY-SA 4.0",
@@ -79,21 +96,7 @@
         "cameraView": "2018-02-19 Twin Peaks 高位照片，实际相机AGL未公布。",
         "cameraHeightAGLM": null
       }
-    ],
-    "nightLighting": {
-      "signature": "Original restrained window illumination and documented exterior crown, walkway and entrance luminaires.",
-      "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ],
-      "emissiveMaterials": [
-        "mat_glass_clear_structural",
-        "mat_led_accent_secondary",
-        "architectural_luminaire"
-      ]
-    }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/181-fremont.glb",

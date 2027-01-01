@@ -13,3 +13,7 @@ TheWorld 的旧金山城市子仓，挂载目录为 `north-america/united-states
 城市背景建筑采用 glTF 标准归一化 RGBA8 顶点颜色编码来缩减分发体积，模型位置、法线、UV 和拓扑保持原精度。
 
 完整构建管线、共享材质与分发指南位于 [TheWorld 主仓](https://github.com/TheWorldTheDream/TheWorldTheDream.github.io)。数据与建筑资产来源、各自许可和 SHA-256 记录见相应区块清单及 `building/`。
+
+## 近期照片验收状态
+
+本次统一清查按实际拍摄日期距验收不超过两年的标准分级。历史照片来源和原有模型保留在建筑档案，近期日期证据待逐栋复审；当前通过近期照片验收的登记模型共 0 个。原模型几何与百米楼宇名录、历史照片记录见 `photo-audit.json`，登记数量与近期实景核验数量独立统计。

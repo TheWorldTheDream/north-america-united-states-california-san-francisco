@@ -4,16 +4,25 @@
   "adcode": "06075",
   "name": "旧金山 · 金门大桥南岸与普雷西迪奥",
   "nameEn": "San Francisco · Golden Gate South and Presidio",
-  "updatedAt": "2026-12-31T16:10:48Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 7,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 7,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 7,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 112
   },
   "landmarks": [
     {
       "buildingId": "06075-fort-point",
       "slug": "fort-point",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "波因特堡",
       "nameEn": "Fort Point National Historic Site",
       "lon": -122.47711171210187,
@@ -35,7 +44,8 @@
     {
       "buildingId": "06075-round-house-cafe",
       "slug": "round-house-cafe",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "圆屋咖啡馆",
       "nameEn": "Round House Cafe",
       "lon": -122.47567573760155,
@@ -57,7 +67,8 @@
     {
       "buildingId": "06075-golden-gate-welcome-center",
       "slug": "golden-gate-welcome-center",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "金门大桥游客中心",
       "nameEn": "Golden Gate Bridge Welcome Center",
       "lon": -122.47486449726092,
@@ -79,7 +90,8 @@
     {
       "buildingId": "06075-bridge-cafe",
       "slug": "bridge-cafe",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "桥边咖啡馆",
       "nameEn": "Bridge Cafe",
       "lon": -122.47520934882665,
@@ -101,7 +113,8 @@
     {
       "buildingId": "06075-golden-gate-administration",
       "slug": "golden-gate-administration",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "金门大桥管理大楼",
       "nameEn": "Toll Plaza Administration Building",
       "lon": -122.47603624724,
@@ -123,7 +136,8 @@
     {
       "buildingId": "06075-warming-hut",
       "slug": "warming-hut",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "暖屋咖啡书屋",
       "nameEn": "Warming Hut",
       "lon": -122.47071093215314,
@@ -145,7 +159,8 @@
     {
       "buildingId": "06075-golden-gate-bridge",
       "slug": "golden-gate-bridge",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "金门大桥",
       "nameEn": "Golden Gate Bridge",
       "lon": -122.47735822221554,

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-salesforce-west",
   "slug": "salesforce-west",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "Salesforce 西楼",
@@ -34,21 +35,7 @@
       "https://www.skyscrapercenter.com/building/50-fremont-center/2217",
       "https://www.openstreetmap.org/way/288716396"
     ],
-    "photoReferences": [
-      {
-        "page": "https://commons.wikimedia.org/wiki/File:Salesforce_West_2021.jpg",
-        "credit": "Dead.rabbit",
-        "license": "CC BY-SA 4.0",
-        "heightAGLM": null,
-        "use": "Visual reference only. No photos redistributed."
-      },
-      {
-        "page": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/1173_500x650.jpg",
-        "credit": "CVU / The Skyscraper Center",
-        "heightAGLM": null,
-        "use": "Visual study only. No reuse of imagery."
-      }
-    ],
+    "photoReferences": [],
     "heightCrossCheck": {
       "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "credit": "USGS 3DEP, public domain. San Francisco B23, EPT levels 2–5.",
@@ -72,6 +59,22 @@
     "modelAssumptions": [
       "Corner widths, louvre spacing and service-floor heights follow the street photograph. Lettering is omitted.",
       "Recess depth, unseen elevations, ground-level fixtures, services and exact bay counts are approximations. The frame system is not modelled internally."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:Salesforce_West_2021.jpg",
+        "credit": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      },
+      {
+        "page": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/1173_500x650.jpg",
+        "credit": "CVU / The Skyscraper Center",
+        "heightAGLM": null,
+        "use": "Visual study only. No reuse of imagery."
+      }
     ]
   },
   "modelArtifact": {

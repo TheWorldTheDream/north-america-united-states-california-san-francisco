@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-225-bush-street",
   "slug": "225-bush-street",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/montgomery-market",
   "adcode": "06075",
   "name": "布什街225号",
@@ -50,20 +51,7 @@
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "https://commons.wikimedia.org/wiki/File:Eastern_side_of_225_Bush_Street.jpg"
     ],
-    "photoReferences": [
-      {
-        "title": "File:Eastern side of 225 Bush Street.jpg",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Eastern_side_of_225_Bush_Street.jpg",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Eastern_side_of_225_Bush_Street.jpg/250px-Eastern_side_of_225_Bush_Street.jpg",
-        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Minesweeper\" title=\"User:Minesweeper\">Minesweeper</a>",
-        "license": "CC BY-SA 3.0",
-        "date": "2013-12-05 16:33:16",
-        "observation": "1920s broad masonry office tower, square punched windows and ornate projecting cornice with an upper classical colonnaded attic; actual broad source footprint.",
-        "usage": "Visual reference only; no pixels embedded in GLB.",
-        "discoveryMode": "visualReview",
-        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "Restrained occupied window and entrance light geometry; shared viewer presets.",
       "supportedModes": [
@@ -252,6 +240,21 @@
       "Source parent footprint and distinct components where available are retained; segment heights between mapped parts are interpolated from the source height and documented floors.",
       "Architectural maximum of the model is explicitly constrained by the independent published city tower inventory; mechanical roof and façade features are simplified. No protected imagery included.",
       "Night accents depict plausible office windows and warm entry lighting through the four shared viewer modes; no claim of scheduled real-world lighting."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "File:Eastern side of 225 Bush Street.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Eastern_side_of_225_Bush_Street.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Eastern_side_of_225_Bush_Street.jpg/250px-Eastern_side_of_225_Bush_Street.jpg",
+        "artistHtml": "<a href=\"//commons.wikimedia.org/wiki/User:Minesweeper\" title=\"User:Minesweeper\">Minesweeper</a>",
+        "license": "CC BY-SA 3.0",
+        "date": "2013-12-05 16:33:16",
+        "observation": "1920s broad masonry office tower, square punched windows and ornate projecting cornice with an upper classical colonnaded attic; actual broad source footprint.",
+        "usage": "Visual reference only; no pixels embedded in GLB.",
+        "discoveryMode": "visualReview",
+        "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
+      }
     ]
   },
   "modelArtifact": {

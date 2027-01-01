@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-140-new-montgomery",
   "slug": "140-new-montgomery",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/yerba-buena",
   "adcode": "06075",
   "name": "新蒙哥马利街140号·太平洋电话大楼",
@@ -54,32 +55,7 @@
       "https://commons.wikimedia.org/wiki/File:140_New_Montgomery_2021.jpg",
       "https://www.openstreetmap.org/way/80296766"
     ],
-    "photoReferences": [
-      {
-        "title": "File:140 New Montgomery from Salesforce Park.jpg",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:140_New_Montgomery_from_Salesforce_Park.jpg",
-        "artistHtml": "Dead.rabbit",
-        "date": "2021-04-04",
-        "license": "CC BY-SA 4.0",
-        "discoveryMode": "visualReview",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/140_New_Montgomery_from_Salesforce_Park.jpg/500px-140_New_Montgomery_from_Salesforce_Park.jpg",
-        "viewHeightEvidence": "Elevated rooftop-park viewpoint; precise camera altitude unavailable.",
-        "observation": "Elevated close view of pale Art Deco shaft, deep rows of narrow dark windows, top Gothic ornament, vertical setbacks and mast.",
-        "usage": "Factual architectural visual inspection only; no photographs copied into model."
-      },
-      {
-        "title": "File:140 New Montgomery 2021.jpg",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:140_New_Montgomery_2021.jpg",
-        "artistHtml": "Dead.rabbit",
-        "date": "2021-04-03",
-        "license": "CC BY-SA 4.0",
-        "discoveryMode": "visualReview",
-        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/140_New_Montgomery_2021.jpg/500px-140_New_Montgomery_2021.jpg",
-        "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
-        "observation": "Street view confirms carved pale terracotta, narrow windows and vertical piers, monumental entrance arch.",
-        "usage": "Factual architectural visual inspection only; no photographs copied into model."
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "Sparse warm windows and individually modeled glazing or crown trim; four mode palettes.",
       "supportedModes": [
@@ -105,6 +81,33 @@
     "modelAssumptions": [
       "Photo-proportioned historic upper setbacks, decorative finials and entrance details. No sculptures copied.",
       "Source heights are exact inputs; individual facade bay widths, construction details and floor divisions reconstructed as approximations. Photos for factual reference only."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "title": "File:140 New Montgomery from Salesforce Park.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:140_New_Montgomery_from_Salesforce_Park.jpg",
+        "artistHtml": "Dead.rabbit",
+        "date": "2021-04-04",
+        "license": "CC BY-SA 4.0",
+        "discoveryMode": "visualReview",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/140_New_Montgomery_from_Salesforce_Park.jpg/500px-140_New_Montgomery_from_Salesforce_Park.jpg",
+        "viewHeightEvidence": "Elevated rooftop-park viewpoint; precise camera altitude unavailable.",
+        "observation": "Elevated close view of pale Art Deco shaft, deep rows of narrow dark windows, top Gothic ornament, vertical setbacks and mast.",
+        "usage": "Factual architectural visual inspection only; no photographs copied into model."
+      },
+      {
+        "title": "File:140 New Montgomery 2021.jpg",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:140_New_Montgomery_2021.jpg",
+        "artistHtml": "Dead.rabbit",
+        "date": "2021-04-03",
+        "license": "CC BY-SA 4.0",
+        "discoveryMode": "visualReview",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/140_New_Montgomery_2021.jpg/500px-140_New_Montgomery_2021.jpg",
+        "viewHeightEvidence": "Ground-level photograph; exact AGL unknown.",
+        "observation": "Street view confirms carved pale terracotta, narrow windows and vertical piers, monumental entrance arch.",
+        "usage": "Factual architectural visual inspection only; no photographs copied into model."
+      }
     ]
   },
   "modelArtifact": {
@@ -133,6 +136,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

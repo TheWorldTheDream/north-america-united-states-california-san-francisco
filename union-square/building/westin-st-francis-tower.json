@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-westin-st-francis-tower",
   "slug": "westin-st-francis-tower",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/union-square",
   "adcode": "06075",
   "name": "圣弗朗西斯威斯汀酒店塔楼",
@@ -36,26 +37,7 @@
       "https://en.wikipedia.org/wiki/Westin_St._Francis",
       "https://www.openstreetmap.org/way/435582543"
     ],
-    "photoReferences": [
-      {
-        "author": "Dietmar Rabich",
-        "license": "CC BY-SA 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_The_Westin_St._Francis_--_2022_--_2912.jpg",
-        "use": "Visual reference only. No pixels distributed. Camera height unknown."
-      },
-      {
-        "author": "prayitno",
-        "license": "CC BY 2.0",
-        "url": "https://commons.wikimedia.org/wiki/File:The_Westin_St._Francis_Hotel_San_Francisco.jpg",
-        "use": "Visual reference only. No pixels distributed. Camera height unknown."
-      },
-      {
-        "title": "The Westin St. Francis San Francisco on Union Square | Wota Luxe | Club Wota",
-        "url": "https://wota.co/ja/hotel/detail/the-westin-st-francis-san-francisco-on-union-square/san-francisco-us",
-        "image": "https://travelport.leonardocontentcloud.com/imageRepo/6/0/101/52/664/sfouw-exterior-1716-hor-clsc_S.jpg",
-        "use": "Visual reference only. No pixels distributed. Camera height unknown."
-      }
-    ],
+    "photoReferences": [],
     "heightCrossCheck": {
       "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "credit": "USGS 3DEP, public domain. San Francisco B23.",
@@ -86,6 +68,27 @@
     "modelAssumptions": [
       "OSM parent height 60 m refers to the old hotel. The 32-storey western part rises above it. Upper lidar outliers are excluded from height selection.",
       "Bay counts, relief depths, inaccessible roofs and mechanical details estimated."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_The_Westin_St._Francis_--_2022_--_2912.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "author": "prayitno",
+        "license": "CC BY 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Westin_St._Francis_Hotel_San_Francisco.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      },
+      {
+        "title": "The Westin St. Francis San Francisco on Union Square | Wota Luxe | Club Wota",
+        "url": "https://wota.co/ja/hotel/detail/the-westin-st-francis-san-francisco-on-union-square/san-francisco-us",
+        "image": "https://travelport.leonardocontentcloud.com/imageRepo/6/0/101/52/664/sfouw-exterior-1716-hor-clsc_S.jpg",
+        "use": "Visual reference only. No pixels distributed. Camera height unknown."
+      }
     ]
   },
   "modelArtifact": {
@@ -119,6 +122,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:12:25Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

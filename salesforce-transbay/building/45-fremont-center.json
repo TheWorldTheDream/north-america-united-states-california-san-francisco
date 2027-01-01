@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-45-fremont-center",
   "slug": "45-fremont-center",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "弗里蒙特街 45 号",
@@ -34,22 +35,7 @@
       "https://www.skyscrapercenter.com/building/45-fremont-center/12690",
       "https://www.openstreetmap.org/way/32946535"
     ],
-    "photoReferences": [
-      {
-        "page": "https://commons.wikimedia.org/wiki/File:45_Fremont_Center,_San_Francisco.jpg",
-        "credit": "Minesweeper",
-        "license": "CC0",
-        "heightAGLM": null,
-        "use": "Visual reference only. No photos redistributed."
-      },
-      {
-        "page": "https://commons.wikimedia.org/wiki/File:45_Fremont_Center.jpg",
-        "credit": "Dead.rabbit",
-        "license": "CC BY-SA 4.0",
-        "heightAGLM": null,
-        "use": "Visual reference only. No photos redistributed."
-      }
-    ],
+    "photoReferences": [],
     "heightCrossCheck": {
       "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "credit": "USGS 3DEP, public domain. San Francisco B23, EPT levels 2–5.",
@@ -73,6 +59,23 @@
     "modelAssumptions": [
       "Two wider spandrels represent the mechanical band. The service block is scaled to the 136 and 145 metre LiDAR bands.",
       "Recess depth, unseen elevations, ground-level fixtures, services and exact bay counts are approximations. The frame system is not modelled internally."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:45_Fremont_Center,_San_Francisco.jpg",
+        "credit": "Minesweeper",
+        "license": "CC0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      },
+      {
+        "page": "https://commons.wikimedia.org/wiki/File:45_Fremont_Center.jpg",
+        "credit": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "heightAGLM": null,
+        "use": "Visual reference only. No photos redistributed."
+      }
     ]
   },
   "modelArtifact": {

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-infinity-ii",
   "slug": "infinity-ii",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/rincon-hill",
   "adcode": "06075",
   "name": "无限公寓二号塔",
@@ -57,48 +58,7 @@
       "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/30898_500x650.jpg",
       "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/38631_500x650.jpg"
     ],
-    "photoReferences": [
-      {
-        "source": "https://commons.wikimedia.org/wiki/File:Infinity_Towers_San_Francisco.jpg",
-        "author": "Dead.rabbit",
-        "license": "CC BY-SA 4.0",
-        "date": "2022-01-22",
-        "observation": "两座绿蓝色四瓣塔楼围绕较低的玻璃公寓翼楼，转角有连续的银色阳台板。",
-        "viewpoint": "street",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
-      },
-      {
-        "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/30898_500x650.jpg",
-        "author": "Nathaniel Lindsey",
-        "license": "Copyright retained. Visual reference only.",
-        "date": "Undated, inspected 2026-12-31",
-        "observation": "高塔街角的竖直玻璃接缝、暗色层间带和两条外露转角阳台柱列。",
-        "viewpoint": "street",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
-      },
-      {
-        "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/38631_500x650.jpg",
-        "author": "Joern Blohm / Heller Manus Architects",
-        "license": "Copyright retained. Visual reference only.",
-        "date": "Undated, inspected 2026-12-31",
-        "observation": "从高处可见两座塔楼高差、浅色圆形设备屏、竖向浅色板边和深绿色连续带窗。",
-        "viewpoint": "elevatedOblique",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
-      },
-      {
-        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.3927,37.7862,-122.3899,37.7907&bboxSR=4326&imageSR=4326&size=820,1667&format=jpg&adjustAspectRatio=false&f=image",
-        "author": "USDA NAIP / USGS The National Map",
-        "license": "US Government public domain",
-        "date": "Retrieved 2026-12-31",
-        "observation": "正射影像可见米拉的矩形屋面和西侧低翼、两座四瓣塔顶及圆形内屏、两座屋面方向相互垂直的弧形塔楼，以及桥景公寓沿坡收分的屋顶。",
-        "viewpoint": "orthorectifiedAerial",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
-      }
-    ],
+    "photoReferences": [],
     "visualReferences": [
       {
         "source": "https://commons.wikimedia.org/wiki/File:Infinity_Towers_San_Francisco.jpg",
@@ -141,7 +101,50 @@
         "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
       }
     ],
-    "modelingNotes": "采用东塔独立轮廓 421816061，按 41 层布置。入口沿外侧布置，塔楼间独立低翼保留为背景建筑。 窗扇划分、隐蔽侧立面、栏杆截面和设备尺寸为参照照片与点云推估。仅使用原创几何和共享材质，未使用照片贴图。"
+    "modelingNotes": "采用东塔独立轮廓 421816061，按 41 层布置。入口沿外侧布置，塔楼间独立低翼保留为背景建筑。 窗扇划分、隐蔽侧立面、栏杆截面和设备尺寸为参照照片与点云推估。仅使用原创几何和共享材质，未使用照片贴图。",
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:Infinity_Towers_San_Francisco.jpg",
+        "author": "Dead.rabbit",
+        "license": "CC BY-SA 4.0",
+        "date": "2022-01-22",
+        "observation": "两座绿蓝色四瓣塔楼围绕较低的玻璃公寓翼楼，转角有连续的银色阳台板。",
+        "viewpoint": "street",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+      },
+      {
+        "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/30898_500x650.jpg",
+        "author": "Nathaniel Lindsey",
+        "license": "Copyright retained. Visual reference only.",
+        "date": "Undated, inspected 2026-12-31",
+        "observation": "高塔街角的竖直玻璃接缝、暗色层间带和两条外露转角阳台柱列。",
+        "viewpoint": "street",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+      },
+      {
+        "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/38631_500x650.jpg",
+        "author": "Joern Blohm / Heller Manus Architects",
+        "license": "Copyright retained. Visual reference only.",
+        "date": "Undated, inspected 2026-12-31",
+        "observation": "从高处可见两座塔楼高差、浅色圆形设备屏、竖向浅色板边和深绿色连续带窗。",
+        "viewpoint": "elevatedOblique",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.3927,37.7862,-122.3899,37.7907&bboxSR=4326&imageSR=4326&size=820,1667&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA NAIP / USGS The National Map",
+        "license": "US Government public domain",
+        "date": "Retrieved 2026-12-31",
+        "observation": "正射影像可见米拉的矩形屋面和西侧低翼、两座四瓣塔顶及圆形内屏、两座屋面方向相互垂直的弧形塔楼，以及桥景公寓沿坡收分的屋顶。",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
+      }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/infinity-ii.glb",
@@ -171,6 +174,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

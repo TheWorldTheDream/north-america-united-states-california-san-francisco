@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-curran-theatre",
   "slug": "curran-theatre",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/union-square",
   "adcode": "06075",
   "name": "柯伦剧院",
@@ -41,48 +42,7 @@
       "https://commons.wikimedia.org/wiki/File:San_Francisco_Curran_Theatre_1.jpg",
       "https://commons.wikimedia.org/wiki/File:San_Francisco_Curran_Theatre_night.jpg"
     ],
-    "photoReferences": [
-      {
-        "source": "https://commons.wikimedia.org/wiki/File:2017_Curran_Theatre_445_Geary_Street.jpg",
-        "author": "Beyond My Ken",
-        "license": "CC BY-SA 4.0",
-        "date": "2017-04-22",
-        "viewpoint": "streetLevel",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
-        "observation": "2017近景真实暖黄砖饰、通高三拱窗、线脚与铜灰高檐顶，竖向CURRAN字牌。"
-      },
-      {
-        "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Curran_Theatre_1.jpg",
-        "author": "Photo: Andreas Praefcke",
-        "license": "CC BY 3.0",
-        "date": "2008-10",
-        "viewpoint": "streetLevel",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
-        "observation": "确认三连拱开窗、深色悬挑矩形雨棚和屋檐端部装饰。"
-      },
-      {
-        "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Curran_Theatre_night.jpg",
-        "author": "Photo: Andreas Praefcke",
-        "license": "CC BY 3.0",
-        "date": "2008-10",
-        "viewpoint": "streetLevel",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
-        "observation": "夜间实拍记录红白竖招牌、入口暖白点灯与立面上照。"
-      },
-      {
-        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
-        "author": "USDA Farm Service Agency / USGS The National Map",
-        "license": "Public Domain (US Government)",
-        "date": "accessed 2027-01-01",
-        "viewpoint": "orthorectifiedAerial",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "正射图未公布本次航空摄影相机高度。",
-        "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
-      }
-    ],
+    "photoReferences": [],
     "visualReferences": [
       {
         "source": "https://commons.wikimedia.org/wiki/File:2017_Curran_Theatre_445_Geary_Street.jpg",
@@ -134,7 +94,50 @@
         "cyber_pulse"
       ]
     },
-    "modelingNotes": "原始照片仅作事实视觉核查；几何与材质独立制作。未测的背立面细节、屋面设备、室内和灯光为近似。真实完整OSM轮廓，基底裙边伸入最低实际地面2.55m。"
+    "modelingNotes": "原始照片仅作事实视觉核查；几何与材质独立制作。未测的背立面细节、屋面设备、室内和灯光为近似。真实完整OSM轮廓，基底裙边伸入最低实际地面2.55m。",
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Curran_Theatre_445_Geary_Street.jpg",
+        "author": "Beyond My Ken",
+        "license": "CC BY-SA 4.0",
+        "date": "2017-04-22",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2017近景真实暖黄砖饰、通高三拱窗、线脚与铜灰高檐顶，竖向CURRAN字牌。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Curran_Theatre_1.jpg",
+        "author": "Photo: Andreas Praefcke",
+        "license": "CC BY 3.0",
+        "date": "2008-10",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "确认三连拱开窗、深色悬挑矩形雨棚和屋檐端部装饰。"
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_Curran_Theatre_night.jpg",
+        "author": "Photo: Andreas Praefcke",
+        "license": "CC BY 3.0",
+        "date": "2008-10",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "夜间实拍记录红白竖招牌、入口暖白点灯与立面上照。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2027-01-01",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射图未公布本次航空摄影相机高度。",
+        "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
+      }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/curran-theatre.glb",
@@ -165,6 +168,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:12:25Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-asian-art-museum",
   "slug": "asian-art-museum",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/civic-plaza",
   "adcode": "06075",
   "name": "旧金山亚洲艺术博物馆（旧中央图书馆）",
@@ -54,7 +55,39 @@
       "https://commons.wikimedia.org/wiki/File:2017_Asian_Art_Museum.jpg",
       "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "nightLighting": {
+      "signature": "Restrained neutral warm interior and entrance lighting; four viewer presets use independent accent geometry.",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "coordinateAudit": {
+      "osmUid": "way/24588037",
+      "pivotWGS84": [
+        -122.41604412408441,
+        37.78025326008589
+      ],
+      "baseAltM": 17.572,
+      "groundDatum": "NAVD88",
+      "centroidGroundM": 18.402,
+      "perimeterGroundM": {
+        "min": 15.264,
+        "max": 19.647
+      },
+      "method": "Median available USGS 1m bare-earth samples at actual mapped footprint perimeter; baked -9° street-grid orientation. Foundation extends 2.8 m below base."
+    },
+    "modelAssumptions": [
+      "Project photograph includes roof and equipment, design glazing pattern is approximation; source EXIF AGL estimate documented separately.",
+      "Facade openings and ornaments are independently modeled; photos are references only.",
+      "Centroid-in-box selection preserves full source outlines at geographical boundary.",
+      "Court floor and canopy estimated from the Christopher Michel 2020 aerial. The open court and east roof plant are explicitly modeled; approximate dimensions inferred from full OSM footprint and observed proportions."
+    ],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "File:Aerial view of Asian Art Museum,, Memorial Day 2020 (cropped).jpg",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Asian_Art_Museum%2C%2C_Memorial_Day_2020_(cropped).jpg",
@@ -97,36 +130,6 @@
         "viewHeightEvidence": "Aerial/elevated photograph, 2006-02-05; no camera altitude recorded.",
         "usage": "Reference-only visual inspection; no images included in GLBs."
       }
-    ],
-    "nightLighting": {
-      "signature": "Restrained neutral warm interior and entrance lighting; four viewer presets use independent accent geometry.",
-      "supportedModes": [
-        "daily",
-        "asian_games",
-        "golden_gala",
-        "cyber_pulse"
-      ]
-    },
-    "coordinateAudit": {
-      "osmUid": "way/24588037",
-      "pivotWGS84": [
-        -122.41604412408441,
-        37.78025326008589
-      ],
-      "baseAltM": 17.572,
-      "groundDatum": "NAVD88",
-      "centroidGroundM": 18.402,
-      "perimeterGroundM": {
-        "min": 15.264,
-        "max": 19.647
-      },
-      "method": "Median available USGS 1m bare-earth samples at actual mapped footprint perimeter; baked -9° street-grid orientation. Foundation extends 2.8 m below base."
-    },
-    "modelAssumptions": [
-      "Project photograph includes roof and equipment, design glazing pattern is approximation; source EXIF AGL estimate documented separately.",
-      "Facade openings and ornaments are independently modeled; photos are references only.",
-      "Centroid-in-box selection preserves full source outlines at geographical boundary.",
-      "Court floor and canopy estimated from the Christopher Michel 2020 aerial. The open court and east roof plant are explicitly modeled; approximate dimensions inferred from full OSM footprint and observed proportions."
     ]
   },
   "modelArtifact": {
@@ -155,6 +158,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:10:48Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

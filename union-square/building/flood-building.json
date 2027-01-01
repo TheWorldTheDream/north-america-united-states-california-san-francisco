@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-flood-building",
   "slug": "flood-building",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/union-square",
   "adcode": "06075",
   "name": "弗拉德大楼",
@@ -39,28 +40,7 @@
       "https://upload.wikimedia.org/wikipedia/commons/4/48/Cornell_University_Library_digitization_%28IA_cu31924004974246%29.pdf#page=53",
       "https://commons.wikimedia.org/wiki/File:San_Francisco_-_Flood_Building_from_Hallidie_Plaza.jpg"
     ],
-    "photoReferences": [
-      {
-        "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_-_Flood_Building_from_Hallidie_Plaza.jpg",
-        "author": "Joe Mabel",
-        "license": "CC BY-SA 3.0",
-        "date": "Taken on 7 August 2009",
-        "viewpoint": "streetLevel",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
-        "observation": "2009实拍南侧弧形街角、石柱、层间大檐口、凹槽窗、深色首层店面及顶部圆角。"
-      },
-      {
-        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
-        "author": "USDA Farm Service Agency / USGS The National Map",
-        "license": "Public Domain (US Government)",
-        "date": "accessed 2027-01-01",
-        "viewpoint": "orthorectifiedAerial",
-        "heightAboveGroundM": null,
-        "altitudeEvidence": "正射图未公布本次航空摄影相机高度。",
-        "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
-      }
-    ],
+    "photoReferences": [],
     "visualReferences": [
       {
         "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_-_Flood_Building_from_Hallidie_Plaza.jpg",
@@ -92,7 +72,30 @@
         "cyber_pulse"
       ]
     },
-    "modelingNotes": "原始照片仅作事实视觉核查；几何与材质独立制作。未测的背立面细节、屋面设备、室内和灯光为近似。真实完整OSM轮廓，基底裙边伸入最低实际地面2.55m。"
+    "modelingNotes": "原始照片仅作事实视觉核查；几何与材质独立制作。未测的背立面细节、屋面设备、室内和灯光为近似。真实完整OSM轮廓，基底裙边伸入最低实际地面2.55m。",
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_-_Flood_Building_from_Hallidie_Plaza.jpg",
+        "author": "Joe Mabel",
+        "license": "CC BY-SA 3.0",
+        "date": "Taken on 7 August 2009",
+        "viewpoint": "streetLevel",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "拍摄离地高度没有可核实测量值。",
+        "observation": "2009实拍南侧弧形街角、石柱、层间大檐口、凹槽窗、深色首层店面及顶部圆角。"
+      },
+      {
+        "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
+        "author": "USDA Farm Service Agency / USGS The National Map",
+        "license": "Public Domain (US Government)",
+        "date": "accessed 2027-01-01",
+        "viewpoint": "orthorectifiedAerial",
+        "heightAboveGroundM": null,
+        "altitudeEvidence": "正射图未公布本次航空摄影相机高度。",
+        "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
+      }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/flood-building.glb",
@@ -119,6 +122,6 @@
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "CC-BY-4.0",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T16:12:25Z"
+    "verifiedAt": "2026-12-31T16:54:51Z"
   }
 }

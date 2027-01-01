@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "06075-one-rincon-hill",
   "slug": "one-rincon-hill",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "north-america/united-states/california/san-francisco/salesforce-transbay",
   "adcode": "06075",
   "name": "林肯山一号南塔",
@@ -47,18 +48,7 @@
       "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
       "https://www.openstreetmap.org/way/944990390"
     ],
-    "photoReferences": [
-      {
-        "author": "Minesweeper",
-        "license": "CC BY-SA 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File:One_Rincon_Hill,_San_Francisco,_South_View,_2015.jpg",
-        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/One_Rincon_Hill,_San_Francisco,_South_View,_2015.jpg",
-        "date": "2015-08-23",
-        "observation": "2015 southern view, taller left-hand south tower identified against the visibly shorter north tower; crown cut-back, pale slab bands and narrow turquoise curtain wall.",
-        "cameraView": "Photo date 2015-08-23; coordinates -122.392139, 37.785778. Actual AGL unavailable.",
-        "cameraHeightAGLM": null
-      }
-    ],
+    "photoReferences": [],
     "nightLighting": {
       "signature": "Scenario-based selective window occupancy glow, warm entrance lighting. Actual lighting program unknown.",
       "supportedModes": [
@@ -71,7 +61,20 @@
         "mat_glass_clear_structural",
         "mat_led_accent_secondary"
       ]
-    }
+    },
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
+      {
+        "author": "Minesweeper",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:One_Rincon_Hill,_San_Francisco,_South_View,_2015.jpg",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/One_Rincon_Hill,_San_Francisco,_South_View,_2015.jpg",
+        "date": "2015-08-23",
+        "observation": "2015 southern view, taller left-hand south tower identified against the visibly shorter north tower; crown cut-back, pale slab bands and narrow turquoise curtain wall.",
+        "cameraView": "Photo date 2015-08-23; coordinates -122.392139, 37.785778. Actual AGL unavailable.",
+        "cameraHeightAGLM": null
+      }
+    ]
   },
   "modelArtifact": {
     "file": "landmarks/one-rincon-hill.glb",

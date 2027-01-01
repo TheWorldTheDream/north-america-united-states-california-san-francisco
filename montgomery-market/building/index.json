@@ -4,16 +4,25 @@
   "adcode": "06075",
   "name": "旧金山 · 蒙哥马利街与市场街金融区",
   "nameEn": "San Francisco · Montgomery–Market Financial District",
-  "updatedAt": "2026-12-31T16:54:51Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 17,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 17,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 17,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 195
   },
   "landmarks": [
     {
       "buildingId": "06075-575-market-street",
       "slug": "575-market-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "市场街575号（Market Center）",
       "nameEn": "575 Market Street",
       "lon": -122.4003788423307,
@@ -35,7 +44,8 @@
     {
       "buildingId": "06075-44-montgomery",
       "slug": "44-montgomery",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "蒙哥马利街44号",
       "nameEn": "44 Montgomery Street",
       "lon": -122.40183270376026,
@@ -57,7 +67,8 @@
     {
       "buildingId": "06075-one-sansome-street",
       "slug": "one-sansome-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "桑索姆街1号",
       "nameEn": "One Sansome Street",
       "lon": -122.4011425464332,
@@ -79,7 +90,8 @@
     {
       "buildingId": "06075-mckesson-plaza",
       "slug": "mckesson-plaza",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "麦克森广场",
       "nameEn": "McKesson Plaza",
       "lon": -122.40265974117139,
@@ -101,7 +113,8 @@
     {
       "buildingId": "06075-one-montgomery-tower",
       "slug": "one-montgomery-tower",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "蒙哥马利一号塔楼",
       "nameEn": "One Montgomery Tower",
       "lon": -122.40333696166377,
@@ -123,7 +136,8 @@
     {
       "buildingId": "06075-333-bush-street",
       "slug": "333-bush-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "布什街333号",
       "nameEn": "333 Bush Street",
       "lon": -122.40305471756058,
@@ -145,7 +159,8 @@
     {
       "buildingId": "06075-russ-building",
       "slug": "russ-building",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "拉斯大厦",
       "nameEn": "Russ Building",
       "lon": -122.40286242494768,
@@ -167,7 +182,8 @@
     {
       "buildingId": "06075-595-market-street",
       "slug": "595-market-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "市场街595号",
       "nameEn": "595 Market Street",
       "lon": -122.40079162938233,
@@ -189,7 +205,8 @@
     {
       "buildingId": "06075-101-montgomery",
       "slug": "101-montgomery",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "蒙哥马利街101号",
       "nameEn": "101 Montgomery",
       "lon": -122.40249046549494,
@@ -211,7 +228,8 @@
     {
       "buildingId": "06075-33-new-montgomery",
       "slug": "33-new-montgomery",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "新蒙哥马利街33号",
       "nameEn": "33 New Montgomery",
       "lon": -122.40147263125063,
@@ -233,7 +251,8 @@
     {
       "buildingId": "06075-shell-building",
       "slug": "shell-building",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "壳牌大厦",
       "nameEn": "Shell Building",
       "lon": -122.39998015105797,
@@ -255,7 +274,8 @@
     {
       "buildingId": "06075-88-kearny-street",
       "slug": "88-kearny-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "卡尼街88号",
       "nameEn": "88 Kearny Street",
       "lon": -122.40334734048876,
@@ -277,7 +297,8 @@
     {
       "buildingId": "06075-180-montgomery-street",
       "slug": "180-montgomery-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "蒙哥马利街180号",
       "nameEn": "180 Montgomery Street",
       "lon": -122.40201552219531,
@@ -299,7 +320,8 @@
     {
       "buildingId": "06075-100-montgomery-street",
       "slug": "100-montgomery-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "蒙哥马利街100号",
       "nameEn": "100 Montgomery Street",
       "lon": -122.40187009749164,
@@ -321,7 +343,8 @@
     {
       "buildingId": "06075-71-stevenson-street",
       "slug": "71-stevenson-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "史蒂文森街71号（Stevenson Place）",
       "nameEn": "71 Stevenson Street",
       "lon": -122.39973460962547,
@@ -343,7 +366,8 @@
     {
       "buildingId": "06075-kpmg-building",
       "slug": "kpmg-building",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "毕马威大厦",
       "nameEn": "KPMG Building",
       "lon": -122.40033358157602,
@@ -365,7 +389,8 @@
     {
       "buildingId": "06075-225-bush-street",
       "slug": "225-bush-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "布什街225号",
       "nameEn": "225 Bush Street",
       "lon": -122.40130938805632,

@@ -5,7 +5,9 @@
   "method": "Collect the actual architectural dossier references and observations without copying source photographs or inferring flight heights.",
   "summary": {
     "districts": 13,
-    "heroLandmarks": 135,
+    "registeredLandmarks": 135,
+    "recentPhotoVerifiedLandmarks": 0,
+    "currentDatedPhotoReferenceRecords": 0,
     "buildingLandmarks": 132,
     "registeredModelsWithPhotoReferences": 135,
     "photoReferenceRecords": 362,
@@ -59,7 +61,9 @@
           ],
           "dossierFile": "civic-plaza/building/san-francisco-city-hall.json",
           "modelFile": "civic-plaza/landmarks/san-francisco-city-hall.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:San Francisco City Hall, aerial shot.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall%2C_aerial_shot.jpg",
@@ -88,6 +92,7 @@
               "date": "2016-12-17"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.sf.gov/sites/default/files/2021-12/12746-DocentPresentation.pdf",
             "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca0600/ca0633/data/ca0633data.pdf",
@@ -122,7 +127,9 @@
           ],
           "dossierFile": "civic-plaza/building/war-memorial-opera-house.json",
           "modelFile": "civic-plaza/landmarks/war-memorial-opera-house.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:War Memorial Opera House.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:War_Memorial_Opera_House.jpg",
@@ -162,6 +169,7 @@
               "date": "2016-12-17"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://sfplanninggis.org/docs/landmarks_and_districts/LM84.pdf",
             "https://sfwarmemorial.org/about/history/",
@@ -196,7 +204,9 @@
           ],
           "dossierFile": "civic-plaza/building/war-memorial-veterans-building.json",
           "modelFile": "civic-plaza/landmarks/war-memorial-veterans-building.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:War Memorial Veterans Building.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:War_Memorial_Veterans_Building.jpg",
@@ -236,6 +246,7 @@
               "date": "2016-12-17"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://sfplanninggis.org/docs/landmarks_and_districts/LM84.pdf",
             "https://sfwarmemorial.org/about/history/",
@@ -270,7 +281,9 @@
           ],
           "dossierFile": "civic-plaza/building/asian-art-museum.json",
           "modelFile": "civic-plaza/landmarks/asian-art-museum.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:Aerial view of Asian Art Museum,, Memorial Day 2020 (cropped).jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Asian_Art_Museum%2C%2C_Memorial_Day_2020_(cropped).jpg",
@@ -314,6 +327,7 @@
               "usage": "Reference-only visual inspection; no images included in GLBs."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://about.asianart.org/our-history/",
             "https://sfplanning.s3.amazonaws.com/commissions/hpcpackets/2016-007523COA%20-%20Asian%20Art%20Museum.pdf",
@@ -350,7 +364,9 @@
           ],
           "dossierFile": "civic-plaza/building/san-francisco-main-library.json",
           "modelFile": "civic-plaza/landmarks/san-francisco-main-library.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:San Francisco Public Library - Main Branch, exterior, from Larkin Street.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_Public_Library_-_Main_Branch%2C_exterior%2C_from_Larkin_Street.jpg",
@@ -374,6 +390,7 @@
               "usage": "Reference-only visual inspection; no images included in GLBs."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://sfpl.org/locations/main-library/about/architecture-main-library",
             "https://www.pcf-p.com/projects/san-francisco-main-public-library/",
@@ -406,7 +423,9 @@
           ],
           "dossierFile": "civic-plaza/building/bill-graham-civic-auditorium.json",
           "modelFile": "civic-plaza/landmarks/bill-graham-civic-auditorium.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:Bill Graham Civic Auditorium (San Francisco).JPG",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bill_Graham_Civic_Auditorium_(San_Francisco).JPG",
@@ -419,6 +438,7 @@
               "usage": "Reference-only visual inspection; no images included in GLBs."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://sfpublicworks.org/node/34905",
             "https://bidopportunities.apps.sfdpw.org/CaseLoad/GetFile/5995",
@@ -449,7 +469,9 @@
           ],
           "dossierFile": "civic-plaza/building/earl-warren-building.json",
           "modelFile": "civic-plaza/landmarks/earl-warren-building.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:Earl Warren Building (San Francisco).JPG",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Earl_Warren_Building_(San_Francisco).JPG",
@@ -489,6 +511,7 @@
               "date": "2016-12-17"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.loc.gov/pictures/item/ca2183/",
             "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca2100/ca2183/data/ca2183data.pdf",
@@ -530,7 +553,9 @@
           ],
           "dossierFile": "pier-39/building/aquarium-of-the-bay.json",
           "modelFile": "pier-39/landmarks/aquarium-of-the-bay.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Aquarium_of_the_Bay_building_San_Francisco_2019.jpg",
               "author": "Steven Lek",
@@ -562,6 +587,7 @@
               "observation": "实际航空正射图像，观察屋面分段、颜色、机械设备、码头边界及建筑邻接。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.openstreetmap.org/way/288396169",
             "https://www.aquariumofthebay.org/",
@@ -592,7 +618,9 @@
           ],
           "dossierFile": "pier-39/building/fog-harbor-fish-house.json",
           "modelFile": "pier-39/landmarks/fog-harbor-fish-house.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://www.flickr.com/photos/prayitnophotography/4708588190/",
               "author": "Thank You (25 Millions) views / prayitnophotography",
@@ -644,6 +672,7 @@
               "observation": "实际航空正射图像，观察屋面分段、颜色、机械设备、码头边界及建筑邻接。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.openstreetmap.org/way/128240149",
             "https://fogharbor.com/",
@@ -676,7 +705,9 @@
           ],
           "dossierFile": "pier-39/building/pier39-building-m.json",
           "modelFile": "pier-39/landmarks/pier39-building-m.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://www.flickr.com/photos/prayitnophotography/4705621712/",
               "author": "Thank You (25 Millions) views / prayitnophotography",
@@ -708,6 +739,7 @@
               "observation": "实际航空正射图像，观察屋面分段、颜色、机械设备、码头边界及建筑邻接。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.openstreetmap.org/way/128240119",
             "https://www.pier39.com/attraction/bubba-gump-shrimp-co-restaurant-market/",
@@ -748,7 +780,9 @@
           ],
           "dossierFile": "ferry-building/building/ferry-building.json",
           "modelFile": "ferry-building/landmarks/ferry-building.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "CC BY-SA 4.0",
               "observation": "桥上高位实景显示渡轮大厦钟塔、长翼、码头水面与后方金融塔楼的实际位置和高度关系。近岸较高塔楼为白灰网格外墙、中部逐级顶层退台。",
@@ -774,6 +808,7 @@
               "author": "Carol M. Highsmith / Library of Congress"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.ferrybuildingmarketplace.com/about/",
             "https://npgallery.nps.gov/GetAsset/c61103ba-92dd-401a-9fce-439251eda839/",
@@ -804,7 +839,9 @@
           ],
           "dossierFile": "ferry-building/building/hyatt-regency.json",
           "modelFile": "ferry-building/landmarks/hyatt-regency.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "Reference-only; rights retained",
               "observation": "外部斜切的阶梯层房间，直立的大量灰色混凝土柱和内凹深窗，从低端通向较高端的明显楔形。首层是临湾广场及绿植平台。",
@@ -832,6 +869,7 @@
               "author": "Pi.1415926535"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://portmanarchitects.com/project/hyatt-regency-san-francisco/",
             "https://www.openstreetmap.org/way/28319370"
@@ -859,7 +897,9 @@
           ],
           "dossierFile": "ferry-building/building/two-embarcadero-center.json",
           "modelFile": "ferry-building/landmarks/two-embarcadero-center.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "Reference-only; photographer rights retained, no texture or image redistribution",
               "observation": "外部白灰色竖向细柱和深色窗槽，31层中段连续方格，端部台阶形退台。",
@@ -887,6 +927,7 @@
               "author": "Pi.1415926535"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/two-embarcadero-center/12800",
             "https://www.openstreetmap.org/way/32612520",
@@ -919,7 +960,9 @@
           ],
           "dossierFile": "ferry-building/building/three-embarcadero-center.json",
           "modelFile": "ferry-building/landmarks/three-embarcadero-center.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "Reference-only; photographer rights retained, no texture or image redistribution",
               "observation": "白色矩形窗格跨层排列，宽侧面保持平直，短端立面分为不同深度的竖向立面条，主顶部略高于侧翼。",
@@ -947,6 +990,7 @@
               "author": "Pi.1415926535"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/three-embarcadero-center/12801",
             "https://www.openstreetmap.org/way/32612538",
@@ -979,7 +1023,9 @@
           ],
           "dossierFile": "ferry-building/building/four-embarcadero-center.json",
           "modelFile": "ferry-building/landmarks/four-embarcadero-center.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "Reference-only; photographer rights retained, no texture or image redistribution",
               "observation": "宽侧立面多列细高窗，窄端明显多级退台，屋顶不同高度的竖条由45/42/40层构成。",
@@ -1007,6 +1053,7 @@
               "author": "Pi.1415926535"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/four-embarcadero-center/2589",
             "https://www.openstreetmap.org/way/616812910",
@@ -1041,7 +1088,9 @@
           ],
           "dossierFile": "ferry-building/building/101-california.json",
           "modelFile": "ferry-building/landmarks/101-california.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "Reference-only; photographer rights retained, no texture or image redistribution",
               "observation": "圆弧蓝灰玻璃墙面，外嵌窄花岗岩竖条和银灰水平边框；楼体屋顶轮廓圆整。",
@@ -1070,6 +1119,7 @@
               "usage": "Architectural observation only, no original image pixel reused."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/101-california-street/2208",
             "https://www.openstreetmap.org/way/1279505488"
@@ -1097,7 +1147,9 @@
           ],
           "dossierFile": "ferry-building/building/southern-pacific-building.json",
           "modelFile": "ferry-building/landmarks/southern-pacific-building.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "CC BY-SA 2.0",
               "observation": "2013年地面照片清晰显示红褐砖方形体量、浅灰石材双层基座及大拱券、中部小开孔窗、顶层通高的古典浅色柱式和厚重水平檐口。",
@@ -1107,6 +1159,7 @@
               "author": "Ken Lund"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://en.wikipedia.org/wiki/Southern_Pacific_Building",
             "https://www.openstreetmap.org/way/132238425",
@@ -1135,7 +1188,9 @@
           ],
           "dossierFile": "ferry-building/building/audiffred-building.json",
           "modelFile": "ferry-building/landmarks/audiffred-building.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "Reference-only; rights retained",
               "observation": "街角红砖外墙、浅色角隅及双联圆头窗，灰色孟莎顶带白边老虎窗，首层深色木框玻璃餐厅。",
@@ -1155,6 +1210,7 @@
               "usage": "Architectural observation only, no original image pixel reused."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://sfplanninggis.org/docs/landmarks_and_districts/LM7.pdf",
             "https://noehill.com/sf/landmarks/sf007.asp",
@@ -1184,7 +1240,9 @@
           ],
           "dossierFile": "ferry-building/building/spear-tower.json",
           "modelFile": "ferry-building/landmarks/spear-tower.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "Reference-only; photographer rights retained, no texture or image redistribution",
               "observation": "Bayward street view identifies the taller white-grid shaft and shorter neighboring tower.",
@@ -1216,6 +1274,7 @@
               "usage": "Reviewed actual image in raw cache. No pixels redistributed."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/spear-tower/2625",
             "https://www.openstreetmap.org/way/132238424",
@@ -1246,7 +1305,9 @@
           ],
           "dossierFile": "ferry-building/building/steuart-tower.json",
           "modelFile": "ferry-building/landmarks/steuart-tower.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "Reference-only; photographer rights retained, no texture or image redistribution",
               "observation": "Both independent towers stand over the same complex.",
@@ -1278,6 +1339,7 @@
               "usage": "Reviewed actual image in raw cache. No pixels redistributed."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/steuart-tower/16109",
             "https://www.openstreetmap.org/way/132238424",
@@ -1308,7 +1370,9 @@
           ],
           "dossierFile": "ferry-building/building/50-california-street.json",
           "modelFile": "ferry-building/landmarks/50-california-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "Reference-only; photographer rights retained, no texture or image redistribution",
               "observation": "Waterfront view shows uniformly spaced narrow silver vertical strips and light flat roof edge.",
@@ -1330,6 +1394,7 @@
               "usage": " Architectural observation only; no photograph pixels reused."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/50-california-street/9929",
             "https://www.openstreetmap.org/way/32612484",
@@ -1358,7 +1423,9 @@
           ],
           "dossierFile": "ferry-building/building/100-pine-center.json",
           "modelFile": "ferry-building/landmarks/100-pine-center.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "Reference-only; photographer rights retained, no texture or image redistribution",
               "observation": "Cream ribbon spandrels and long black glass runs dominate, with fine vertical framing.",
@@ -1380,6 +1447,7 @@
               "usage": " Architectural observation only; no photograph pixels reused."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/100-pine-center/12689",
             "https://www.openstreetmap.org/way/944025918",
@@ -1407,7 +1475,9 @@
           ],
           "dossierFile": "ferry-building/building/one-california.json",
           "modelFile": "ferry-building/landmarks/one-california.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "Reference-only; photographer rights retained, no texture or image redistribution",
               "observation": "Street view exposes long pale full-height ribs and dark glazing.",
@@ -1429,6 +1499,7 @@
               "usage": " Architectural observation only; no photograph pixels reused."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/one-california/12783",
             "https://www.openstreetmap.org/way/32612471"
@@ -1455,7 +1526,9 @@
           ],
           "dossierFile": "ferry-building/building/one-maritime-plaza.json",
           "modelFile": "ferry-building/landmarks/one-maritime-plaza.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "Reference-only; photographer rights retained, no texture or image redistribution",
               "observation": "Actual street-level external diagonal beams and inset dark glass are visible.",
@@ -1477,6 +1550,7 @@
               "usage": " Architectural observation only; no photograph pixels reused."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/one-maritime-plaza/12805",
             "https://www.openstreetmap.org/way/28240176",
@@ -1507,7 +1581,9 @@
           ],
           "dossierFile": "ferry-building/building/388-market-street.json",
           "modelFile": "ferry-building/landmarks/388-market-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "Reference-only; photographer rights retained, no texture or image redistribution",
               "observation": "Narrow rounded facade tip is visible against street; red granite frame.",
@@ -1529,6 +1605,7 @@
               "usage": " Architectural observation only; no photograph pixels reused."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/388-market-street/14158",
             "https://www.openstreetmap.org/way/1279504526",
@@ -1560,7 +1637,9 @@
           ],
           "dossierFile": "ferry-building/building/150-california-street.json",
           "modelFile": "ferry-building/landmarks/150-california-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "license": "Reference-only; photographer rights retained, no texture or image redistribution",
               "observation": "Pale stone window grid, blue vertical feature and fine projected crown frame.",
@@ -1582,6 +1661,7 @@
               "usage": " Architectural observation only; no photograph pixels reused."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/150-california-street/17647",
             "https://www.openstreetmap.org/way/1279447597",
@@ -1621,7 +1701,9 @@
           ],
           "dossierFile": "golden-gate-south/building/fort-point.json",
           "modelFile": "golden-gate-south/landmarks/fort-point.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Fort_Point_Aerial2.jpg",
               "title": "File:Fort Point Aerial2.jpg",
@@ -1653,6 +1735,7 @@
               "observation": "Three tiers of arched rooms, stone lower piers and upper brick arches, steel Fort Point arch beyond."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.nps.gov/fopo/learn/historyculture/index.htm",
             "https://www.nps.gov/goga/learn/historyculture/upload/2006-fopo-hsr.pdf",
@@ -1677,7 +1760,9 @@
           ],
           "dossierFile": "golden-gate-south/building/round-house-cafe.json",
           "modelFile": "golden-gate-south/landmarks/round-house-cafe.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Roundhouse_Cafe.jpg",
               "title": "File:Roundhouse Cafe.jpg",
@@ -1709,6 +1794,7 @@
               "observation": "West side partly solid, upper rear tier with circular vents, projecting roof, entrance glazing."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://presidio.gov/explore/attractions/round-house-cafe",
             "https://www.goldengate.org/bridge/history-research/moments-events/key-dates/",
@@ -1734,7 +1820,9 @@
           ],
           "dossierFile": "golden-gate-south/building/golden-gate-welcome-center.json",
           "modelFile": "golden-gate-south/landmarks/golden-gate-welcome-center.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:The_Golden_Gate_National_Recreation_Area%2C_San_Francisco%2C_California_LCCN2013630482.tif",
               "title": "File:The Golden Gate National Recreation Area, San Francisco, California LCCN2013630482.tif",
@@ -1766,6 +1854,7 @@
               "observation": "Warm area lighting and low interior glow, orange facade and glass entrance remain identifiable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://dev.jensen-architects.com/work/golden-gate-bridge-pavilion/",
             "https://www.goldengate.org/bridge/visiting-the-bridge/",
@@ -1791,7 +1880,9 @@
           ],
           "dossierFile": "golden-gate-south/building/bridge-cafe.json",
           "modelFile": "golden-gate-south/landmarks/bridge-cafe.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:The_Golden_Gate_National_Recreation_Area%2C_San_Francisco%2C_California_LCCN2013630479.tif",
               "title": "File:The Golden Gate National Recreation Area, San Francisco, California LCCN2013630479.tif",
@@ -1803,6 +1894,7 @@
               "observation": "Cream and red Art Deco kiosk, long wrap-around glazing with mullions, rounded stepped overhang and two upper circular louvered vents."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.goldengate.org/bridge/visiting-the-bridge/public-transit/",
             "https://www.oursausalito.com/golden-gate-bridge/golden-gate-bridge-southeast-parking-lot-strauss-plaza-south-vista-point/golden-gate-bridge-cafe.html",
@@ -1836,7 +1928,9 @@
           ],
           "dossierFile": "golden-gate-south/building/golden-gate-administration.json",
           "modelFile": "golden-gate-south/landmarks/golden-gate-administration.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_North_Traffic.jpg",
               "title": "File:Golden Gate Bridge North Traffic.jpg",
@@ -1848,6 +1942,7 @@
               "observation": "Beige two-storey administration structure, deep flat roof overhang, tall dark windows above and attached garage/service wings."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.goldengate.org/assets/1/6/suicide-deterrent-historic-resources-evaluation-report.pdf#page=91",
             "https://www.goldengate.org/assets/1/25/2023-0223-bocomm-no5-admbldgdoorandwindowrehab.pdf",
@@ -1872,7 +1967,9 @@
           ],
           "dossierFile": "golden-gate-south/building/warming-hut.json",
           "modelFile": "golden-gate-south/landmarks/warming-hut.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:The_Presidio_-_Warming_Hut_-_March_2018_%280240%29.jpg",
               "title": "File:The Presidio - Warming Hut - March 2018 (0240).jpg",
@@ -1894,6 +1991,7 @@
               "observation": "Cream lapped siding, vertically proportioned multi-pane sash, signage and regular horizontal courses."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.nps.gov/articles/2002-nps-environmental-achievement-awards.htm",
             "https://www.nps.gov/places/000/17-enjoying-crissy-field.htm",
@@ -1930,7 +2028,9 @@
           ],
           "dossierFile": "golden-gate-south/building/golden-gate-bridge.json",
           "modelFile": "golden-gate-south/landmarks/golden-gate-bridge.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Golden_Gate_Bridge_from_the_south_dllu.jpg",
               "title": "File:Aerial view of Golden Gate Bridge from the south dllu.jpg",
@@ -2022,6 +2122,7 @@
               "observation": "Overlapping riveted plate splices and deep chevron panel and bracket relief."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/",
             "https://www.goldengate.org/bridge/history-research/statistics-data/faqs/",
@@ -2071,7 +2172,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/salesforce-tower.json",
           "modelFile": "salesforce-transbay/landmarks/salesforce-tower.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "InvadingInvader",
               "license": "CC BY-SA 4.0",
@@ -2109,6 +2212,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://pcparch.com/work/salesforce-tower",
             "https://pcparch.com/news/salesforce-tower-celebrates-its-grand-opening",
@@ -2139,7 +2243,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/181-fremont.json",
           "modelFile": "salesforce-transbay/landmarks/181-fremont.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Dead.rabbit",
               "license": "CC BY-SA 4.0",
@@ -2177,6 +2283,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.hellermanus.com/181-fremont",
             "https://www.arup.com/en-us/projects/181-fremont-tower/",
@@ -2207,7 +2314,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/salesforce-transit-center.json",
           "modelFile": "salesforce-transbay/landmarks/salesforce-transit-center.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Fullmetal2887",
               "license": "CC BY-SA 4.0",
@@ -2245,6 +2354,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://pcparch.com/work/salesforce-transit-center",
             "https://www.pwpla.com/projects/salesforce-park",
@@ -2275,7 +2385,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/millennium-tower.json",
           "modelFile": "salesforce-transbay/landmarks/millennium-tower.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Nathaniel Lindsey / CVU",
               "license": "Reference-only; photographer rights retained, no image redistribution",
@@ -2303,6 +2415,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/millennium-tower/1801",
             "https://www.openstreetmap.org/way/72963089",
@@ -2331,7 +2444,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/park-tower-transbay.json",
           "modelFile": "salesforce-transbay/landmarks/park-tower-transbay.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Lester Ali / CVU",
               "license": "Reference-only; photographer rights retained, no image redistribution",
@@ -2391,6 +2506,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/park-tower-at-transbay/20058",
             "https://www.openstreetmap.org/way/611390934",
@@ -2424,7 +2540,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/jpmorgan-chase-building.json",
           "modelFile": "salesforce-transbay/landmarks/jpmorgan-chase-building.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Nathaniel Lindsey / CVU",
               "license": "Reference-only; photographer rights retained, no image redistribution",
@@ -2464,6 +2582,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/jpmorgan-chase-building/12797",
             "https://www.openstreetmap.org/way/79377216",
@@ -2494,7 +2613,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/535-mission-street.json",
           "modelFile": "salesforce-transbay/landmarks/535-mission-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Tim Griffith / CVU",
               "license": "Reference-only; photographer rights retained, no image redistribution",
@@ -2534,6 +2655,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/535-mission-street/18048",
             "https://www.openstreetmap.org/way/127460048",
@@ -2566,7 +2688,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/222-second-street.json",
           "modelFile": "salesforce-transbay/landmarks/222-second-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Nathaniel Lindsey / CVU",
               "license": "Reference-only; photographer rights retained, no image redistribution",
@@ -2596,6 +2720,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/222-second-street/17459",
             "https://www.openstreetmap.org/way/80296717",
@@ -2628,7 +2753,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/199-fremont-street.json",
           "modelFile": "salesforce-transbay/landmarks/199-fremont-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Nathaniel Lindsey / CVU",
               "license": "Reference-only; photographer rights retained, no image redistribution",
@@ -2668,6 +2795,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/199-fremont-street/17633",
             "https://www.openstreetmap.org/way/192883913",
@@ -2700,7 +2828,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/101-second-street.json",
           "modelFile": "salesforce-transbay/landmarks/101-second-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Terri Meyer Boake / CVU",
               "license": "Reference-only; photographer rights retained, no image redistribution",
@@ -2728,6 +2858,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/101-second-street/16102",
             "https://www.openstreetmap.org/way/80296740",
@@ -2758,7 +2889,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/50-beale-street.json",
           "modelFile": "salesforce-transbay/landmarks/50-beale-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Terri Meyer Boake / CVU",
               "license": "Reference-only; photographer rights retained, no image redistribution",
@@ -2778,6 +2911,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/bechtel-building/18829",
             "https://www.openstreetmap.org/way/256065251",
@@ -2809,7 +2943,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/salesforce-west.json",
           "modelFile": "salesforce-transbay/landmarks/salesforce-west.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "page": "https://commons.wikimedia.org/wiki/File:Salesforce_West_2021.jpg",
               "credit": "Dead.rabbit",
@@ -2824,6 +2960,7 @@
               "use": "Visual study only. No reuse of imagery."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/50-fremont-center/2217",
             "https://www.openstreetmap.org/way/288716396"
@@ -2849,7 +2986,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/one-front-street.json",
           "modelFile": "salesforce-transbay/landmarks/one-front-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "page": "https://commons.wikimedia.org/wiki/File:Shaklee_Terraces.jpg",
               "credit": "Eric Hunt",
@@ -2864,6 +3003,7 @@
               "use": "Visual study only. No reuse of imagery."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/shaklee-terrace-building/3125",
             "https://www.openstreetmap.org/way/148710877"
@@ -2889,7 +3029,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/first-market-tower.json",
           "modelFile": "salesforce-transbay/landmarks/first-market-tower.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "page": "https://commons.wikimedia.org/wiki/File:First_Market_Tower.jpg",
               "credit": "Dead.rabbit",
@@ -2905,6 +3047,7 @@
               "use": "Visual reference only. No photos redistributed."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/first-market-tower/3255",
             "https://www.openstreetmap.org/way/32946570"
@@ -2930,7 +3073,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/425-market-street.json",
           "modelFile": "salesforce-transbay/landmarks/425-market-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "page": "https://commons.wikimedia.org/wiki/File:425_Market_Street_2021_corner.jpg",
               "credit": "Dead.rabbit",
@@ -2946,6 +3091,7 @@
               "use": "Visual reference only. No photos redistributed."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/425-market-street/3391",
             "https://www.openstreetmap.org/way/32946526"
@@ -2971,7 +3117,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/pacific-gas-electric-building.json",
           "modelFile": "salesforce-transbay/landmarks/pacific-gas-electric-building.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "page": "https://commons.wikimedia.org/wiki/File:77_Beale_Street,_San_Francisco.jpg",
               "credit": "Minesweeper",
@@ -2987,6 +3135,7 @@
               "use": "Visual reference only. No photos redistributed."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/pacific-gas-electric-building/4049",
             "https://www.openstreetmap.org/way/260291405"
@@ -3012,7 +3161,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/45-fremont-center.json",
           "modelFile": "salesforce-transbay/landmarks/45-fremont-center.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "page": "https://commons.wikimedia.org/wiki/File:45_Fremont_Center,_San_Francisco.jpg",
               "credit": "Minesweeper",
@@ -3028,6 +3179,7 @@
               "use": "Visual reference only. No photos redistributed."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/45-fremont-center/12690",
             "https://www.openstreetmap.org/way/32946535"
@@ -3053,7 +3205,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/333-market-street.json",
           "modelFile": "salesforce-transbay/landmarks/333-market-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "page": "https://commons.wikimedia.org/wiki/File:333_Market_Street_2021.jpg",
               "credit": "Dead.rabbit",
@@ -3069,6 +3223,7 @@
               "use": "Visual reference only. No photos redistributed."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/333-market-building/12691",
             "https://www.openstreetmap.org/way/288505729"
@@ -3094,7 +3249,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/100-first-plaza.json",
           "modelFile": "salesforce-transbay/landmarks/100-first-plaza.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "page": "https://commons.wikimedia.org/wiki/File:100_First_Plaza_from_Salesforce_Park_02.jpg",
               "credit": "Dead.rabbit",
@@ -3130,6 +3287,7 @@
               "use": "Visual study only. No reuse of imagery."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/100-first-plaza/12780",
             "https://www.openstreetmap.org/way/91626348",
@@ -3156,7 +3314,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/providian-financial-building.json",
           "modelFile": "salesforce-transbay/landmarks/providian-financial-building.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "page": "https://commons.wikimedia.org/wiki/File:201_Mission_Street,_San_Francisco.jpg",
               "credit": "Minesweeper",
@@ -3171,6 +3331,7 @@
               "use": "Visual study only. No reuse of imagery."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/providian-financial-building/12799",
             "https://www.openstreetmap.org/way/32862919",
@@ -3197,7 +3358,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/350-mission-street.json",
           "modelFile": "salesforce-transbay/landmarks/350-mission-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "page": "https://commons.wikimedia.org/wiki/File:350_Mission_Street,_San_Francisco.jpg",
               "credit": "Minesweeper",
@@ -3220,6 +3383,7 @@
               "use": "Visual reference only. No photos redistributed."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/350-mission-street/2929",
             "https://www.openstreetmap.org/way/226514310"
@@ -3245,7 +3409,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/123-mission-street.json",
           "modelFile": "salesforce-transbay/landmarks/123-mission-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "page": "https://commons.wikimedia.org/wiki/File:123_Mission_Street_corner.jpg",
               "credit": "Dead.rabbit",
@@ -3268,6 +3434,7 @@
               "use": "Visual reference only. No photos redistributed."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/123-mission-building/12812",
             "https://www.openstreetmap.org/way/192026933"
@@ -3293,7 +3460,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/135-main-street.json",
           "modelFile": "salesforce-transbay/landmarks/135-main-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "page": "https://commons.wikimedia.org/wiki/File:135_Main_Street,_San_Francisco_(2026).jpg",
               "credit": "Aquintero82",
@@ -3308,6 +3477,7 @@
               "use": "Visual study only. No reuse of imagery."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/135-main-street/17643",
             "https://www.openstreetmap.org/way/192026935"
@@ -3333,7 +3503,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/the-avery.json",
           "modelFile": "salesforce-transbay/landmarks/the-avery.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Dead.rabbit",
               "license": "CC BY-SA 4.0",
@@ -3345,6 +3517,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.oma.com/projects/the-avery",
             "https://www.archdaily.com/919113/the-avery-mixed-use-building-oma",
@@ -3377,7 +3550,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/one-rincon-hill.json",
           "modelFile": "salesforce-transbay/landmarks/one-rincon-hill.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Minesweeper",
               "license": "CC BY-SA 4.0",
@@ -3389,6 +3564,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://scb.com/project/one-rincon-hill/",
             "https://www.conservation.ca.gov/cgs/documents/program-smi/seminar/smip12/P6_Paper_Huang_Others.pdf",
@@ -3424,7 +3600,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/the-harrison.json",
           "modelFile": "salesforce-transbay/landmarks/the-harrison.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Dead.rabbit",
               "license": "CC BY-SA 4.0",
@@ -3446,6 +3624,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://scb.com/project/one-rincon-hill/",
             "https://www.webcor.com/projects/the-harrison",
@@ -3480,7 +3659,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/555-mission-street.json",
           "modelFile": "salesforce-transbay/landmarks/555-mission-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Dead.rabbit",
               "license": "CC BY-SA 4.0",
@@ -3502,6 +3683,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.kpf.com/project/555-mission-street",
             "https://www.skyscrapercenter.com/building/555-mission-street/9085",
@@ -3533,7 +3715,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/340-fremont-street.json",
           "modelFile": "salesforce-transbay/landmarks/340-fremont-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Dead.rabbit",
               "license": "CC BY-SA 4.0",
@@ -3555,6 +3739,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://handelarchitects.com/project/340-fremont-street",
             "https://sfyimby.com/2021/02/number-43-340-fremont-street-soma-san-francisco.html",
@@ -3588,7 +3773,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/500-folsom.json",
           "modelFile": "salesforce-transbay/landmarks/500-folsom.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Dead.rabbit",
               "license": "CC BY-SA 4.0",
@@ -3620,6 +3807,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.fougeron.com/500-folsom",
             "https://www.skyscrapercenter.com/building/500-folsom/16460",
@@ -3652,7 +3840,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/jasper.json",
           "modelFile": "salesforce-transbay/landmarks/jasper.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Dead.rabbit",
               "license": "CC BY-SA 4.0",
@@ -3674,6 +3864,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.crsi.org/case-studies/jasper-45-lansing-street/",
             "https://www.saitowitz.com/jasper-interior-45-lansing",
@@ -3706,7 +3897,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/399-fremont-street.json",
           "modelFile": "salesforce-transbay/landmarks/399-fremont-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Dead.rabbit",
               "license": "CC BY-SA 4.0",
@@ -3728,6 +3921,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://scb.com/project/399-fremont/",
             "https://commissions.sfplanning.org/cpcpackets/2012.0645X.pdf#page=68",
@@ -3762,7 +3956,9 @@
           ],
           "dossierFile": "salesforce-transbay/building/spera-sf.json",
           "modelFile": "salesforce-transbay/landmarks/spera-sf.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Dead.rabbit",
               "license": "CC BY-SA 4.0",
@@ -3784,6 +3980,7 @@
               "cameraHeightAGLM": null
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://arquitectonica.com/architecture/project/33-tehama/",
             "https://www.skyscrapercenter.com/building/33-tehama/20613",
@@ -3825,7 +4022,9 @@
           ],
           "dossierFile": "transamerica/building/transamerica-pyramid.json",
           "modelFile": "transamerica/landmarks/transamerica-pyramid.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "Transamerica Pyramid, San Francisco, United States (Unsplash).jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Transamerica_Pyramid,_San_Francisco,_United_States_(Unsplash).jpg",
@@ -3926,6 +4125,7 @@
               "discoveryMode": "visualReview"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://legacy.seaonc.org/structure/transamerica-pyramid/",
             "https://www.asce.org/publications-and-news/civil-engineering-source/article/2024/10/28/san-franciscos-iconic-transamerica-pyramid-completes-massive-renovation/",
@@ -3961,7 +4161,9 @@
           ],
           "dossierFile": "transamerica/building/555-california.json",
           "modelFile": "transamerica/landmarks/555-california.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "555 California Street",
               "descriptionUrl": "https://www.skyscrapercenter.com/building/555-california-street/1027",
@@ -3985,6 +4187,7 @@
               "cameraView": "Exterior architectural photograph. Camera AGL not established."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/555-california-street/1027",
             "https://www.openstreetmap.org/way/288511106",
@@ -4017,7 +4220,9 @@
           ],
           "dossierFile": "transamerica/building/345-california.json",
           "modelFile": "transamerica/landmarks/345-california.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "345 California Center",
               "descriptionUrl": "https://www.skyscrapercenter.com/building/345-california-center/1420",
@@ -4041,6 +4246,7 @@
               "cameraView": "Exterior architectural photograph. Camera AGL not established."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/345-california-center/1420",
             "https://www.openstreetmap.org/way/588355355",
@@ -4079,7 +4285,9 @@
           ],
           "dossierFile": "transamerica/building/one-embarcadero-center.json",
           "modelFile": "transamerica/landmarks/one-embarcadero-center.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "One Embarcadero Center",
               "descriptionUrl": "https://www.skyscrapercenter.com/building/one-embarcadero-center/2595",
@@ -4103,6 +4311,7 @@
               "cameraView": "Exterior architectural photograph. Camera AGL not established."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/one-embarcadero-center/2595",
             "https://www.openstreetmap.org/way/32612608",
@@ -4134,7 +4343,9 @@
           ],
           "dossierFile": "transamerica/building/650-california.json",
           "modelFile": "transamerica/landmarks/650-california.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "650 California Street",
               "descriptionUrl": "https://www.skyscrapercenter.com/building/650-california-street/12775",
@@ -4158,6 +4369,7 @@
               "cameraView": "Exterior architectural photograph. Camera AGL not established."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/650-california-street/12775",
             "https://www.openstreetmap.org/way/260520160",
@@ -4184,7 +4396,9 @@
           ],
           "dossierFile": "transamerica/building/505-montgomery.json",
           "modelFile": "transamerica/landmarks/505-montgomery.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "505 Montgomery Street",
               "descriptionUrl": "https://www.skyscrapercenter.com/building/505-montgomery/20781",
@@ -4218,6 +4432,7 @@
               "title": "File:505 Montgomery Street.jpg"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/505-montgomery/20781",
             "https://www.openstreetmap.org/way/260925344",
@@ -4247,7 +4462,9 @@
           ],
           "dossierFile": "transamerica/building/embarcadero-center-west.json",
           "modelFile": "transamerica/landmarks/embarcadero-center-west.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "275 Battery Street",
               "descriptionUrl": "https://www.skyscrapercenter.com/building/embarcadero-center-west/12803",
@@ -4271,6 +4488,7 @@
               "cameraView": "Exterior architectural photograph. Camera AGL not established."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/embarcadero-center-west/12803",
             "https://www.openstreetmap.org/way/32947500",
@@ -4297,7 +4515,9 @@
           ],
           "dossierFile": "transamerica/building/456-montgomery.json",
           "modelFile": "transamerica/landmarks/456-montgomery.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "456 Montgomery Street",
               "descriptionUrl": "https://www.skyscrapercenter.com/building/456-montgomery-street/17630",
@@ -4331,6 +4551,7 @@
               "title": "File:456 Montgomery Street.jpg"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/456-montgomery-street/17630",
             "https://www.openstreetmap.org/way/151183779",
@@ -4358,7 +4579,9 @@
           ],
           "dossierFile": "transamerica/building/hilton-financial-district.json",
           "modelFile": "transamerica/landmarks/hilton-financial-district.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "San Francisco Hilton Hotel Financial District",
               "descriptionUrl": "https://www.skyscrapercenter.com/building/san-francisco-hilton-hotel-financial-district/17634",
@@ -4382,6 +4605,7 @@
               "cameraView": "Exterior architectural photograph. Camera AGL not established."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/san-francisco-hilton-hotel-financial-district/17634",
             "https://www.openstreetmap.org/way/260922316",
@@ -4411,7 +4635,9 @@
           ],
           "dossierFile": "transamerica/building/two-transamerica-plaza.json",
           "modelFile": "transamerica/landmarks/two-transamerica-plaza.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "Two Transamerica Plaza",
               "descriptionUrl": "https://www.skyscrapercenter.com/building/two-transamerica-plaza/32343",
@@ -4435,6 +4661,7 @@
               "cameraView": "Exterior architectural photograph. Camera AGL not established."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/two-transamerica-plaza/32343",
             "https://www.openstreetmap.org/way/32859283",
@@ -4463,7 +4690,9 @@
           ],
           "dossierFile": "transamerica/building/425-california.json",
           "modelFile": "transamerica/landmarks/425-california.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "425 California Street",
               "descriptionUrl": "https://www.skyscrapercenter.com/building/425-california-street/17636",
@@ -4497,6 +4726,7 @@
               "title": "File:425 California St - Looking Up.jpg"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/425-california-street/17636",
             "https://www.openstreetmap.org/way/260283289",
@@ -4524,7 +4754,9 @@
           ],
           "dossierFile": "transamerica/building/580-california.json",
           "modelFile": "transamerica/landmarks/580-california.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "580 California Street",
               "descriptionUrl": "https://www.skyscrapercenter.com/building/580-california-street/17640",
@@ -4558,6 +4790,7 @@
               "title": "File:580 California Street, 2016.jpg"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/580-california-street/17640",
             "https://www.openstreetmap.org/way/148741786",
@@ -4586,7 +4819,9 @@
           ],
           "dossierFile": "transamerica/building/601-california.json",
           "modelFile": "transamerica/landmarks/601-california.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "601 California Street",
               "descriptionUrl": "https://www.skyscrapercenter.com/building/601-california-street/17641",
@@ -4620,6 +4855,7 @@
               "title": "File:601 California, SF.jpg"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/601-california-street/17641",
             "https://www.openstreetmap.org/way/32859640",
@@ -4660,7 +4896,9 @@
           ],
           "dossierFile": "lombard-street/building/1040-lombard.json",
           "modelFile": "lombard-street/landmarks/1040-lombard.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
               "author": "DroneEddie",
@@ -4706,6 +4944,7 @@
               "observation": "沿街看见玻璃房外框与相邻住宅，验证相对位置。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.openstreetmap.org/way/262548811",
             "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
@@ -4733,7 +4972,9 @@
           ],
           "dossierFile": "lombard-street/building/1033-1037-lombard.json",
           "modelFile": "lombard-street/landmarks/1033-1037-lombard.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
               "author": "DroneEddie",
@@ -4759,6 +5000,7 @@
               "observation": "地理配准识别该栋完整轮廓、屋面色彩、道路相邻关系与实际建筑体量。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.openstreetmap.org/way/262552539",
             "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
@@ -4785,7 +5027,9 @@
           ],
           "dossierFile": "lombard-street/building/1025-lombard.json",
           "modelFile": "lombard-street/landmarks/1025-lombard.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
               "author": "DroneEddie",
@@ -4821,6 +5065,7 @@
               "observation": "从Leavenworth路口看街南侧一列现代住宅的浅色体量与层层玻璃阳台，明确连续街景。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.openstreetmap.org/way/262552553",
             "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
@@ -4849,7 +5094,9 @@
           ],
           "dossierFile": "lombard-street/building/1001-1011-lombard.json",
           "modelFile": "lombard-street/landmarks/1001-1011-lombard.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
               "author": "DroneEddie",
@@ -4895,6 +5142,7 @@
               "observation": "同一建筑临街悬挑层和金属栏杆、灰绿色外墙及白色窗框。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.openstreetmap.org/way/262552541",
             "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
@@ -4921,7 +5169,9 @@
           "sourceFootprintIds": [],
           "dossierFile": "lombard-street/building/lombard-crooked-street.json",
           "modelFile": "lombard-street/landmarks/lombard-crooked-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Lombard_St.,_San_Francisco,_CA.jpg",
               "author": "DroneEddie",
@@ -4987,6 +5237,7 @@
               "observation": "细看绣球花、修剪常绿花坛、道路坡度。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://sfpublicworks.org/index.php/calendar/crooked-streets-new-water-saving-irrigation-system-blooming-success",
             "https://www.sfcta.org/sites/default/files/2019-06/2018-07-19%20Lombard%20Crooked%20Street%20Data%20Collection%20Plan.pdf#page=8",
@@ -5029,7 +5280,9 @@
           ],
           "dossierFile": "montgomery-market/building/575-market-street.json",
           "modelFile": "montgomery-market/landmarks/575-market-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:Market Center San Francisco 2021.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Market_Center_San_Francisco_2021.jpg",
@@ -5043,6 +5296,7 @@
               "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/575-market-street/2552",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5077,7 +5331,9 @@
           ],
           "dossierFile": "montgomery-market/building/44-montgomery.json",
           "modelFile": "montgomery-market/landmarks/44-montgomery.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:44 Montgomery.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:44_Montgomery.jpg",
@@ -5091,6 +5347,7 @@
               "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/44-montgomery/2624",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5123,7 +5380,9 @@
           ],
           "dossierFile": "montgomery-market/building/one-sansome-street.json",
           "modelFile": "montgomery-market/landmarks/one-sansome-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:One Sansome Street.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:One_Sansome_Street.jpg",
@@ -5137,6 +5396,7 @@
               "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/one-sansome-street/2915",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5169,7 +5429,9 @@
           ],
           "dossierFile": "montgomery-market/building/mckesson-plaza.json",
           "modelFile": "montgomery-market/landmarks/mckesson-plaza.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:McKesson HQ.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:McKesson_HQ.jpg",
@@ -5183,6 +5445,7 @@
               "viewHeightEvidence": "Elevated urban photograph shows upper roof/crown; precise location, camera height and AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/mckesson-plaza/3256",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5215,7 +5478,9 @@
           ],
           "dossierFile": "montgomery-market/building/one-montgomery-tower.json",
           "modelFile": "montgomery-market/landmarks/one-montgomery-tower.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:One Montgomery Tower 2021.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:One_Montgomery_Tower_2021.jpg",
@@ -5229,6 +5494,7 @@
               "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/telesis-tower/3847",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5261,7 +5527,9 @@
           ],
           "dossierFile": "montgomery-market/building/333-bush-street.json",
           "modelFile": "montgomery-market/landmarks/333-bush-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:333 Bush Street from California and Grant.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:333_Bush_Street_from_California_and_Grant.jpg",
@@ -5275,6 +5543,7 @@
               "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/333-bush-street/3923",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5309,7 +5578,9 @@
           ],
           "dossierFile": "montgomery-market/building/russ-building.json",
           "modelFile": "montgomery-market/landmarks/russ-building.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:Russ Building San Francisco May 2014.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Russ_Building_San_Francisco_May_2014.jpg",
@@ -5323,6 +5594,7 @@
               "viewHeightEvidence": "Elevated urban photograph shows upper roof/crown; precise location, camera height and AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/russ-building/12795",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5357,7 +5629,9 @@
           ],
           "dossierFile": "montgomery-market/building/595-market-street.json",
           "modelFile": "montgomery-market/landmarks/595-market-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:595 Market Street 2021.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:595_Market_Street_2021.jpg",
@@ -5371,6 +5645,7 @@
               "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/595-market-street/12811",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5405,7 +5680,9 @@
           ],
           "dossierFile": "montgomery-market/building/101-montgomery.json",
           "modelFile": "montgomery-market/landmarks/101-montgomery.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:101 Montgomery Street.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:101_Montgomery_Street.jpg",
@@ -5419,6 +5696,7 @@
               "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/101-montgomery-street/12813",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5453,7 +5731,9 @@
           ],
           "dossierFile": "montgomery-market/building/33-new-montgomery.json",
           "modelFile": "montgomery-market/landmarks/33-new-montgomery.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "33 New Montgomery — montgomery0.jpg",
               "descriptionUrl": "https://www.skyscrapercenter.com/building/33-new-montgomery/26570",
@@ -5513,6 +5793,7 @@
               "viewHeightEvidence": "Street view; exact AGL unknown."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/33-new-montgomery/26570",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5551,7 +5832,9 @@
           ],
           "dossierFile": "montgomery-market/building/shell-building.json",
           "modelFile": "montgomery-market/landmarks/shell-building.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:Shell Building, San Francisco 2023-07-18.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shell_Building,_San_Francisco_2023-07-18.jpg",
@@ -5565,6 +5848,7 @@
               "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/shell-building/16088",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5599,7 +5883,9 @@
           ],
           "dossierFile": "montgomery-market/building/88-kearny-street.json",
           "modelFile": "montgomery-market/landmarks/88-kearny-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:88 Kearny Street.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:88_Kearny_Street.jpg",
@@ -5613,6 +5899,7 @@
               "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/88-kearny-street/32347",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5650,7 +5937,9 @@
           ],
           "dossierFile": "montgomery-market/building/180-montgomery-street.json",
           "modelFile": "montgomery-market/landmarks/180-montgomery-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:180 Montgomery St, San Francisco (full height).jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:180_Montgomery_St,_San_Francisco_(full_height).jpg",
@@ -5664,6 +5953,7 @@
               "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/180-montgomery-street/39286",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5697,7 +5987,9 @@
           ],
           "dossierFile": "montgomery-market/building/100-montgomery-street.json",
           "modelFile": "montgomery-market/landmarks/100-montgomery-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:100 Montgomery Street.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:100_Montgomery_Street.jpg",
@@ -5711,6 +6003,7 @@
               "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/100-montgomery-street/17638",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5744,7 +6037,9 @@
           ],
           "dossierFile": "montgomery-market/building/71-stevenson-street.json",
           "modelFile": "montgomery-market/landmarks/71-stevenson-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "71 Stevenson Street — stevenson0.jpg",
               "descriptionUrl": "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
@@ -5794,6 +6089,7 @@
               "viewHeightEvidence": "Street-level or upper-level photo; camera altitude unreported."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/71-stevenson-street/17645",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5830,7 +6126,9 @@
           ],
           "dossierFile": "montgomery-market/building/kpmg-building.json",
           "modelFile": "montgomery-market/landmarks/kpmg-building.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:KPMG Building from the street level.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:KPMG_Building_from_the_street_level.jpg",
@@ -5844,6 +6142,7 @@
               "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/55-second-street/13995",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5878,7 +6177,9 @@
           ],
           "dossierFile": "montgomery-market/building/225-bush-street.json",
           "modelFile": "montgomery-market/landmarks/225-bush-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:Eastern side of 225 Bush Street.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Eastern_side_of_225_Bush_Street.jpg",
@@ -5892,6 +6193,7 @@
               "viewHeightEvidence": "Street-level or urban exterior photograph; precise camera AGL unavailable."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/225-bush-street/20780",
             "https://en.wikipedia.org/w/index.php?title=List_of_tallest_buildings_in_San_Francisco&oldid=1392132939",
@@ -5934,7 +6236,9 @@
           ],
           "dossierFile": "yerba-buena/building/four-seasons-706-mission.json",
           "modelFile": "yerba-buena/landmarks/four-seasons-706-mission.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:706 Mission Street 2021 02.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:706_Mission_Street_2021_02.jpg",
@@ -5960,6 +6264,7 @@
               "usage": "Factual architectural visual inspection only; no photographs copied into model."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/706-mission/15255",
             "https://handelarchitects.com/project/four-seasons-private-residences-706-mission?pagi=residential-for-sale",
@@ -5990,7 +6295,9 @@
           ],
           "dossierFile": "yerba-buena/building/st-regis-museum-tower.json",
           "modelFile": "yerba-buena/landmarks/st-regis-museum-tower.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:The St. Regis San Francisco from Yerba Buena Gardens.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:The_St._Regis_San_Francisco_from_Yerba_Buena_Gardens.jpg",
@@ -6016,6 +6323,7 @@
               "usage": "Factual architectural visual inspection only; no photographs copied into model."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/st-regis-san-francisco/9930",
             "https://www.clarkpacific.com/project/st-regis-hotel-and-museum-tower/",
@@ -6045,7 +6353,9 @@
           ],
           "dossierFile": "yerba-buena/building/marriott-marquis.json",
           "modelFile": "yerba-buena/landmarks/marriott-marquis.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:San Francisco Marriott Marquis 2021.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_Marriott_Marquis_2021.jpg",
@@ -6071,6 +6381,7 @@
               "usage": "Factual architectural visual inspection only; no photographs copied into model."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/san-francisco-marriott/12790",
             "https://www.marriott.com/en-us/hotels/sfodt-san-francisco-marriott-marquis/overview/",
@@ -6101,7 +6412,9 @@
           ],
           "dossierFile": "yerba-buena/building/140-new-montgomery.json",
           "modelFile": "yerba-buena/landmarks/140-new-montgomery.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:140 New Montgomery from Salesforce Park.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:140_New_Montgomery_from_Salesforce_Park.jpg",
@@ -6127,6 +6440,7 @@
               "usage": "Factual architectural visual inspection only; no photographs copied into model."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/140-new-montgomery-street/12796",
             "https://www.loc.gov/item/ca3887/",
@@ -6158,7 +6472,9 @@
           ],
           "dossierFile": "yerba-buena/building/415-natoma.json",
           "modelFile": "yerba-buena/landmarks/415-natoma.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:415 Natoma Street Under Construction 02.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:415_Natoma_Street_Under_Construction_02.jpg",
@@ -6195,6 +6511,7 @@
               "usage": "Viewed public photograph solely as factual research; no redistribution or texture."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/415-natoma-street/18747",
             "https://enclos.com/project/415-natoma/",
@@ -6227,7 +6544,9 @@
           ],
           "dossierFile": "yerba-buena/building/the-paramount.json",
           "modelFile": "yerba-buena/landmarks/the-paramount.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:The Paramount, San Francisco from Yerba Buena Gardens.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:The_Paramount%2C_San_Francisco_from_Yerba_Buena_Gardens.jpg",
@@ -6253,6 +6572,7 @@
               "usage": "Factual architectural visual inspection only; no photographs copied into model."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/the-paramount/12798",
             "https://www.adarch.com/the-paramount",
@@ -6282,7 +6602,9 @@
           ],
           "dossierFile": "yerba-buena/building/four-seasons-hotel.json",
           "modelFile": "yerba-buena/landmarks/four-seasons-hotel.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:Four Seasons Hotel San Francisco from Mission Street.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_San_Francisco_from_Mission_Street.jpg",
@@ -6308,6 +6630,7 @@
               "usage": "Factual architectural visual inspection only; no photographs copied into model."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/four-seasons-hotel-residences/15324",
             "https://www.handelarchitects.com/project/four-seasons-hotel-residences",
@@ -6337,7 +6660,9 @@
           ],
           "dossierFile": "yerba-buena/building/hyatt-regency-downtown-soma.json",
           "modelFile": "yerba-buena/landmarks/hyatt-regency-downtown-soma.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:San Francisco skyscrapers seen from Yerba Buena gardens.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_skyscrapers_seen_from_Yerba_Buena_gardens.jpg",
@@ -6363,6 +6688,7 @@
               "usage": "Factual architectural visual inspection only; no photographs copied into model."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/the-westin-san-francisco-market-street/17631",
             "https://newsroom.hyatt.com/news-releases?item=124202",
@@ -6393,7 +6719,9 @@
           ],
           "dossierFile": "yerba-buena/building/intercontinental-san-francisco.json",
           "modelFile": "yerba-buena/landmarks/intercontinental-san-francisco.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:InterContinental San Francisco.jpg",
               "descriptionUrl": "https://commons.wikimedia.org/wiki/File:InterContinental_San_Francisco.jpg",
@@ -6407,6 +6735,7 @@
               "usage": "Factual architectural visual inspection only; no photographs copied into model."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/the-intercontinental-san-francisco/17149",
             "https://www.hornbergerworstell.com/projects/intercontinental-san-francisco/",
@@ -6447,7 +6776,9 @@
           ],
           "dossierFile": "rincon-hill/building/mira.json",
           "modelFile": "rincon-hill/landmarks/mira.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Top_of_MIRA_(2023)-L1003548.jpg",
               "author": "Frank Schulenburg",
@@ -6489,6 +6820,7 @@
               "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/mira/17166",
             "https://studiogang.com/projects/mira/",
@@ -6519,7 +6851,9 @@
           ],
           "dossierFile": "rincon-hill/building/infinity-ii.json",
           "modelFile": "rincon-hill/landmarks/infinity-ii.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Infinity_Towers_San_Francisco.jpg",
               "author": "Dead.rabbit",
@@ -6561,6 +6895,7 @@
               "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/san-francisco/the-infinity-ii/12776/",
             "https://www.hellermanus.com/the-infinity",
@@ -6592,7 +6927,9 @@
           ],
           "dossierFile": "rincon-hill/building/lumina-i.json",
           "modelFile": "rincon-hill/landmarks/lumina-i.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:LUMINA_Tower_1,_San_Francisco,_South_View,_2015.jpg",
               "author": "Minesweeper",
@@ -6634,6 +6971,7 @@
               "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/lumina-i/15454",
             "https://arquitectonica.com/architecture/project/lumina/",
@@ -6664,7 +7002,9 @@
           ],
           "dossierFile": "rincon-hill/building/infinity-i.json",
           "modelFile": "rincon-hill/landmarks/infinity-i.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Infinity_Towers_San_Francisco.jpg",
               "author": "Dead.rabbit",
@@ -6706,6 +7046,7 @@
               "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/the-infinity-i/12777",
             "https://www.hellermanus.com/the-infinity",
@@ -6737,7 +7078,9 @@
           ],
           "dossierFile": "rincon-hill/building/lumina-ii.json",
           "modelFile": "rincon-hill/landmarks/lumina-ii.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:LUMINA,_San_Francisco,_North_View,_2015.jpg",
               "author": "Minesweeper",
@@ -6769,6 +7112,7 @@
               "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/lumina-ii/15455",
             "https://www.hellermanus.com/lumina",
@@ -6798,7 +7142,9 @@
           ],
           "dossierFile": "rincon-hill/building/bridgeview.json",
           "modelFile": "rincon-hill/landmarks/bridgeview.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://s3.amazonaws.com/images.skyscrapercenter.com/thumbs/16166_500x650.jpg",
               "author": "Trulia",
@@ -6820,6 +7166,7 @@
               "altitudeEvidence": "未获得摄影点到当地地面的实测高度。正射影像仅用于判读屋顶与相邻体量，不推算无人机飞行高度。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/bridgeview/17520",
             "https://www.highnote360.com/bridgeview-san-francisco/",
@@ -6858,7 +7205,9 @@
           ],
           "dossierFile": "union-square/building/beacon-grand.json",
           "modelFile": "union-square/landmarks/beacon-grand.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Sir_Francis_Drake_Hotel_San_Francisco_01.jpg",
               "author": "Stilfehler",
@@ -6920,6 +7269,7 @@
               "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.openstreetmap.org/way/32863429",
             "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
@@ -6953,7 +7303,9 @@
           ],
           "dossierFile": "union-square/building/flood-building.json",
           "modelFile": "union-square/landmarks/flood-building.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_-_Flood_Building_from_Hallidie_Plaza.jpg",
               "author": "Joe Mabel",
@@ -6975,6 +7327,7 @@
               "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.openstreetmap.org/way/1547963",
             "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
@@ -7003,7 +7356,9 @@
           ],
           "dossierFile": "union-square/building/curran-theatre.json",
           "modelFile": "union-square/landmarks/curran-theatre.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:2017_Curran_Theatre_445_Geary_Street.jpg",
               "author": "Beyond My Ken",
@@ -7045,6 +7400,7 @@
               "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.openstreetmap.org/way/71504452",
             "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
@@ -7075,7 +7431,9 @@
           ],
           "dossierFile": "union-square/building/toni-rembe-theater.json",
           "modelFile": "union-square/landmarks/toni-rembe-theater.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:2017_ACT_Geary_Theater_from_east.jpg",
               "author": "Beyond My Ken",
@@ -7117,6 +7475,7 @@
               "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.openstreetmap.org/way/71504438",
             "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
@@ -7147,7 +7506,9 @@
           ],
           "dossierFile": "union-square/building/apple-union-square.json",
           "modelFile": "union-square/landmarks/apple-union-square.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:Back_entrance_of_Apple_Store%2C_San_Francisco_%282018%29_zoomed.jpg",
               "author": "Another Believer",
@@ -7199,6 +7560,7 @@
               "observation": "真实建筑完整平面、相邻街道与屋面、后院位置；结合实际照片地理配准校验。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.openstreetmap.org/way/332223480",
             "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-122.4119,37.7844,-122.4065,37.79&bboxSR=4326&imageSR=4326&size=1500,1800&format=jpg&adjustAspectRatio=false&f=image",
@@ -7231,7 +7593,9 @@
           ],
           "dossierFile": "union-square/building/hilton-union-square-tower-i.json",
           "modelFile": "union-square/landmarks/hilton-union-square-tower-i.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Eric in SF",
               "license": "CC BY-SA 3.0",
@@ -7269,6 +7633,7 @@
               "use": "Visual reference only. No pixels distributed. Camera height unknown."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/hilton-san-francisco-union-square/3978",
             "https://www.openstreetmap.org/way/700791868",
@@ -7296,7 +7661,9 @@
           ],
           "dossierFile": "union-square/building/westin-st-francis-tower.json",
           "modelFile": "union-square/landmarks/westin-st-francis-tower.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Dietmar Rabich",
               "license": "CC BY-SA 4.0",
@@ -7316,6 +7683,7 @@
               "use": "Visual reference only. No pixels distributed. Camera height unknown."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/westin-st-francis-hotel-tower/17629",
             "https://www.openstreetmap.org/way/332378158",
@@ -7343,7 +7711,9 @@
           ],
           "dossierFile": "union-square/building/grand-hyatt-san-francisco.json",
           "modelFile": "union-square/landmarks/grand-hyatt-san-francisco.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Michael Rivera",
               "license": "CC BY-SA 3.0",
@@ -7357,6 +7727,7 @@
               "use": "Visual reference only. No pixels distributed. Camera height unknown."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/grand-hyatt-san-francisco/17637",
             "https://www.openstreetmap.org/way/32863494"
@@ -7382,7 +7753,9 @@
           ],
           "dossierFile": "union-square/building/450-sutter-street.json",
           "modelFile": "union-square/landmarks/450-sutter-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "BrokenSphere",
               "license": "CC BY 3.0",
@@ -7414,6 +7787,7 @@
               "use": "Visual reference only. No pixels distributed. Camera height unknown."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/450-sutter-street/17642",
             "https://www.openstreetmap.org/way/1186086081",
@@ -7442,7 +7816,9 @@
           ],
           "dossierFile": "union-square/building/parc-55-san-francisco.json",
           "modelFile": "union-square/landmarks/parc-55-san-francisco.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "mutante",
               "license": "CC BY-SA 4.0",
@@ -7474,6 +7850,7 @@
               "use": "Visual reference only. No pixels distributed. Camera height unknown."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/parc-55-san-francisco/26564",
             "https://www.openstreetmap.org/way/288512967"
@@ -7499,7 +7876,9 @@
           ],
           "dossierFile": "union-square/building/hilton-union-square-tower-ii.json",
           "modelFile": "union-square/landmarks/hilton-union-square-tower-ii.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Dead.rabbit",
               "license": "CC BY-SA 4.0",
@@ -7519,6 +7898,7 @@
               "use": "Visual reference only. No pixels distributed. Camera height unknown."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/hilton-san-francisco-union-square-tower-ii/17561",
             "https://www.openstreetmap.org/way/700791868",
@@ -7546,7 +7926,9 @@
           ],
           "dossierFile": "union-square/building/marriott-union-square.json",
           "modelFile": "union-square/landmarks/marriott-union-square.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "author": "Stilfehler",
               "license": "CC BY-SA 4.0",
@@ -7566,6 +7948,7 @@
               "use": "Visual reference only. No pixels distributed. Camera height unknown."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.skyscrapercenter.com/building/san-francisco-marriott-union-square/19522",
             "https://www.openstreetmap.org/way/32946774"
@@ -7589,7 +7972,9 @@
           "sourceFootprintIds": [],
           "dossierFile": "union-square/building/union-square-plaza.json",
           "modelFile": "union-square/landmarks/union-square-plaza.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://commons.wikimedia.org/wiki/File:2017_Union_Square_San_Francisco_3_with_Dewey_Monument.jpg",
               "author": "Beyond My Ken",
@@ -7630,6 +8015,7 @@
               "observation": "实际广场完整边界和中央条纹铺装、绿植、附属亭的位置。"
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://www.openstreetmap.org/way/25278818",
             "https://sfrecpark.org/DocumentCenter/View/11038/Item-5F-Union-Square-ADA-Enhancement-Contract-Staff-Report-11176#page=1",
@@ -7669,7 +8055,9 @@
           ],
           "dossierFile": "market-van-ness/building/fifteen-fifty.json",
           "modelFile": "market-van-ness/landmarks/fifteen-fifty.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:Fifteen Fifty San Francisco.jpg",
               "date": "2021-04-11",
@@ -7709,6 +8097,7 @@
               "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
             "https://www.openstreetmap.org/way/693627612",
@@ -7739,7 +8128,9 @@
           ],
           "dossierFile": "market-van-ness/building/100-van-ness.json",
           "modelFile": "market-van-ness/landmarks/100-van-ness.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:100 Van Ness.jpg",
               "date": "2021-04-19",
@@ -7767,6 +8158,7 @@
               "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
             "https://www.openstreetmap.org/way/35174722",
@@ -7796,7 +8188,9 @@
           ],
           "dossierFile": "market-van-ness/building/nema-north-tower.json",
           "modelFile": "market-van-ness/landmarks/nema-north-tower.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:NEMA San Francisco.jpg",
               "date": "2021-06-17",
@@ -7824,6 +8218,7 @@
               "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
             "https://www.openstreetmap.org/way/285840933",
@@ -7854,7 +8249,9 @@
           ],
           "dossierFile": "market-van-ness/building/fox-plaza.json",
           "modelFile": "market-van-ness/landmarks/fox-plaza.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:Fox Plaza San Francisco.jpg",
               "date": "2021-06-17",
@@ -7882,6 +8279,7 @@
               "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
             "https://www.openstreetmap.org/way/33790323",
@@ -7912,7 +8310,9 @@
           ],
           "dossierFile": "market-van-ness/building/1455-market-street.json",
           "modelFile": "market-van-ness/landmarks/1455-market-street.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:1455marketstreet.jpg",
               "date": "2021-02-27",
@@ -7928,6 +8328,7 @@
               "heightEvidence": "No measured camera height above ground."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
             "https://www.openstreetmap.org/way/103538672",
@@ -7966,7 +8367,9 @@
           ],
           "dossierFile": "russian-hill/building/royal-towers.json",
           "modelFile": "russian-hill/landmarks/royal-towers.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "title": "File:View of the San Francisco Bay from the Russian Hill-Vallejo Street Crest District.jpg",
               "artistHtml": "Ronnie Macdonald",
@@ -7994,6 +8397,7 @@
               "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
             "https://www.openstreetmap.org/way/257026417",
@@ -8025,7 +8429,9 @@
           ],
           "dossierFile": "russian-hill/building/the-cloisters.json",
           "modelFile": "russian-hill/landmarks/the-cloisters.glb",
-          "photoReferences": [
+          "photoReferences": [],
+          "historicalPhotoReferences": [],
+          "unresolvedPhotoReferences": [
             {
               "source": "https://www.ballast.com/media-articles/RD_Russian_Hill.pdf#page=1",
               "descriptionUrl": "https://www.ballast.com/media-articles/RD_Russian_Hill.pdf#page=1",
@@ -8051,6 +8457,7 @@
               "heightEvidence": "Capture date and camera AGL unconfirmed. No drone or flight-height claim."
             }
           ],
+          "qualityStatus": "legacy-unverified",
           "referenceSources": [
             "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
             "https://www.openstreetmap.org/way/257026413",

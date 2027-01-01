@@ -4,16 +4,25 @@
   "adcode": "06075",
   "name": "旧金山市 · 渡轮大厦与内河码头金融区",
   "nameEn": "San Francisco, California — Ferry Building · Embarcadero",
-  "updatedAt": "2026-12-31T16:10:48Z",
+  "updatedAt": "2027-01-01T02:09:19Z",
   "summary": {
-    "heroLandmarksCount": 16,
+    "heroLandmarksCount": 0,
+    "registeredLandmarksCount": 16,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "qualityCounts": {
+      "verified-recent": 0,
+      "legacy-unverified": 16,
+      "procedural": 0
+    },
+    "photoCaptureCutoff": "2025-01-01",
     "batchBuildingsCount": 130
   },
   "landmarks": [
     {
       "buildingId": "06075-ferry-building",
       "slug": "ferry-building",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "旧金山渡轮大厦",
       "nameEn": "San Francisco Ferry Building",
       "lon": -122.39343978386457,
@@ -35,7 +44,8 @@
     {
       "buildingId": "06075-hyatt-regency",
       "slug": "hyatt-regency",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "旧金山凯悦酒店",
       "nameEn": "Hyatt Regency San Francisco",
       "lon": -122.39583079936865,
@@ -57,7 +67,8 @@
     {
       "buildingId": "06075-two-embarcadero-center",
       "slug": "two-embarcadero-center",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "内河码头中心二号楼",
       "nameEn": "Two Embarcadero Center",
       "lon": -122.39849481969189,
@@ -79,7 +90,8 @@
     {
       "buildingId": "06075-three-embarcadero-center",
       "slug": "three-embarcadero-center",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "内河码头中心三号楼",
       "nameEn": "Three Embarcadero Center",
       "lon": -122.39737257751618,
@@ -101,7 +113,8 @@
     {
       "buildingId": "06075-four-embarcadero-center",
       "slug": "four-embarcadero-center",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "内河码头中心四号楼",
       "nameEn": "Four Embarcadero Center",
       "lon": -122.3962051085588,
@@ -123,7 +136,8 @@
     {
       "buildingId": "06075-101-california",
       "slug": "101-california",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "加利福尼亚街101号",
       "nameEn": "101 California Street",
       "lon": -122.39815559497767,
@@ -145,7 +159,8 @@
     {
       "buildingId": "06075-southern-pacific-building",
       "slug": "southern-pacific-building",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "南太平洋铁路大楼",
       "nameEn": "Southern Pacific Building",
       "lon": -122.3948144019691,
@@ -167,7 +182,8 @@
     {
       "buildingId": "06075-audiffred-building",
       "slug": "audiffred-building",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "奥迪弗雷德历史建筑",
       "nameEn": "Audiffred Building",
       "lon": -122.39277476148915,
@@ -189,7 +205,8 @@
     {
       "buildingId": "06075-spear-tower",
       "slug": "spear-tower",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "斯皮尔塔楼",
       "nameEn": "Spear Tower",
       "lon": -122.39452907274122,
@@ -211,7 +228,8 @@
     {
       "buildingId": "06075-steuart-tower",
       "slug": "steuart-tower",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "斯图尔特塔楼",
       "nameEn": "Steuart Tower",
       "lon": -122.39384254707242,
@@ -233,7 +251,8 @@
     {
       "buildingId": "06075-50-california-street",
       "slug": "50-california-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "加利福尼亚街50号",
       "nameEn": "50 California Street",
       "lon": -122.39744083292832,
@@ -255,7 +274,8 @@
     {
       "buildingId": "06075-100-pine-center",
       "slug": "100-pine-center",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "派恩街100号中心",
       "nameEn": "100 Pine Center",
       "lon": -122.39900173893153,
@@ -277,7 +297,8 @@
     {
       "buildingId": "06075-one-california",
       "slug": "one-california",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "加利福尼亚街1号",
       "nameEn": "One California",
       "lon": -122.39718031835142,
@@ -299,7 +320,8 @@
     {
       "buildingId": "06075-one-maritime-plaza",
       "slug": "one-maritime-plaza",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "海事广场一号塔",
       "nameEn": "One Maritime Plaza",
       "lon": -122.39924939403522,
@@ -321,7 +343,8 @@
     {
       "buildingId": "06075-388-market-street",
       "slug": "388-market-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "市场街388号",
       "nameEn": "388 Market Street",
       "lon": -122.39814119932214,
@@ -343,7 +366,8 @@
     {
       "buildingId": "06075-150-california-street",
       "slug": "150-california-street",
-      "tier": "LoD3-Hero",
+      "tier": "LoD3-Unverified",
+      "qualityStatus": "legacy-unverified",
       "name": "加利福尼亚街150号",
       "nameEn": "150 California Street",
       "lon": -122.39841089060491,
